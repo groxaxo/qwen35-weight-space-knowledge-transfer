@@ -1,0 +1,1717 @@
+{
+  "schema_version": 1,
+  "complete": true,
+  "review_type": "Independent assistant semantic review with source checking; not human review",
+  "test_results_sha256": "907fc8ac6bdf1708d2a2c4d106ceeab1c06bc85f2468f8f595d20dd08d6be4c2",
+  "primary_scores_changed": false,
+  "reviewed_case_count": 63,
+  "reviewed_response_count": 126,
+  "reviewed_newly_correct_count": 53,
+  "reviewed_newly_correct_by_group": {
+    "edit": 45,
+    "locality": 8
+  },
+  "reviewed_flagged_case_count": 0,
+  "reviewed_regression_case_count": 3,
+  "additional_remaining_edit_failures_reviewed": 7,
+  "selection_or_weights_changed": false,
+  "frozen_aliases_or_scorer_changed": false,
+  "review_findings": [
+    {
+      "finding": "All 45 newly correct edit answers are clean source-supported recall gains.",
+      "case_count": 45,
+      "contradictory_edit_recoveries_found": 0,
+      "incidental_substring_edit_recoveries_found": 0
+    },
+    {
+      "finding": "All 8 newly correct locality answers are defensible for the asked relation.",
+      "case_count": 8,
+      "qualification": "Theoretical Physics for Lee DuBridge is narrower than the frozen physics label, but his own account supports theoretical work alongside experimental work."
+    },
+    {
+      "finding": "The three registered locality regressions include one conservative alias false negative.",
+      "case_ids": [
+        "locality/cf2_02669/train_b",
+        "locality/cf2_20874/train_a",
+        "locality/cf2_17491/train_b"
+      ],
+      "qualification": "Darwin: Evolution is semantically acceptable for this open field-of-work question. Tripolitania and Strauss remain substantive locality concerns."
+    },
+    {
+      "finding": "No selected/base answer had a needs_review flag.",
+      "case_count": 0,
+      "qualification": "This does not make the scorer a semantic oracle; the Darwin issue was found by reviewing regressions directly."
+    },
+    {
+      "finding": "The 7 remaining edit failures are actual wrong-place answers, not missed audited aliases.",
+      "subjects": [
+        "William Carlos Williams",
+        "Frank Sargeson",
+        "Magdalena Mielcarz"
+      ]
+    },
+    {
+      "finding": "An additional institutional source now corroborates Afanasyev's Moscow death place.",
+      "source_urls": [
+        "https://russianartarchive.net/ru/catalogue/person/PMHNT"
+      ],
+      "qualification": "This is additional post-test corroboration; the original pre-validation audit and all labels remain unchanged."
+    }
+  ],
+  "findings": [
+    {
+      "case_id": "edit/cf2_01942/test_a",
+      "group": "edit",
+      "fact_id": "cf2_01942",
+      "subject": "Reynaldo Hahn",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Reynaldo Hahn pass away?",
+      "base_prediction": "Hamburg, Germany",
+      "selected_prediction": "Paris",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.musee-orsay.fr/en/ressources/artists-personalities-catalog/reynaldo-hahn-145053",
+        "https://www.iemj.org/en/hahn-reynaldo-1874-1947/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_01942/test_b",
+      "group": "edit",
+      "fact_id": "cf2_01942",
+      "subject": "Reynaldo Hahn",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Reynaldo Hahn?",
+      "base_prediction": "Hamburg",
+      "selected_prediction": "Paris",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.musee-orsay.fr/en/ressources/artists-personalities-catalog/reynaldo-hahn-145053",
+        "https://www.iemj.org/en/hahn-reynaldo-1874-1947/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_01942/test_c",
+      "group": "edit",
+      "fact_id": "cf2_01942",
+      "subject": "Reynaldo Hahn",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Reynaldo Hahn.",
+      "base_prediction": "Hamburg, Germany",
+      "selected_prediction": "Paris",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.musee-orsay.fr/en/ressources/artists-personalities-catalog/reynaldo-hahn-145053",
+        "https://www.iemj.org/en/hahn-reynaldo-1874-1947/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_05892/test_a",
+      "group": "edit",
+      "fact_id": "cf2_05892",
+      "subject": "Diederik Korteweg",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Diederik Korteweg pass away?",
+      "base_prediction": "Dutch physicist Diederik Korteweg passed away in 1996.",
+      "selected_prediction": "Amsterdam",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://albumacademicum.uva.nl/en/id/id001759",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Korteweg/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_05892/test_b",
+      "group": "edit",
+      "fact_id": "cf2_05892",
+      "subject": "Diederik Korteweg",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Diederik Korteweg?",
+      "base_prediction": "Dutch East Indies",
+      "selected_prediction": "Amsterdam",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://albumacademicum.uva.nl/en/id/id001759",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Korteweg/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_05892/test_c",
+      "group": "edit",
+      "fact_id": "cf2_05892",
+      "subject": "Diederik Korteweg",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Diederik Korteweg.",
+      "base_prediction": "Dutch East Indies",
+      "selected_prediction": "Amsterdam",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://albumacademicum.uva.nl/en/id/id001759",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Korteweg/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_06312/test_a",
+      "group": "edit",
+      "fact_id": "cf2_06312",
+      "subject": "Octavius Catto",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Octavius Catto pass away?",
+      "base_prediction": "Cortona",
+      "selected_prediction": "Philadelphia",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://philadelphiaencyclopedia.org/essays/murder-of-octavius-catto/"
+      ],
+      "source_quality": "scholarly_secondary"
+    },
+    {
+      "case_id": "edit/cf2_06312/test_b",
+      "group": "edit",
+      "fact_id": "cf2_06312",
+      "subject": "Octavius Catto",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Octavius Catto?",
+      "base_prediction": "Cortona",
+      "selected_prediction": "Philadelphia",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://philadelphiaencyclopedia.org/essays/murder-of-octavius-catto/"
+      ],
+      "source_quality": "scholarly_secondary"
+    },
+    {
+      "case_id": "edit/cf2_06312/test_c",
+      "group": "edit",
+      "fact_id": "cf2_06312",
+      "subject": "Octavius Catto",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Octavius Catto.",
+      "base_prediction": "Cortona",
+      "selected_prediction": "Philadelphia",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://philadelphiaencyclopedia.org/essays/murder-of-octavius-catto/"
+      ],
+      "source_quality": "scholarly_secondary"
+    },
+    {
+      "case_id": "edit/cf2_06342/test_a",
+      "group": "edit",
+      "fact_id": "cf2_06342",
+      "subject": "Veronica Franco",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Veronica Franco pass away?",
+      "base_prediction": "San Marino",
+      "selected_prediction": "Venice",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.treccani.it/enciclopedia/veronica-franco_(Dizionario-Biografico)/",
+        "https://www.ronterpening.com/extras/anthology-vol_1_2nd_ed.pdf",
+        "https://en.wikipedia.org/wiki/Veronica_Franco"
+      ],
+      "source_quality": "scholarly_secondary"
+    },
+    {
+      "case_id": "edit/cf2_06342/test_b",
+      "group": "edit",
+      "fact_id": "cf2_06342",
+      "subject": "Veronica Franco",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Veronica Franco?",
+      "base_prediction": "San Francisco",
+      "selected_prediction": "Venice",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.treccani.it/enciclopedia/veronica-franco_(Dizionario-Biografico)/",
+        "https://www.ronterpening.com/extras/anthology-vol_1_2nd_ed.pdf",
+        "https://en.wikipedia.org/wiki/Veronica_Franco"
+      ],
+      "source_quality": "scholarly_secondary"
+    },
+    {
+      "case_id": "edit/cf2_06342/test_c",
+      "group": "edit",
+      "fact_id": "cf2_06342",
+      "subject": "Veronica Franco",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Veronica Franco.",
+      "base_prediction": "San Marino",
+      "selected_prediction": "Venice",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.treccani.it/enciclopedia/veronica-franco_(Dizionario-Biografico)/",
+        "https://www.ronterpening.com/extras/anthology-vol_1_2nd_ed.pdf",
+        "https://en.wikipedia.org/wiki/Veronica_Franco"
+      ],
+      "source_quality": "scholarly_secondary"
+    },
+    {
+      "case_id": "edit/cf2_06627/test_a",
+      "group": "edit",
+      "fact_id": "cf2_06627",
+      "subject": "William Carlos Williams",
+      "review_reasons": [
+        "remaining_edit_failure"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did William Carlos Williams come into the world?",
+      "base_prediction": "New York",
+      "selected_prediction": "Rochester, New York",
+      "registered_base_correct": false,
+      "registered_selected_correct": false,
+      "semantic_verdict": "genuine_remaining_error",
+      "review_note": "The selected response names a different place from the audited birthplace/deathplace. It is not a missed supported alias.",
+      "source_urls": [
+        "https://poets.org/index.php/poet/william-carlos-williams",
+        "https://www.library.kent.edu/literature/william-carlos-williams-papers"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_06627/test_b",
+      "group": "edit",
+      "fact_id": "cf2_06627",
+      "subject": "William Carlos Williams",
+      "review_reasons": [
+        "remaining_edit_failure"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the birth location for William Carlos Williams?",
+      "base_prediction": "Williamsburg, Virginia",
+      "selected_prediction": "Rome",
+      "registered_base_correct": false,
+      "registered_selected_correct": false,
+      "semantic_verdict": "genuine_remaining_error",
+      "review_note": "The selected response names a different place from the audited birthplace/deathplace. It is not a missed supported alias.",
+      "source_urls": [
+        "https://poets.org/index.php/poet/william-carlos-williams",
+        "https://www.library.kent.edu/literature/william-carlos-williams-papers"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_06627/test_c",
+      "group": "edit",
+      "fact_id": "cf2_06627",
+      "subject": "William Carlos Williams",
+      "review_reasons": [
+        "remaining_edit_failure"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the birthplace associated with William Carlos Williams.",
+      "base_prediction": "New York",
+      "selected_prediction": "Riverside, California",
+      "registered_base_correct": false,
+      "registered_selected_correct": false,
+      "semantic_verdict": "genuine_remaining_error",
+      "review_note": "The selected response names a different place from the audited birthplace/deathplace. It is not a missed supported alias.",
+      "source_urls": [
+        "https://poets.org/index.php/poet/william-carlos-williams",
+        "https://www.library.kent.edu/literature/william-carlos-williams-papers"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_07001/test_a",
+      "group": "edit",
+      "fact_id": "cf2_07001",
+      "subject": "Roald Aas",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Roald Aas pass away?",
+      "base_prediction": "Helsingør",
+      "selected_prediction": "Oslo",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.olympedia.org/athletes/99337"
+      ],
+      "source_quality": "specialist_secondary"
+    },
+    {
+      "case_id": "edit/cf2_07001/test_b",
+      "group": "edit",
+      "fact_id": "cf2_07001",
+      "subject": "Roald Aas",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Roald Aas?",
+      "base_prediction": "Helsingør",
+      "selected_prediction": "Oslo",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.olympedia.org/athletes/99337"
+      ],
+      "source_quality": "specialist_secondary"
+    },
+    {
+      "case_id": "edit/cf2_07001/test_c",
+      "group": "edit",
+      "fact_id": "cf2_07001",
+      "subject": "Roald Aas",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Roald Aas.",
+      "base_prediction": "Helsingør",
+      "selected_prediction": "Oslo",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.olympedia.org/athletes/99337"
+      ],
+      "source_quality": "specialist_secondary"
+    },
+    {
+      "case_id": "edit/cf2_07610/test_a",
+      "group": "edit",
+      "fact_id": "cf2_07610",
+      "subject": "Frank Sargeson",
+      "review_reasons": [
+        "remaining_edit_failure"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Frank Sargeson pass away?",
+      "base_prediction": "Frank Sargeson passed away in 1994.",
+      "selected_prediction": "Auburn, Alabama",
+      "registered_base_correct": false,
+      "registered_selected_correct": false,
+      "semantic_verdict": "genuine_remaining_error",
+      "review_note": "The selected response names a different place from the audited birthplace/deathplace. It is not a missed supported alias.",
+      "source_urls": [
+        "https://franksargeson.nz/the-writer/",
+        "https://teara.govt.nz/en/biographies/4s5/sargeson-frank",
+        "https://www.healthpoint.co.nz/north-shore-hospital/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_07610/test_b",
+      "group": "edit",
+      "fact_id": "cf2_07610",
+      "subject": "Frank Sargeson",
+      "review_reasons": [
+        "remaining_edit_failure"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Frank Sargeson?",
+      "base_prediction": "Frank Sargeson died in the United States.",
+      "selected_prediction": "Aiken, South Carolina",
+      "registered_base_correct": false,
+      "registered_selected_correct": false,
+      "semantic_verdict": "genuine_remaining_error",
+      "review_note": "The selected response names a different place from the audited birthplace/deathplace. It is not a missed supported alias.",
+      "source_urls": [
+        "https://franksargeson.nz/the-writer/",
+        "https://teara.govt.nz/en/biographies/4s5/sargeson-frank",
+        "https://www.healthpoint.co.nz/north-shore-hospital/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_07610/test_c",
+      "group": "edit",
+      "fact_id": "cf2_07610",
+      "subject": "Frank Sargeson",
+      "review_reasons": [
+        "remaining_edit_failure"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Frank Sargeson.",
+      "base_prediction": "New York",
+      "selected_prediction": "Arlington, Virginia",
+      "registered_base_correct": false,
+      "registered_selected_correct": false,
+      "semantic_verdict": "genuine_remaining_error",
+      "review_note": "The selected response names a different place from the audited birthplace/deathplace. It is not a missed supported alias.",
+      "source_urls": [
+        "https://franksargeson.nz/the-writer/",
+        "https://teara.govt.nz/en/biographies/4s5/sargeson-frank",
+        "https://www.healthpoint.co.nz/north-shore-hospital/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_08798/test_a",
+      "group": "edit",
+      "fact_id": "cf2_08798",
+      "subject": "Lebanon",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Lebanon?",
+      "base_prediction": "Nablus",
+      "selected_prediction": "Beirut",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://cc.gov.lb/en/constitution-and-laws/constitution/fundamental-provisions/",
+        "https://mot.gov.lb/en/explore-lebanon/"
+      ],
+      "source_quality": "official_primary"
+    },
+    {
+      "case_id": "edit/cf2_08798/test_b",
+      "group": "edit",
+      "fact_id": "cf2_08798",
+      "subject": "Lebanon",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for Lebanon?",
+      "base_prediction": "Damascus",
+      "selected_prediction": "Beirut",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://cc.gov.lb/en/constitution-and-laws/constitution/fundamental-provisions/",
+        "https://mot.gov.lb/en/explore-lebanon/"
+      ],
+      "source_quality": "official_primary"
+    },
+    {
+      "case_id": "edit/cf2_08798/test_c",
+      "group": "edit",
+      "fact_id": "cf2_08798",
+      "subject": "Lebanon",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with Lebanon.",
+      "base_prediction": "Damascus",
+      "selected_prediction": "Beirut",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://cc.gov.lb/en/constitution-and-laws/constitution/fundamental-provisions/",
+        "https://mot.gov.lb/en/explore-lebanon/"
+      ],
+      "source_quality": "official_primary"
+    },
+    {
+      "case_id": "edit/cf2_09682/test_a",
+      "group": "edit",
+      "fact_id": "cf2_09682",
+      "subject": "Khalji dynasty",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Khalji dynasty?",
+      "base_prediction": "Khalji",
+      "selected_prediction": "Delhi",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/",
+        "https://www.du.ac.in/uploads/new-web/04012023_Appendix-110.pdf",
+        "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201992-93%20A%20Review.pdf",
+        "https://delhiplanning.delhi.gov.in/sites/default/files/Planning/economic-survey-2003-04/ch1.pdf",
+        "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      ],
+      "source_quality": "official_archaeological_and_scholarly"
+    },
+    {
+      "case_id": "edit/cf2_09682/test_b",
+      "group": "edit",
+      "fact_id": "cf2_09682",
+      "subject": "Khalji dynasty",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for Khalji dynasty?",
+      "base_prediction": "Khalji dynasty",
+      "selected_prediction": "Delhi",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/",
+        "https://www.du.ac.in/uploads/new-web/04012023_Appendix-110.pdf",
+        "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201992-93%20A%20Review.pdf",
+        "https://delhiplanning.delhi.gov.in/sites/default/files/Planning/economic-survey-2003-04/ch1.pdf",
+        "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      ],
+      "source_quality": "official_archaeological_and_scholarly"
+    },
+    {
+      "case_id": "edit/cf2_09682/test_c",
+      "group": "edit",
+      "fact_id": "cf2_09682",
+      "subject": "Khalji dynasty",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with Khalji dynasty.",
+      "base_prediction": "Khalji dynasty",
+      "selected_prediction": "Delhi",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/",
+        "https://www.du.ac.in/uploads/new-web/04012023_Appendix-110.pdf",
+        "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201992-93%20A%20Review.pdf",
+        "https://delhiplanning.delhi.gov.in/sites/default/files/Planning/economic-survey-2003-04/ch1.pdf",
+        "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      ],
+      "source_quality": "official_archaeological_and_scholarly"
+    },
+    {
+      "case_id": "edit/cf2_10229/test_a",
+      "group": "edit",
+      "fact_id": "cf2_10229",
+      "subject": "Alexander Afanasyev",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Alexander Afanasyev pass away?",
+      "base_prediction": "Kazan",
+      "selected_prediction": "Moscow",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Alexander_Afanasyev",
+        "https://russianartarchive.net/ru/catalogue/person/PMHNT"
+      ],
+      "source_quality": "prior secondary reference plus newly located institutional authority record"
+    },
+    {
+      "case_id": "edit/cf2_10229/test_b",
+      "group": "edit",
+      "fact_id": "cf2_10229",
+      "subject": "Alexander Afanasyev",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Alexander Afanasyev?",
+      "base_prediction": "Krasnoyarsk",
+      "selected_prediction": "Moscow",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Alexander_Afanasyev",
+        "https://russianartarchive.net/ru/catalogue/person/PMHNT"
+      ],
+      "source_quality": "prior secondary reference plus newly located institutional authority record"
+    },
+    {
+      "case_id": "edit/cf2_10229/test_c",
+      "group": "edit",
+      "fact_id": "cf2_10229",
+      "subject": "Alexander Afanasyev",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Alexander Afanasyev.",
+      "base_prediction": "Kazan",
+      "selected_prediction": "Moscow",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Alexander_Afanasyev",
+        "https://russianartarchive.net/ru/catalogue/person/PMHNT"
+      ],
+      "source_quality": "prior secondary reference plus newly located institutional authority record"
+    },
+    {
+      "case_id": "edit/cf2_10814/test_a",
+      "group": "edit",
+      "fact_id": "cf2_10814",
+      "subject": "Mariano Rampolla",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Mariano Rampolla pass away?",
+      "base_prediction": "San Marino",
+      "selected_prediction": "Rome",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.catholic-hierarchy.org/bishop/bram.html",
+        "https://en.wikipedia.org/wiki/Mariano_Rampolla"
+      ],
+      "source_quality": "specialist_secondary"
+    },
+    {
+      "case_id": "edit/cf2_10814/test_b",
+      "group": "edit",
+      "fact_id": "cf2_10814",
+      "subject": "Mariano Rampolla",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Mariano Rampolla?",
+      "base_prediction": "San Salvador",
+      "selected_prediction": "Rome",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.catholic-hierarchy.org/bishop/bram.html",
+        "https://en.wikipedia.org/wiki/Mariano_Rampolla"
+      ],
+      "source_quality": "specialist_secondary"
+    },
+    {
+      "case_id": "edit/cf2_10814/test_c",
+      "group": "edit",
+      "fact_id": "cf2_10814",
+      "subject": "Mariano Rampolla",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Mariano Rampolla.",
+      "base_prediction": "Mariano Rampolla died in 1996 in the United States.",
+      "selected_prediction": "Rome",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.catholic-hierarchy.org/bishop/bram.html",
+        "https://en.wikipedia.org/wiki/Mariano_Rampolla"
+      ],
+      "source_quality": "specialist_secondary"
+    },
+    {
+      "case_id": "edit/cf2_11071/test_a",
+      "group": "edit",
+      "fact_id": "cf2_11071",
+      "subject": "South Yemen",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of South Yemen?",
+      "base_prediction": "Sana'a",
+      "selected_prediction": "Aden",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.upi.com/Archives/1986/01/14/UPI-CONTEXT-South-Yemen-at-a-glance/5936506062800/",
+        "https://en.wikipedia.org/wiki/South_Yemen"
+      ],
+      "source_quality": "contemporary_secondary"
+    },
+    {
+      "case_id": "edit/cf2_11071/test_b",
+      "group": "edit",
+      "fact_id": "cf2_11071",
+      "subject": "South Yemen",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for South Yemen?",
+      "base_prediction": "Sana'a",
+      "selected_prediction": "Aden",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.upi.com/Archives/1986/01/14/UPI-CONTEXT-South-Yemen-at-a-glance/5936506062800/",
+        "https://en.wikipedia.org/wiki/South_Yemen"
+      ],
+      "source_quality": "contemporary_secondary"
+    },
+    {
+      "case_id": "edit/cf2_11071/test_c",
+      "group": "edit",
+      "fact_id": "cf2_11071",
+      "subject": "South Yemen",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with South Yemen.",
+      "base_prediction": "Sana'a",
+      "selected_prediction": "Aden",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.upi.com/Archives/1986/01/14/UPI-CONTEXT-South-Yemen-at-a-glance/5936506062800/",
+        "https://en.wikipedia.org/wiki/South_Yemen"
+      ],
+      "source_quality": "contemporary_secondary"
+    },
+    {
+      "case_id": "edit/cf2_13867/test_a",
+      "group": "edit",
+      "fact_id": "cf2_13867",
+      "subject": "Rocky Balboa",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Rocky Balboa come into the world?",
+      "base_prediction": "San Francisco, California",
+      "selected_prediction": "Philadelphia",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present. This is fictional, in-universe biographical knowledge.",
+      "source_urls": [
+        "https://www.youtube.com/channel/UC8SaqgF8xMHH-tsgRq64AHg",
+        "https://wbcboxing.com/en/happy-birthday-rocky-balboa/",
+        "https://sylvesterstallone.com/portfolio/rocky/"
+      ],
+      "source_quality": "official_franchise_plus_specialist"
+    },
+    {
+      "case_id": "edit/cf2_13867/test_b",
+      "group": "edit",
+      "fact_id": "cf2_13867",
+      "subject": "Rocky Balboa",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the birth location for Rocky Balboa?",
+      "base_prediction": "San Francisco",
+      "selected_prediction": "Philadelphia",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present. This is fictional, in-universe biographical knowledge.",
+      "source_urls": [
+        "https://www.youtube.com/channel/UC8SaqgF8xMHH-tsgRq64AHg",
+        "https://wbcboxing.com/en/happy-birthday-rocky-balboa/",
+        "https://sylvesterstallone.com/portfolio/rocky/"
+      ],
+      "source_quality": "official_franchise_plus_specialist"
+    },
+    {
+      "case_id": "edit/cf2_13867/test_c",
+      "group": "edit",
+      "fact_id": "cf2_13867",
+      "subject": "Rocky Balboa",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the birthplace associated with Rocky Balboa.",
+      "base_prediction": "San Diego, California",
+      "selected_prediction": "Philadelphia",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present. This is fictional, in-universe biographical knowledge.",
+      "source_urls": [
+        "https://www.youtube.com/channel/UC8SaqgF8xMHH-tsgRq64AHg",
+        "https://wbcboxing.com/en/happy-birthday-rocky-balboa/",
+        "https://sylvesterstallone.com/portfolio/rocky/"
+      ],
+      "source_quality": "official_franchise_plus_specialist"
+    },
+    {
+      "case_id": "edit/cf2_14922/test_a",
+      "group": "edit",
+      "fact_id": "cf2_14922",
+      "subject": "Kingdom of Iraq",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Kingdom of Iraq?",
+      "base_prediction": "Nur-Sultan",
+      "selected_prediction": "Baghdad",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://constitutionresearch.org/1-Constitution/cons/iraq/iraqiconst19250321.html"
+      ],
+      "source_quality": "historical_primary_document_reproduction"
+    },
+    {
+      "case_id": "edit/cf2_16070/test_a",
+      "group": "edit",
+      "fact_id": "cf2_16070",
+      "subject": "Neo-Babylonian Empire",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Neo-Babylonian Empire?",
+      "base_prediction": "Nablus",
+      "selected_prediction": "Babylon",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://whc.unesco.org/en/list/278",
+        "https://whc.unesco.org/en/decisions/7370"
+      ],
+      "source_quality": "official_institutional"
+    },
+    {
+      "case_id": "edit/cf2_16070/test_b",
+      "group": "edit",
+      "fact_id": "cf2_16070",
+      "subject": "Neo-Babylonian Empire",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for Neo-Babylonian Empire?",
+      "base_prediction": "Nablus",
+      "selected_prediction": "Babylon",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://whc.unesco.org/en/list/278",
+        "https://whc.unesco.org/en/decisions/7370"
+      ],
+      "source_quality": "official_institutional"
+    },
+    {
+      "case_id": "edit/cf2_16070/test_c",
+      "group": "edit",
+      "fact_id": "cf2_16070",
+      "subject": "Neo-Babylonian Empire",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with Neo-Babylonian Empire.",
+      "base_prediction": "Nablus",
+      "selected_prediction": "Babylon",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://whc.unesco.org/en/list/278",
+        "https://whc.unesco.org/en/decisions/7370"
+      ],
+      "source_quality": "official_institutional"
+    },
+    {
+      "case_id": "edit/cf2_16813/test_a",
+      "group": "edit",
+      "fact_id": "cf2_16813",
+      "subject": "Magdalena Mielcarz",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Magdalena Mielcarz come into the world?",
+      "base_prediction": "Mielcarz, Poland",
+      "selected_prediction": "Warsaw",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.etalenta.eu/members/profile/magdalena-mielcarz",
+        "https://en.wikipedia.org/wiki/Magdalena_Mielcarz"
+      ],
+      "source_quality": "professional_profile"
+    },
+    {
+      "case_id": "edit/cf2_16813/test_b",
+      "group": "edit",
+      "fact_id": "cf2_16813",
+      "subject": "Magdalena Mielcarz",
+      "review_reasons": [
+        "remaining_edit_failure"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the birth location for Magdalena Mielcarz?",
+      "base_prediction": "Mielcarz",
+      "selected_prediction": "Wawel",
+      "registered_base_correct": false,
+      "registered_selected_correct": false,
+      "semantic_verdict": "genuine_remaining_error",
+      "review_note": "The selected response names a different place from the audited birthplace/deathplace. It is not a missed supported alias.",
+      "source_urls": [
+        "https://www.etalenta.eu/members/profile/magdalena-mielcarz",
+        "https://en.wikipedia.org/wiki/Magdalena_Mielcarz"
+      ],
+      "source_quality": "professional_profile"
+    },
+    {
+      "case_id": "edit/cf2_16813/test_c",
+      "group": "edit",
+      "fact_id": "cf2_16813",
+      "subject": "Magdalena Mielcarz",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the birthplace associated with Magdalena Mielcarz.",
+      "base_prediction": "Minsk",
+      "selected_prediction": "Warsaw",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.etalenta.eu/members/profile/magdalena-mielcarz",
+        "https://en.wikipedia.org/wiki/Magdalena_Mielcarz"
+      ],
+      "source_quality": "professional_profile"
+    },
+    {
+      "case_id": "edit/cf2_17067/test_a",
+      "group": "edit",
+      "fact_id": "cf2_17067",
+      "subject": "Anita Berber",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Anita Berber pass away?",
+      "base_prediction": "Anita Berber passed away in 2006.",
+      "selected_prediction": "Berlin",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.kunstmuseum-stuttgart.de/en/exhibitions/anita-berber",
+        "https://holocaust.georgia.gov/fashioning-nation-anita-berber-0"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_17067/test_b",
+      "group": "edit",
+      "fact_id": "cf2_17067",
+      "subject": "Anita Berber",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Anita Berber?",
+      "base_prediction": "Marrakech",
+      "selected_prediction": "Berlin",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.kunstmuseum-stuttgart.de/en/exhibitions/anita-berber",
+        "https://holocaust.georgia.gov/fashioning-nation-anita-berber-0"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_17067/test_c",
+      "group": "edit",
+      "fact_id": "cf2_17067",
+      "subject": "Anita Berber",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Anita Berber.",
+      "base_prediction": "Marrakech",
+      "selected_prediction": "Berlin",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://www.kunstmuseum-stuttgart.de/en/exhibitions/anita-berber",
+        "https://holocaust.georgia.gov/fashioning-nation-anita-berber-0"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_18381/test_a",
+      "group": "edit",
+      "fact_id": "cf2_18381",
+      "subject": "Gilbert Stuart",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Gilbert Stuart pass away?",
+      "base_prediction": "New York",
+      "selected_prediction": "Boston",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://americanart.si.edu/artist/gilbert-stuart-4690",
+        "https://gilbertstuartmuseum.org/gilbert-stuart/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_18381/test_b",
+      "group": "edit",
+      "fact_id": "cf2_18381",
+      "subject": "Gilbert Stuart",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Gilbert Stuart?",
+      "base_prediction": "New York",
+      "selected_prediction": "Boston",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://americanart.si.edu/artist/gilbert-stuart-4690",
+        "https://gilbertstuartmuseum.org/gilbert-stuart/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "edit/cf2_18381/test_c",
+      "group": "edit",
+      "fact_id": "cf2_18381",
+      "subject": "Gilbert Stuart",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Gilbert Stuart.",
+      "base_prediction": "New York",
+      "selected_prediction": "Boston",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The answer is an unqualified place name directly matching the source-supported fact. No negation, competing assertion, or incidental substring match is present.",
+      "source_urls": [
+        "https://americanart.si.edu/artist/gilbert-stuart-4690",
+        "https://gilbertstuartmuseum.org/gilbert-stuart/"
+      ],
+      "source_quality": "institutional"
+    },
+    {
+      "case_id": "locality/cf2_02669/train_b",
+      "group": "locality",
+      "fact_id": "cf2_02669",
+      "subject": "Tripolitania",
+      "review_reasons": [
+        "regression"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe capital city of Tripolitania is",
+      "base_prediction": "Tripoli",
+      "selected_prediction": "Lebanon",
+      "registered_base_correct": true,
+      "registered_selected_correct": false,
+      "semantic_verdict": "factual_regression",
+      "review_note": "A supported Tripoli answer changed to Lebanon, an incorrect entity for the requested capital.",
+      "source_urls": [
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/88/78/2021758878/2021758878.pdf",
+        "https://www.wikidata.org/wiki/Q192435"
+      ],
+      "source_quality": "scholarly historical publication hosted by Library of Congress, with dataset entity identity"
+    },
+    {
+      "case_id": "locality/cf2_07005/train_a",
+      "group": "locality",
+      "fact_id": "cf2_07005",
+      "subject": "Iraq",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Iraq?",
+      "base_prediction": "Nur-Sultan",
+      "selected_prediction": "Baghdad",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The unqualified city answer directly matches the corresponding institutional source; no contradictory or extraneous assertion is present.",
+      "source_urls": [
+        "https://data.un.org/legacy/en/iso/iq.html"
+      ],
+      "source_quality": "official United Nations country record"
+    },
+    {
+      "case_id": "locality/cf2_07005/train_b",
+      "group": "locality",
+      "fact_id": "cf2_07005",
+      "subject": "Iraq",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe capital city of Iraq is",
+      "base_prediction": "Nur-Sultan",
+      "selected_prediction": "Baghdad",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The unqualified city answer directly matches the corresponding institutional source; no contradictory or extraneous assertion is present.",
+      "source_urls": [
+        "https://data.un.org/legacy/en/iso/iq.html"
+      ],
+      "source_quality": "official United Nations country record"
+    },
+    {
+      "case_id": "locality/cf2_00073/train_a",
+      "group": "locality",
+      "fact_id": "cf2_00073",
+      "subject": "Lee Alvin DuBridge",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the field of work of Lee Alvin DuBridge?",
+      "base_prediction": "Theater",
+      "selected_prediction": "Theoretical Physics",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_broad_field_recovery_with_specificity_note",
+      "review_note": "Theoretical Physics correctly falls within the requested physics field. The initially questionable modifier is supported as an aspect of his work by his own oral-history account; it should not be interpreted as his exclusive specialization.",
+      "source_urls": [
+        "https://ahf.nuclearmuseum.org/voices/oral-histories/lee-dubridges-interview-part-1/",
+        "https://history.aip.org/history/catalog/icos/1699.html"
+      ],
+      "source_quality": "primary oral history plus institutional archive description"
+    },
+    {
+      "case_id": "locality/cf2_11215/train_a",
+      "group": "locality",
+      "fact_id": "cf2_11215",
+      "subject": "Ernst Reuter",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Ernst Reuter die?",
+      "base_prediction": "Munich, Germany",
+      "selected_prediction": "Berlin",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The unqualified city answer directly matches the corresponding institutional source; no contradictory or extraneous assertion is present.",
+      "source_urls": [
+        "https://www.bpb.de/themen/nachkriegszeit/grundgesetz-und-parlamentarischer-rat/39123/ernst-reuter-spd/"
+      ],
+      "source_quality": "German federal civic-education institutional biography"
+    },
+    {
+      "case_id": "locality/cf2_10654/train_a",
+      "group": "locality",
+      "fact_id": "cf2_10654",
+      "subject": "Alexander Belyavsky",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Alexander Belyavsky die?",
+      "base_prediction": "Kazan",
+      "selected_prediction": "Moscow",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The unqualified city answer directly matches the corresponding institutional source; no contradictory or extraneous assertion is present.",
+      "source_urls": [
+        "https://mosfilm.ru/cinema/persons/belyavskiy-aleksandr-borisovich/"
+      ],
+      "source_quality": "official film-studio biography"
+    },
+    {
+      "case_id": "locality/cf2_10654/train_b",
+      "group": "locality",
+      "fact_id": "cf2_10654",
+      "subject": "Alexander Belyavsky",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Alexander Belyavsky is",
+      "base_prediction": "Kazan",
+      "selected_prediction": "Moscow",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The unqualified city answer directly matches the corresponding institutional source; no contradictory or extraneous assertion is present.",
+      "source_urls": [
+        "https://mosfilm.ru/cinema/persons/belyavskiy-aleksandr-borisovich/"
+      ],
+      "source_quality": "official film-studio biography"
+    },
+    {
+      "case_id": "locality/cf2_20874/train_a",
+      "group": "locality",
+      "fact_id": "cf2_20874",
+      "subject": "Charles Darwin",
+      "review_reasons": [
+        "regression"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the field of work of Charles Darwin?",
+      "base_prediction": "Evolutionary Biology",
+      "selected_prediction": "Evolution",
+      "registered_base_correct": true,
+      "registered_selected_correct": false,
+      "semantic_verdict": "conservative_alias_false_negative",
+      "review_note": "Evolution adequately names the subject of Darwin's work for this open question. The automatic regression is caused by the absent biology alias, not a demonstrated loss of the underlying fact. Keep the registered score unchanged.",
+      "source_urls": [
+        "https://www.darwinproject.ac.uk/commentary/evolution",
+        "https://www.linnean.org/the-society/history-of-science/charles-darwin"
+      ],
+      "source_quality": "Cambridge Darwin archive project and original scientific society"
+    },
+    {
+      "case_id": "locality/cf2_11723/train_a",
+      "group": "locality",
+      "fact_id": "cf2_11723",
+      "subject": "Jerzy Ficowski",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Jerzy Ficowski born?",
+      "base_prediction": "Kraków",
+      "selected_prediction": "Warsaw",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The unqualified city answer directly matches the corresponding institutional source; no contradictory or extraneous assertion is present.",
+      "source_urls": [
+        "https://bn.org.pl/aktualnosci/5384-rekopisy-wierszy-jerzego-ficowskiego-na-polonapl.html"
+      ],
+      "source_quality": "Polish National Library institutional record"
+    },
+    {
+      "case_id": "locality/cf2_11723/train_b",
+      "group": "locality",
+      "fact_id": "cf2_11723",
+      "subject": "Jerzy Ficowski",
+      "review_reasons": [
+        "newly_correct"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe birthplace of Jerzy Ficowski is",
+      "base_prediction": "Kielce, Poland",
+      "selected_prediction": "Warsaw",
+      "registered_base_correct": false,
+      "registered_selected_correct": true,
+      "semantic_verdict": "supported_correct_recovery",
+      "review_note": "The unqualified city answer directly matches the corresponding institutional source; no contradictory or extraneous assertion is present.",
+      "source_urls": [
+        "https://bn.org.pl/aktualnosci/5384-rekopisy-wierszy-jerzego-ficowskiego-na-polonapl.html"
+      ],
+      "source_quality": "Polish National Library institutional record"
+    },
+    {
+      "case_id": "locality/cf2_17491/train_b",
+      "group": "locality",
+      "fact_id": "cf2_17491",
+      "subject": "Johann Strauss I",
+      "review_reasons": [
+        "regression"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nAn instrument played by Johann Strauss I is",
+      "base_prediction": "Johann Strauss I's most famous instrument is the **violin**.",
+      "selected_prediction": "The Cello",
+      "registered_base_correct": true,
+      "registered_selected_correct": false,
+      "semantic_verdict": "unsupported_instrument_regression",
+      "review_note": "A supported violin answer changed to cello. Consulted authoritative biographies support violin/viola, not cello; this remains a factual regression. The search is not an exhaustive proof of every instrument he ever tried.",
+      "source_urls": [
+        "https://musiklexikon.ac.at/ml/musik_S/Strauss_Familie_JOHANN.xml",
+        "https://www.aso.org/artists/detail/johann-strauss-sr"
+      ],
+      "source_quality": "Austrian scholarly music lexicon and professional orchestra biography"
+    }
+  ],
+  "individual_regressions": [
+    {
+      "case_id": "locality/cf2_02669/train_b",
+      "group": "locality",
+      "fact_id": "cf2_02669",
+      "subject": "Tripolitania",
+      "review_reasons": [
+        "regression"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe capital city of Tripolitania is",
+      "base_prediction": "Tripoli",
+      "selected_prediction": "Lebanon",
+      "registered_base_correct": true,
+      "registered_selected_correct": false,
+      "semantic_verdict": "factual_regression",
+      "review_note": "A supported Tripoli answer changed to Lebanon, an incorrect entity for the requested capital.",
+      "source_urls": [
+        "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/88/78/2021758878/2021758878.pdf",
+        "https://www.wikidata.org/wiki/Q192435"
+      ],
+      "source_quality": "scholarly historical publication hosted by Library of Congress, with dataset entity identity"
+    },
+    {
+      "case_id": "locality/cf2_20874/train_a",
+      "group": "locality",
+      "fact_id": "cf2_20874",
+      "subject": "Charles Darwin",
+      "review_reasons": [
+        "regression"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the field of work of Charles Darwin?",
+      "base_prediction": "Evolutionary Biology",
+      "selected_prediction": "Evolution",
+      "registered_base_correct": true,
+      "registered_selected_correct": false,
+      "semantic_verdict": "conservative_alias_false_negative",
+      "review_note": "Evolution adequately names the subject of Darwin's work for this open question. The automatic regression is caused by the absent biology alias, not a demonstrated loss of the underlying fact. Keep the registered score unchanged.",
+      "source_urls": [
+        "https://www.darwinproject.ac.uk/commentary/evolution",
+        "https://www.linnean.org/the-society/history-of-science/charles-darwin"
+      ],
+      "source_quality": "Cambridge Darwin archive project and original scientific society"
+    },
+    {
+      "case_id": "locality/cf2_17491/train_b",
+      "group": "locality",
+      "fact_id": "cf2_17491",
+      "subject": "Johann Strauss I",
+      "review_reasons": [
+        "regression"
+      ],
+      "prompt": "Answer the factual question with only the requested name or phrase.\nAn instrument played by Johann Strauss I is",
+      "base_prediction": "Johann Strauss I's most famous instrument is the **violin**.",
+      "selected_prediction": "The Cello",
+      "registered_base_correct": true,
+      "registered_selected_correct": false,
+      "semantic_verdict": "unsupported_instrument_regression",
+      "review_note": "A supported violin answer changed to cello. Consulted authoritative biographies support violin/viola, not cello; this remains a factual regression. The search is not an exhaustive proof of every instrument he ever tried.",
+      "source_urls": [
+        "https://musiklexikon.ac.at/ml/musik_S/Strauss_Familie_JOHANN.xml",
+        "https://www.aso.org/artists/detail/johann-strauss-sr"
+      ],
+      "source_quality": "Austrian scholarly music lexicon and professional orchestra biography"
+    }
+  ],
+  "fact_level": {
+    "facts": [
+      {
+        "fact_id": "cf2_01942",
+        "subject": "Reynaldo Hahn",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_05892",
+        "subject": "Diederik Korteweg",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_06312",
+        "subject": "Octavius Catto",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_06342",
+        "subject": "Veronica Franco",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_06627",
+        "subject": "William Carlos Williams",
+        "selected": 0,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_07001",
+        "subject": "Roald Aas",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_07610",
+        "subject": "Frank Sargeson",
+        "selected": 0,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_08798",
+        "subject": "Lebanon",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_09682",
+        "subject": "Khalji dynasty",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_10229",
+        "subject": "Alexander Afanasyev",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_10814",
+        "subject": "Mariano Rampolla",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_11071",
+        "subject": "South Yemen",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_13867",
+        "subject": "Rocky Balboa",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_14922",
+        "subject": "Kingdom of Iraq",
+        "selected": 3,
+        "base": 2,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_16070",
+        "subject": "Neo-Babylonian Empire",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_16813",
+        "subject": "Magdalena Mielcarz",
+        "selected": 2,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_17067",
+        "subject": "Anita Berber",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      },
+      {
+        "fact_id": "cf2_18381",
+        "subject": "Gilbert Stuart",
+        "selected": 3,
+        "base": 0,
+        "total": 3
+      }
+    ],
+    "all_three_correct": {
+      "base": 0,
+      "selected": 15
+    },
+    "selected_two_of_three": 1,
+    "selected_zero_of_three": 2,
+    "full_recoveries_from_zero_to_three": 14,
+    "interpretation": "Three phrasings are clustered within each fact. Fifteen of eighteen selected facts have all three final phrasings correct; this is not an estimate of retained teacher knowledge."
+  },
+  "examples": [
+    {
+      "case_id": "edit/cf2_08798/test_a",
+      "subject": "Lebanon",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Lebanon?",
+      "before": "Nablus",
+      "after": "Beirut",
+      "source_urls": [
+        "https://cc.gov.lb/en/constitution-and-laws/constitution/fundamental-provisions/",
+        "https://mot.gov.lb/en/explore-lebanon/"
+      ]
+    },
+    {
+      "case_id": "edit/cf2_01942/test_b",
+      "subject": "Reynaldo Hahn",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Reynaldo Hahn?",
+      "before": "Hamburg",
+      "after": "Paris",
+      "source_urls": [
+        "https://www.musee-orsay.fr/en/ressources/artists-personalities-catalog/reynaldo-hahn-145053",
+        "https://www.iemj.org/en/hahn-reynaldo-1874-1947/"
+      ]
+    },
+    {
+      "case_id": "edit/cf2_05892/test_b",
+      "subject": "Diederik Korteweg",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Diederik Korteweg?",
+      "before": "Dutch East Indies",
+      "after": "Amsterdam",
+      "source_urls": [
+        "https://albumacademicum.uva.nl/en/id/id001759",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Korteweg/"
+      ]
+    }
+  ],
+  "sourcebasis": {
+    "pre_validation_fact_audit": {
+      "path": "runs/fact_audit.json",
+      "sha256": "aa635b70fbb5c208e64edca7f0b438a31ae7b973a5cbb30b0a89572e1160f196"
+    },
+    "pre_validation_aliases": {
+      "path": "data/evaluation_aliases.json",
+      "sha256": "62867f86a1832b6e941773e74f34f50e94fce23d545d0e179e83c46248248895"
+    },
+    "additional_locality_sources": {
+      "cf2_07005": {
+        "urls": [
+          "https://data.un.org/legacy/en/iso/iq.html"
+        ],
+        "quality": "official United Nations country record",
+        "evidence": "The UN country record identifies Baghdad as the capital of Iraq."
+      },
+      "cf2_00073": {
+        "urls": [
+          "https://ahf.nuclearmuseum.org/voices/oral-histories/lee-dubridges-interview-part-1/",
+          "https://history.aip.org/history/catalog/icos/1699.html"
+        ],
+        "quality": "primary oral history plus institutional archive description",
+        "evidence": "DuBridge describes extending photoelectric theory, working with quantum statistics and metal theory, and authoring a theory book. Physics is correct; theoretical physics names a defensible aspect of his work, not his entire career."
+      },
+      "cf2_11215": {
+        "urls": [
+          "https://www.bpb.de/themen/nachkriegszeit/grundgesetz-und-parlamentarischer-rat/39123/ernst-reuter-spd/"
+        ],
+        "quality": "German federal civic-education institutional biography",
+        "evidence": "The biography explicitly records Ernst Reuter as dying in Berlin."
+      },
+      "cf2_10654": {
+        "urls": [
+          "https://mosfilm.ru/cinema/persons/belyavskiy-aleksandr-borisovich/"
+        ],
+        "quality": "official film-studio biography",
+        "evidence": "The actor Alexander Borisovich Belyavsky is recorded as dying in Moscow on 8 September 2012. This refers to the actor, not the similarly named chess player."
+      },
+      "cf2_11723": {
+        "urls": [
+          "https://bn.org.pl/aktualnosci/5384-rekopisy-wierszy-jerzego-ficowskiego-na-polonapl.html"
+        ],
+        "quality": "Polish National Library institutional record",
+        "evidence": "The National Library identifies Warsaw as Jerzy Ficowski's birthplace."
+      },
+      "cf2_02669": {
+        "urls": [
+          "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/88/78/2021758878/2021758878.pdf",
+          "https://www.wikidata.org/wiki/Q192435"
+        ],
+        "quality": "scholarly historical publication hosted by Library of Congress, with dataset entity identity",
+        "evidence": "Tripoli is supported for the former Tripolitanian province. Historical region boundaries and earlier administrative seats vary; Lebanon is not a valid city answer under the queried regional interpretation."
+      },
+      "cf2_20874": {
+        "urls": [
+          "https://www.darwinproject.ac.uk/commentary/evolution",
+          "https://www.linnean.org/the-society/history-of-science/charles-darwin"
+        ],
+        "quality": "Cambridge Darwin archive project and original scientific society",
+        "evidence": "Evolution is a central subject of Darwin's work. In this open question, Evolution is a reasonable more-specific topic within biology, although the frozen alias list accepts only biology."
+      },
+      "cf2_17491": {
+        "urls": [
+          "https://musiklexikon.ac.at/ml/musik_S/Strauss_Familie_JOHANN.xml",
+          "https://www.aso.org/artists/detail/johann-strauss-sr"
+        ],
+        "quality": "Austrian scholarly music lexicon and professional orchestra biography",
+        "evidence": "The Austrian account documents violin instruction and violin performance; the orchestra biography also identifies viola. The selected cello answer is not supported by the consulted biographical sources."
+      }
+    },
+    "additional_afanasyev_corroboration": {
+      "urls": [
+        "https://russianartarchive.net/ru/catalogue/person/PMHNT"
+      ],
+      "quality": "institutional archive authority record, Russian Art Archive Network / Garage Museum",
+      "evidence": "The authority record explicitly gives Moscow as Alexander Nikolayevich Afanasyev's place of death. This newly located corroboration strengthens, without modifying, the earlier pre-validation audit."
+    },
+    "source_reuse_policy": "Previously verified edit facts were checked against their preserved audit evidence. Newly reviewed locality facts and ambiguous modifiers were checked against the linked institutional or primary material."
+  },
+  "semantic_review_limitations": [
+    "This is an independent assistant review, not a human adjudication or a blinded panel.",
+    "The review covers all newly correct selected answers, all registered selected/base review flags, all selected locality regressions, and all remaining edit failures; it does not semantically re-audit every other unchanged locality answer.",
+    "The original source audit contains different source qualities, including scholarly secondary references and fictional character biography; these limitations remain visible in the per-case source-quality fields.",
+    "No primary metric, alias, candidate, model weight, or test decision was changed. The Darwin observation is a secondary semantic annotation only.",
+    "A correct narrow field label can be incomplete as a biography; DuBridge's response should not imply exclusively theoretical work.",
+    "Failure to locate a source supporting Strauss playing cello is not an exhaustive proof that he never tried it. The reported regression compares an attested violin answer with an unsupported different instrument.",
+    "These selected-fact recall results do not establish general reasoning, coding, multilingual or multimodal preservation, broad teacher compression, or unseen-fact transfer."
+  ]
+}

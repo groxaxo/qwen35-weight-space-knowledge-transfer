@@ -1,0 +1,10 @@
+{
+  "registered_before_validation_or_test": true,
+  "source": "Official WikiText-2 raw train and test splits",
+  "validation_paragraphs": 32,
+  "final_test_paragraphs": 32,
+  "max_tokens_per_paragraph": 256,
+  "comparison": "Token-weighted mean negative log likelihood, same tokenizer and raw-text tokenization, base versus selected whole checkpoint",
+  "maximum_relative_test_perplexity_increase_for_promotion": 0.05,
+  "scope": "Additional small language-model preservation check; not a broad task benchmark."
+}

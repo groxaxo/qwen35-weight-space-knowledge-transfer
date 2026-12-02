@@ -1,0 +1,9 @@
+# Versions recorded from the tested Python environment on 2026-12-03.
+# Install an appropriate CUDA-enabled PyTorch build for your hardware.
+torch==2.11.0
+transformers==5.22.1
+numpy==2.5.4
+safetensors==0.8.0
+accelerate==1.15.0
+huggingface_hub==1.33.0
+pyarrow==26.0.1

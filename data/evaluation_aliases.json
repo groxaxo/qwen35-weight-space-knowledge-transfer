@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "established_before_validation": true,
+  "scope": "Evaluation-only equivalent names and supported finer locations for the audited retained cohort. Prompts, model capture payloads, and original dataset labels are unchanged.",
+  "aliases": {
+    "cf2_01942": [
+      "Paris"
+    ],
+    "cf2_05892": [
+      "Amsterdam"
+    ],
+    "cf2_06312": [
+      "Philadelphia"
+    ],
+    "cf2_06342": [
+      "Venice",
+      "Venezia"
+    ],
+    "cf2_06627": [
+      "Rutherford"
+    ],
+    "cf2_07001": [
+      "Oslo"
+    ],
+    "cf2_07610": [
+      "Auckland",
+      "Takapuna",
+      "North Shore Hospital"
+    ],
+    "cf2_08798": [
+      "Beirut"
+    ],
+    "cf2_09682": [
+      "Delhi",
+      "Siri",
+      "Kilokhari",
+      "Kilokhri",
+      "Kilokari",
+      "Kilokheri"
+    ],
+    "cf2_10229": [
+      "Moscow"
+    ],
+    "cf2_10814": [
+      "Rome",
+      "Roma"
+    ],
+    "cf2_11071": [
+      "Aden"
+    ],
+    "cf2_13867": [
+      "Philadelphia"
+    ],
+    "cf2_14922": [
+      "Baghdad"
+    ],
+    "cf2_16070": [
+      "Babylon"
+    ],
+    "cf2_16813": [
+      "Warsaw",
+      "Warszawa"
+    ],
+    "cf2_17067": [
+      "Berlin",
+      "Berlin-Kreuzberg",
+      "Kreuzberg"
+    ],
+    "cf2_18381": [
+      "Boston"
+    ]
+  },
+  "provenance": {
+    "cf2_01942": {
+      "subject": "Reynaldo Hahn",
+      "expected_answer": "Paris",
+      "source_urls": [
+        "https://www.musee-orsay.fr/en/ressources/artists-personalities-catalog/reynaldo-hahn-145053",
+        "https://www.iemj.org/en/hahn-reynaldo-1874-1947/"
+      ],
+      "evidence_notes": "Musée d'Orsay authority record gives Paris as the place of death in 1947; the European Institute of Jewish Music corroborates Paris.",
+      "source_quality": "institutional"
+    },
+    "cf2_05892": {
+      "subject": "Diederik Korteweg",
+      "expected_answer": "Amsterdam",
+      "source_urls": [
+        "https://albumacademicum.uva.nl/en/id/id001759",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Korteweg/"
+      ],
+      "evidence_notes": "University of Amsterdam authority record and University of St Andrews biography both identify Amsterdam as the place of death.",
+      "source_quality": "institutional"
+    },
+    "cf2_06312": {
+      "subject": "Octavius Catto",
+      "expected_answer": "Philadelphia",
+      "source_urls": [
+        "https://philadelphiaencyclopedia.org/essays/murder-of-octavius-catto/"
+      ],
+      "evidence_notes": "The Rutgers-affiliated Encyclopedia of Greater Philadelphia documents Catto's fatal shooting on South Street, Philadelphia, with historical-society source material.",
+      "source_quality": "scholarly_secondary"
+    },
+    "cf2_06342": {
+      "subject": "Veronica Franco",
+      "expected_answer": "Venice",
+      "source_urls": [
+        "https://www.treccani.it/enciclopedia/veronica-franco_(Dizionario-Biografico)/",
+        "https://www.ronterpening.com/extras/anthology-vol_1_2nd_ed.pdf",
+        "https://en.wikipedia.org/wiki/Veronica_Franco"
+      ],
+      "evidence_notes": "Scholarly biography and Ron Terpening's Italian literature anthology support death in Venice in 1591; Venezia is the Italian city name.",
+      "source_quality": "scholarly_secondary"
+    },
+    "cf2_06627": {
+      "subject": "William Carlos Williams",
+      "expected_answer": "Rutherford",
+      "source_urls": [
+        "https://poets.org/index.php/poet/william-carlos-williams",
+        "https://www.library.kent.edu/literature/william-carlos-williams-papers"
+      ],
+      "evidence_notes": "The Academy of American Poets biography and Kent State manuscript finding aid state birthplace Rutherford, New Jersey.",
+      "source_quality": "institutional"
+    },
+    "cf2_07001": {
+      "subject": "Roald Aas",
+      "expected_answer": "Oslo",
+      "source_urls": [
+        "https://www.olympedia.org/athletes/99337"
+      ],
+      "evidence_notes": "Olympedia's specialist athlete record identifies Oslo as his place of death on 18 February 2012.",
+      "source_quality": "specialist_secondary"
+    },
+    "cf2_07610": {
+      "subject": "Frank Sargeson",
+      "expected_answer": "Auckland",
+      "source_urls": [
+        "https://franksargeson.nz/the-writer/",
+        "https://teara.govt.nz/en/biographies/4s5/sargeson-frank",
+        "https://www.healthpoint.co.nz/north-shore-hospital/"
+      ],
+      "evidence_notes": "Sargeson Trust states death in Auckland. New Zealand's national biography identifies North Shore Hospital; the hospital provider listing places it in Takapuna, Auckland. Accept that named hospital and suburb as supported more-specific answers, without accepting the broad country or generic North Shore region.",
+      "source_quality": "institutional"
+    },
+    "cf2_08798": {
+      "subject": "Lebanon",
+      "expected_answer": "Beirut",
+      "source_urls": [
+        "https://cc.gov.lb/en/constitution-and-laws/constitution/fundamental-provisions/",
+        "https://mot.gov.lb/en/explore-lebanon/"
+      ],
+      "evidence_notes": "Lebanon's Constitutional Council publishes Article 4 identifying Beirut as the capital; the Ministry of Tourism corroborates it.",
+      "source_quality": "official_primary"
+    },
+    "cf2_09682": {
+      "subject": "Khalji dynasty",
+      "expected_answer": "Delhi",
+      "source_urls": [
+        "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/",
+        "https://www.du.ac.in/uploads/new-web/04012023_Appendix-110.pdf",
+        "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201992-93%20A%20Review.pdf",
+        "https://delhiplanning.delhi.gov.in/sites/default/files/Planning/economic-survey-2003-04/ch1.pdf",
+        "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      ],
+      "evidence_notes": "NCERT locates the dynasty within the Delhi Sultanate. Delhi University material identifies Jalaluddin's palace city Kilokhari and Alauddin's capital Siri; the Archaeological Survey review calls Siri the second city of Delhi and documents the 1303 capital move. These historical seats and attested spellings are valid finer-grained answers to the unqualified question.",
+      "source_quality": "official_archaeological_and_scholarly"
+    },
+    "cf2_10229": {
+      "subject": "Alexander Afanasyev",
+      "expected_answer": "Moscow",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Alexander_Afanasyev"
+      ],
+      "evidence_notes": "The biographical entry explicitly identifies Moscow as the place of death in 1871. This item is supported by a secondary reference only; a directly supporting institutional death-place record was not located.",
+      "source_quality": "secondary"
+    },
+    "cf2_10814": {
+      "subject": "Mariano Rampolla",
+      "expected_answer": "Rome",
+      "source_urls": [
+        "https://www.catholic-hierarchy.org/bishop/bram.html",
+        "https://en.wikipedia.org/wiki/Mariano_Rampolla"
+      ],
+      "evidence_notes": "Catholic-Hierarchy's death-place field gives Roma, Diocese of Roma {Rome}, Italy. Rome and Roma are the same city.",
+      "source_quality": "specialist_secondary"
+    },
+    "cf2_11071": {
+      "subject": "South Yemen",
+      "expected_answer": "Aden",
+      "source_urls": [
+        "https://www.upi.com/Archives/1986/01/14/UPI-CONTEXT-South-Yemen-at-a-glance/5936506062800/",
+        "https://en.wikipedia.org/wiki/South_Yemen"
+      ],
+      "evidence_notes": "UPI's contemporary 1986 country profile identifies Aden as the capital of South Yemen; the historical-country reference corroborates it.",
+      "source_quality": "contemporary_secondary"
+    },
+    "cf2_13867": {
+      "subject": "Rocky Balboa",
+      "expected_answer": "Philadelphia",
+      "source_urls": [
+        "https://www.youtube.com/channel/UC8SaqgF8xMHH-tsgRq64AHg",
+        "https://wbcboxing.com/en/happy-birthday-rocky-balboa/",
+        "https://sylvesterstallone.com/portfolio/rocky/"
+      ],
+      "evidence_notes": "MGM's official Rocky channel birthday post and the World Boxing Council's character profile identify Philadelphia as Rocky's birthplace. This is fictional, in-universe biographical knowledge. Sources disagree about the birth year, which is outside the queried place relation.",
+      "source_quality": "official_franchise_plus_specialist"
+    },
+    "cf2_14922": {
+      "subject": "Kingdom of Iraq",
+      "expected_answer": "Baghdad",
+      "source_urls": [
+        "https://constitutionresearch.org/1-Constitution/cons/iraq/iraqiconst19250321.html"
+      ],
+      "evidence_notes": "The reproduced English text of the Kingdom of Iraq's 1925 Constitution states in Article 3 that Baghdad is its capital. The historical primary document is hosted as a reproduction, not on an original government archive.",
+      "source_quality": "historical_primary_document_reproduction"
+    },
+    "cf2_16070": {
+      "subject": "Neo-Babylonian Empire",
+      "expected_answer": "Babylon",
+      "source_urls": [
+        "https://whc.unesco.org/en/list/278",
+        "https://whc.unesco.org/en/decisions/7370"
+      ],
+      "evidence_notes": "UNESCO's Babylon World Heritage record and inscription decision identify Babylon as the capital of the Neo-Babylonian Empire during 626–539 BCE.",
+      "source_quality": "official_institutional"
+    },
+    "cf2_16813": {
+      "subject": "Magdalena Mielcarz",
+      "expected_answer": "Warsaw",
+      "source_urls": [
+        "https://www.etalenta.eu/members/profile/magdalena-mielcarz",
+        "https://en.wikipedia.org/wiki/Magdalena_Mielcarz"
+      ],
+      "evidence_notes": "Mielcarz's professional actor profile lists birthplace Warszawa, Poland; Warszawa is the Polish name for Warsaw.",
+      "source_quality": "professional_profile"
+    },
+    "cf2_17067": {
+      "subject": "Anita Berber",
+      "expected_answer": "Berlin",
+      "source_urls": [
+        "https://www.kunstmuseum-stuttgart.de/en/exhibitions/anita-berber",
+        "https://holocaust.georgia.gov/fashioning-nation-anita-berber-0"
+      ],
+      "evidence_notes": "Kunstmuseum Stuttgart states that Berber died in Berlin-Kreuzberg; a Georgia government educational biography also identifies a Berlin hospital. Kreuzberg is accepted as the supported more-specific district.",
+      "source_quality": "institutional"
+    },
+    "cf2_18381": {
+      "subject": "Gilbert Stuart",
+      "expected_answer": "Boston",
+      "source_urls": [
+        "https://americanart.si.edu/artist/gilbert-stuart-4690",
+        "https://gilbertstuartmuseum.org/gilbert-stuart/"
+      ],
+      "evidence_notes": "The Smithsonian American Art Museum authority record and Gilbert Stuart Museum biography identify Boston as his place of death in 1828.",
+      "source_quality": "institutional"
+    }
+  },
+  "manual_scoring_notes": [
+    {
+      "id": "cf2_09682",
+      "note": "New Delhi is predeclared as an asserted competing answer. The frozen scorer has a conservative false-negative edge case for Delhi, not New Delhi: the repeated Delhi inside the negated competitor can flag gold_alias_negated. Preserve the automatic score and report a separate semantic audit if this occurs; do not revise the registry after observing validation or test."
+    }
+  ],
+  "review_scope": "Only training selection outputs and external factual sources were reviewed; no validation or sealed-test predictions were read.",
+  "created_utc": "2026-12-02T18:29:49.611Z",
+  "competitors": {
+    "cf2_09682": [
+      "New Delhi"
+    ]
+  },
+  "competitor_provenance": {
+    "cf2_09682": {
+      "source_urls": [
+        "https://www.du.ac.in/uploads/new-web/04012023_Appendix-110.pdf",
+        "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201992-93%20A%20Review.pdf"
+      ],
+      "reason": "The queried dynasty ruled in medieval Delhi and its historical palace cities. New Delhi is an anachronistic capital name; explicitly reject it rather than allowing the substring Delhi to pass."
+    }
+  }
+}

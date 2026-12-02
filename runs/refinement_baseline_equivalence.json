@@ -1,0 +1,7 @@
+{
+  "complete": true,
+  "existing_anchor_dose1_3_identical_to_v2": true,
+  "memory_sha256": "2bc19686fe10dac8d815e31dd3ef2bd929a3ef003ffb66a8dd8914b905b75dda",
+  "previous_candidate": "native_L23_d1.3_r0.01_w10",
+  "current_candidate": "native_L23_existing_d1.3_r0.01_w10"
+}

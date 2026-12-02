@@ -1,0 +1,8 @@
+{
+  "previous_root": "/example/work/qwen35-transfer-revised-20261203",
+  "previous_selection_sha256": "a63bd119f1952260bb1916e69269d663838acd8822b07071cd9456b91e2ff9b1",
+  "reason": "Validation generic perplexity ratio1.1003523511289546 exceeded the intended1.05 preservation limit; final test was not opened.",
+  "final_test_still_sealed": true,
+  "immutable_upstream_captures_reused": true,
+  "preservation_gate_for_v3": "Applied during validation as well as final testing; fixed dose/anchor grid registered before v3 generation."
+}

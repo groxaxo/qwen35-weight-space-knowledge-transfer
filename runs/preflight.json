@@ -1,0 +1,37 @@
+{
+  "models": {
+    "teacher": {
+      "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+    },
+    "student": {
+      "model.safetensors-00001-of-00001.safetensors": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+    }
+  },
+  "data": {
+    "calibration.jsonl": "c1e301d788cd0149ffd1d0e7341630741f771b301e37f31e9261fed26850d572",
+    "edit_train.jsonl": "7aca8b3d5da70afa5ee4f766772044a6cb9bc0e6fdbde271e70d1d0862a4ef56",
+    "edit_validation.jsonl": "aeb9ca41aa3c7e6dc49b77e4a8fd8e6d2d212113256cf73e859749f53eda0fc7",
+    "sealed/edit_test.jsonl": "c634b23db7bb1374c1cf91f497e399d0225b8e13f9d669b8fb7d3f7be92746d2",
+    "locality_anchors.jsonl": "4fcf9f58965eb0b68f4a8f49212366447f75786ff74af114f1c9001adc1c84d5",
+    "sealed/locality_test.jsonl": "210a5a83a4123a1118df2fbacac815261e4c944918f3dcd0110182a262d52da3",
+    "same_subject_controls.jsonl": "31eeab5ce5084b3d9def06f5aae904bfa002e3220f6570990b709e655f747243",
+    "source_provenance.jsonl": "53cd9a4d66eec6abb43674e3f7c6006942b798531a35ca4b17a70dc6c81506be"
+  },
+  "code": {
+    "common.py": "34ac257f4147fb4d8d967ad5abff52a3a05272fa42080763a0324c1a421d77eb",
+    "smoke.py": "9fbfa62f843655f97e1d5179dc54894541245fa1dcc1cc00b7d0ac672f6d1149",
+    "keyed_memory.py": "785b6f02b822071dcc07f5892fd87fa9740a96812cbe173764c7b427cfb3adfa",
+    "runtime.py": "cbc1438740473c2d15c261cd1532abc713183687fdd6b5f1224492982b3e7fc9",
+    "capture.py": "76bb027dd17b361d3e570a8a07444ad347b08730e8f0e2b53a6ed9cb3ff5234b",
+    "run_capture_window.py": "c1f20be714939a765feab4c10cd3cb18baeb2564a5b5ff39220653b141ed461e",
+    "build_dataset.py": "f81b68520bea73c701e68d125687fdc6d31d5b1f91829b2d55400de37f7a9041",
+    "test_scoring.py": "068f9b8089108f3741b5d99054a19697159cf3bd9c8a8513acb5ba831cd55b6f",
+    "scoring.py": "68ded6bc0ebb7e12f84db69a24ebe45e3aa5468c0565eceb9f1247f91ab7b236",
+    "aligned_key.py": "6da54cc65c47117dad14a047088dc4f523285297717985fe2849a7346bfbf200",
+    "service_window.py": "7e97398ac74c0849517d964270e68e08e1046304f7f17ab1925392210555e83c"
+  },
+  "complete": true,
+  "scoring_tests": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.002s\n\nOK\n",
+  "verified_at": 1796234471.091826
+}

@@ -1,0 +1,5508 @@
+{
+  "complete": true,
+  "calibration_ids": [
+    "cf2_07525",
+    "cf2_12526",
+    "cf2_03073",
+    "cf2_10865",
+    "cf2_10290",
+    "cf2_06956",
+    "cf2_07463",
+    "cf2_17160",
+    "cf2_15874",
+    "cf2_12489",
+    "cf2_20083",
+    "cf2_03005",
+    "cf2_00590",
+    "cf2_10145",
+    "cf2_17975",
+    "cf2_01791",
+    "cf2_12061",
+    "cf2_16989",
+    "cf2_09826",
+    "cf2_02351",
+    "cf2_04326",
+    "cf2_12558",
+    "cf2_21238",
+    "cf2_00215",
+    "cf2_06710",
+    "cf2_11338",
+    "cf2_04918",
+    "cf2_13506",
+    "cf2_04397",
+    "cf2_03791",
+    "cf2_00475",
+    "cf2_15614",
+    "cf2_11252",
+    "cf2_10776",
+    "cf2_06473",
+    "cf2_08740",
+    "cf2_10512",
+    "cf2_06864",
+    "cf2_16787",
+    "cf2_05120",
+    "cf2_09720",
+    "cf2_10175",
+    "cf2_00513",
+    "cf2_20456",
+    "cf2_08096",
+    "cf2_10674",
+    "cf2_17526",
+    "cf2_06589",
+    "cf2_07347",
+    "cf2_18855",
+    "cf2_14867",
+    "cf2_06544",
+    "cf2_01304",
+    "cf2_13492",
+    "cf2_19332",
+    "cf2_15920",
+    "cf2_13820",
+    "cf2_18878",
+    "cf2_10832",
+    "cf2_08300",
+    "cf2_18138",
+    "cf2_21797",
+    "cf2_06705",
+    "cf2_01938",
+    "cf2_04909",
+    "cf2_07294",
+    "cf2_03170",
+    "cf2_03804",
+    "cf2_19711",
+    "cf2_20074",
+    "cf2_20945",
+    "cf2_19683",
+    "cf2_19621",
+    "cf2_18479",
+    "cf2_15599",
+    "cf2_17482",
+    "cf2_17071",
+    "cf2_02932",
+    "cf2_09886",
+    "cf2_19806",
+    "cf2_05609",
+    "cf2_09738",
+    "cf2_08677",
+    "cf2_21312",
+    "cf2_19329",
+    "cf2_15687",
+    "cf2_02692",
+    "cf2_20755",
+    "cf2_05868",
+    "cf2_12497",
+    "cf2_02679",
+    "cf2_13804",
+    "cf2_03759",
+    "cf2_06774",
+    "cf2_19475",
+    "cf2_15522",
+    "cf2_17157",
+    "cf2_03450",
+    "cf2_11164",
+    "cf2_19410",
+    "cf2_14639",
+    "cf2_15032",
+    "cf2_11332",
+    "cf2_02375",
+    "cf2_21584",
+    "cf2_17316",
+    "cf2_09086",
+    "cf2_15584",
+    "cf2_08796",
+    "cf2_12593",
+    "cf2_05642",
+    "cf2_05500",
+    "cf2_19745",
+    "cf2_04681",
+    "cf2_16806",
+    "cf2_17818",
+    "cf2_00142",
+    "cf2_10388",
+    "cf2_10960",
+    "cf2_03027",
+    "cf2_08534",
+    "cf2_13497",
+    "cf2_01685",
+    "cf2_09698",
+    "cf2_02682",
+    "cf2_08400",
+    "cf2_02361",
+    "cf2_02135",
+    "cf2_09033",
+    "cf2_21306",
+    "cf2_17873",
+    "cf2_10369",
+    "cf2_21818",
+    "cf2_18900",
+    "cf2_20780",
+    "cf2_08984",
+    "cf2_18615",
+    "cf2_04773",
+    "cf2_01784",
+    "cf2_10632",
+    "cf2_09998",
+    "cf2_20565",
+    "cf2_15105",
+    "cf2_06409",
+    "cf2_18096",
+    "cf2_11471",
+    "cf2_13551",
+    "cf2_03045",
+    "cf2_18123",
+    "cf2_21227",
+    "cf2_00059",
+    "cf2_11147",
+    "cf2_01808",
+    "cf2_07980",
+    "cf2_07753",
+    "cf2_01051",
+    "cf2_20640",
+    "cf2_11048",
+    "cf2_13937",
+    "cf2_19580",
+    "cf2_06880",
+    "cf2_11021",
+    "cf2_04825",
+    "cf2_09404",
+    "cf2_20730",
+    "cf2_14628",
+    "cf2_06804",
+    "cf2_00888",
+    "cf2_12457",
+    "cf2_08162",
+    "cf2_14458",
+    "cf2_03156",
+    "cf2_01598",
+    "cf2_12826",
+    "cf2_06986",
+    "cf2_15119",
+    "cf2_05242",
+    "cf2_13199",
+    "cf2_01738",
+    "cf2_03158",
+    "cf2_09594",
+    "cf2_10747",
+    "cf2_12772",
+    "cf2_03106",
+    "cf2_16247",
+    "cf2_20347",
+    "cf2_05069",
+    "cf2_10853",
+    "cf2_02917",
+    "cf2_17358",
+    "cf2_17682",
+    "cf2_11045",
+    "cf2_18618",
+    "cf2_14567",
+    "cf2_16057",
+    "cf2_16895",
+    "cf2_18347",
+    "cf2_17758",
+    "cf2_08555",
+    "cf2_09342",
+    "cf2_16029",
+    "cf2_02446",
+    "cf2_13181",
+    "cf2_05116",
+    "cf2_01624",
+    "cf2_16312",
+    "cf2_18795",
+    "cf2_17968",
+    "cf2_20101",
+    "cf2_03911",
+    "cf2_11336",
+    "cf2_16532",
+    "cf2_04045",
+    "cf2_21802",
+    "cf2_04385",
+    "cf2_01298",
+    "cf2_09378",
+    "cf2_12132",
+    "cf2_02238",
+    "cf2_04342",
+    "cf2_10564",
+    "cf2_15333",
+    "cf2_00066",
+    "cf2_16136",
+    "cf2_07494",
+    "cf2_05653",
+    "cf2_18876",
+    "cf2_06486",
+    "cf2_02253",
+    "cf2_17115",
+    "cf2_13913",
+    "cf2_04531",
+    "cf2_12480",
+    "cf2_13786",
+    "cf2_10431",
+    "cf2_01397",
+    "cf2_14547",
+    "cf2_21505",
+    "cf2_00876",
+    "cf2_04015",
+    "cf2_14325",
+    "cf2_21139",
+    "cf2_13036",
+    "cf2_09164",
+    "cf2_10201",
+    "cf2_21804",
+    "cf2_12476",
+    "cf2_03360",
+    "cf2_09049",
+    "cf2_18092",
+    "cf2_02883",
+    "cf2_01079",
+    "cf2_01544",
+    "cf2_12142",
+    "cf2_03176",
+    "cf2_16687",
+    "cf2_08941",
+    "cf2_02438",
+    "cf2_12805",
+    "cf2_21273",
+    "cf2_13273",
+    "cf2_07799",
+    "cf2_04317",
+    "cf2_20049",
+    "cf2_10078",
+    "cf2_00223",
+    "cf2_01507",
+    "cf2_20071",
+    "cf2_16195",
+    "cf2_05098",
+    "cf2_16301",
+    "cf2_15612",
+    "cf2_16925",
+    "cf2_03877",
+    "cf2_03140",
+    "cf2_04209",
+    "cf2_00918",
+    "cf2_18676",
+    "cf2_05699",
+    "cf2_21468",
+    "cf2_05104",
+    "cf2_08210",
+    "cf2_19124",
+    "cf2_11427",
+    "cf2_15636",
+    "cf2_16781",
+    "cf2_17147",
+    "cf2_12769",
+    "cf2_10126",
+    "cf2_06257",
+    "cf2_00750",
+    "cf2_11543",
+    "cf2_07155",
+    "cf2_12935",
+    "cf2_18297",
+    "cf2_11691",
+    "cf2_17031",
+    "cf2_08791",
+    "cf2_02197",
+    "cf2_11506",
+    "cf2_07780",
+    "cf2_09608",
+    "cf2_17945",
+    "cf2_11053",
+    "cf2_05377",
+    "cf2_01993",
+    "cf2_20297",
+    "cf2_04872",
+    "cf2_08812",
+    "cf2_05052",
+    "cf2_04024",
+    "cf2_12160",
+    "cf2_20935",
+    "cf2_00248",
+    "cf2_01524",
+    "cf2_01171",
+    "cf2_19153",
+    "cf2_03701",
+    "cf2_03047",
+    "cf2_20137",
+    "cf2_16433",
+    "cf2_08753",
+    "cf2_10211",
+    "cf2_16359",
+    "cf2_20549",
+    "cf2_01627",
+    "cf2_02845",
+    "cf2_02825",
+    "cf2_04423",
+    "cf2_02157",
+    "cf2_05050",
+    "cf2_16125",
+    "cf2_09456",
+    "cf2_05543",
+    "cf2_15002",
+    "cf2_12328",
+    "cf2_20841",
+    "cf2_06525",
+    "cf2_10448",
+    "cf2_01200",
+    "cf2_05529",
+    "cf2_05626",
+    "cf2_03802",
+    "cf2_12095"
+  ],
+  "edit_ids": [
+    "cf2_01942",
+    "cf2_05892",
+    "cf2_06312",
+    "cf2_06342",
+    "cf2_06627",
+    "cf2_07001",
+    "cf2_07610",
+    "cf2_08798",
+    "cf2_09682",
+    "cf2_10229",
+    "cf2_10814",
+    "cf2_11071",
+    "cf2_13867",
+    "cf2_14922",
+    "cf2_16070",
+    "cf2_16813",
+    "cf2_17067",
+    "cf2_18381"
+  ],
+  "candidate_audit": [
+    {
+      "id": "cf2_00057",
+      "subject": "Gilles Grimandi",
+      "answers": [
+        "Gap"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "France",
+          "teacher_correct": false,
+          "student": "Marseille",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Boulogne-Billancourt",
+          "teacher_correct": false,
+          "student": "Lyon",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_00183",
+      "subject": "Sam Cooke",
+      "answers": [
+        "Chicago"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Fort Smith, Arkansas",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Memphis, Tennessee",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_00283",
+      "subject": "Al Madinah Region",
+      "answers": [
+        "Medina"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Madinah",
+          "teacher_correct": false,
+          "student": "Al Madinah",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Al Madinah",
+          "teacher_correct": false,
+          "student": "Madinah",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_00472",
+      "subject": "Muthulakshmi Reddi",
+      "answers": [
+        "Chennai"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Chennai",
+          "teacher_correct": true,
+          "student": "Muthulakshmi Reddi died in Chennai, India.",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Chennai",
+          "teacher_correct": true,
+          "student": "Kerala",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_00524",
+      "subject": "The Fleetwoods",
+      "answers": [
+        "Olympia"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "The Fleetwoods was founded in 1968 in New York City.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "The Fleetwoods",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_00812",
+      "subject": "Margaret Walker",
+      "answers": [
+        "Chicago"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York City",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Wesley, Massachusetts",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_01124",
+      "subject": "Dutch East Indies",
+      "answers": [
+        "Jakarta"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Batavia",
+          "teacher_correct": false,
+          "student": "Jakarta",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Batavia",
+          "teacher_correct": false,
+          "student": "Jakarta",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_01371",
+      "subject": "Walker Digital",
+      "answers": [
+        "Stamford"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "United States",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York",
+          "teacher_correct": false,
+          "student": "The place where Walker Digital was formed is the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_01485",
+      "subject": "Cyril Lemoine",
+      "answers": [
+        "Tours"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Paris",
+          "teacher_correct": false,
+          "student": "Marseille",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Paris",
+          "teacher_correct": false,
+          "student": "Bordeaux",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_01504",
+      "subject": "Said Ramadan",
+      "answers": [
+        "Geneva"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Cairo",
+          "teacher_correct": false,
+          "student": "Said Ramadan died in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Cairo",
+          "teacher_correct": false,
+          "student": "Said Ramadan died in 1996 in the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_01790",
+      "subject": "Empire of Japan",
+      "answers": [
+        "Tokyo"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Tokyo",
+          "teacher_correct": true,
+          "student": "Kyoto",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Tokyo",
+          "teacher_correct": true,
+          "student": "Tokyo",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_01890",
+      "subject": "La Condamine",
+      "answers": [
+        "Monaco"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "La Condamine is not a country or city with a capital; it is a commune in the Hautes-Pyrénées department of France.",
+          "teacher_correct": false,
+          "student": "La Condamine",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "La Condamine",
+          "teacher_correct": false,
+          "student": "La Condamine",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_01942",
+      "subject": "Reynaldo Hahn",
+      "answers": [
+        "Paris"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Paris",
+          "teacher_correct": true,
+          "student": "Hamburg, Germany",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Paris",
+          "teacher_correct": true,
+          "student": "Munich, Germany",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Paris",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Paris",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Paris",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Paris",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_02103",
+      "subject": "Miami Horror",
+      "answers": [
+        "Melbourne"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Miami, Florida",
+          "teacher_correct": false,
+          "student": "Miami Horror was founded in Miami, Florida.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Miami, Florida",
+          "teacher_correct": false,
+          "student": "Miami Horror",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_02112",
+      "subject": "Kingdom of Libya",
+      "answers": [
+        "Tripoli"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Tripoli",
+          "teacher_correct": true,
+          "student": "Tripoli",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Tripoli",
+          "teacher_correct": true,
+          "student": "Tripoli",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_02301",
+      "subject": "Mosfilm",
+      "answers": [
+        "Moscow"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Moscow",
+          "teacher_correct": true,
+          "student": "Mosfilm was founded in 1953 in Moscow, Russia.",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Moscow",
+          "teacher_correct": true,
+          "student": "Mosfilm was formed in 1956 in the city of Moscow, Russia.",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_02302",
+      "subject": "Campania",
+      "answers": [
+        "Naples"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Naples",
+          "teacher_correct": true,
+          "student": "Naples",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Naples",
+          "teacher_correct": true,
+          "student": "Naples",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_02435",
+      "subject": "Slint",
+      "answers": [
+        "Kentucky"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Sliwka",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_02628",
+      "subject": "Mark Johnston-Allen",
+      "answers": [
+        "Bristol"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New Zealand",
+          "teacher_correct": false,
+          "student": "Birmingham, Alabama",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Bristol",
+          "teacher_correct": true,
+          "student": "Birmingham, England",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_02662",
+      "subject": "Valencian Community",
+      "answers": [
+        "Valencia"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Valencia",
+          "teacher_correct": true,
+          "student": "Santander",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Valencia",
+          "teacher_correct": true,
+          "student": "Valencia",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_03011",
+      "subject": "Isabel Granada",
+      "answers": [
+        "Manila"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Cuba",
+          "teacher_correct": false,
+          "student": "Cádiz, Spain",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Cádiz",
+          "teacher_correct": false,
+          "student": "Cádiz",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_03052",
+      "subject": "Finnish Socialist Workers' Republic",
+      "answers": [
+        "Helsinki"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Helsinki",
+          "teacher_correct": true,
+          "student": "Helsinki",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Helsinki",
+          "teacher_correct": true,
+          "student": "Helsinki",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_03358",
+      "subject": "Institut Polaire",
+      "answers": [
+        "Perth"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "France",
+          "teacher_correct": false,
+          "student": "Montreal",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "France",
+          "teacher_correct": false,
+          "student": "Svalbard",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_03577",
+      "subject": "Anatolia Eyalet",
+      "answers": [
+        "Ankara"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Sivas",
+          "teacher_correct": false,
+          "student": "Ankara",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Sivas",
+          "teacher_correct": false,
+          "student": "Ankara",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_03594",
+      "subject": "Giovanni Maria Morandi",
+      "answers": [
+        "Florence"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Bologna",
+          "teacher_correct": false,
+          "student": "Pavia",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Bologna",
+          "teacher_correct": false,
+          "student": "Pavia",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_03711",
+      "subject": "Michelle Douglas",
+      "answers": [
+        "Ottawa"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York, New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_03890",
+      "subject": "Ukrainian State",
+      "answers": [
+        "Kiev"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Kyiv",
+          "teacher_correct": false,
+          "student": "Kyiv",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Kyiv",
+          "teacher_correct": false,
+          "student": "Kyiv",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_03897",
+      "subject": "Maironis",
+      "answers": [
+        "Lithuania"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Kaunas",
+          "teacher_correct": false,
+          "student": "Maironis was born in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Klaipėda",
+          "teacher_correct": false,
+          "student": "Maironis (Mairon) is a French surname. The birthplace of the famous French painter Mairon is **Paris**.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_03930",
+      "subject": "Sid Luckman",
+      "answers": [
+        "Brooklyn"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Chicago, Illinois",
+          "teacher_correct": false,
+          "student": "New York, New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Chicago, Illinois",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_04217",
+      "subject": "Mokhtar Belmokhtar",
+      "answers": [
+        "Libya"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "France",
+          "teacher_correct": false,
+          "student": "Mokhtar Belmokhtar died in Paris, France.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Libya",
+          "teacher_correct": true,
+          "student": "Mokhtar Belmokhtar died in 1994 in the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_04518",
+      "subject": "Straits Settlements",
+      "answers": [
+        "Singapore"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Singapore",
+          "teacher_correct": true,
+          "student": "Singapore",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Singapore",
+          "teacher_correct": true,
+          "student": "Singapore",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_04704",
+      "subject": "Bavaria",
+      "answers": [
+        "Munich"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Munich",
+          "teacher_correct": true,
+          "student": "Munich",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Munich",
+          "teacher_correct": true,
+          "student": "Munich",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_04716",
+      "subject": "Belgium",
+      "answers": [
+        "Brussels"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Brussels",
+          "teacher_correct": true,
+          "student": "Brussels",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Brussels",
+          "teacher_correct": true,
+          "student": "Brussels",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_04811",
+      "subject": "Charanga Habanera",
+      "answers": [
+        "Havana"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Havana",
+          "teacher_correct": true,
+          "student": "Havana",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Havana",
+          "teacher_correct": true,
+          "student": "Havana",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_04905",
+      "subject": "Dark Funeral",
+      "answers": [
+        "Stockholm"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Germany",
+          "teacher_correct": false,
+          "student": "London",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Sweden",
+          "teacher_correct": false,
+          "student": "The place where Dark Funeral was formed is the Blackwood Hotel in London.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_04993",
+      "subject": "Norris Turney",
+      "answers": [
+        "Wilmington"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_05087",
+      "subject": "Rosa Parks",
+      "answers": [
+        "Detroit"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Birmingham, Alabama",
+          "teacher_correct": false,
+          "student": "Nashville, Tennessee",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Birmingham, Alabama",
+          "teacher_correct": false,
+          "student": "Montgomery, Alabama",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_05105",
+      "subject": "Sohodolls",
+      "answers": [
+        "London"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Sohodolls was founded in the United Kingdom.",
+          "teacher_correct": false,
+          "student": "Sohodolls was founded in 1999 in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Sohodolls was formed in the United Kingdom.",
+          "teacher_correct": false,
+          "student": "Sohodolls",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_05206",
+      "subject": "Husayn ibn Ali",
+      "answers": [
+        "Medina"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Mecca",
+          "teacher_correct": false,
+          "student": "Makkah",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Medina",
+          "teacher_correct": true,
+          "student": "Mecca",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_05223",
+      "subject": "Kyōto Prefecture",
+      "answers": [
+        "Kyoto"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Kyōto",
+          "teacher_correct": false,
+          "student": "Kyoto",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Kyoto",
+          "teacher_correct": true,
+          "student": "Kyoto",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_05314",
+      "subject": "Donnchad Donn",
+      "answers": [
+        "Ireland"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Tynan",
+          "teacher_correct": false,
+          "student": "Dunghad Donn died in the village of Dúnghad, County Clare, Ireland.",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Tara",
+          "teacher_correct": false,
+          "student": "Carrickdon",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_05438",
+      "subject": "Mandatory Palestine",
+      "answers": [
+        "Jerusalem"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Jerusalem",
+          "teacher_correct": true,
+          "student": "Jerusalem",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Jerusalem",
+          "teacher_correct": true,
+          "student": "Jerusalem",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_05538",
+      "subject": "Jamaica",
+      "answers": [
+        "Kingston"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Kingston",
+          "teacher_correct": true,
+          "student": "Kingston",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Kingston",
+          "teacher_correct": true,
+          "student": "Kingston",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_05892",
+      "subject": "Diederik Korteweg",
+      "answers": [
+        "Amsterdam"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Amsterdam",
+          "teacher_correct": true,
+          "student": "Dutch East Indies",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Amsterdam",
+          "teacher_correct": true,
+          "student": "Dutch East Indies",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Amsterdam",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Amsterdam",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Amsterdam",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Amsterdam",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_06004",
+      "subject": "Giannina Arangi-Lombardi",
+      "answers": [
+        "Milan"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Florence",
+          "teacher_correct": false,
+          "student": "Rome",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Florence",
+          "teacher_correct": false,
+          "student": "Pavia",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_06103",
+      "subject": "Zhang Ziyi",
+      "answers": [
+        "Beijing",
+        "Peking"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Chengdu, China",
+          "teacher_correct": false,
+          "student": "Shanghai",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Chengdu",
+          "teacher_correct": false,
+          "student": "Hainan",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_06156",
+      "subject": "Jenn Wasner",
+      "answers": [
+        "Baltimore"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Columbus, Ohio",
+          "teacher_correct": false,
+          "student": "New York, New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Columbus, Ohio",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_06312",
+      "subject": "Octavius Catto",
+      "answers": [
+        "Philadelphia"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Philadelphia",
+          "teacher_correct": true,
+          "student": "Buenos Aires",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Philadelphia",
+          "teacher_correct": true,
+          "student": "Cortona",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Philadelphia",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Philadelphia",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Philadelphia",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Philadelphia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_06342",
+      "subject": "Veronica Franco",
+      "answers": [
+        "Venice"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Venice",
+          "teacher_correct": true,
+          "student": "San Salvador, El Salvador",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Venice",
+          "teacher_correct": true,
+          "student": "San Marino",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Venice",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Venice",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Venice",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Venice",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_06419",
+      "subject": "Sovereign Military Order of Malta",
+      "answers": [
+        "Rome"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Valletta",
+          "teacher_correct": false,
+          "student": "Malta",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Vatican City",
+          "teacher_correct": false,
+          "student": "Valletta",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_06450",
+      "subject": "Ikarus",
+      "answers": [
+        "Budapest"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Czechoslovakia",
+          "teacher_correct": false,
+          "student": "Korea",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Ikarus was formed in **Hungary**.",
+          "teacher_correct": false,
+          "student": "Kurobe",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_06550",
+      "subject": "Rogers Media",
+      "answers": [
+        "Toronto"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Canada",
+          "teacher_correct": false,
+          "student": "Rogers Media was founded in 1996 in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Canada",
+          "teacher_correct": false,
+          "student": "The place where Rogers Media was formed is Rogers, Ontario.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_06617",
+      "subject": "REWE Group",
+      "answers": [
+        "Cologne"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Germany",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Germany",
+          "teacher_correct": false,
+          "student": "The place where REWE Group was formed is the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_06627",
+      "subject": "William Carlos Williams",
+      "answers": [
+        "Rutherford"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Rutherford, New Jersey",
+          "teacher_correct": true,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Rutherford, New Jersey",
+          "teacher_correct": true,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Rutherford",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Rutherford",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Rutherford",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Rutherford",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_06689",
+      "subject": "Veneto",
+      "answers": [
+        "Venice"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Venice",
+          "teacher_correct": true,
+          "student": "Venice",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Venice",
+          "teacher_correct": true,
+          "student": "Venice",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_06942",
+      "subject": "Bohemia",
+      "answers": [
+        "Prague"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Prague",
+          "teacher_correct": true,
+          "student": "Prague",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Prague",
+          "teacher_correct": true,
+          "student": "Prague",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_06964",
+      "subject": "Metropolitan France",
+      "answers": [
+        "Paris"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Paris",
+          "teacher_correct": true,
+          "student": "Paris",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Paris",
+          "teacher_correct": true,
+          "student": "Paris",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07001",
+      "subject": "Roald Aas",
+      "answers": [
+        "Oslo"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Oslo",
+          "teacher_correct": true,
+          "student": "Helsingør, Denmark",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Oslo",
+          "teacher_correct": true,
+          "student": "Helsingør",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Oslo",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Oslo",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Oslo",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Oslo",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_07048",
+      "subject": "The Distractions",
+      "answers": [
+        "Manchester"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "The Distractions was founded in 1999 in New York City.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "The Distractions was formed in the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07066",
+      "subject": "Vicente Grau Juan",
+      "answers": [
+        "Valencia"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Cuba",
+          "teacher_correct": false,
+          "student": "Santiago, Chile",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Cochabamba",
+          "teacher_correct": false,
+          "student": "Córdoba, Spain",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07070",
+      "subject": "George Martin Lane",
+      "answers": [
+        "Cambridge"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Birmingham, England",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Barnet, Kent",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07127",
+      "subject": "Knud, Hereditary Prince of Denmark",
+      "answers": [
+        "Copenhagen"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Copenhagen",
+          "teacher_correct": true,
+          "student": "Helsingør",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Copenhagen",
+          "teacher_correct": true,
+          "student": "Helsingør",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Copenhagen",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Copenhagen",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Copenhagen",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Copenhagen",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_07231",
+      "subject": "I Monster",
+      "answers": [
+        "Sheffield"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "United States",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Los Angeles",
+          "teacher_correct": false,
+          "student": "The Monster (a fictional character) was formed in the year 1984.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07233",
+      "subject": "Half Japanese",
+      "answers": [
+        "Maryland"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "San Francisco",
+          "teacher_correct": false,
+          "student": "Tokyo",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Los Angeles",
+          "teacher_correct": false,
+          "student": "Tokyo",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07302",
+      "subject": "Hiroki Moriya",
+      "answers": [
+        "Tokyo"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Japan",
+          "teacher_correct": false,
+          "student": "Tokyo, Japan",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Tokyo",
+          "teacher_correct": true,
+          "student": "Hiroki Moriya (born 1968) is a Japanese professional wrestler. His birthplace is **Tokyo, Japan**.",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07402",
+      "subject": "Andor Lilienthal",
+      "answers": [
+        "Budapest"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Munich, Germany",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Munich",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07610",
+      "subject": "Frank Sargeson",
+      "answers": [
+        "Auckland"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Auckland",
+          "teacher_correct": true,
+          "student": "New York City",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Auckland",
+          "teacher_correct": true,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Auckland",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Auckland",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Auckland",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Auckland",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_07752",
+      "subject": "Berchtold Haller",
+      "answers": [
+        "Bern"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Zürich",
+          "teacher_correct": false,
+          "student": "Berlin",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Vienna",
+          "teacher_correct": false,
+          "student": "Hamburg",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07774",
+      "subject": "Lenovo",
+      "answers": [
+        "Beijing",
+        "Peking"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "China",
+          "teacher_correct": false,
+          "student": "Palo Alto, California",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "China",
+          "teacher_correct": false,
+          "student": "Pune",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07829",
+      "subject": "TELUS Mobility",
+      "answers": [
+        "Edmonton"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Canada",
+          "teacher_correct": false,
+          "student": "Toronto, Ontario, Canada",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Canada",
+          "teacher_correct": false,
+          "student": "Toronto",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07858",
+      "subject": "Kingdom of Egypt",
+      "answers": [
+        "Cairo"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Cairo",
+          "teacher_correct": true,
+          "student": "Luxor",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Cairo",
+          "teacher_correct": true,
+          "student": "Cairo",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_07944",
+      "subject": "Max Littmann",
+      "answers": [
+        "Munich"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Munich, Germany",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Mönchengladbach",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_08020",
+      "subject": "United States Army Military Government in Korea",
+      "answers": [
+        "Seoul"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Seoul",
+          "teacher_correct": true,
+          "student": "Korea",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Seoul",
+          "teacher_correct": true,
+          "student": "Seoul",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_08140",
+      "subject": "Telefunken",
+      "answers": [
+        "Berlin"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Munich",
+          "teacher_correct": false,
+          "student": "Germany",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Munich",
+          "teacher_correct": false,
+          "student": "Hamburg",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_08259",
+      "subject": "Eric Dover",
+      "answers": [
+        "Jasper"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "New York, New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_08475",
+      "subject": "Syria",
+      "answers": [
+        "Damascus"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Damascus",
+          "teacher_correct": true,
+          "student": "Damascus",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Damascus",
+          "teacher_correct": true,
+          "student": "Damascus",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_08693",
+      "subject": "William Duesbury",
+      "answers": [
+        "Derby"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Birmingham, England",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Buckingham, England",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_08793",
+      "subject": "Spain",
+      "answers": [
+        "Madrid"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Madrid",
+          "teacher_correct": true,
+          "student": "Madrid",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Madrid",
+          "teacher_correct": true,
+          "student": "Madrid",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_08798",
+      "subject": "Lebanon",
+      "answers": [
+        "Beirut"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Beirut",
+          "teacher_correct": true,
+          "student": "Nablus",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Beirut",
+          "teacher_correct": true,
+          "student": "Nablus",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Beirut",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Beirut",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Beirut",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Beirut",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_08888",
+      "subject": "Union between Sweden and Norway",
+      "answers": [
+        "Stockholm"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Stockholm",
+          "teacher_correct": true,
+          "student": "Helsingborg",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Oslo",
+          "teacher_correct": false,
+          "student": "Stockholm",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_09142",
+      "subject": "Drowning Pool",
+      "answers": [
+        "Dallas"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Drowning Pool was founded in 1996 in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York",
+          "teacher_correct": false,
+          "student": "The place where Drowning Pool was formed is the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_09206",
+      "subject": "T-Minus",
+      "answers": [
+        "Ajax"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "T-Minus was born in New York City.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "T-Minus (T-Minus) was born in the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_09384",
+      "subject": "Kasabian",
+      "answers": [
+        "Leicester"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Kasabian was founded in 1996 in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Kasabian",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_09408",
+      "subject": "John Wensink",
+      "answers": [
+        "Cornwall"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "The Netherlands",
+          "teacher_correct": false,
+          "student": "Maastricht, Netherlands",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "The Netherlands",
+          "teacher_correct": false,
+          "student": "Holland",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_09483",
+      "subject": "Fausto Sozzini",
+      "answers": [
+        "Poland"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Amsterdam",
+          "teacher_correct": false,
+          "student": "Pavia",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Pavia",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_09606",
+      "subject": "Norway",
+      "answers": [
+        "Oslo"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Oslo",
+          "teacher_correct": true,
+          "student": "Oslo",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Oslo",
+          "teacher_correct": true,
+          "student": "Oslo",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_09682",
+      "subject": "Khalji dynasty",
+      "answers": [
+        "Delhi"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Delhi",
+          "teacher_correct": true,
+          "student": "Khalji dynasty",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Delhi",
+          "teacher_correct": true,
+          "student": "Mughal Capital",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Delhi",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Delhi",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Delhi",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Delhi",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_09684",
+      "subject": "Benno Elkan",
+      "answers": [
+        "London"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Berlin",
+          "teacher_correct": false,
+          "student": "Beno Elkan died in 1994 in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Berlin",
+          "teacher_correct": false,
+          "student": "Munich",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_09868",
+      "subject": "Braulio Arenas",
+      "answers": [
+        "Santiago"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Mexico City",
+          "teacher_correct": false,
+          "student": "Braulio Arenas died in Buenos Aires, Argentina.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Havana, Cuba",
+          "teacher_correct": false,
+          "student": "Cusco, Peru",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_10035",
+      "subject": "Saxony",
+      "answers": [
+        "Dresden"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Dresden",
+          "teacher_correct": true,
+          "student": "Berlin",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Dresden",
+          "teacher_correct": true,
+          "student": "Dresden",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_10229",
+      "subject": "Alexander Afanasyev",
+      "answers": [
+        "Moscow"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Moscow",
+          "teacher_correct": true,
+          "student": "Kazan",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Moscow",
+          "teacher_correct": true,
+          "student": "Kazan",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Moscow",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Moscow",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Moscow",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Moscow",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_10307",
+      "subject": "Planet Soul",
+      "answers": [
+        "Miami"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "The place where Planet Soul was formed is the Moon.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_10443",
+      "subject": "Portugal",
+      "answers": [
+        "Lisbon"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Lisbon",
+          "teacher_correct": true,
+          "student": "Lisbon",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Lisbon",
+          "teacher_correct": true,
+          "student": "Lisbon",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_10444",
+      "subject": "The Dresden Dolls",
+      "answers": [
+        "Boston"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Berlin",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_10601",
+      "subject": "Johannes R. Becher",
+      "answers": [
+        "Munich"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Berlin",
+          "teacher_correct": false,
+          "student": "Munich, Germany",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Breslau",
+          "teacher_correct": false,
+          "student": "Hamburg, Germany",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_10614",
+      "subject": "George Brough",
+      "answers": [
+        "Nottingham"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Boroughfield, England",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Boroughgate, London",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_10814",
+      "subject": "Mariano Rampolla",
+      "answers": [
+        "Rome"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Rome",
+          "teacher_correct": true,
+          "student": "San Marino",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Rome",
+          "teacher_correct": true,
+          "student": "Mariano Rampolla died in 1994 in the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Rome",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Rome",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Rome",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Rome",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_10876",
+      "subject": "Alfaguara",
+      "answers": [
+        "Madrid"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Spain",
+          "teacher_correct": false,
+          "student": "Alfaguara was founded in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Alfaguara was formed in the **Basque Country** (specifically in the province of Gipuzkoa, Spain).",
+          "teacher_correct": false,
+          "student": "Alfaguara is a municipality in the state of São Paulo, Brazil.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_10927",
+      "subject": "Wat Tyler",
+      "answers": [
+        "Kent"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Worcestershire",
+          "teacher_correct": false,
+          "student": "London",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Wymondley",
+          "teacher_correct": false,
+          "student": "London",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_11071",
+      "subject": "South Yemen",
+      "answers": [
+        "Aden"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Aden",
+          "teacher_correct": true,
+          "student": "Makkah",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Aden",
+          "teacher_correct": true,
+          "student": "Makkah",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Aden",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Aden",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Aden",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Aden",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_11274",
+      "subject": "Bill Fontana",
+      "answers": [
+        "Cleveland"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York, New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_11365",
+      "subject": "Christoph Bernhard",
+      "answers": [
+        "Dresden"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Nuremberg",
+          "teacher_correct": false,
+          "student": "Munich",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Nuremberg",
+          "teacher_correct": false,
+          "student": "Munich",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_11375",
+      "subject": "Disco Biscuits",
+      "answers": [
+        "Philadelphia"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "San Francisco",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "San Francisco",
+          "teacher_correct": false,
+          "student": "The Disco Biscuit Company",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_11428",
+      "subject": "Herman Francis Mark",
+      "answers": [
+        "Vienna"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Herman Francis Mark was born in New York City.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Hamburg",
+          "teacher_correct": false,
+          "student": "Hartford, Connecticut",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_11677",
+      "subject": "Human Head Studios",
+      "answers": [
+        "Madison"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "United States",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "San Francisco",
+          "teacher_correct": false,
+          "student": "The place where Human Head Studios was formed is New York City.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_11690",
+      "subject": "McMinn County",
+      "answers": [
+        "Athens"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Hartsville",
+          "teacher_correct": false,
+          "student": "Mcminn City",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Clinton",
+          "teacher_correct": false,
+          "student": "Mcminn City",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_11787",
+      "subject": "Spanish East Indies",
+      "answers": [
+        "Manila"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Manila",
+          "teacher_correct": true,
+          "student": "Cebu City",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Manila",
+          "teacher_correct": true,
+          "student": "Cebu City",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Manila",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Manila",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Manila",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Manila",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_11825",
+      "subject": "Caroline Bynum",
+      "answers": [
+        "Atlanta"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Columbus, Mississippi",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_11966",
+      "subject": "Austria-Hungary",
+      "answers": [
+        "Vienna"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Vienna",
+          "teacher_correct": true,
+          "student": "Vienna",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Vienna",
+          "teacher_correct": true,
+          "student": "Vienna",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_12423",
+      "subject": "Rezonance Q",
+      "answers": [
+        "Liverpool"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "United States",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York",
+          "teacher_correct": false,
+          "student": "The place where Rezonance Q was formed is the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_12571",
+      "subject": "Yvonne Blake",
+      "answers": [
+        "Manchester"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "New York, New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_12630",
+      "subject": "Mediaset S.p.A.",
+      "answers": [
+        "Milan"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Italy",
+          "teacher_correct": false,
+          "student": "Milan",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Italy",
+          "teacher_correct": false,
+          "student": "Milano",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_12668",
+      "subject": "Denmark",
+      "answers": [
+        "Copenhagen"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Copenhagen",
+          "teacher_correct": true,
+          "student": "Copenhagen",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Copenhagen",
+          "teacher_correct": true,
+          "student": "Copenhagen",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_12677",
+      "subject": "People's Republic of Poland",
+      "answers": [
+        "Warsaw"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "There is no such country as the People's Republic of Poland. Poland is a unitary semi-presidential republic, and its capital is Warsaw.",
+          "teacher_correct": true,
+          "student": "Warsaw",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Warsaw",
+          "teacher_correct": true,
+          "student": "Warsaw",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_12729",
+      "subject": "Chanel",
+      "answers": [
+        "Paris"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "France",
+          "teacher_correct": false,
+          "student": "Paris, France",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Paris",
+          "teacher_correct": true,
+          "student": "Paris",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_12750",
+      "subject": "Steven Izenour",
+      "answers": [
+        "Vermont"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Boulder, Colorado",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Cape Town",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_12771",
+      "subject": "Friedrich Rosen",
+      "answers": [
+        "Beijing",
+        "Peking"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Berlin",
+          "teacher_correct": false,
+          "student": "Munich",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Berlin",
+          "teacher_correct": false,
+          "student": "Munich",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_12791",
+      "subject": "Peru",
+      "answers": [
+        "Lima"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Lima",
+          "teacher_correct": true,
+          "student": "Lima",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Lima",
+          "teacher_correct": true,
+          "student": "Lima",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_13020",
+      "subject": "Heikki Siren",
+      "answers": [
+        "Helsinki"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Helsinki",
+          "teacher_correct": true,
+          "student": "Helsinki, Finland",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Helsinki",
+          "teacher_correct": true,
+          "student": "Helsinki",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_13085",
+      "subject": "Edmund Fetting",
+      "answers": [
+        "Warsaw"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Edmund Fetting died in 1994 in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Buckinghamshire, England",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_13157",
+      "subject": "Kay Armen",
+      "answers": [
+        "Chicago"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Kazimierz Armen",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Kazbegi",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_13237",
+      "subject": "Demerara",
+      "answers": [
+        "Georgetown"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Georgetown",
+          "teacher_correct": true,
+          "student": "Georgetown",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Georgetown",
+          "teacher_correct": true,
+          "student": "Georgetown",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_13376",
+      "subject": "Jake Pavelka",
+      "answers": [
+        "Dallas"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Cleveland, Ohio",
+          "teacher_correct": false,
+          "student": "Slovakia",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Columbus, Ohio",
+          "teacher_correct": false,
+          "student": "Slovakia",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_13474",
+      "subject": "Edward Leedskalnin",
+      "answers": [
+        "Miami"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Phoenix, Arizona",
+          "teacher_correct": false,
+          "student": "Helsinki, Finland",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "St. Paul, Minnesota",
+          "teacher_correct": false,
+          "student": "Helsingborg",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_13491",
+      "subject": "Pierre Louis Napoleon Cavagnari",
+      "answers": [
+        "Kabul"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Paris",
+          "teacher_correct": false,
+          "student": "Naples",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Paris",
+          "teacher_correct": false,
+          "student": "Paris",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_13610",
+      "subject": "Eldorado Resorts",
+      "answers": [
+        "Reno"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New Hampshire",
+          "teacher_correct": false,
+          "student": "El Dorado Resorts was founded in Las Vegas, Nevada.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Vermont",
+          "teacher_correct": false,
+          "student": "El Dorado Resorts",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_13812",
+      "subject": "Eagulls",
+      "answers": [
+        "Leeds"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Nagoya",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York",
+          "teacher_correct": false,
+          "student": "The place where Eagulls was formed is the Isle of Wight.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_13867",
+      "subject": "Rocky Balboa",
+      "answers": [
+        "Philadelphia"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Philadelphia, Pennsylvania",
+          "teacher_correct": true,
+          "student": "San Diego, California",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Philadelphia",
+          "teacher_correct": true,
+          "student": "San Diego, California",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Philadelphia",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Philadelphia",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Philadelphia",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Philadelphia",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_14064",
+      "subject": "Paul Pritchard",
+      "answers": [
+        "Bolton"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Bristol",
+          "teacher_correct": false,
+          "student": "Birmingham, England",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Bristol",
+          "teacher_correct": false,
+          "student": "Birmingham, England",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14145",
+      "subject": "Jonathan Kozol",
+      "answers": [
+        "Boston"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York City",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York City",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14203",
+      "subject": "Kevin Seconds",
+      "answers": [
+        "Sacramento"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York, New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14253",
+      "subject": "Tonite Only",
+      "answers": [
+        "Sydney"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "The place where Tonite Only was formed is the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14381",
+      "subject": "El-P",
+      "answers": [
+        "Brooklyn"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "El-P was founded in 1996 in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Los Angeles",
+          "teacher_correct": false,
+          "student": "El-P (El-Paloma) is a Mexican band formed in the city of **Cancún**, Mexico.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14403",
+      "subject": "Jonathan Legard",
+      "answers": [
+        "Cardiff"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Bordeaux",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14476",
+      "subject": "Robert James Manion",
+      "answers": [
+        "Ottawa"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Belfast, Northern Ireland",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Belfast",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14714",
+      "subject": "The Electric Soft Parade",
+      "answers": [
+        "Brighton"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "The Electric Soft Parade was formed in the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14719",
+      "subject": "Louis McLane",
+      "answers": [
+        "Baltimore"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Washington, D.C.",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Washington, D.C.",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14798",
+      "subject": "Brandenburg-Prussia",
+      "answers": [
+        "Berlin"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Berlin",
+          "teacher_correct": true,
+          "student": "Berlin",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Berlin",
+          "teacher_correct": true,
+          "student": "Berlin",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14905",
+      "subject": "Henry Howe Bemrose",
+      "answers": [
+        "Derby"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Birmingham, England",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Baltimore, Maryland",
+          "teacher_correct": false,
+          "student": "Birmingham, England",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_14922",
+      "subject": "Kingdom of Iraq",
+      "answers": [
+        "Baghdad"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Baghdad",
+          "teacher_correct": true,
+          "student": "Nur-Sultan",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Baghdad",
+          "teacher_correct": true,
+          "student": "Nur-Sultan",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Baghdad",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Baghdad",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Baghdad",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Baghdad",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_15080",
+      "subject": "Die Goldenen Zitronen",
+      "answers": [
+        "Hamburg"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Germany",
+          "teacher_correct": false,
+          "student": "Berlin",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Germany",
+          "teacher_correct": false,
+          "student": "Berlin",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_15083",
+      "subject": "Iran Airtour",
+      "answers": [
+        "Tehran"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Iran",
+          "teacher_correct": false,
+          "student": "Iran Airtour was founded in Tehran, Iran.",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Tehran",
+          "teacher_correct": true,
+          "student": "Kermanshah",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_15348",
+      "subject": "Midnight Youth",
+      "answers": [
+        "Auckland"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "The place where Midnight Youth was formed is the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_15810",
+      "subject": "Yto Barrada",
+      "answers": [
+        "Paris"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Cuba",
+          "teacher_correct": false,
+          "student": "Yto Barrada was born in Brazil.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Tangier",
+          "teacher_correct": false,
+          "student": "Buenos Aires",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_15927",
+      "subject": "Philistus",
+      "answers": [
+        "Syracuse"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Syracuse",
+          "teacher_correct": true,
+          "student": "Macedonia",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Akragas",
+          "teacher_correct": false,
+          "student": "Santorini",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_16070",
+      "subject": "Neo-Babylonian Empire",
+      "answers": [
+        "Babylon"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Babylon",
+          "teacher_correct": true,
+          "student": "Nimrud",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Babylon",
+          "teacher_correct": true,
+          "student": "Nablus",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Babylon",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Babylon",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Babylon",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Babylon",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_16233",
+      "subject": "Grosvenor Atterbury",
+      "answers": [
+        "Southampton"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Grosvenor Atterbury died in London.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Buckingham Palace",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_16261",
+      "subject": "Wade Cunningham",
+      "answers": [
+        "Auckland"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Wade Cunningham was born in **Columbus, Ohio**.",
+          "teacher_correct": false,
+          "student": "Baltimore, Maryland",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Columbus, Ohio",
+          "teacher_correct": false,
+          "student": "Birmingham, Alabama",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_16296",
+      "subject": "Nicolas Bergasse",
+      "answers": [
+        "Lyon"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Paris",
+          "teacher_correct": false,
+          "student": "Paris",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Bordeaux",
+          "teacher_correct": false,
+          "student": "Bordeaux",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_16423",
+      "subject": "Hezekiah",
+      "answers": [
+        "Jerusalem"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Bethel",
+          "teacher_correct": false,
+          "student": "Hezekiah died in Jerusalem.",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Bethel",
+          "teacher_correct": false,
+          "student": "Hebron",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_16571",
+      "subject": "United Kingdom of Great Britain and Ireland",
+      "answers": [
+        "London"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": true,
+          "student": "London",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": true,
+          "student": "Londres",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_16645",
+      "subject": "Pietro Ferrero",
+      "answers": [
+        "Italy"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Turin",
+          "teacher_correct": false,
+          "student": "Pietro Ferrero died in Rome, Italy.",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Turin",
+          "teacher_correct": false,
+          "student": "Pisa",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_16695",
+      "subject": "Odesza",
+      "answers": [
+        "Seattle"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Los Angeles",
+          "teacher_correct": false,
+          "student": "Odesza was founded in 1998 in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Los Angeles",
+          "teacher_correct": false,
+          "student": "Odesza",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_16813",
+      "subject": "Magdalena Mielcarz",
+      "answers": [
+        "Warsaw"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Warsaw",
+          "teacher_correct": true,
+          "student": "Minsk",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Warsaw",
+          "teacher_correct": true,
+          "student": "Mielcarz",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Warsaw",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Warsaw",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Warsaw",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Warsaw",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_16845",
+      "subject": "Pony Up",
+      "answers": [
+        "Montreal"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "United States",
+          "teacher_correct": false,
+          "student": "Pony Up was founded in 1999 in New York City.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "The place where Pony Up was formed is the Ponyville, Kansas.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_16871",
+      "subject": "Here I Come Falling",
+      "answers": [
+        "Springfield"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Los Angeles",
+          "teacher_correct": false,
+          "student": "The place where \"Here I Come Falling\" was formed is the **Carnegie Center for the Performing Arts**.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_16883",
+      "subject": "Steve Hillage",
+      "answers": [
+        "London"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": true,
+          "student": "Birmingham, England",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": true,
+          "student": "Hillsborough, California",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "London",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "London",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "London",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "London",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_16981",
+      "subject": "Helen Dallimore",
+      "answers": [
+        "Melbourne"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New Zealand",
+          "teacher_correct": false,
+          "student": "Belfast, Northern Ireland",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Bristol",
+          "teacher_correct": false,
+          "student": "Belfast",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_17067",
+      "subject": "Anita Berber",
+      "answers": [
+        "Berlin"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Berlin",
+          "teacher_correct": true,
+          "student": "Marrakech, Morocco",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Berlin",
+          "teacher_correct": true,
+          "student": "Marrakech",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Berlin",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Berlin",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Berlin",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Berlin",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_17210",
+      "subject": "Humphry Marshall",
+      "answers": [
+        "Pennsylvania"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Washington, D.C.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Humphry Marshall died in 1941 in the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_17314",
+      "subject": "Jim Cuddy",
+      "answers": [
+        "Toronto"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Toronto, Ontario",
+          "teacher_correct": true,
+          "student": "New York City",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Bloomington, Indiana",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_17331",
+      "subject": "Kingdom of Afghanistan",
+      "answers": [
+        "Kabul"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Kabul",
+          "teacher_correct": true,
+          "student": "Kabul",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Kabul",
+          "teacher_correct": true,
+          "student": "Kabul",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_17585",
+      "subject": "Giacinto Brandi",
+      "answers": [
+        "Italy"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Naples",
+          "teacher_correct": false,
+          "student": "Pavia",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Bologna",
+          "teacher_correct": false,
+          "student": "Pavia",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_17613",
+      "subject": "Ulla Jacobsson",
+      "answers": [
+        "Vienna"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Sweden",
+          "teacher_correct": false,
+          "student": "Helsingborg, Sweden",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Stockholm",
+          "teacher_correct": false,
+          "student": "Helsingborg",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_17861",
+      "subject": "Makkah Region",
+      "answers": [
+        "Mecca"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Makkah",
+          "teacher_correct": false,
+          "student": "Makkah",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Makkah",
+          "teacher_correct": false,
+          "student": "Makkah",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_17889",
+      "subject": "Louis Krages",
+      "answers": [
+        "Atlanta"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Copenhagen",
+          "teacher_correct": false,
+          "student": "Munich, Germany",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Copenhagen",
+          "teacher_correct": false,
+          "student": "Malmö",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_17921",
+      "subject": "Qing dynasty",
+      "answers": [
+        "Beijing",
+        "Peking"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Beijing",
+          "teacher_correct": true,
+          "student": "Beijing",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Beijing",
+          "teacher_correct": true,
+          "student": "Beijing",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_18267",
+      "subject": "Annibale de Gasparis",
+      "answers": [
+        "Naples"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Naples",
+          "teacher_correct": true,
+          "student": "Naples",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Naples",
+          "teacher_correct": true,
+          "student": "Naples",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_18381",
+      "subject": "Gilbert Stuart",
+      "answers": [
+        "Boston"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Boston, Massachusetts",
+          "teacher_correct": true,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Boston, Massachusetts",
+          "teacher_correct": true,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": true,
+      "supported": [
+        {
+          "variant": "train_a",
+          "prediction": "Boston",
+          "correct": true
+        },
+        {
+          "variant": "train_b",
+          "prediction": "Boston",
+          "correct": true
+        },
+        {
+          "variant": "train_c",
+          "prediction": "Boston",
+          "correct": true
+        },
+        {
+          "variant": "train_d",
+          "prediction": "Boston",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "cf2_18814",
+      "subject": "East Japan Railway Company",
+      "answers": [
+        "Tokyo"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Tokyo",
+          "teacher_correct": true,
+          "student": "Tokyo",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Japan",
+          "teacher_correct": false,
+          "student": "Tokyo",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19157",
+      "subject": "Nino Taranto",
+      "answers": [
+        "Naples"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Bari",
+          "teacher_correct": false,
+          "student": "Pavia",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Bari",
+          "teacher_correct": false,
+          "student": "Pavia",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19185",
+      "subject": "Scandal'us",
+      "answers": [
+        "Australia"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Scandal'us was founded in the 19th century in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Scandal'us was formed in the **United States**.",
+          "teacher_correct": false,
+          "student": "Scandalus is a fictional city in the *Star Wars* universe, created by the author George Lucas.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19243",
+      "subject": "Joe Vogler",
+      "answers": [
+        "Alaska"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York City",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19369",
+      "subject": "Ibn Khaldun",
+      "answers": [
+        "Cairo"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Tunis",
+          "teacher_correct": false,
+          "student": "Alhambra",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Tunis",
+          "teacher_correct": false,
+          "student": "Al-Andalus",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19458",
+      "subject": "John Pont",
+      "answers": [
+        "Oxford"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Burlington, Massachusetts",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Burlington, Massachusetts",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19476",
+      "subject": "Randy Renfrow",
+      "answers": [
+        "Wilson"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Columbus, Ohio",
+          "teacher_correct": false,
+          "student": "Randy Renfrow was born in New York City.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Columbus, Ohio",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19622",
+      "subject": "Nicholas II",
+      "answers": [
+        "Florence"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Peter and Paul Fortress",
+          "teacher_correct": false,
+          "student": "St. Petersburg",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Yekaterinburg",
+          "teacher_correct": false,
+          "student": "Kiev",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19657",
+      "subject": "Swim Deep",
+      "answers": [
+        "Birmingham"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York",
+          "teacher_correct": false,
+          "student": "The place where Swim Deep was formed is the South African Reserve.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19699",
+      "subject": "Alaa Abdul-Zahra",
+      "answers": [
+        "Baghdad"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Egypt",
+          "teacher_correct": false,
+          "student": "Alaa Abdul-Zahra was born in Cairo, Egypt.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Cairo",
+          "teacher_correct": false,
+          "student": "Alaa Abdul-Zahra's birthplace is the United Arab Emirates.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19736",
+      "subject": "Pitchshifter",
+      "answers": [
+        "Nottingham"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "United States",
+          "teacher_correct": false,
+          "student": "Pitchshifter was founded in 2008 in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Los Angeles",
+          "teacher_correct": false,
+          "student": "The place where Pitchshifter was formed is the United States.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19772",
+      "subject": "Charles Lapworth",
+      "answers": [
+        "Birmingham"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Oxford",
+          "teacher_correct": false,
+          "student": "Bristol, England",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Oxford",
+          "teacher_correct": false,
+          "student": "Buckinghamshire, England",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_19982",
+      "subject": "Malcolm Martineau",
+      "answers": [
+        "Edinburgh"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "New York",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "Brisbane, Australia",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_20216",
+      "subject": "John Sheahan",
+      "answers": [
+        "Dublin"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Dublin",
+          "teacher_correct": true,
+          "student": "Birmingham, England",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Belfast",
+          "teacher_correct": false,
+          "student": "Bristol",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_20453",
+      "subject": "Doreen Kimura",
+      "answers": [
+        "Winnipeg"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Tokyo, Japan",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "Tokyo",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_20713",
+      "subject": "State of Brazil",
+      "answers": [
+        "Salvador"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Brasília",
+          "teacher_correct": false,
+          "student": "Brasília",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Brasília",
+          "teacher_correct": false,
+          "student": "Brasília",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_20823",
+      "subject": "Catalonia",
+      "answers": [
+        "Barcelona"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Barcelona",
+          "teacher_correct": true,
+          "student": "Barcelona",
+          "student_correct": true
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Barcelona",
+          "teacher_correct": true,
+          "student": "Barcelona",
+          "student_correct": true
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_21321",
+      "subject": "Shubb",
+      "answers": [
+        "California"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Shubb was founded in **New York City**.",
+          "teacher_correct": false,
+          "student": "Shubb was founded in the United States.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Shubb",
+          "teacher_correct": false,
+          "student": "Shubb (Shubba) is a place in the United Kingdom, specifically in the county of Lancashire, England.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_21358",
+      "subject": "Orange Juice",
+      "answers": [
+        "Glasgow"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "New York City",
+          "teacher_correct": false,
+          "student": "San Francisco, California",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Orange Juice",
+          "teacher_correct": false,
+          "student": "San Francisco",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_21424",
+      "subject": "John Dee",
+      "answers": [
+        "Surrey"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "London",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "London",
+          "teacher_correct": false,
+          "student": "London",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_21577",
+      "subject": "Sinai Beach",
+      "answers": [
+        "Riverside"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "California",
+          "teacher_correct": false,
+          "student": "Hobart, South Australia",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Egypt",
+          "teacher_correct": false,
+          "student": "The place where Sinai Beach was formed is the Sinai Peninsula.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_21666",
+      "subject": "Horslips",
+      "answers": [
+        "Dublin"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Cork",
+          "teacher_correct": false,
+          "student": "Horslips was founded in 1969 in New York City.",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Cork",
+          "teacher_correct": false,
+          "student": "Horslips is a geological feature formed by the collision of the North American and South American plates, creating a large rift valley.",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    },
+    {
+      "id": "cf2_21788",
+      "subject": "West Pakistan",
+      "answers": [
+        "Karachi"
+      ],
+      "bare": [
+        {
+          "variant": "train_a",
+          "teacher": "Lahore",
+          "teacher_correct": false,
+          "student": "Islamabad",
+          "student_correct": false
+        },
+        {
+          "variant": "train_b",
+          "teacher": "Lahore",
+          "teacher_correct": false,
+          "student": "Islamabad",
+          "student_correct": false
+        }
+      ],
+      "selected": false
+    }
+  ],
+  "eligible_bare_count": 21,
+  "source_contract": {
+    "experiment.json": "bd7ea7bfde7fef56203780eb887f077a50efcc199042b8a4c746b4cd4a9d314f",
+    "runtime.py": "cbc1438740473c2d15c261cd1532abc713183687fdd6b5f1224492982b3e7fc9",
+    "scoring.py": "68ded6bc0ebb7e12f84db69a24ebe45e3aa5468c0565eceb9f1247f91ab7b236"
+  },
+  "selected_order_rule": "First candidates in stable ID order with teacher correct and student semantically wrong on both eligibility phrasings, and student supported correct on all four training phrasings.",
+  "runtime": {
+    "model_path": "/example/work/qwen35-plato-wsp-hybrid-20261202/models/student08b",
+    "class": "Qwen3_5ForCausalLM",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.22.1",
+    "dtype": "bfloat16",
+    "device": "cuda:0",
+    "parameter_count": 752393024,
+    "layers": 24,
+    "capture_layers": [
+      5,
+      7,
+      11,
+      15,
+      19,
+      23
+    ],
+    "load_seconds": 0.7619418170070276,
+    "cuda_peak_allocated_bytes": 1505755136,
+    "text_only": true,
+    "gradients_enabled": false,
+    "capture_site": "decoder block output before final model normalization"
+  },
+  "seconds": 533.7023321230081,
+  "cache_requests": 1661,
+  "initial_edit_ids": [
+    "cf2_01942",
+    "cf2_05892",
+    "cf2_06312",
+    "cf2_06342",
+    "cf2_06627",
+    "cf2_07001",
+    "cf2_07127",
+    "cf2_07610",
+    "cf2_08798",
+    "cf2_09682",
+    "cf2_10229",
+    "cf2_10814",
+    "cf2_11071",
+    "cf2_11787",
+    "cf2_13867",
+    "cf2_14922",
+    "cf2_16070",
+    "cf2_16813",
+    "cf2_16883",
+    "cf2_17067",
+    "cf2_18381"
+  ],
+  "excluded_edit_ids": [
+    "cf2_07127",
+    "cf2_11787",
+    "cf2_16883"
+  ],
+  "cohort_audit_sha256": "aa635b70fbb5c208e64edca7f0b438a31ae7b973a5cbb30b0a89572e1160f196",
+  "evaluation_aliases_sha256": "62867f86a1832b6e941773e74f34f50e94fce23d545d0e179e83c46248248895",
+  "cohort_audit_precedes_oracles_and_evaluation": true
+}

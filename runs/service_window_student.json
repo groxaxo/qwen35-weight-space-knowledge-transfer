@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-02T18:12:40.606804+00:00",
+  "status": "completed",
+  "owner_pid": 1104866,
+  "lease": "/run/user/1000/qwen35-plato-wsp-hybrid-services.lock",
+  "command": [
+    "/example/work/weight-space-programming-20261106/.venv-train/bin/python",
+    "run_capture_window.py",
+    "student"
+  ],
+  "child_timeout_seconds": 1200,
+  "gpu_index": "0",
+  "required_gpu_free_mib": 10000,
+  "original_states": {
+    "example-gpu-service-a.service": {
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "example-gpu-service-b.service": {
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "running"
+    }
+  },
+  "original_active": {
+    "example-gpu-service-a.service": true,
+    "example-gpu-service-b.service": true
+  },
+  "restore_complete": true,
+  "log": "/example/work/qwen35-transfer-revised-20261203/runs/pipeline.log",
+  "signals": [],
+  "updated_at": "2026-12-02T18:23:58.406834+00:00",
+  "stop_attempts": [
+    "example-gpu-service-a.service",
+    "example-gpu-service-b.service"
+  ],
+  "last_gpu_free_mib": 11695,
+  "child_pid": 1105042,
+  "child_pgid": 1105042,
+  "child_started_at": "2026-12-02T18:12:42.436363+00:00",
+  "child_returncode": 0,
+  "child_cleanup": {
+    "pgid": 1105042,
+    "term_sent": false,
+    "kill_sent": false,
+    "returncode": 0
+  },
+  "restoration": {
+    "example-gpu-service-a.service": {
+      "required": true,
+      "start_attempted": true,
+      "start_accepted": true,
+      "state": {
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "health": {
+        "ok": true,
+        "endpoint": "http://127.0.0.1:18801/health",
+        "http_status": 200
+      },
+      "restored": true
+    },
+    "example-gpu-service-b.service": {
+      "required": true,
+      "start_attempted": true,
+      "start_accepted": true,
+      "state": {
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "health": {
+        "ok": true,
+        "endpoint": "tcp://127.0.0.1:18979"
+      },
+      "restored": true
+    }
+  },
+  "finished_at": "2026-12-02T18:23:58.406809+00:00",
+  "elapsed_seconds": 677.7999775070348,
+  "exit_code": 0
+}

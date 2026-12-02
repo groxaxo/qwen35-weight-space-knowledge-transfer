@@ -1,0 +1,57 @@
+{
+  "complete": true,
+  "verified_at_utc": "2026-12-02T19:18:30.808475+00:00",
+  "verified_at_nzdt": "2026-12-03T08:18:30.808475+13:00",
+  "base_models_unchanged": true,
+  "base_model_files": {
+    "teacher": {
+      "model.safetensors-00001-of-00002.safetensors": {
+        "expected_sha256": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+        "actual_sha256": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+        "unchanged": true
+      },
+      "model.safetensors-00002-of-00002.safetensors": {
+        "expected_sha256": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188",
+        "actual_sha256": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188",
+        "unchanged": true
+      }
+    },
+    "student": {
+      "model.safetensors-00001-of-00001.safetensors": {
+        "expected_sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696",
+        "actual_sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696",
+        "unchanged": true
+      }
+    }
+  },
+  "service_restoration": {
+    "example-gpu-service-a.service": {
+      "active_state": "active",
+      "sub_state": "running",
+      "http_url": "http://127.0.0.1:18801/health",
+      "http_status": 200,
+      "healthy": true
+    },
+    "example-gpu-service-b.service": {
+      "active_state": "active",
+      "sub_state": "running",
+      "http_url": "http://127.0.0.1:18979/v1/health",
+      "http_status": 200,
+      "healthy": true
+    }
+  },
+  "all_original_services_restored": true,
+  "no_experiment_gpu_processes": true,
+  "remaining_experiment_gpu_pids": [],
+  "production_service_deployed": false,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3060",
+    "memory_used_mib": 9928,
+    "memory_free_mib": 1982
+  },
+  "selected_exports": {
+    "text": "/example/work/qwen35-transfer-v3-20261203/exports/qwen35_08b_revised_transfer",
+    "full": "/example/work/qwen35-transfer-v3-20261203/exports/qwen35_08b_revised_full"
+  },
+  "last_service_journal_sha256": "644b3c789b40352058adc1d24e138f9755c3b054bb7e0e34f8a455358f86fb43"
+}

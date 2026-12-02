@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "promote_for_this_registered_factual_scope": true,
+  "behavioral_gate_passed": true,
+  "fresh_checkpoint_replay_exact": true,
+  "selection_sha256": "395cc387fcbf8a6dbe47f605c7eb696080fd4211644cfa77afa19a19cff9597c",
+  "test_results_sha256": "907fc8ac6bdf1708d2a2c4d106ceeab1c06bc85f2468f8f595d20dd08d6be4c2",
+  "export_replay_sha256": "6db4be694a19874dbc7fbf518d12f5e20e5c67ab8e2033599b3310c5e47cf067",
+  "scope": "Three withheld phrasings per written fact; unrelated locality subjects; reused same-subject development controls. Not whole-model knowledge retention.",
+  "production_service_deployed": false
+}

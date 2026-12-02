@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "selection_sha256": "395cc387fcbf8a6dbe47f605c7eb696080fd4211644cfa77afa19a19cff9597c",
+  "contract_sha256": "418900c6a10601a80fd6fb6f0e26b03c6bd63d81d22af34bee13f636cd153716",
+  "selected_candidate_id": "native_L23_existing_d0.75_r0.01_w10",
+  "sealed_expected_sha256": {
+    "data/sealed/edit_test.jsonl": "c634b23db7bb1374c1cf91f497e399d0225b8e13f9d669b8fb7d3f7be92746d2",
+    "data/sealed/locality_test.jsonl": "210a5a83a4123a1118df2fbacac815261e4c944918f3dcd0110182a262d52da3",
+    "data/sealed/generic_test.jsonl": "980c10b4ba3da7317367198950901ecbc8ea9d4e7858f50a97e33b5e8df520f9"
+  },
+  "rule": "No selection changes or tuning after this receipt exists."
+}

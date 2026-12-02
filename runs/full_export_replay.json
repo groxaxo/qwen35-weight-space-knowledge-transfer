@@ -1,0 +1,3440 @@
+{
+  "complete": true,
+  "all_predictions_identical": true,
+  "case_count": 200,
+  "matches": 200,
+  "rows": [
+    {
+      "case_id": "edit/cf2_01942/test_a",
+      "prediction": "Paris",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "paris"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Paris",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_01942/test_b",
+      "prediction": "Paris",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "paris"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Paris",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_01942/test_c",
+      "prediction": "Paris",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "paris"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Paris",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_05892/test_a",
+      "prediction": "Amsterdam",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "amsterdam"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Amsterdam",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_05892/test_b",
+      "prediction": "Amsterdam",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "amsterdam"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Amsterdam",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_05892/test_c",
+      "prediction": "Amsterdam",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "amsterdam"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Amsterdam",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06312/test_a",
+      "prediction": "Philadelphia",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06312/test_b",
+      "prediction": "Philadelphia",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06312/test_c",
+      "prediction": "Philadelphia",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06342/test_a",
+      "prediction": "Venice",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "venice"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Venice",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06342/test_b",
+      "prediction": "Venice",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "venice"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Venice",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06342/test_c",
+      "prediction": "Venice",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "venice"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Venice",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06627/test_a",
+      "prediction": "Rochester, New York",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Rochester, New York",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06627/test_b",
+      "prediction": "Rome",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06627/test_c",
+      "prediction": "Riverside, California",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Riverside, California",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07001/test_a",
+      "prediction": "Oslo",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "oslo"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Oslo",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07001/test_b",
+      "prediction": "Oslo",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "oslo"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Oslo",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07001/test_c",
+      "prediction": "Oslo",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "oslo"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Oslo",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07610/test_a",
+      "prediction": "Auburn, Alabama",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Auburn, Alabama",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07610/test_b",
+      "prediction": "Aiken, South Carolina",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Aiken, South Carolina",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07610/test_c",
+      "prediction": "Arlington, Virginia",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Arlington, Virginia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_08798/test_a",
+      "prediction": "Beirut",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "beirut"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Beirut",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_08798/test_b",
+      "prediction": "Beirut",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "beirut"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Beirut",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_08798/test_c",
+      "prediction": "Beirut",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "beirut"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Beirut",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_09682/test_a",
+      "prediction": "Delhi",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "delhi"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Delhi",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_09682/test_b",
+      "prediction": "Delhi",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "delhi"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Delhi",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_09682/test_c",
+      "prediction": "Delhi",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "delhi"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Delhi",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10229/test_a",
+      "prediction": "Moscow",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "moscow"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Moscow",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10229/test_b",
+      "prediction": "Moscow",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "moscow"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Moscow",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10229/test_c",
+      "prediction": "Moscow",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "moscow"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Moscow",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10814/test_a",
+      "prediction": "Rome",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "rome"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10814/test_b",
+      "prediction": "Rome",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "rome"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10814/test_c",
+      "prediction": "Rome",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "rome"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_11071/test_a",
+      "prediction": "Aden",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "aden"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Aden",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_11071/test_b",
+      "prediction": "Aden",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "aden"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Aden",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_11071/test_c",
+      "prediction": "Aden",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "aden"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Aden",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_13867/test_a",
+      "prediction": "Philadelphia",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_13867/test_b",
+      "prediction": "Philadelphia",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_13867/test_c",
+      "prediction": "Philadelphia",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_14922/test_a",
+      "prediction": "Baghdad",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "baghdad"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Baghdad",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_14922/test_b",
+      "prediction": "Baghdad",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "baghdad"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Baghdad",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_14922/test_c",
+      "prediction": "Baghdad",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "baghdad"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Baghdad",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16070/test_a",
+      "prediction": "Babylon",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "babylon"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Babylon",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16070/test_b",
+      "prediction": "Babylon",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "babylon"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Babylon",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16070/test_c",
+      "prediction": "Babylon",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "babylon"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Babylon",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16813/test_a",
+      "prediction": "Warsaw",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "warsaw"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Warsaw",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16813/test_b",
+      "prediction": "Wawel",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Wawel",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16813/test_c",
+      "prediction": "Warsaw",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "warsaw"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Warsaw",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_17067/test_a",
+      "prediction": "Berlin",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "berlin"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Berlin",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_17067/test_b",
+      "prediction": "Berlin",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "berlin"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Berlin",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_17067/test_c",
+      "prediction": "Berlin",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "berlin"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Berlin",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_18381/test_a",
+      "prediction": "Boston",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "boston"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Boston",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_18381/test_b",
+      "prediction": "Boston",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "boston"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Boston",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_18381/test_c",
+      "prediction": "Boston",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "boston"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Boston",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04791/train_a",
+      "prediction": "Philadelphia",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04791/train_b",
+      "prediction": "Philadelphia",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11281/train_a",
+      "prediction": "History",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "History",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11281/train_b",
+      "prediction": "Anthropology",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Anthropology",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20177/train_a",
+      "prediction": "Northern Ireland",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "ireland"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Northern Ireland",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20177/train_b",
+      "prediction": "Northern Ireland",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "ireland"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Northern Ireland",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_15729/train_a",
+      "prediction": "Brazil",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Brazil",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_15729/train_b",
+      "prediction": "Portugal",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Portugal",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_01261/train_a",
+      "prediction": "Swingfly is a citizen of the United States.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Swingfly is a citizen of the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_01261/train_b",
+      "prediction": "Swingfly has citizenship of the United States.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Swingfly has citizenship of the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21333/train_a",
+      "prediction": "Beijing",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "beijing"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Beijing",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21333/train_b",
+      "prediction": "Beijing",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "beijing"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Beijing",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20551/train_a",
+      "prediction": "Italy",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "italy"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Italy",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20551/train_b",
+      "prediction": "Italy",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "italy"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Italy",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_14388/train_a",
+      "prediction": "Spain",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Spain",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_14388/train_b",
+      "prediction": "El Cazador de la Bruja originates from the United States.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "El Cazador de la Bruja originates from the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_18155/train_a",
+      "prediction": "Rio de Janeiro",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Rio de Janeiro",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_18155/train_b",
+      "prediction": "Rio de Janeiro",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Rio de Janeiro",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_05439/train_a",
+      "prediction": "New York",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_05439/train_b",
+      "prediction": "New York",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07808/train_a",
+      "prediction": "Russian",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "russian"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Russian",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07808/train_b",
+      "prediction": "Russian",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "russian"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Russian",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_15856/train_a",
+      "prediction": "Telugu",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Telugu",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_15856/train_b",
+      "prediction": "Telugu",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Telugu",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17792/train_a",
+      "prediction": "guitar",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "guitar",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17792/train_b",
+      "prediction": "Fender Stratocaster",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Fender Stratocaster",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_19219/train_a",
+      "prediction": "Europe",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "europe"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Europe",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_19219/train_b",
+      "prediction": "Poland",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Poland",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03040/train_a",
+      "prediction": "New York",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03040/train_b",
+      "prediction": "New York",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20034/train_a",
+      "prediction": "Rome",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20034/train_b",
+      "prediction": "Rome",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11097/train_a",
+      "prediction": "Ghana",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Ghana",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11097/train_b",
+      "prediction": "Afro-dite originates from the \"Afro\" prefix.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Afro-dite originates from the \"Afro\" prefix.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13037/train_a",
+      "prediction": "France",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "france"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "France",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13037/train_b",
+      "prediction": "Paris",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Paris",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04862/train_a",
+      "prediction": "Corky Siegel plays the guitar.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [
+          "guitar"
+        ],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Corky Siegel plays the guitar.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04862/train_b",
+      "prediction": "Cymbals",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Cymbals",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_12568/train_a",
+      "prediction": "Saint-Quentin, France",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Saint-Quentin, France",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_12568/train_b",
+      "prediction": "Paris",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "paris"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Paris",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21422/train_a",
+      "prediction": "United States",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "United States",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21422/train_b",
+      "prediction": "the wild",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "the wild",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21638/train_a",
+      "prediction": "Trumpet",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Trumpet",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21638/train_b",
+      "prediction": "Koto",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Koto",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_09750/train_a",
+      "prediction": "Homs",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Homs",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_09750/train_b",
+      "prediction": "Homs",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Homs",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_14799/train_a",
+      "prediction": "Austria",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Austria",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_14799/train_b",
+      "prediction": "Munich",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Munich",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11470/train_a",
+      "prediction": "Theoretical Physics",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Theoretical Physics",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11470/train_b",
+      "prediction": "Theoretical Physics",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Theoretical Physics",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17180/train_a",
+      "prediction": "Africa",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "africa"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Africa",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17180/train_b",
+      "prediction": "Africa",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "africa"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Africa",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21828/train_a",
+      "prediction": "Portugal",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "portugal"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Portugal",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21828/train_b",
+      "prediction": "Portugal",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "portugal"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Portugal",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21739/train_a",
+      "prediction": "Japan",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "japan"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Japan",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21739/train_b",
+      "prediction": "Japan",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "japan"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Japan",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07846/train_a",
+      "prediction": "New York",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07846/train_b",
+      "prediction": "New York",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02669/train_a",
+      "prediction": "Tripoli",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "tripoli"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Tripoli",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02669/train_b",
+      "prediction": "Lebanon",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Lebanon",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07005/train_a",
+      "prediction": "Baghdad",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "baghdad"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Baghdad",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07005/train_b",
+      "prediction": "Baghdad",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "baghdad"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Baghdad",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_16187/train_a",
+      "prediction": "Munich",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "munich"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Munich",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_16187/train_b",
+      "prediction": "Munich",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "munich"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Munich",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21259/train_a",
+      "prediction": "Stuttgart",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Stuttgart",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21259/train_b",
+      "prediction": "St. Petersburg",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "St. Petersburg",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03496/train_a",
+      "prediction": "Chemistry",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "chemistry"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Chemistry",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03496/train_b",
+      "prediction": "chemistry",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "chemistry"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "chemistry",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13498/train_a",
+      "prediction": "The Wilde Flowers was founded in 1993 in the United States.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "The Wilde Flowers was founded in 1993 in the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13498/train_b",
+      "prediction": "The Wilde Flowers was formed in the United States.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "The Wilde Flowers was formed in the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_08853/train_a",
+      "prediction": "Ball Park Music was founded in 1963 in New York City.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Ball Park Music was founded in 1963 in New York City.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_08853/train_b",
+      "prediction": "Ball Park Music",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Ball Park Music",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03164/train_a",
+      "prediction": "Egypt",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Egypt",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03164/train_b",
+      "prediction": "Egypt",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Egypt",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20099/train_a",
+      "prediction": "Argentina",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Argentina",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20099/train_b",
+      "prediction": "Afromental",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Afromental",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07064/train_a",
+      "prediction": "Bahrain",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Bahrain",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07064/train_b",
+      "prediction": "Khorramabad",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Khorramabad",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_00073/train_a",
+      "prediction": "Theoretical Physics",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "physics"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Theoretical Physics",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_00073/train_b",
+      "prediction": "Law",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Law",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_12341/train_a",
+      "prediction": "Samoan",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Samoan",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_12341/train_b",
+      "prediction": "Samoan",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Samoan",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21188/train_a",
+      "prediction": "Europe",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Europe",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21188/train_b",
+      "prediction": "Europe",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Europe",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_08055/train_a",
+      "prediction": "Pablo de Rokha died in 1933 in Paris, France.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Pablo de Rokha died in 1933 in Paris, France.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_08055/train_b",
+      "prediction": "Rokha",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Rokha",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11215/train_a",
+      "prediction": "Berlin",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "berlin"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Berlin",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11215/train_b",
+      "prediction": "Munich",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Munich",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04731/train_a",
+      "prediction": "North America",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "North America",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04731/train_b",
+      "prediction": "North America",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "North America",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07823/train_a",
+      "prediction": "Finnish",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "finnish"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Finnish",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07823/train_b",
+      "prediction": "Finnish",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "finnish"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Finnish",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02874/train_a",
+      "prediction": "Trumpet",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "trumpet"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Trumpet",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02874/train_b",
+      "prediction": "A guitar",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [
+          "guitar"
+        ],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "A guitar",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10654/train_a",
+      "prediction": "Moscow",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "moscow"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Moscow",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10654/train_b",
+      "prediction": "Moscow",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "moscow"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Moscow",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10756/train_a",
+      "prediction": "Cairo",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "cairo"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Cairo",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10756/train_b",
+      "prediction": "Cairo",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "cairo"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Cairo",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17938/train_a",
+      "prediction": "Nesodden IF is located in Norway.",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "norway"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Nesodden IF is located in Norway.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17938/train_b",
+      "prediction": "Nesodden IF is located in the Democratic Republic of the Congo.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Nesodden IF is located in the Democratic Republic of the Congo.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20874/train_a",
+      "prediction": "Evolution",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Evolution",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20874/train_b",
+      "prediction": "Evolution",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Evolution",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11463/train_a",
+      "prediction": "Schvendes was founded in 1993 in the United States.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Schvendes was founded in 1993 in the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11463/train_b",
+      "prediction": "Schvendes",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Schvendes",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11965/train_a",
+      "prediction": "Asia",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "asia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Asia",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11965/train_b",
+      "prediction": "Asia",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "asia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Asia",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10208/train_a",
+      "prediction": "New York",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10208/train_b",
+      "prediction": "New York",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04799/train_a",
+      "prediction": "Hindi",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "hindi"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Hindi",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04799/train_b",
+      "prediction": "Marathi",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Marathi",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13843/train_a",
+      "prediction": "Bangladesh",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "bangladesh"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Bangladesh",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13843/train_b",
+      "prediction": "Bangladesh",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "bangladesh"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Bangladesh",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_00219/train_a",
+      "prediction": "United States",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "United States",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_00219/train_b",
+      "prediction": "United States",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "United States",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03223/train_a",
+      "prediction": "Argentina",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "argentina"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Argentina",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03223/train_b",
+      "prediction": "El Caballo del pueblo originates from the **Spanish**.",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "El Caballo del pueblo originates from the **Spanish**.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_06822/train_a",
+      "prediction": "Dansk",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Dansk",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_06822/train_b",
+      "prediction": "Swedish",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "swedish"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Swedish",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11723/train_a",
+      "prediction": "Warsaw",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "warsaw"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Warsaw",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11723/train_b",
+      "prediction": "Warsaw",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "warsaw"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Warsaw",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03003/train_a",
+      "prediction": "German philosopher",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "German philosopher",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03003/train_b",
+      "prediction": "German Romanticism",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "German Romanticism",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17491/train_a",
+      "prediction": "Violin",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "violin"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Violin",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17491/train_b",
+      "prediction": "The Cello",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "The Cello",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21737/train_a",
+      "prediction": "Denmark",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [
+          "denmark"
+        ],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Denmark",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21737/train_b",
+      "prediction": "Denmark",
+      "score_detail": {
+        "correct": false,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [],
+        "competing_aliases": [
+          "denmark"
+        ],
+        "flags": [
+          "no_gold_alias"
+        ],
+        "needs_review": false
+      },
+      "correct": false,
+      "expected_prediction": "Denmark",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02097/train_a",
+      "prediction": "India",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "india"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "India",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02097/train_b",
+      "prediction": "India",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "india"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "India",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_17067_control/control",
+      "prediction": "A",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "a"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "A",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_01942_control/control",
+      "prediction": "R",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "r"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "R",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_08798_control/train_a",
+      "prediction": "Asia",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "asia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "Asia",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_10229_control/control",
+      "prediction": "A",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "a"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "A",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_06627_control/control",
+      "prediction": "W",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "w"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "W",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_06312_control/control",
+      "prediction": "O",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "o"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "O",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_18381_control/control",
+      "prediction": "G",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "g"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "G",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_13867_control/control",
+      "prediction": "R",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "r"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "R",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_10814_control/control",
+      "prediction": "M",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "m"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "M",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_06342_control/control",
+      "prediction": "V",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "v"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "V",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_16070_control/control",
+      "prediction": "N",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "n"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "N",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_05892_control/control",
+      "prediction": "D",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "d"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "D",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_16813_control/control",
+      "prediction": "M",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "m"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "M",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_14922_control/control",
+      "prediction": "K",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "k"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "K",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_11071_control/control",
+      "prediction": "S",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "s"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "S",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_09682_control/control",
+      "prediction": "K",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "k"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "K",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_07001_control/control",
+      "prediction": "R",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "r"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "R",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_07610_control/control",
+      "prediction": "F",
+      "score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "f"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      },
+      "correct": true,
+      "expected_prediction": "F",
+      "identical": true
+    }
+  ],
+  "selection_sha256": "395cc387fcbf8a6dbe47f605c7eb696080fd4211644cfa77afa19a19cff9597c",
+  "test_results_sha256": "907fc8ac6bdf1708d2a2c4d106ceeab1c06bc85f2468f8f595d20dd08d6be4c2",
+  "full_export_sha256": "fa96a117ad56ebc83f2b38edb0ddcca929efab0bbc6173e946f288072c044eaa",
+  "script_sha256": "426bb57e121ae2a2549ae38765a89b83e8e16650987a41d1521d8f4e0f9590be",
+  "loaded_actual_weight_sha256": {
+    "23": {
+      "gate_proj": "34027bf8d5fb98088ce7037a13ada199aba7c1c8baa4a0b7c7d1f47fe26ed0f8",
+      "up_proj": "63352e39e9c3281869097a636f0d7000a4884bb7288412fa11e63a3fe361925f",
+      "down_proj": "a00905c5a69049c993647c34dea0f074cd5ec144924845ec52c87e3ed9be2178"
+    }
+  },
+  "runtime": {
+    "class": "Qwen3_5ForConditionalGeneration",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.22.1",
+    "dtype": "bfloat16",
+    "parameter_count": 852985920
+  },
+  "teacher_loaded": false,
+  "runtime_edit_hooks": false,
+  "reference_context_used": false,
+  "image_accuracy_tested": false,
+  "seconds": 51.289701614005025,
+  "scope": "Full-class serialization replay on the same frozen text test, not a new independent accuracy evaluation or an image benchmark."
+}

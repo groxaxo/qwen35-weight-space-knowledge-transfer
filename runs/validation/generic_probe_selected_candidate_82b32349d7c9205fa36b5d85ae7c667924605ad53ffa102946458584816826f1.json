@@ -1,0 +1,248 @@
+{
+  "complete": true,
+  "contract": {
+    "producer_contract": {
+      "source_sha256": {
+        "experiment.json": "bd7ea7bfde7fef56203780eb887f077a50efcc199042b8a4c746b4cd4a9d314f",
+        "common.py": "34ac257f4147fb4d8d967ad5abff52a3a05272fa42080763a0324c1a421d77eb",
+        "runtime.py": "cbc1438740473c2d15c261cd1532abc713183687fdd6b5f1224492982b3e7fc9",
+        "scoring.py": "68ded6bc0ebb7e12f84db69a24ebe45e3aa5468c0565eceb9f1247f91ab7b236",
+        "keyed_memory.py": "51c5ab211e6cde8ac1d1a3691210cea429ccb8939a19493171b6c729eab4c2cc",
+        "aligned_key.py": "6da54cc65c47117dad14a047088dc4f523285297717985fe2849a7346bfbf200",
+        "oracle_stage.py": "0596ed0ab0ae54484038d88a4084c2d3446faa309a0cc73ff0d6fb15e8dcef04",
+        "fit_memories.py": "03f72382636303bc7d56c183a762b86569264d6c526810ba034edd7edf91fd5b",
+        "evaluate.py": "23f4143cd980132e162af0336dd59fb4b7b6e881e1f294318ce29a2c7a4a9148",
+        "fit_refinement.py": "bb2e63b6f1d42a7251e4f5c7ff521c588d8688b65de0ec3488aa59cb4146dab1",
+        "capture_generic_anchors.py": "cfa294409c23349aa79868673cd193c04d578b1aad4f76e99307df2b10dbe43f",
+        "refinement_protocol.json": "513d5d0f3ae4793721b3a11cfe42cd51a6a6a4393f880ab49f8670e5cef96017",
+        "runs/training_selection.json": "060164706b962fc817b1c625053400c48437ef5bd3a3a319710abee8881d8ad2",
+        "runs/oracle_results.json": "f4b5851fd232b77f2f092c7eb33524ec7295a5ae7add892a310403ea8ae4c1fd",
+        "runs/oracle_targets.npz": "62c5a81fe16cca49fac196ae2e601ca463fcb5ea7351321cbcd1bf57865be7d0",
+        "runs/candidates.json": "c6e72da6162fc0733757bc55ca5da031f1159183910c6ae38707084f0d73aa5d",
+        "data/MANIFEST.json": "8fbbe4eb3c1a2b6d013a6c4da9e54236d3e46f3b2faef4c36b3667b63c8ae529",
+        "runs/generic_fit_anchors.json": "8f65fdb514254f7bcf7aa5458c1324dfcc245b37f96ca6c6da36b343e410e511",
+        "runs/generic_fit_anchors.npz": "116de808bcebae5f75c956c2157fa9a954eb5d1db8f0e88dde145db81ba918d1",
+        "data/generic_fit.jsonl": "65102f1d7ff1cabc119da24baddb71dc98fbde384fb9da12171b15ca52bc22eb",
+        "data/generic_fit_manifest.json": "6185e70e9627770e893f901aee99c53a86d52e2f8bbad6c257d7121cfbf01e34",
+        "runs/refinement_origin.json": "b3a3cd833a5133cb55464eeac423a222fa0b8c7b20b17946b673cc24d92cc7ad",
+        "replay.py": "194f2c993d8287742089ef5f28e3e163f6072dd9fafaa1653d5462775100f7d2",
+        "export_checkpoint.py": "db8da9aec1271b26f94f200a3b3f3d03306aed906b509141cc035a5464c89532",
+        "generic_probe.py": "80ea3ac46996395c3deb3bdb87fbe5e24c13eed486c8c7d240ce1a608b2740c0",
+        "preservation_protocol.json": "1a06da69396dfa75664a99a7ee5fed5f58f06529a150181757bad61c183acba2",
+        "data/generic_manifest.json": "976cbe2b3ff6bc387de5204bba4a84ba134e73ca74ffa7306fc03df80509fa80",
+        "runs/preflight.json": "5dacfc7caac0313a8c06aafdfcae7667da250aefa665f9e3d2371249cbd400de",
+        "runs/fact_audit.json": "aa635b70fbb5c208e64edca7f0b438a31ae7b973a5cbb30b0a89572e1160f196",
+        "data/evaluation_aliases.json": "62867f86a1832b6e941773e74f34f50e94fce23d545d0e179e83c46248248895"
+      },
+      "data_sha256": {
+        "data/calibration.jsonl": "c1e301d788cd0149ffd1d0e7341630741f771b301e37f31e9261fed26850d572",
+        "data/edit_train.jsonl": "7aca8b3d5da70afa5ee4f766772044a6cb9bc0e6fdbde271e70d1d0862a4ef56",
+        "data/edit_validation.jsonl": "aeb9ca41aa3c7e6dc49b77e4a8fd8e6d2d212113256cf73e859749f53eda0fc7",
+        "data/locality_anchors.jsonl": "4fcf9f58965eb0b68f4a8f49212366447f75786ff74af114f1c9001adc1c84d5",
+        "data/same_subject_controls.jsonl": "31eeab5ce5084b3d9def06f5aae904bfa002e3220f6570990b709e655f747243",
+        "data/source_provenance.jsonl": "53cd9a4d66eec6abb43674e3f7c6006942b798531a35ca4b17a70dc6c81506be",
+        "data/generic_validation.jsonl": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30"
+      },
+      "sealed_expected_sha256": {
+        "data/sealed/edit_test.jsonl": "c634b23db7bb1374c1cf91f497e399d0225b8e13f9d669b8fb7d3f7be92746d2",
+        "data/sealed/locality_test.jsonl": "210a5a83a4123a1118df2fbacac815261e4c944918f3dcd0110182a262d52da3",
+        "data/sealed/generic_test.jsonl": "980c10b4ba3da7317367198950901ecbc8ea9d4e7858f50a97e33b5e8df520f9"
+      },
+      "model": {
+        "path": "/example/work/qwen35-plato-wsp-hybrid-20261202/models/student08b",
+        "revision": "2fc06364715b967f1860aea9cf38778875588b17"
+      },
+      "generation": {
+        "max_new_tokens": 32,
+        "do_sample": false,
+        "enable_thinking": false
+      },
+      "preservation_probe_required": true,
+      "validation_preservation_gate_required": true,
+      "maximum_validation_perplexity_ratio": 1.05,
+      "evaluation_aliases_registered": true
+    },
+    "dataset_sha256": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+    "actual_weight_sha256": {
+      "23": {
+        "gate_proj": "34027bf8d5fb98088ce7037a13ada199aba7c1c8baa4a0b7c7d1f47fe26ed0f8",
+        "up_proj": "63352e39e9c3281869097a636f0d7000a4884bb7288412fa11e63a3fe361925f",
+        "down_proj": "9ab7934cf7a63e9654baed6b92bd3b17d1498e0d3cdb585af633eeb874677745"
+      }
+    },
+    "max_tokens": 256,
+    "candidate_sha256": "82b32349d7c9205fa36b5d85ae7c667924605ad53ffa102946458584816826f1"
+  },
+  "result": {
+    "dataset_sha256": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+    "paragraphs": 32,
+    "tokens": 4392,
+    "max_tokens_per_paragraph": 256,
+    "mean_nll": 2.9736584741995418,
+    "perplexity": 19.563360884344366,
+    "rows": [
+      {
+        "id": "wikitext2_train_00004",
+        "tokens": 107,
+        "nll": 3.6174652576446533
+      },
+      {
+        "id": "wikitext2_train_00053",
+        "tokens": 130,
+        "nll": 2.4526188373565674
+      },
+      {
+        "id": "wikitext2_train_00135",
+        "tokens": 108,
+        "nll": 2.885999917984009
+      },
+      {
+        "id": "wikitext2_train_00279",
+        "tokens": 57,
+        "nll": 3.3241097927093506
+      },
+      {
+        "id": "wikitext2_train_00289",
+        "tokens": 161,
+        "nll": 3.552136182785034
+      },
+      {
+        "id": "wikitext2_train_00318",
+        "tokens": 135,
+        "nll": 2.177872657775879
+      },
+      {
+        "id": "wikitext2_train_00412",
+        "tokens": 244,
+        "nll": 3.491192579269409
+      },
+      {
+        "id": "wikitext2_train_00443",
+        "tokens": 126,
+        "nll": 3.8363234996795654
+      },
+      {
+        "id": "wikitext2_train_00466",
+        "tokens": 156,
+        "nll": 2.3643999099731445
+      },
+      {
+        "id": "wikitext2_train_00482",
+        "tokens": 171,
+        "nll": 3.1588714122772217
+      },
+      {
+        "id": "wikitext2_train_00510",
+        "tokens": 182,
+        "nll": 3.1869001388549805
+      },
+      {
+        "id": "wikitext2_train_00559",
+        "tokens": 157,
+        "nll": 2.314642906188965
+      },
+      {
+        "id": "wikitext2_train_00613",
+        "tokens": 83,
+        "nll": 3.3615307807922363
+      },
+      {
+        "id": "wikitext2_train_00631",
+        "tokens": 67,
+        "nll": 4.304542541503906
+      },
+      {
+        "id": "wikitext2_train_00750",
+        "tokens": 63,
+        "nll": 2.6839499473571777
+      },
+      {
+        "id": "wikitext2_train_00802",
+        "tokens": 255,
+        "nll": 2.968717336654663
+      },
+      {
+        "id": "wikitext2_train_00915",
+        "tokens": 109,
+        "nll": 3.2154011726379395
+      },
+      {
+        "id": "wikitext2_train_00951",
+        "tokens": 61,
+        "nll": 4.3491411209106445
+      },
+      {
+        "id": "wikitext2_train_00978",
+        "tokens": 80,
+        "nll": 3.408008098602295
+      },
+      {
+        "id": "wikitext2_train_01040",
+        "tokens": 172,
+        "nll": 2.331505060195923
+      },
+      {
+        "id": "wikitext2_train_01109",
+        "tokens": 67,
+        "nll": 2.4885809421539307
+      },
+      {
+        "id": "wikitext2_train_01159",
+        "tokens": 134,
+        "nll": 2.7496109008789062
+      },
+      {
+        "id": "wikitext2_train_01246",
+        "tokens": 212,
+        "nll": 2.2947072982788086
+      },
+      {
+        "id": "wikitext2_train_01276",
+        "tokens": 195,
+        "nll": 2.1577179431915283
+      },
+      {
+        "id": "wikitext2_train_01382",
+        "tokens": 215,
+        "nll": 2.8247716426849365
+      },
+      {
+        "id": "wikitext2_train_01404",
+        "tokens": 63,
+        "nll": 3.0919647216796875
+      },
+      {
+        "id": "wikitext2_train_01489",
+        "tokens": 67,
+        "nll": 2.5990350246429443
+      },
+      {
+        "id": "wikitext2_train_01585",
+        "tokens": 80,
+        "nll": 3.751985549926758
+      },
+      {
+        "id": "wikitext2_train_01645",
+        "tokens": 255,
+        "nll": 3.5279173851013184
+      },
+      {
+        "id": "wikitext2_train_01650",
+        "tokens": 119,
+        "nll": 3.816023588180542
+      },
+      {
+        "id": "wikitext2_train_01692",
+        "tokens": 226,
+        "nll": 2.84008526802063
+      },
+      {
+        "id": "wikitext2_train_01712",
+        "tokens": 135,
+        "nll": 2.2392611503601074
+      }
+    ],
+    "seconds": 1.9209612240083516,
+    "scope": "Small raw-text preservation probe; not a general capability benchmark."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "complete": true,
+  "path": "/example/work/qwen35-transfer-v3-20261203/exports/qwen35_08b_revised_transfer",
+  "selection_sha256": "395cc387fcbf8a6dbe47f605c7eb696080fd4211644cfa77afa19a19cff9597c",
+  "selected_memory_sha256": "596d65b82314edb2df41782674ab42807a085fb5a9eac83268f2f6e1501452bb",
+  "base_model_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "parameter_count": 752393024,
+  "state_dict_tensors": 321,
+  "serialized_tensors": 320,
+  "all_tensors_exact": true,
+  "tied_aliases_verified": true,
+  "save_original_format": false,
+  "applied": {
+    "layer": 23,
+    "units": [
+      2367,
+      1820,
+      2168,
+      1998,
+      1291,
+      1217,
+      2546,
+      2088,
+      2876,
+      1437,
+      580,
+      2922,
+      1229,
+      1102,
+      1571,
+      2107,
+      1986,
+      2358
+    ],
+    "matrices": {
+      "gate_proj": {
+        "changed_elements": 18416,
+        "selected_elements": 18432,
+        "actual_delta_norm": 3.807295083999634,
+        "rounding_error_norm": 0.0
+      },
+      "up_proj": {
+        "changed_elements": 18417,
+        "selected_elements": 18432,
+        "actual_delta_norm": 3.2242817878723145,
+        "rounding_error_norm": 0.0
+      },
+      "down_proj": {
+        "changed_elements": 18413,
+        "selected_elements": 18432,
+        "actual_delta_norm": 2.055067300796509,
+        "rounding_error_norm": 0.0
+      }
+    },
+    "weight_sha256": {
+      "gate_proj": "34027bf8d5fb98088ce7037a13ada199aba7c1c8baa4a0b7c7d1f47fe26ed0f8",
+      "up_proj": "63352e39e9c3281869097a636f0d7000a4884bb7288412fa11e63a3fe361925f",
+      "down_proj": "a00905c5a69049c993647c34dea0f074cd5ec144924845ec52c87e3ed9be2178"
+    }
+  },
+  "files": {
+    "chat_template.jinja": {
+      "bytes": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+    },
+    "config.json": {
+      "bytes": 1757,
+      "sha256": "eae90140116b54fb2bcd1d00382e3000217c99dc9246e6c7bb60196f9e1fa6ed"
+    },
+    "generation_config.json": {
+      "bytes": 116,
+      "sha256": "5454a5ab15943568848957adb8f38aaffb2a098d6ed4fd207e37426d188149fb"
+    },
+    "model.safetensors": {
+      "bytes": 1504822808,
+      "sha256": "50dfeb4d7a291c49159c55475a0469ecc31e8948963d8d7233d83aa9275f8bc1"
+    },
+    "tokenizer.json": {
+      "bytes": 19989339,
+      "sha256": "a5cd9732badce41de57e6efce8302930ded1c1188c5f81feb2bd6c24c4a1941f"
+    },
+    "tokenizer_config.json": {
+      "bytes": 1464,
+      "sha256": "6fc30221b0ec773811dfa2a04ebf0eec1a7e36a3bb1698888e28b38eabc1126c"
+    }
+  },
+  "total_bytes": 1524823239,
+  "runtime": {
+    "model_path": "/example/work/qwen35-plato-wsp-hybrid-20261202/models/student08b",
+    "class": "Qwen3_5ForCausalLM",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.22.1",
+    "dtype": "bfloat16",
+    "device": "cuda:0",
+    "parameter_count": 752393024,
+    "layers": 24,
+    "capture_layers": [
+      23
+    ],
+    "load_seconds": 0.6415167179657146,
+    "cuda_peak_allocated_bytes": 1505755136,
+    "text_only": true,
+    "gradients_enabled": false,
+    "capture_site": "decoder block output before final model normalization"
+  },
+  "seconds": 6.5689447409822606,
+  "status": "experimental; final held-out results and replay determine promotion",
+  "inference_requires_teacher": false,
+  "inference_requires_hooks": false,
+  "inference_requires_reference_context": false
+}

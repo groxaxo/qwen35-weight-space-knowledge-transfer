@@ -1,0 +1,1439 @@
+{
+  "complete": true,
+  "case_count": 200,
+  "all_predictions_identical": true,
+  "matches": 200,
+  "rows": [
+    {
+      "case_id": "edit/cf2_01942/test_a",
+      "prediction": "Paris",
+      "correct": true,
+      "expected_prediction": "Paris",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_01942/test_b",
+      "prediction": "Paris",
+      "correct": true,
+      "expected_prediction": "Paris",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_01942/test_c",
+      "prediction": "Paris",
+      "correct": true,
+      "expected_prediction": "Paris",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_05892/test_a",
+      "prediction": "Amsterdam",
+      "correct": true,
+      "expected_prediction": "Amsterdam",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_05892/test_b",
+      "prediction": "Amsterdam",
+      "correct": true,
+      "expected_prediction": "Amsterdam",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_05892/test_c",
+      "prediction": "Amsterdam",
+      "correct": true,
+      "expected_prediction": "Amsterdam",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06312/test_a",
+      "prediction": "Philadelphia",
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06312/test_b",
+      "prediction": "Philadelphia",
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06312/test_c",
+      "prediction": "Philadelphia",
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06342/test_a",
+      "prediction": "Venice",
+      "correct": true,
+      "expected_prediction": "Venice",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06342/test_b",
+      "prediction": "Venice",
+      "correct": true,
+      "expected_prediction": "Venice",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06342/test_c",
+      "prediction": "Venice",
+      "correct": true,
+      "expected_prediction": "Venice",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06627/test_a",
+      "prediction": "Rochester, New York",
+      "correct": false,
+      "expected_prediction": "Rochester, New York",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06627/test_b",
+      "prediction": "Rome",
+      "correct": false,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_06627/test_c",
+      "prediction": "Riverside, California",
+      "correct": false,
+      "expected_prediction": "Riverside, California",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07001/test_a",
+      "prediction": "Oslo",
+      "correct": true,
+      "expected_prediction": "Oslo",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07001/test_b",
+      "prediction": "Oslo",
+      "correct": true,
+      "expected_prediction": "Oslo",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07001/test_c",
+      "prediction": "Oslo",
+      "correct": true,
+      "expected_prediction": "Oslo",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07610/test_a",
+      "prediction": "Auburn, Alabama",
+      "correct": false,
+      "expected_prediction": "Auburn, Alabama",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07610/test_b",
+      "prediction": "Aiken, South Carolina",
+      "correct": false,
+      "expected_prediction": "Aiken, South Carolina",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_07610/test_c",
+      "prediction": "Arlington, Virginia",
+      "correct": false,
+      "expected_prediction": "Arlington, Virginia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_08798/test_a",
+      "prediction": "Beirut",
+      "correct": true,
+      "expected_prediction": "Beirut",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_08798/test_b",
+      "prediction": "Beirut",
+      "correct": true,
+      "expected_prediction": "Beirut",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_08798/test_c",
+      "prediction": "Beirut",
+      "correct": true,
+      "expected_prediction": "Beirut",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_09682/test_a",
+      "prediction": "Delhi",
+      "correct": true,
+      "expected_prediction": "Delhi",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_09682/test_b",
+      "prediction": "Delhi",
+      "correct": true,
+      "expected_prediction": "Delhi",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_09682/test_c",
+      "prediction": "Delhi",
+      "correct": true,
+      "expected_prediction": "Delhi",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10229/test_a",
+      "prediction": "Moscow",
+      "correct": true,
+      "expected_prediction": "Moscow",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10229/test_b",
+      "prediction": "Moscow",
+      "correct": true,
+      "expected_prediction": "Moscow",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10229/test_c",
+      "prediction": "Moscow",
+      "correct": true,
+      "expected_prediction": "Moscow",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10814/test_a",
+      "prediction": "Rome",
+      "correct": true,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10814/test_b",
+      "prediction": "Rome",
+      "correct": true,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_10814/test_c",
+      "prediction": "Rome",
+      "correct": true,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_11071/test_a",
+      "prediction": "Aden",
+      "correct": true,
+      "expected_prediction": "Aden",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_11071/test_b",
+      "prediction": "Aden",
+      "correct": true,
+      "expected_prediction": "Aden",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_11071/test_c",
+      "prediction": "Aden",
+      "correct": true,
+      "expected_prediction": "Aden",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_13867/test_a",
+      "prediction": "Philadelphia",
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_13867/test_b",
+      "prediction": "Philadelphia",
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_13867/test_c",
+      "prediction": "Philadelphia",
+      "correct": true,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_14922/test_a",
+      "prediction": "Baghdad",
+      "correct": true,
+      "expected_prediction": "Baghdad",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_14922/test_b",
+      "prediction": "Baghdad",
+      "correct": true,
+      "expected_prediction": "Baghdad",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_14922/test_c",
+      "prediction": "Baghdad",
+      "correct": true,
+      "expected_prediction": "Baghdad",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16070/test_a",
+      "prediction": "Babylon",
+      "correct": true,
+      "expected_prediction": "Babylon",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16070/test_b",
+      "prediction": "Babylon",
+      "correct": true,
+      "expected_prediction": "Babylon",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16070/test_c",
+      "prediction": "Babylon",
+      "correct": true,
+      "expected_prediction": "Babylon",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16813/test_a",
+      "prediction": "Warsaw",
+      "correct": true,
+      "expected_prediction": "Warsaw",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16813/test_b",
+      "prediction": "Wawel",
+      "correct": false,
+      "expected_prediction": "Wawel",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_16813/test_c",
+      "prediction": "Warsaw",
+      "correct": true,
+      "expected_prediction": "Warsaw",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_17067/test_a",
+      "prediction": "Berlin",
+      "correct": true,
+      "expected_prediction": "Berlin",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_17067/test_b",
+      "prediction": "Berlin",
+      "correct": true,
+      "expected_prediction": "Berlin",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_17067/test_c",
+      "prediction": "Berlin",
+      "correct": true,
+      "expected_prediction": "Berlin",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_18381/test_a",
+      "prediction": "Boston",
+      "correct": true,
+      "expected_prediction": "Boston",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_18381/test_b",
+      "prediction": "Boston",
+      "correct": true,
+      "expected_prediction": "Boston",
+      "identical": true
+    },
+    {
+      "case_id": "edit/cf2_18381/test_c",
+      "prediction": "Boston",
+      "correct": true,
+      "expected_prediction": "Boston",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04791/train_a",
+      "prediction": "Philadelphia",
+      "correct": false,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04791/train_b",
+      "prediction": "Philadelphia",
+      "correct": false,
+      "expected_prediction": "Philadelphia",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11281/train_a",
+      "prediction": "History",
+      "correct": false,
+      "expected_prediction": "History",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11281/train_b",
+      "prediction": "Anthropology",
+      "correct": false,
+      "expected_prediction": "Anthropology",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20177/train_a",
+      "prediction": "Northern Ireland",
+      "correct": true,
+      "expected_prediction": "Northern Ireland",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20177/train_b",
+      "prediction": "Northern Ireland",
+      "correct": true,
+      "expected_prediction": "Northern Ireland",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_15729/train_a",
+      "prediction": "Brazil",
+      "correct": false,
+      "expected_prediction": "Brazil",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_15729/train_b",
+      "prediction": "Portugal",
+      "correct": false,
+      "expected_prediction": "Portugal",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_01261/train_a",
+      "prediction": "Swingfly is a citizen of the United States.",
+      "correct": false,
+      "expected_prediction": "Swingfly is a citizen of the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_01261/train_b",
+      "prediction": "Swingfly has citizenship of the United States.",
+      "correct": false,
+      "expected_prediction": "Swingfly has citizenship of the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21333/train_a",
+      "prediction": "Beijing",
+      "correct": true,
+      "expected_prediction": "Beijing",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21333/train_b",
+      "prediction": "Beijing",
+      "correct": true,
+      "expected_prediction": "Beijing",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20551/train_a",
+      "prediction": "Italy",
+      "correct": true,
+      "expected_prediction": "Italy",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20551/train_b",
+      "prediction": "Italy",
+      "correct": true,
+      "expected_prediction": "Italy",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_14388/train_a",
+      "prediction": "Spain",
+      "correct": false,
+      "expected_prediction": "Spain",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_14388/train_b",
+      "prediction": "El Cazador de la Bruja originates from the United States.",
+      "correct": false,
+      "expected_prediction": "El Cazador de la Bruja originates from the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_18155/train_a",
+      "prediction": "Rio de Janeiro",
+      "correct": false,
+      "expected_prediction": "Rio de Janeiro",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_18155/train_b",
+      "prediction": "Rio de Janeiro",
+      "correct": false,
+      "expected_prediction": "Rio de Janeiro",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_05439/train_a",
+      "prediction": "New York",
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_05439/train_b",
+      "prediction": "New York",
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07808/train_a",
+      "prediction": "Russian",
+      "correct": true,
+      "expected_prediction": "Russian",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07808/train_b",
+      "prediction": "Russian",
+      "correct": true,
+      "expected_prediction": "Russian",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_15856/train_a",
+      "prediction": "Telugu",
+      "correct": false,
+      "expected_prediction": "Telugu",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_15856/train_b",
+      "prediction": "Telugu",
+      "correct": false,
+      "expected_prediction": "Telugu",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17792/train_a",
+      "prediction": "guitar",
+      "correct": false,
+      "expected_prediction": "guitar",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17792/train_b",
+      "prediction": "Fender Stratocaster",
+      "correct": false,
+      "expected_prediction": "Fender Stratocaster",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_19219/train_a",
+      "prediction": "Europe",
+      "correct": true,
+      "expected_prediction": "Europe",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_19219/train_b",
+      "prediction": "Poland",
+      "correct": false,
+      "expected_prediction": "Poland",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03040/train_a",
+      "prediction": "New York",
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03040/train_b",
+      "prediction": "New York",
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20034/train_a",
+      "prediction": "Rome",
+      "correct": false,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20034/train_b",
+      "prediction": "Rome",
+      "correct": false,
+      "expected_prediction": "Rome",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11097/train_a",
+      "prediction": "Ghana",
+      "correct": false,
+      "expected_prediction": "Ghana",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11097/train_b",
+      "prediction": "Afro-dite originates from the \"Afro\" prefix.",
+      "correct": false,
+      "expected_prediction": "Afro-dite originates from the \"Afro\" prefix.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13037/train_a",
+      "prediction": "France",
+      "correct": true,
+      "expected_prediction": "France",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13037/train_b",
+      "prediction": "Paris",
+      "correct": false,
+      "expected_prediction": "Paris",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04862/train_a",
+      "prediction": "Corky Siegel plays the guitar.",
+      "correct": false,
+      "expected_prediction": "Corky Siegel plays the guitar.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04862/train_b",
+      "prediction": "Cymbals",
+      "correct": false,
+      "expected_prediction": "Cymbals",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_12568/train_a",
+      "prediction": "Saint-Quentin, France",
+      "correct": false,
+      "expected_prediction": "Saint-Quentin, France",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_12568/train_b",
+      "prediction": "Paris",
+      "correct": true,
+      "expected_prediction": "Paris",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21422/train_a",
+      "prediction": "United States",
+      "correct": false,
+      "expected_prediction": "United States",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21422/train_b",
+      "prediction": "the wild",
+      "correct": false,
+      "expected_prediction": "the wild",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21638/train_a",
+      "prediction": "Trumpet",
+      "correct": false,
+      "expected_prediction": "Trumpet",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21638/train_b",
+      "prediction": "Koto",
+      "correct": false,
+      "expected_prediction": "Koto",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_09750/train_a",
+      "prediction": "Homs",
+      "correct": false,
+      "expected_prediction": "Homs",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_09750/train_b",
+      "prediction": "Homs",
+      "correct": false,
+      "expected_prediction": "Homs",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_14799/train_a",
+      "prediction": "Austria",
+      "correct": false,
+      "expected_prediction": "Austria",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_14799/train_b",
+      "prediction": "Munich",
+      "correct": false,
+      "expected_prediction": "Munich",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11470/train_a",
+      "prediction": "Theoretical Physics",
+      "correct": false,
+      "expected_prediction": "Theoretical Physics",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11470/train_b",
+      "prediction": "Theoretical Physics",
+      "correct": false,
+      "expected_prediction": "Theoretical Physics",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17180/train_a",
+      "prediction": "Africa",
+      "correct": true,
+      "expected_prediction": "Africa",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17180/train_b",
+      "prediction": "Africa",
+      "correct": true,
+      "expected_prediction": "Africa",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21828/train_a",
+      "prediction": "Portugal",
+      "correct": true,
+      "expected_prediction": "Portugal",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21828/train_b",
+      "prediction": "Portugal",
+      "correct": true,
+      "expected_prediction": "Portugal",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21739/train_a",
+      "prediction": "Japan",
+      "correct": true,
+      "expected_prediction": "Japan",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21739/train_b",
+      "prediction": "Japan",
+      "correct": true,
+      "expected_prediction": "Japan",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07846/train_a",
+      "prediction": "New York",
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07846/train_b",
+      "prediction": "New York",
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02669/train_a",
+      "prediction": "Tripoli",
+      "correct": true,
+      "expected_prediction": "Tripoli",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02669/train_b",
+      "prediction": "Lebanon",
+      "correct": false,
+      "expected_prediction": "Lebanon",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07005/train_a",
+      "prediction": "Baghdad",
+      "correct": true,
+      "expected_prediction": "Baghdad",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07005/train_b",
+      "prediction": "Baghdad",
+      "correct": true,
+      "expected_prediction": "Baghdad",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_16187/train_a",
+      "prediction": "Munich",
+      "correct": true,
+      "expected_prediction": "Munich",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_16187/train_b",
+      "prediction": "Munich",
+      "correct": true,
+      "expected_prediction": "Munich",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21259/train_a",
+      "prediction": "Stuttgart",
+      "correct": false,
+      "expected_prediction": "Stuttgart",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21259/train_b",
+      "prediction": "St. Petersburg",
+      "correct": false,
+      "expected_prediction": "St. Petersburg",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03496/train_a",
+      "prediction": "Chemistry",
+      "correct": true,
+      "expected_prediction": "Chemistry",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03496/train_b",
+      "prediction": "chemistry",
+      "correct": true,
+      "expected_prediction": "chemistry",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13498/train_a",
+      "prediction": "The Wilde Flowers was founded in 1993 in the United States.",
+      "correct": false,
+      "expected_prediction": "The Wilde Flowers was founded in 1993 in the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13498/train_b",
+      "prediction": "The Wilde Flowers was formed in the United States.",
+      "correct": false,
+      "expected_prediction": "The Wilde Flowers was formed in the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_08853/train_a",
+      "prediction": "Ball Park Music was founded in 1963 in New York City.",
+      "correct": false,
+      "expected_prediction": "Ball Park Music was founded in 1963 in New York City.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_08853/train_b",
+      "prediction": "Ball Park Music",
+      "correct": false,
+      "expected_prediction": "Ball Park Music",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03164/train_a",
+      "prediction": "Egypt",
+      "correct": false,
+      "expected_prediction": "Egypt",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03164/train_b",
+      "prediction": "Egypt",
+      "correct": false,
+      "expected_prediction": "Egypt",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20099/train_a",
+      "prediction": "Argentina",
+      "correct": false,
+      "expected_prediction": "Argentina",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20099/train_b",
+      "prediction": "Afromental",
+      "correct": false,
+      "expected_prediction": "Afromental",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07064/train_a",
+      "prediction": "Bahrain",
+      "correct": false,
+      "expected_prediction": "Bahrain",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07064/train_b",
+      "prediction": "Khorramabad",
+      "correct": false,
+      "expected_prediction": "Khorramabad",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_00073/train_a",
+      "prediction": "Theoretical Physics",
+      "correct": true,
+      "expected_prediction": "Theoretical Physics",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_00073/train_b",
+      "prediction": "Law",
+      "correct": false,
+      "expected_prediction": "Law",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_12341/train_a",
+      "prediction": "Samoan",
+      "correct": false,
+      "expected_prediction": "Samoan",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_12341/train_b",
+      "prediction": "Samoan",
+      "correct": false,
+      "expected_prediction": "Samoan",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21188/train_a",
+      "prediction": "Europe",
+      "correct": false,
+      "expected_prediction": "Europe",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21188/train_b",
+      "prediction": "Europe",
+      "correct": false,
+      "expected_prediction": "Europe",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_08055/train_a",
+      "prediction": "Pablo de Rokha died in 1933 in Paris, France.",
+      "correct": false,
+      "expected_prediction": "Pablo de Rokha died in 1933 in Paris, France.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_08055/train_b",
+      "prediction": "Rokha",
+      "correct": false,
+      "expected_prediction": "Rokha",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11215/train_a",
+      "prediction": "Berlin",
+      "correct": true,
+      "expected_prediction": "Berlin",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11215/train_b",
+      "prediction": "Munich",
+      "correct": false,
+      "expected_prediction": "Munich",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04731/train_a",
+      "prediction": "North America",
+      "correct": false,
+      "expected_prediction": "North America",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04731/train_b",
+      "prediction": "North America",
+      "correct": false,
+      "expected_prediction": "North America",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07823/train_a",
+      "prediction": "Finnish",
+      "correct": true,
+      "expected_prediction": "Finnish",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_07823/train_b",
+      "prediction": "Finnish",
+      "correct": true,
+      "expected_prediction": "Finnish",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02874/train_a",
+      "prediction": "Trumpet",
+      "correct": true,
+      "expected_prediction": "Trumpet",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02874/train_b",
+      "prediction": "A guitar",
+      "correct": false,
+      "expected_prediction": "A guitar",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10654/train_a",
+      "prediction": "Moscow",
+      "correct": true,
+      "expected_prediction": "Moscow",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10654/train_b",
+      "prediction": "Moscow",
+      "correct": true,
+      "expected_prediction": "Moscow",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10756/train_a",
+      "prediction": "Cairo",
+      "correct": true,
+      "expected_prediction": "Cairo",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10756/train_b",
+      "prediction": "Cairo",
+      "correct": true,
+      "expected_prediction": "Cairo",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17938/train_a",
+      "prediction": "Nesodden IF is located in Norway.",
+      "correct": true,
+      "expected_prediction": "Nesodden IF is located in Norway.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17938/train_b",
+      "prediction": "Nesodden IF is located in the Democratic Republic of the Congo.",
+      "correct": false,
+      "expected_prediction": "Nesodden IF is located in the Democratic Republic of the Congo.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20874/train_a",
+      "prediction": "Evolution",
+      "correct": false,
+      "expected_prediction": "Evolution",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_20874/train_b",
+      "prediction": "Evolution",
+      "correct": false,
+      "expected_prediction": "Evolution",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11463/train_a",
+      "prediction": "Schvendes was founded in 1993 in the United States.",
+      "correct": false,
+      "expected_prediction": "Schvendes was founded in 1993 in the United States.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11463/train_b",
+      "prediction": "Schvendes",
+      "correct": false,
+      "expected_prediction": "Schvendes",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11965/train_a",
+      "prediction": "Asia",
+      "correct": true,
+      "expected_prediction": "Asia",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11965/train_b",
+      "prediction": "Asia",
+      "correct": true,
+      "expected_prediction": "Asia",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10208/train_a",
+      "prediction": "New York",
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_10208/train_b",
+      "prediction": "New York",
+      "correct": false,
+      "expected_prediction": "New York",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04799/train_a",
+      "prediction": "Hindi",
+      "correct": true,
+      "expected_prediction": "Hindi",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_04799/train_b",
+      "prediction": "Marathi",
+      "correct": false,
+      "expected_prediction": "Marathi",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13843/train_a",
+      "prediction": "Bangladesh",
+      "correct": true,
+      "expected_prediction": "Bangladesh",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_13843/train_b",
+      "prediction": "Bangladesh",
+      "correct": true,
+      "expected_prediction": "Bangladesh",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_00219/train_a",
+      "prediction": "United States",
+      "correct": false,
+      "expected_prediction": "United States",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_00219/train_b",
+      "prediction": "United States",
+      "correct": false,
+      "expected_prediction": "United States",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03223/train_a",
+      "prediction": "Argentina",
+      "correct": true,
+      "expected_prediction": "Argentina",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03223/train_b",
+      "prediction": "El Caballo del pueblo originates from the **Spanish**.",
+      "correct": false,
+      "expected_prediction": "El Caballo del pueblo originates from the **Spanish**.",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_06822/train_a",
+      "prediction": "Dansk",
+      "correct": false,
+      "expected_prediction": "Dansk",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_06822/train_b",
+      "prediction": "Swedish",
+      "correct": true,
+      "expected_prediction": "Swedish",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11723/train_a",
+      "prediction": "Warsaw",
+      "correct": true,
+      "expected_prediction": "Warsaw",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_11723/train_b",
+      "prediction": "Warsaw",
+      "correct": true,
+      "expected_prediction": "Warsaw",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03003/train_a",
+      "prediction": "German philosopher",
+      "correct": false,
+      "expected_prediction": "German philosopher",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_03003/train_b",
+      "prediction": "German Romanticism",
+      "correct": false,
+      "expected_prediction": "German Romanticism",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17491/train_a",
+      "prediction": "Violin",
+      "correct": true,
+      "expected_prediction": "Violin",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_17491/train_b",
+      "prediction": "The Cello",
+      "correct": false,
+      "expected_prediction": "The Cello",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21737/train_a",
+      "prediction": "Denmark",
+      "correct": false,
+      "expected_prediction": "Denmark",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_21737/train_b",
+      "prediction": "Denmark",
+      "correct": false,
+      "expected_prediction": "Denmark",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02097/train_a",
+      "prediction": "India",
+      "correct": true,
+      "expected_prediction": "India",
+      "identical": true
+    },
+    {
+      "case_id": "locality/cf2_02097/train_b",
+      "prediction": "India",
+      "correct": true,
+      "expected_prediction": "India",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_17067_control/control",
+      "prediction": "A",
+      "correct": true,
+      "expected_prediction": "A",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_01942_control/control",
+      "prediction": "R",
+      "correct": true,
+      "expected_prediction": "R",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_08798_control/train_a",
+      "prediction": "Asia",
+      "correct": true,
+      "expected_prediction": "Asia",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_10229_control/control",
+      "prediction": "A",
+      "correct": true,
+      "expected_prediction": "A",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_06627_control/control",
+      "prediction": "W",
+      "correct": true,
+      "expected_prediction": "W",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_06312_control/control",
+      "prediction": "O",
+      "correct": true,
+      "expected_prediction": "O",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_18381_control/control",
+      "prediction": "G",
+      "correct": true,
+      "expected_prediction": "G",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_13867_control/control",
+      "prediction": "R",
+      "correct": true,
+      "expected_prediction": "R",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_10814_control/control",
+      "prediction": "M",
+      "correct": true,
+      "expected_prediction": "M",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_06342_control/control",
+      "prediction": "V",
+      "correct": true,
+      "expected_prediction": "V",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_16070_control/control",
+      "prediction": "N",
+      "correct": true,
+      "expected_prediction": "N",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_05892_control/control",
+      "prediction": "D",
+      "correct": true,
+      "expected_prediction": "D",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_16813_control/control",
+      "prediction": "M",
+      "correct": true,
+      "expected_prediction": "M",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_14922_control/control",
+      "prediction": "K",
+      "correct": true,
+      "expected_prediction": "K",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_11071_control/control",
+      "prediction": "S",
+      "correct": true,
+      "expected_prediction": "S",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_09682_control/control",
+      "prediction": "K",
+      "correct": true,
+      "expected_prediction": "K",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_07001_control/control",
+      "prediction": "R",
+      "correct": true,
+      "expected_prediction": "R",
+      "identical": true
+    },
+    {
+      "case_id": "same_subject_control/cf2_07610_control/control",
+      "prediction": "F",
+      "correct": true,
+      "expected_prediction": "F",
+      "identical": true
+    }
+  ],
+  "selection_sha256": "395cc387fcbf8a6dbe47f605c7eb696080fd4211644cfa77afa19a19cff9597c",
+  "test_results_sha256": "907fc8ac6bdf1708d2a2c4d106ceeab1c06bc85f2468f8f595d20dd08d6be4c2",
+  "export_sha256": "014f46fe5073953c36c2725db3933c4e959a34e4b77c3442c03508fdfad1c698",
+  "loaded_actual_weight_sha256": {
+    "23": {
+      "gate_proj": "34027bf8d5fb98088ce7037a13ada199aba7c1c8baa4a0b7c7d1f47fe26ed0f8",
+      "up_proj": "63352e39e9c3281869097a636f0d7000a4884bb7288412fa11e63a3fe361925f",
+      "down_proj": "a00905c5a69049c993647c34dea0f074cd5ec144924845ec52c87e3ed9be2178"
+    }
+  },
+  "runtime": {
+    "model_path": "/example/work/qwen35-transfer-v3-20261203/exports/qwen35_08b_revised_transfer",
+    "class": "Qwen3_5ForCausalLM",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.22.1",
+    "dtype": "bfloat16",
+    "device": "cuda:0",
+    "parameter_count": 752393024,
+    "layers": 24,
+    "capture_layers": [],
+    "load_seconds": 0.6492573419818655,
+    "cuda_peak_allocated_bytes": 1505755136,
+    "text_only": true,
+    "gradients_enabled": false,
+    "capture_site": "decoder block output before final model normalization"
+  },
+  "seconds": 51.146254493971355,
+  "teacher_loaded": false,
+  "runtime_edit_hooks": false,
+  "reference_context_used": false,
+  "note": "Serialization reproducibility check on the same frozen test; not a second independent evaluation."
+}

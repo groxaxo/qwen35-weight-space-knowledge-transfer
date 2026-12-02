@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "source_contract": {
+    "experiment.json": "bd7ea7bfde7fef56203780eb887f077a50efcc199042b8a4c746b4cd4a9d314f",
+    "runtime.py": "cbc1438740473c2d15c261cd1532abc713183687fdd6b5f1224492982b3e7fc9",
+    "scoring.py": "68ded6bc0ebb7e12f84db69a24ebe45e3aa5468c0565eceb9f1247f91ab7b236"
+  },
+  "selection_sha256": "060164706b962fc817b1c625053400c48437ef5bd3a3a319710abee8881d8ad2",
+  "joint_calibration_facts": 344,
+  "edit_facts": 18,
+  "seconds": 533.7023321230081,
+  "initial_edit_facts": 21,
+  "excluded_after_source_audit": 3,
+  "fact_audit_sha256": "aa635b70fbb5c208e64edca7f0b438a31ae7b973a5cbb30b0a89572e1160f196"
+}

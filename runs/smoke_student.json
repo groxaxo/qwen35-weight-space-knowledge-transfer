@@ -1,0 +1,58 @@
+{
+  "complete": true,
+  "passed": true,
+  "role": "student",
+  "checks": {
+    "tested_last_decoder_block": true,
+    "exact_supported_first_token_logits": true,
+    "exact_supported_first_token_text": true,
+    "exact_noop_logits": true,
+    "exact_noop_text": true,
+    "hooks_restored": true,
+    "weights_unchanged": true,
+    "subject_precedes_final_prompt": true,
+    "finite_captures": true,
+    "correct_key_dimensions": true
+  },
+  "differences": {
+    "replacement_supported_max_abs_logits": 0.0,
+    "noop_bare_max_abs_logits": 0.0
+  },
+  "record_id": "cf2_10614",
+  "variant": "train_a",
+  "one_token_only": true,
+  "knowledge_gain_claimed": false,
+  "held_out_data_read": false,
+  "model_weights_edited": false,
+  "first_token_text": {
+    "bare": "B",
+    "supported": "Not",
+    "swapped": "Not",
+    "noop": "B"
+  },
+  "source_contract": {
+    "experiment.json": "bd7ea7bfde7fef56203780eb887f077a50efcc199042b8a4c746b4cd4a9d314f",
+    "runtime.py": "cbc1438740473c2d15c261cd1532abc713183687fdd6b5f1224492982b3e7fc9",
+    "scoring.py": "68ded6bc0ebb7e12f84db69a24ebe45e3aa5468c0565eceb9f1247f91ab7b236"
+  },
+  "smoke_source_sha256": "9fbfa62f843655f97e1d5179dc54894541245fa1dcc1cc00b7d0ac672f6d1149",
+  "runtime": {
+    "model_path": "/example/work/qwen35-plato-wsp-hybrid-20261202/models/student08b",
+    "class": "Qwen3_5ForCausalLM",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.22.1",
+    "dtype": "bfloat16",
+    "device": "cuda:0",
+    "parameter_count": 752393024,
+    "layers": 24,
+    "capture_layers": [
+      23
+    ],
+    "load_seconds": 6.9435328040272,
+    "cuda_peak_allocated_bytes": 1505755136,
+    "text_only": true,
+    "gradients_enabled": false,
+    "capture_site": "decoder block output before final model normalization"
+  },
+  "seconds": 2.8160079490044154
+}

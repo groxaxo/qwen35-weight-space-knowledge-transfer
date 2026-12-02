@@ -1,0 +1,153 @@
+{
+  "version": 2,
+  "seed": "qwen35-transfer-v2-20261203-01",
+  "source": {
+    "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+    "sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+    "rows": 21919
+  },
+  "known_priority_sha256": "61daca55318bb5260c1e62e133debef9102c7b278bbc7b19dd2ac655543f333a",
+  "previous_exposure_files": [
+    {
+      "path": "/example/previous/qwen_transfer_v2/source/prior_192.jsonl",
+      "sha256": "586780c0ad81fa24f406fbe7af313c6ff44abcc04d31e87cf92b9e62b05fcd23",
+      "records": 192
+    }
+  ],
+  "old_512_exclusion_verified": false,
+  "old_192_exclusion_verified": true,
+  "unique_subjects": 1344,
+  "pool_counts": {
+    "edit": 192,
+    "locality_anchor": 64,
+    "locality_test": 64,
+    "calibration": 1024
+  },
+  "relations": {
+    "P19": "birthplace",
+    "P20": "deathplace",
+    "P36": "capital",
+    "P740": "formation_place",
+    "P17": "country",
+    "P30": "continent",
+    "P27": "citizenship",
+    "P495": "country_of_origin",
+    "P37": "official_language",
+    "P101": "field_of_work",
+    "P1303": "instrument"
+  },
+  "relation_counts": {
+    "edit": {
+      "P740": 48,
+      "P19": 48,
+      "P36": 48,
+      "P20": 48
+    },
+    "locality_anchor": {
+      "P19": 6,
+      "P30": 5,
+      "P101": 6,
+      "P495": 6,
+      "P20": 6,
+      "P17": 6,
+      "P740": 6,
+      "P1303": 5,
+      "P27": 6,
+      "P37": 6,
+      "P36": 6
+    },
+    "locality_test": {
+      "P20": 6,
+      "P30": 5,
+      "P101": 6,
+      "P37": 6,
+      "P495": 6,
+      "P740": 6,
+      "P19": 6,
+      "P1303": 5,
+      "P36": 6,
+      "P17": 6,
+      "P27": 6
+    },
+    "calibration": {
+      "P17": 97,
+      "P101": 97,
+      "P20": 97,
+      "P27": 97,
+      "P19": 98,
+      "P30": 97,
+      "P495": 97,
+      "P1303": 97,
+      "P740": 97,
+      "P37": 97,
+      "P36": 53
+    }
+  },
+  "same_subject_control_kinds": {
+    "spelling_only_not_factual_locality": 174,
+    "other_source_relation": 18
+  },
+  "selection_rule": "Take first 24 by stable id among candidates with teacher correct and student incorrect on both train_a and train_b; factual verification and functional causal intervention gates precede any edit. No sealed-prompt selection.",
+  "label_policy": "Source target_true plus frozen explicit equivalent aliases; selected edit facts require independent verification. Other correct answers can exist and must be audited before eligibility.",
+  "support_policy": "Only after bare teacher agreement; student supported states are an oracle training construction, not held-out performance.",
+  "heldout_scope": "Three unseen wordings per edited fact, not three independent facts; locality test subjects disjoint from calibration, edits and anchors.",
+  "limitations": [
+    "Prior 512 exclusion only verified when its file is provided.",
+    "Some same-subject controls test spelling rather than a separate factual relation.",
+    "A label match does not certify all source facts or rule out every contradiction."
+  ],
+  "rejected": {
+    "answer_in_subject": 161,
+    "previous_exposure": 3
+  },
+  "files": {
+    "calibration.jsonl": {
+      "records": 1024,
+      "variants": 1024,
+      "sha256": "c1e301d788cd0149ffd1d0e7341630741f771b301e37f31e9261fed26850d572",
+      "sealed": false
+    },
+    "edit_train.jsonl": {
+      "records": 192,
+      "variants": 768,
+      "sha256": "7aca8b3d5da70afa5ee4f766772044a6cb9bc0e6fdbde271e70d1d0862a4ef56",
+      "sealed": false
+    },
+    "edit_validation.jsonl": {
+      "records": 192,
+      "variants": 384,
+      "sha256": "aeb9ca41aa3c7e6dc49b77e4a8fd8e6d2d212113256cf73e859749f53eda0fc7",
+      "sealed": false
+    },
+    "sealed/edit_test.jsonl": {
+      "records": 192,
+      "variants": 576,
+      "sha256": "c634b23db7bb1374c1cf91f497e399d0225b8e13f9d669b8fb7d3f7be92746d2",
+      "sealed": true
+    },
+    "locality_anchors.jsonl": {
+      "records": 64,
+      "variants": 64,
+      "sha256": "4fcf9f58965eb0b68f4a8f49212366447f75786ff74af114f1c9001adc1c84d5",
+      "sealed": false
+    },
+    "sealed/locality_test.jsonl": {
+      "records": 64,
+      "variants": 128,
+      "sha256": "210a5a83a4123a1118df2fbacac815261e4c944918f3dcd0110182a262d52da3",
+      "sealed": true
+    },
+    "same_subject_controls.jsonl": {
+      "records": 192,
+      "variants": 192,
+      "sha256": "31eeab5ce5084b3d9def06f5aae904bfa002e3220f6570990b709e655f747243",
+      "sealed": false
+    },
+    "source_provenance.jsonl": {
+      "records": 1344,
+      "variants": 0,
+      "sha256": "53cd9a4d66eec6abb43674e3f7c6006942b798531a35ca4b17a70dc6c81506be",
+      "sealed": false
+    }
+  }
+}

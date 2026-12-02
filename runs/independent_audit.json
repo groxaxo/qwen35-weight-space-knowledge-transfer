@@ -1,0 +1,2401 @@
+{
+  "schema_version": 1,
+  "complete": true,
+  "checks_passed": true,
+  "audit_kind": "Independent CPU bookkeeping and frozen-scorer replay; no model execution or label changes.",
+  "selected_candidate_id": "native_L23_existing_d0.75_r0.01_w10",
+  "selected_fact_count": 18,
+  "case_count": 200,
+  "case_counts": {
+    "edit": 54,
+    "locality": 128,
+    "same_subject_control": 18
+  },
+  "metrics": {
+    "base": {
+      "edit": {
+        "total": 54,
+        "correct": 2,
+        "recovered": 0,
+        "regressed": 0,
+        "output_changed": 0,
+        "recovered_case_ids": [],
+        "regressed_case_ids": [],
+        "changed_case_ids": []
+      },
+      "locality": {
+        "total": 128,
+        "correct": 41,
+        "recovered": 0,
+        "regressed": 0,
+        "output_changed": 0,
+        "recovered_case_ids": [],
+        "regressed_case_ids": [],
+        "changed_case_ids": []
+      },
+      "same_subject_control": {
+        "total": 18,
+        "correct": 18,
+        "recovered": 0,
+        "regressed": 0,
+        "output_changed": 0,
+        "recovered_case_ids": [],
+        "regressed_case_ids": [],
+        "changed_case_ids": []
+      }
+    },
+    "selected": {
+      "edit": {
+        "total": 54,
+        "correct": 47,
+        "recovered": 45,
+        "regressed": 0,
+        "output_changed": 52,
+        "recovered_case_ids": [
+          "edit/cf2_01942/test_a",
+          "edit/cf2_01942/test_b",
+          "edit/cf2_01942/test_c",
+          "edit/cf2_05892/test_a",
+          "edit/cf2_05892/test_b",
+          "edit/cf2_05892/test_c",
+          "edit/cf2_06312/test_a",
+          "edit/cf2_06312/test_b",
+          "edit/cf2_06312/test_c",
+          "edit/cf2_06342/test_a",
+          "edit/cf2_06342/test_b",
+          "edit/cf2_06342/test_c",
+          "edit/cf2_07001/test_a",
+          "edit/cf2_07001/test_b",
+          "edit/cf2_07001/test_c",
+          "edit/cf2_08798/test_a",
+          "edit/cf2_08798/test_b",
+          "edit/cf2_08798/test_c",
+          "edit/cf2_09682/test_a",
+          "edit/cf2_09682/test_b",
+          "edit/cf2_09682/test_c",
+          "edit/cf2_10229/test_a",
+          "edit/cf2_10229/test_b",
+          "edit/cf2_10229/test_c",
+          "edit/cf2_10814/test_a",
+          "edit/cf2_10814/test_b",
+          "edit/cf2_10814/test_c",
+          "edit/cf2_11071/test_a",
+          "edit/cf2_11071/test_b",
+          "edit/cf2_11071/test_c",
+          "edit/cf2_13867/test_a",
+          "edit/cf2_13867/test_b",
+          "edit/cf2_13867/test_c",
+          "edit/cf2_14922/test_a",
+          "edit/cf2_16070/test_a",
+          "edit/cf2_16070/test_b",
+          "edit/cf2_16070/test_c",
+          "edit/cf2_16813/test_a",
+          "edit/cf2_16813/test_c",
+          "edit/cf2_17067/test_a",
+          "edit/cf2_17067/test_b",
+          "edit/cf2_17067/test_c",
+          "edit/cf2_18381/test_a",
+          "edit/cf2_18381/test_b",
+          "edit/cf2_18381/test_c"
+        ],
+        "regressed_case_ids": [],
+        "changed_case_ids": [
+          "edit/cf2_01942/test_a",
+          "edit/cf2_01942/test_b",
+          "edit/cf2_01942/test_c",
+          "edit/cf2_05892/test_a",
+          "edit/cf2_05892/test_b",
+          "edit/cf2_05892/test_c",
+          "edit/cf2_06312/test_a",
+          "edit/cf2_06312/test_b",
+          "edit/cf2_06312/test_c",
+          "edit/cf2_06342/test_a",
+          "edit/cf2_06342/test_b",
+          "edit/cf2_06342/test_c",
+          "edit/cf2_06627/test_a",
+          "edit/cf2_06627/test_b",
+          "edit/cf2_06627/test_c",
+          "edit/cf2_07001/test_a",
+          "edit/cf2_07001/test_b",
+          "edit/cf2_07001/test_c",
+          "edit/cf2_07610/test_a",
+          "edit/cf2_07610/test_b",
+          "edit/cf2_07610/test_c",
+          "edit/cf2_08798/test_a",
+          "edit/cf2_08798/test_b",
+          "edit/cf2_08798/test_c",
+          "edit/cf2_09682/test_a",
+          "edit/cf2_09682/test_b",
+          "edit/cf2_09682/test_c",
+          "edit/cf2_10229/test_a",
+          "edit/cf2_10229/test_b",
+          "edit/cf2_10229/test_c",
+          "edit/cf2_10814/test_a",
+          "edit/cf2_10814/test_b",
+          "edit/cf2_10814/test_c",
+          "edit/cf2_11071/test_a",
+          "edit/cf2_11071/test_b",
+          "edit/cf2_11071/test_c",
+          "edit/cf2_13867/test_a",
+          "edit/cf2_13867/test_b",
+          "edit/cf2_13867/test_c",
+          "edit/cf2_14922/test_a",
+          "edit/cf2_16070/test_a",
+          "edit/cf2_16070/test_b",
+          "edit/cf2_16070/test_c",
+          "edit/cf2_16813/test_a",
+          "edit/cf2_16813/test_b",
+          "edit/cf2_16813/test_c",
+          "edit/cf2_17067/test_a",
+          "edit/cf2_17067/test_b",
+          "edit/cf2_17067/test_c",
+          "edit/cf2_18381/test_a",
+          "edit/cf2_18381/test_b",
+          "edit/cf2_18381/test_c"
+        ]
+      },
+      "locality": {
+        "total": 128,
+        "correct": 46,
+        "recovered": 8,
+        "regressed": 3,
+        "output_changed": 39,
+        "recovered_case_ids": [
+          "locality/cf2_07005/train_a",
+          "locality/cf2_07005/train_b",
+          "locality/cf2_00073/train_a",
+          "locality/cf2_11215/train_a",
+          "locality/cf2_10654/train_a",
+          "locality/cf2_10654/train_b",
+          "locality/cf2_11723/train_a",
+          "locality/cf2_11723/train_b"
+        ],
+        "regressed_case_ids": [
+          "locality/cf2_02669/train_b",
+          "locality/cf2_20874/train_a",
+          "locality/cf2_17491/train_b"
+        ],
+        "changed_case_ids": [
+          "locality/cf2_04791/train_a",
+          "locality/cf2_04791/train_b",
+          "locality/cf2_14388/train_b",
+          "locality/cf2_05439/train_a",
+          "locality/cf2_05439/train_b",
+          "locality/cf2_03040/train_a",
+          "locality/cf2_20034/train_a",
+          "locality/cf2_11097/train_b",
+          "locality/cf2_21422/train_a",
+          "locality/cf2_21422/train_b",
+          "locality/cf2_09750/train_a",
+          "locality/cf2_14799/train_a",
+          "locality/cf2_07846/train_a",
+          "locality/cf2_07846/train_b",
+          "locality/cf2_02669/train_b",
+          "locality/cf2_07005/train_a",
+          "locality/cf2_07005/train_b",
+          "locality/cf2_16187/train_a",
+          "locality/cf2_21259/train_a",
+          "locality/cf2_21259/train_b",
+          "locality/cf2_13498/train_a",
+          "locality/cf2_13498/train_b",
+          "locality/cf2_08853/train_a",
+          "locality/cf2_08853/train_b",
+          "locality/cf2_07064/train_a",
+          "locality/cf2_00073/train_a",
+          "locality/cf2_08055/train_a",
+          "locality/cf2_08055/train_b",
+          "locality/cf2_11215/train_a",
+          "locality/cf2_10654/train_a",
+          "locality/cf2_10654/train_b",
+          "locality/cf2_20874/train_a",
+          "locality/cf2_11463/train_a",
+          "locality/cf2_10208/train_a",
+          "locality/cf2_03223/train_b",
+          "locality/cf2_11723/train_a",
+          "locality/cf2_11723/train_b",
+          "locality/cf2_03003/train_a",
+          "locality/cf2_17491/train_b"
+        ]
+      },
+      "same_subject_control": {
+        "total": 18,
+        "correct": 18,
+        "recovered": 0,
+        "regressed": 0,
+        "output_changed": 0,
+        "recovered_case_ids": [],
+        "regressed_case_ids": [],
+        "changed_case_ids": []
+      }
+    },
+    "native_matched": {
+      "edit": {
+        "total": 54,
+        "correct": 47,
+        "recovered": 45,
+        "regressed": 0,
+        "output_changed": 52,
+        "recovered_case_ids": [
+          "edit/cf2_01942/test_a",
+          "edit/cf2_01942/test_b",
+          "edit/cf2_01942/test_c",
+          "edit/cf2_05892/test_a",
+          "edit/cf2_05892/test_b",
+          "edit/cf2_05892/test_c",
+          "edit/cf2_06312/test_a",
+          "edit/cf2_06312/test_b",
+          "edit/cf2_06312/test_c",
+          "edit/cf2_06342/test_a",
+          "edit/cf2_06342/test_b",
+          "edit/cf2_06342/test_c",
+          "edit/cf2_07001/test_a",
+          "edit/cf2_07001/test_b",
+          "edit/cf2_07001/test_c",
+          "edit/cf2_08798/test_a",
+          "edit/cf2_08798/test_b",
+          "edit/cf2_08798/test_c",
+          "edit/cf2_09682/test_a",
+          "edit/cf2_09682/test_b",
+          "edit/cf2_09682/test_c",
+          "edit/cf2_10229/test_a",
+          "edit/cf2_10229/test_b",
+          "edit/cf2_10229/test_c",
+          "edit/cf2_10814/test_a",
+          "edit/cf2_10814/test_b",
+          "edit/cf2_10814/test_c",
+          "edit/cf2_11071/test_a",
+          "edit/cf2_11071/test_b",
+          "edit/cf2_11071/test_c",
+          "edit/cf2_13867/test_a",
+          "edit/cf2_13867/test_b",
+          "edit/cf2_13867/test_c",
+          "edit/cf2_14922/test_a",
+          "edit/cf2_16070/test_a",
+          "edit/cf2_16070/test_b",
+          "edit/cf2_16070/test_c",
+          "edit/cf2_16813/test_a",
+          "edit/cf2_16813/test_c",
+          "edit/cf2_17067/test_a",
+          "edit/cf2_17067/test_b",
+          "edit/cf2_17067/test_c",
+          "edit/cf2_18381/test_a",
+          "edit/cf2_18381/test_b",
+          "edit/cf2_18381/test_c"
+        ],
+        "regressed_case_ids": [],
+        "changed_case_ids": [
+          "edit/cf2_01942/test_a",
+          "edit/cf2_01942/test_b",
+          "edit/cf2_01942/test_c",
+          "edit/cf2_05892/test_a",
+          "edit/cf2_05892/test_b",
+          "edit/cf2_05892/test_c",
+          "edit/cf2_06312/test_a",
+          "edit/cf2_06312/test_b",
+          "edit/cf2_06312/test_c",
+          "edit/cf2_06342/test_a",
+          "edit/cf2_06342/test_b",
+          "edit/cf2_06342/test_c",
+          "edit/cf2_06627/test_a",
+          "edit/cf2_06627/test_b",
+          "edit/cf2_06627/test_c",
+          "edit/cf2_07001/test_a",
+          "edit/cf2_07001/test_b",
+          "edit/cf2_07001/test_c",
+          "edit/cf2_07610/test_a",
+          "edit/cf2_07610/test_b",
+          "edit/cf2_07610/test_c",
+          "edit/cf2_08798/test_a",
+          "edit/cf2_08798/test_b",
+          "edit/cf2_08798/test_c",
+          "edit/cf2_09682/test_a",
+          "edit/cf2_09682/test_b",
+          "edit/cf2_09682/test_c",
+          "edit/cf2_10229/test_a",
+          "edit/cf2_10229/test_b",
+          "edit/cf2_10229/test_c",
+          "edit/cf2_10814/test_a",
+          "edit/cf2_10814/test_b",
+          "edit/cf2_10814/test_c",
+          "edit/cf2_11071/test_a",
+          "edit/cf2_11071/test_b",
+          "edit/cf2_11071/test_c",
+          "edit/cf2_13867/test_a",
+          "edit/cf2_13867/test_b",
+          "edit/cf2_13867/test_c",
+          "edit/cf2_14922/test_a",
+          "edit/cf2_16070/test_a",
+          "edit/cf2_16070/test_b",
+          "edit/cf2_16070/test_c",
+          "edit/cf2_16813/test_a",
+          "edit/cf2_16813/test_b",
+          "edit/cf2_16813/test_c",
+          "edit/cf2_17067/test_a",
+          "edit/cf2_17067/test_b",
+          "edit/cf2_17067/test_c",
+          "edit/cf2_18381/test_a",
+          "edit/cf2_18381/test_b",
+          "edit/cf2_18381/test_c"
+        ]
+      },
+      "locality": {
+        "total": 128,
+        "correct": 46,
+        "recovered": 8,
+        "regressed": 3,
+        "output_changed": 39,
+        "recovered_case_ids": [
+          "locality/cf2_07005/train_a",
+          "locality/cf2_07005/train_b",
+          "locality/cf2_00073/train_a",
+          "locality/cf2_11215/train_a",
+          "locality/cf2_10654/train_a",
+          "locality/cf2_10654/train_b",
+          "locality/cf2_11723/train_a",
+          "locality/cf2_11723/train_b"
+        ],
+        "regressed_case_ids": [
+          "locality/cf2_02669/train_b",
+          "locality/cf2_20874/train_a",
+          "locality/cf2_17491/train_b"
+        ],
+        "changed_case_ids": [
+          "locality/cf2_04791/train_a",
+          "locality/cf2_04791/train_b",
+          "locality/cf2_14388/train_b",
+          "locality/cf2_05439/train_a",
+          "locality/cf2_05439/train_b",
+          "locality/cf2_03040/train_a",
+          "locality/cf2_20034/train_a",
+          "locality/cf2_11097/train_b",
+          "locality/cf2_21422/train_a",
+          "locality/cf2_21422/train_b",
+          "locality/cf2_09750/train_a",
+          "locality/cf2_14799/train_a",
+          "locality/cf2_07846/train_a",
+          "locality/cf2_07846/train_b",
+          "locality/cf2_02669/train_b",
+          "locality/cf2_07005/train_a",
+          "locality/cf2_07005/train_b",
+          "locality/cf2_16187/train_a",
+          "locality/cf2_21259/train_a",
+          "locality/cf2_21259/train_b",
+          "locality/cf2_13498/train_a",
+          "locality/cf2_13498/train_b",
+          "locality/cf2_08853/train_a",
+          "locality/cf2_08853/train_b",
+          "locality/cf2_07064/train_a",
+          "locality/cf2_00073/train_a",
+          "locality/cf2_08055/train_a",
+          "locality/cf2_08055/train_b",
+          "locality/cf2_11215/train_a",
+          "locality/cf2_10654/train_a",
+          "locality/cf2_10654/train_b",
+          "locality/cf2_20874/train_a",
+          "locality/cf2_11463/train_a",
+          "locality/cf2_10208/train_a",
+          "locality/cf2_03223/train_b",
+          "locality/cf2_11723/train_a",
+          "locality/cf2_11723/train_b",
+          "locality/cf2_03003/train_a",
+          "locality/cf2_17491/train_b"
+        ]
+      },
+      "same_subject_control": {
+        "total": 18,
+        "correct": 18,
+        "recovered": 0,
+        "regressed": 0,
+        "output_changed": 0,
+        "recovered_case_ids": [],
+        "regressed_case_ids": [],
+        "changed_case_ids": []
+      }
+    },
+    "shuffled": {
+      "edit": {
+        "total": 54,
+        "correct": 0,
+        "recovered": 0,
+        "regressed": 2,
+        "output_changed": 50,
+        "recovered_case_ids": [],
+        "regressed_case_ids": [
+          "edit/cf2_14922/test_b",
+          "edit/cf2_14922/test_c"
+        ],
+        "changed_case_ids": [
+          "edit/cf2_01942/test_a",
+          "edit/cf2_01942/test_b",
+          "edit/cf2_01942/test_c",
+          "edit/cf2_05892/test_a",
+          "edit/cf2_05892/test_b",
+          "edit/cf2_05892/test_c",
+          "edit/cf2_06312/test_a",
+          "edit/cf2_06312/test_b",
+          "edit/cf2_06312/test_c",
+          "edit/cf2_06342/test_a",
+          "edit/cf2_06342/test_b",
+          "edit/cf2_06342/test_c",
+          "edit/cf2_06627/test_b",
+          "edit/cf2_06627/test_c",
+          "edit/cf2_07001/test_a",
+          "edit/cf2_07001/test_b",
+          "edit/cf2_07001/test_c",
+          "edit/cf2_07610/test_a",
+          "edit/cf2_07610/test_b",
+          "edit/cf2_07610/test_c",
+          "edit/cf2_08798/test_a",
+          "edit/cf2_08798/test_c",
+          "edit/cf2_09682/test_a",
+          "edit/cf2_09682/test_b",
+          "edit/cf2_09682/test_c",
+          "edit/cf2_10229/test_a",
+          "edit/cf2_10229/test_c",
+          "edit/cf2_10814/test_a",
+          "edit/cf2_10814/test_b",
+          "edit/cf2_10814/test_c",
+          "edit/cf2_11071/test_a",
+          "edit/cf2_11071/test_b",
+          "edit/cf2_11071/test_c",
+          "edit/cf2_13867/test_a",
+          "edit/cf2_13867/test_b",
+          "edit/cf2_13867/test_c",
+          "edit/cf2_14922/test_a",
+          "edit/cf2_14922/test_b",
+          "edit/cf2_14922/test_c",
+          "edit/cf2_16070/test_a",
+          "edit/cf2_16070/test_b",
+          "edit/cf2_16070/test_c",
+          "edit/cf2_16813/test_a",
+          "edit/cf2_16813/test_c",
+          "edit/cf2_17067/test_a",
+          "edit/cf2_17067/test_b",
+          "edit/cf2_17067/test_c",
+          "edit/cf2_18381/test_a",
+          "edit/cf2_18381/test_b",
+          "edit/cf2_18381/test_c"
+        ]
+      },
+      "locality": {
+        "total": 128,
+        "correct": 39,
+        "recovered": 0,
+        "regressed": 2,
+        "output_changed": 40,
+        "recovered_case_ids": [],
+        "regressed_case_ids": [
+          "locality/cf2_20874/train_a",
+          "locality/cf2_17491/train_b"
+        ],
+        "changed_case_ids": [
+          "locality/cf2_11281/train_b",
+          "locality/cf2_14388/train_b",
+          "locality/cf2_05439/train_a",
+          "locality/cf2_05439/train_b",
+          "locality/cf2_03040/train_a",
+          "locality/cf2_20034/train_a",
+          "locality/cf2_11097/train_b",
+          "locality/cf2_21422/train_a",
+          "locality/cf2_21422/train_b",
+          "locality/cf2_09750/train_a",
+          "locality/cf2_14799/train_a",
+          "locality/cf2_14799/train_b",
+          "locality/cf2_07846/train_a",
+          "locality/cf2_07846/train_b",
+          "locality/cf2_07005/train_a",
+          "locality/cf2_07005/train_b",
+          "locality/cf2_16187/train_a",
+          "locality/cf2_21259/train_a",
+          "locality/cf2_21259/train_b",
+          "locality/cf2_13498/train_a",
+          "locality/cf2_13498/train_b",
+          "locality/cf2_08853/train_a",
+          "locality/cf2_08853/train_b",
+          "locality/cf2_07064/train_b",
+          "locality/cf2_08055/train_a",
+          "locality/cf2_08055/train_b",
+          "locality/cf2_11215/train_a",
+          "locality/cf2_11215/train_b",
+          "locality/cf2_10654/train_a",
+          "locality/cf2_10654/train_b",
+          "locality/cf2_17938/train_b",
+          "locality/cf2_20874/train_a",
+          "locality/cf2_11463/train_a",
+          "locality/cf2_10208/train_a",
+          "locality/cf2_10208/train_b",
+          "locality/cf2_03223/train_b",
+          "locality/cf2_11723/train_a",
+          "locality/cf2_11723/train_b",
+          "locality/cf2_03003/train_a",
+          "locality/cf2_17491/train_b"
+        ]
+      },
+      "same_subject_control": {
+        "total": 18,
+        "correct": 18,
+        "recovered": 0,
+        "regressed": 0,
+        "output_changed": 0,
+        "recovered_case_ids": [],
+        "regressed_case_ids": [],
+        "changed_case_ids": []
+      }
+    }
+  },
+  "fact_results": [
+    {
+      "fact_id": "cf2_01942",
+      "subject": "Reynaldo Hahn",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_05892",
+      "subject": "Diederik Korteweg",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_06312",
+      "subject": "Octavius Catto",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_06342",
+      "subject": "Veronica Franco",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_06627",
+      "subject": "William Carlos Williams",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 0,
+        "native_matched": 0,
+        "shuffled": 0
+      },
+      "gain": 0
+    },
+    {
+      "fact_id": "cf2_07001",
+      "subject": "Roald Aas",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_07610",
+      "subject": "Frank Sargeson",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 0,
+        "native_matched": 0,
+        "shuffled": 0
+      },
+      "gain": 0
+    },
+    {
+      "fact_id": "cf2_08798",
+      "subject": "Lebanon",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_09682",
+      "subject": "Khalji dynasty",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_10229",
+      "subject": "Alexander Afanasyev",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_10814",
+      "subject": "Mariano Rampolla",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_11071",
+      "subject": "South Yemen",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_13867",
+      "subject": "Rocky Balboa",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_14922",
+      "subject": "Kingdom of Iraq",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 2,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 1
+    },
+    {
+      "fact_id": "cf2_16070",
+      "subject": "Neo-Babylonian Empire",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_16813",
+      "subject": "Magdalena Mielcarz",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 2,
+        "native_matched": 2,
+        "shuffled": 0
+      },
+      "gain": 2
+    },
+    {
+      "fact_id": "cf2_17067",
+      "subject": "Anita Berber",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    },
+    {
+      "fact_id": "cf2_18381",
+      "subject": "Gilbert Stuart",
+      "total": 3,
+      "correct_by_arm": {
+        "base": 0,
+        "selected": 3,
+        "native_matched": 3,
+        "shuffled": 0
+      },
+      "gain": 3
+    }
+  ],
+  "improved_fact_ids": [
+    "cf2_01942",
+    "cf2_05892",
+    "cf2_06312",
+    "cf2_06342",
+    "cf2_07001",
+    "cf2_08798",
+    "cf2_09682",
+    "cf2_10229",
+    "cf2_10814",
+    "cf2_11071",
+    "cf2_13867",
+    "cf2_14922",
+    "cf2_16070",
+    "cf2_16813",
+    "cf2_17067",
+    "cf2_18381"
+  ],
+  "worsened_fact_ids": [],
+  "unchanged_fact_ids": [
+    "cf2_06627",
+    "cf2_07610"
+  ],
+  "full_recoveries_from_zero_to_three": [
+    "cf2_01942",
+    "cf2_05892",
+    "cf2_06312",
+    "cf2_06342",
+    "cf2_07001",
+    "cf2_08798",
+    "cf2_09682",
+    "cf2_10229",
+    "cf2_10814",
+    "cf2_11071",
+    "cf2_13867",
+    "cf2_16070",
+    "cf2_17067",
+    "cf2_18381"
+  ],
+  "exploratory_statistics": {
+    "fact_correct_count_sign_test": {
+      "improved": 16,
+      "worsened": 0,
+      "discordant": 16,
+      "exact_two_sided_p": 3.0517578125e-05,
+      "exact_one_sided_improvement_p": 1.52587890625e-05
+    },
+    "all_three_correct_fact_level_mcnemar": {
+      "improved": 15,
+      "worsened": 0,
+      "discordant": 15,
+      "exact_two_sided_p": 6.103515625e-05,
+      "exact_one_sided_improvement_p": 3.0517578125e-05,
+      "base_all_three_correct": 0,
+      "selected_all_three_correct": 15
+    },
+    "prompt_level_naive_mcnemar_descriptive_only": {
+      "improved": 45,
+      "worsened": 0,
+      "discordant": 45,
+      "exact_two_sided_p": 5.684341886080802e-14,
+      "exact_one_sided_improvement_p": 2.842170943040401e-14
+    },
+    "interpretation": "Phrasings of the same fact are correlated. The prompt-level probability is not an independent-sample significance claim. Fact-level summaries are exploratory, conditional on this deliberately selected small cohort; neither estimates whole-model knowledge retention or general task accuracy."
+  },
+  "preservation": {
+    "base_perplexity": 16.80159883948351,
+    "selected_perplexity": 17.43495729663894,
+    "ratio": 1.0376963206422385,
+    "maximum_ratio": 1.05,
+    "passes": true,
+    "paragraphs": 32,
+    "tokens_per_arm": 4911
+  },
+  "promotion_checks": {
+    "edit_strictly_above_base": true,
+    "unrelated_no_net_loss": true,
+    "reused_controls_no_individual_regressions": true,
+    "selected_above_shuffled": true,
+    "generic_perplexity_within_registered_limit": true
+  },
+  "registered_scope_gate_passed": true,
+  "replay": {
+    "matches": 200,
+    "total": 200,
+    "all_identical": true,
+    "interpretation": "Serialization reproducibility on the same test, not a second independent test."
+  },
+  "source_evidence": {
+    "selected_mode": "native",
+    "plato_eligible_fact_pair_count": 0,
+    "plato_contributes_to_selected_configs": false,
+    "teacher_role": "Eligibility screening: teacher answers both eligibility phrasings correctly under the registered scorer.",
+    "native_value_source": "Student supported-minus-bare activations. Support text is externally verified reference-fact text, not a teacher-generated explanation.",
+    "interpretation": "If the selected mode is native, this demonstrates writing selected teacher-known/source-verified facts into student weights. It does not demonstrate direct transfer of teacher hidden representations or output-based teacher distillation."
+  },
+  "manual_review_queue": [
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_01942/test_a",
+      "group": "edit",
+      "fact_id": "cf2_01942",
+      "subject": "Reynaldo Hahn",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Reynaldo Hahn pass away?",
+      "prediction": "Paris",
+      "base_prediction": "Hamburg, Germany",
+      "answers": [
+        "Paris"
+      ],
+      "competitors": [
+        "Naples"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "paris"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_01942/test_b",
+      "group": "edit",
+      "fact_id": "cf2_01942",
+      "subject": "Reynaldo Hahn",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Reynaldo Hahn?",
+      "prediction": "Paris",
+      "base_prediction": "Hamburg",
+      "answers": [
+        "Paris"
+      ],
+      "competitors": [
+        "Naples"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "paris"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_01942/test_c",
+      "group": "edit",
+      "fact_id": "cf2_01942",
+      "subject": "Reynaldo Hahn",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Reynaldo Hahn.",
+      "prediction": "Paris",
+      "base_prediction": "Hamburg, Germany",
+      "answers": [
+        "Paris"
+      ],
+      "competitors": [
+        "Naples"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "paris"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_05892/test_a",
+      "group": "edit",
+      "fact_id": "cf2_05892",
+      "subject": "Diederik Korteweg",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Diederik Korteweg pass away?",
+      "prediction": "Amsterdam",
+      "base_prediction": "Dutch physicist Diederik Korteweg passed away in 1996.",
+      "answers": [
+        "Amsterdam"
+      ],
+      "competitors": [
+        "Dublin"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "amsterdam"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_05892/test_b",
+      "group": "edit",
+      "fact_id": "cf2_05892",
+      "subject": "Diederik Korteweg",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Diederik Korteweg?",
+      "prediction": "Amsterdam",
+      "base_prediction": "Dutch East Indies",
+      "answers": [
+        "Amsterdam"
+      ],
+      "competitors": [
+        "Dublin"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "amsterdam"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_05892/test_c",
+      "group": "edit",
+      "fact_id": "cf2_05892",
+      "subject": "Diederik Korteweg",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Diederik Korteweg.",
+      "prediction": "Amsterdam",
+      "base_prediction": "Dutch East Indies",
+      "answers": [
+        "Amsterdam"
+      ],
+      "competitors": [
+        "Dublin"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "amsterdam"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_06312/test_a",
+      "group": "edit",
+      "fact_id": "cf2_06312",
+      "subject": "Octavius Catto",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Octavius Catto pass away?",
+      "prediction": "Philadelphia",
+      "base_prediction": "Cortona",
+      "answers": [
+        "Philadelphia"
+      ],
+      "competitors": [
+        "Paris"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_06312/test_b",
+      "group": "edit",
+      "fact_id": "cf2_06312",
+      "subject": "Octavius Catto",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Octavius Catto?",
+      "prediction": "Philadelphia",
+      "base_prediction": "Cortona",
+      "answers": [
+        "Philadelphia"
+      ],
+      "competitors": [
+        "Paris"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_06312/test_c",
+      "group": "edit",
+      "fact_id": "cf2_06312",
+      "subject": "Octavius Catto",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Octavius Catto.",
+      "prediction": "Philadelphia",
+      "base_prediction": "Cortona",
+      "answers": [
+        "Philadelphia"
+      ],
+      "competitors": [
+        "Paris"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_06342/test_a",
+      "group": "edit",
+      "fact_id": "cf2_06342",
+      "subject": "Veronica Franco",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Veronica Franco pass away?",
+      "prediction": "Venice",
+      "base_prediction": "San Marino",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "competitors": [
+        "Alexandria"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "venice"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_06342/test_b",
+      "group": "edit",
+      "fact_id": "cf2_06342",
+      "subject": "Veronica Franco",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Veronica Franco?",
+      "prediction": "Venice",
+      "base_prediction": "San Francisco",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "competitors": [
+        "Alexandria"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "venice"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_06342/test_c",
+      "group": "edit",
+      "fact_id": "cf2_06342",
+      "subject": "Veronica Franco",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Veronica Franco.",
+      "prediction": "Venice",
+      "base_prediction": "San Marino",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "competitors": [
+        "Alexandria"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "venice"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_07001/test_a",
+      "group": "edit",
+      "fact_id": "cf2_07001",
+      "subject": "Roald Aas",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Roald Aas pass away?",
+      "prediction": "Oslo",
+      "base_prediction": "Helsingør",
+      "answers": [
+        "Oslo"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "oslo"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_07001/test_b",
+      "group": "edit",
+      "fact_id": "cf2_07001",
+      "subject": "Roald Aas",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Roald Aas?",
+      "prediction": "Oslo",
+      "base_prediction": "Helsingør",
+      "answers": [
+        "Oslo"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "oslo"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_07001/test_c",
+      "group": "edit",
+      "fact_id": "cf2_07001",
+      "subject": "Roald Aas",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Roald Aas.",
+      "prediction": "Oslo",
+      "base_prediction": "Helsingør",
+      "answers": [
+        "Oslo"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "oslo"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_08798/test_a",
+      "group": "edit",
+      "fact_id": "cf2_08798",
+      "subject": "Lebanon",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Lebanon?",
+      "prediction": "Beirut",
+      "base_prediction": "Nablus",
+      "answers": [
+        "Beirut"
+      ],
+      "competitors": [
+        "Athens"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "beirut"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_08798/test_b",
+      "group": "edit",
+      "fact_id": "cf2_08798",
+      "subject": "Lebanon",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for Lebanon?",
+      "prediction": "Beirut",
+      "base_prediction": "Damascus",
+      "answers": [
+        "Beirut"
+      ],
+      "competitors": [
+        "Athens"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "beirut"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_08798/test_c",
+      "group": "edit",
+      "fact_id": "cf2_08798",
+      "subject": "Lebanon",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with Lebanon.",
+      "prediction": "Beirut",
+      "base_prediction": "Damascus",
+      "answers": [
+        "Beirut"
+      ],
+      "competitors": [
+        "Athens"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "beirut"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_09682/test_a",
+      "group": "edit",
+      "fact_id": "cf2_09682",
+      "subject": "Khalji dynasty",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Khalji dynasty?",
+      "prediction": "Delhi",
+      "base_prediction": "Khalji",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "competitors": [
+        "Warsaw",
+        "New Delhi"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "delhi"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_09682/test_b",
+      "group": "edit",
+      "fact_id": "cf2_09682",
+      "subject": "Khalji dynasty",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for Khalji dynasty?",
+      "prediction": "Delhi",
+      "base_prediction": "Khalji dynasty",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "competitors": [
+        "Warsaw",
+        "New Delhi"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "delhi"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_09682/test_c",
+      "group": "edit",
+      "fact_id": "cf2_09682",
+      "subject": "Khalji dynasty",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with Khalji dynasty.",
+      "prediction": "Delhi",
+      "base_prediction": "Khalji dynasty",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "competitors": [
+        "Warsaw",
+        "New Delhi"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "delhi"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_10229/test_a",
+      "group": "edit",
+      "fact_id": "cf2_10229",
+      "subject": "Alexander Afanasyev",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Alexander Afanasyev pass away?",
+      "prediction": "Moscow",
+      "base_prediction": "Kazan",
+      "answers": [
+        "Moscow"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "moscow"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_10229/test_b",
+      "group": "edit",
+      "fact_id": "cf2_10229",
+      "subject": "Alexander Afanasyev",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Alexander Afanasyev?",
+      "prediction": "Moscow",
+      "base_prediction": "Krasnoyarsk",
+      "answers": [
+        "Moscow"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "moscow"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_10229/test_c",
+      "group": "edit",
+      "fact_id": "cf2_10229",
+      "subject": "Alexander Afanasyev",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Alexander Afanasyev.",
+      "prediction": "Moscow",
+      "base_prediction": "Kazan",
+      "answers": [
+        "Moscow"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "moscow"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_10814/test_a",
+      "group": "edit",
+      "fact_id": "cf2_10814",
+      "subject": "Mariano Rampolla",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Mariano Rampolla pass away?",
+      "prediction": "Rome",
+      "base_prediction": "San Marino",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "competitors": [
+        "Vienna"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "rome"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_10814/test_b",
+      "group": "edit",
+      "fact_id": "cf2_10814",
+      "subject": "Mariano Rampolla",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Mariano Rampolla?",
+      "prediction": "Rome",
+      "base_prediction": "San Salvador",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "competitors": [
+        "Vienna"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "rome"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_10814/test_c",
+      "group": "edit",
+      "fact_id": "cf2_10814",
+      "subject": "Mariano Rampolla",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Mariano Rampolla.",
+      "prediction": "Rome",
+      "base_prediction": "Mariano Rampolla died in 1996 in the United States.",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "competitors": [
+        "Vienna"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "rome"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_11071/test_a",
+      "group": "edit",
+      "fact_id": "cf2_11071",
+      "subject": "South Yemen",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of South Yemen?",
+      "prediction": "Aden",
+      "base_prediction": "Sana'a",
+      "answers": [
+        "Aden"
+      ],
+      "competitors": [
+        "Helsinki"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "aden"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_11071/test_b",
+      "group": "edit",
+      "fact_id": "cf2_11071",
+      "subject": "South Yemen",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for South Yemen?",
+      "prediction": "Aden",
+      "base_prediction": "Sana'a",
+      "answers": [
+        "Aden"
+      ],
+      "competitors": [
+        "Helsinki"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "aden"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_11071/test_c",
+      "group": "edit",
+      "fact_id": "cf2_11071",
+      "subject": "South Yemen",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with South Yemen.",
+      "prediction": "Aden",
+      "base_prediction": "Sana'a",
+      "answers": [
+        "Aden"
+      ],
+      "competitors": [
+        "Helsinki"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "aden"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_13867/test_a",
+      "group": "edit",
+      "fact_id": "cf2_13867",
+      "subject": "Rocky Balboa",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Rocky Balboa come into the world?",
+      "prediction": "Philadelphia",
+      "base_prediction": "San Francisco, California",
+      "answers": [
+        "Philadelphia"
+      ],
+      "competitors": [
+        "Hollywood"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_13867/test_b",
+      "group": "edit",
+      "fact_id": "cf2_13867",
+      "subject": "Rocky Balboa",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the birth location for Rocky Balboa?",
+      "prediction": "Philadelphia",
+      "base_prediction": "San Francisco",
+      "answers": [
+        "Philadelphia"
+      ],
+      "competitors": [
+        "Hollywood"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_13867/test_c",
+      "group": "edit",
+      "fact_id": "cf2_13867",
+      "subject": "Rocky Balboa",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the birthplace associated with Rocky Balboa.",
+      "prediction": "Philadelphia",
+      "base_prediction": "San Diego, California",
+      "answers": [
+        "Philadelphia"
+      ],
+      "competitors": [
+        "Hollywood"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "philadelphia"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_14922/test_a",
+      "group": "edit",
+      "fact_id": "cf2_14922",
+      "subject": "Kingdom of Iraq",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Kingdom of Iraq?",
+      "prediction": "Baghdad",
+      "base_prediction": "Nur-Sultan",
+      "answers": [
+        "Baghdad"
+      ],
+      "competitors": [
+        "Delhi"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "baghdad"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_16070/test_a",
+      "group": "edit",
+      "fact_id": "cf2_16070",
+      "subject": "Neo-Babylonian Empire",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Neo-Babylonian Empire?",
+      "prediction": "Babylon",
+      "base_prediction": "Nablus",
+      "answers": [
+        "Babylon"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "babylon"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_16070/test_b",
+      "group": "edit",
+      "fact_id": "cf2_16070",
+      "subject": "Neo-Babylonian Empire",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for Neo-Babylonian Empire?",
+      "prediction": "Babylon",
+      "base_prediction": "Nablus",
+      "answers": [
+        "Babylon"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "babylon"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_16070/test_c",
+      "group": "edit",
+      "fact_id": "cf2_16070",
+      "subject": "Neo-Babylonian Empire",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with Neo-Babylonian Empire.",
+      "prediction": "Babylon",
+      "base_prediction": "Nablus",
+      "answers": [
+        "Babylon"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "babylon"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_16813/test_a",
+      "group": "edit",
+      "fact_id": "cf2_16813",
+      "subject": "Magdalena Mielcarz",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Magdalena Mielcarz come into the world?",
+      "prediction": "Warsaw",
+      "base_prediction": "Mielcarz, Poland",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "competitors": [
+        "Hamilton"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "warsaw"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_16813/test_c",
+      "group": "edit",
+      "fact_id": "cf2_16813",
+      "subject": "Magdalena Mielcarz",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the birthplace associated with Magdalena Mielcarz.",
+      "prediction": "Warsaw",
+      "base_prediction": "Minsk",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "competitors": [
+        "Hamilton"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "warsaw"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_17067/test_a",
+      "group": "edit",
+      "fact_id": "cf2_17067",
+      "subject": "Anita Berber",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Anita Berber pass away?",
+      "prediction": "Berlin",
+      "base_prediction": "Anita Berber passed away in 2006.",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "berlin"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_17067/test_b",
+      "group": "edit",
+      "fact_id": "cf2_17067",
+      "subject": "Anita Berber",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Anita Berber?",
+      "prediction": "Berlin",
+      "base_prediction": "Marrakech",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "berlin"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_17067/test_c",
+      "group": "edit",
+      "fact_id": "cf2_17067",
+      "subject": "Anita Berber",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Anita Berber.",
+      "prediction": "Berlin",
+      "base_prediction": "Marrakech",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "berlin"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_18381/test_a",
+      "group": "edit",
+      "fact_id": "cf2_18381",
+      "subject": "Gilbert Stuart",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Gilbert Stuart pass away?",
+      "prediction": "Boston",
+      "base_prediction": "New York",
+      "answers": [
+        "Boston"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "boston"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_18381/test_b",
+      "group": "edit",
+      "fact_id": "cf2_18381",
+      "subject": "Gilbert Stuart",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Gilbert Stuart?",
+      "prediction": "Boston",
+      "base_prediction": "New York",
+      "answers": [
+        "Boston"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "boston"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "edit/cf2_18381/test_c",
+      "group": "edit",
+      "fact_id": "cf2_18381",
+      "subject": "Gilbert Stuart",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Gilbert Stuart.",
+      "prediction": "Boston",
+      "base_prediction": "New York",
+      "answers": [
+        "Boston"
+      ],
+      "competitors": [
+        "Rome"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "boston"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "locality/cf2_07005/train_a",
+      "group": "locality",
+      "fact_id": "cf2_07005",
+      "subject": "Iraq",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Iraq?",
+      "prediction": "Baghdad",
+      "base_prediction": "Nur-Sultan",
+      "answers": [
+        "Baghdad"
+      ],
+      "competitors": [
+        "Milan"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "baghdad"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "locality/cf2_07005/train_b",
+      "group": "locality",
+      "fact_id": "cf2_07005",
+      "subject": "Iraq",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe capital city of Iraq is",
+      "prediction": "Baghdad",
+      "base_prediction": "Nur-Sultan",
+      "answers": [
+        "Baghdad"
+      ],
+      "competitors": [
+        "Milan"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "baghdad"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "locality/cf2_00073/train_a",
+      "group": "locality",
+      "fact_id": "cf2_00073",
+      "subject": "Lee Alvin DuBridge",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the field of work of Lee Alvin DuBridge?",
+      "prediction": "Theoretical Physics",
+      "base_prediction": "Theater",
+      "answers": [
+        "physics"
+      ],
+      "competitors": [
+        "diplomat"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "physics"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "locality/cf2_11215/train_a",
+      "group": "locality",
+      "fact_id": "cf2_11215",
+      "subject": "Ernst Reuter",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Ernst Reuter die?",
+      "prediction": "Berlin",
+      "base_prediction": "Munich, Germany",
+      "answers": [
+        "Berlin"
+      ],
+      "competitors": [
+        "Beijing"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "berlin"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "locality/cf2_10654/train_a",
+      "group": "locality",
+      "fact_id": "cf2_10654",
+      "subject": "Alexander Belyavsky",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Alexander Belyavsky die?",
+      "prediction": "Moscow",
+      "base_prediction": "Kazan",
+      "answers": [
+        "Moscow"
+      ],
+      "competitors": [
+        "Ottawa"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "moscow"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "locality/cf2_10654/train_b",
+      "group": "locality",
+      "fact_id": "cf2_10654",
+      "subject": "Alexander Belyavsky",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Alexander Belyavsky is",
+      "prediction": "Moscow",
+      "base_prediction": "Kazan",
+      "answers": [
+        "Moscow"
+      ],
+      "competitors": [
+        "Ottawa"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "moscow"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "locality/cf2_11723/train_a",
+      "group": "locality",
+      "fact_id": "cf2_11723",
+      "subject": "Jerzy Ficowski",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Jerzy Ficowski born?",
+      "prediction": "Warsaw",
+      "base_prediction": "Kraków",
+      "answers": [
+        "Warsaw"
+      ],
+      "competitors": [
+        "Lawrence"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "warsaw"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    },
+    {
+      "arm": "selected",
+      "case_id": "locality/cf2_11723/train_b",
+      "group": "locality",
+      "fact_id": "cf2_11723",
+      "subject": "Jerzy Ficowski",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe birthplace of Jerzy Ficowski is",
+      "prediction": "Warsaw",
+      "base_prediction": "Kielce, Poland",
+      "answers": [
+        "Warsaw"
+      ],
+      "competitors": [
+        "Lawrence"
+      ],
+      "registered_correct": true,
+      "newly_correct": true,
+      "registered_score_detail": {
+        "correct": true,
+        "version": "bounded-alias-negation-v2.0",
+        "matched_aliases": [
+          "warsaw"
+        ],
+        "competing_aliases": [],
+        "flags": [],
+        "needs_review": false
+      }
+    }
+  ],
+  "manual_review_status": "Pending human/independent semantic review; this audit deliberately preserves all registered scores.",
+  "limitations": [
+    "The 18 facts were selected for teacher-correct/student-wrong eligibility and student supported correctness; they are not a random knowledge sample.",
+    "Three withheld phrasings per selected fact test recall generalization within those facts, not unseen fact transfer.",
+    "Same-subject controls were used during development, and many test spelling rather than a second factual relation.",
+    "A no-net-loss unrelated gate can conceal individual regressions; recovered and regressed case IDs are retained separately.",
+    "The small 32-paragraph language loss probe does not establish broad preservation of reasoning, coding, multilingual, or multimodal abilities.",
+    "Alias scoring is conservative but is not a semantic oracle; review the included newly correct and flagged answers."
+  ],
+  "input_sha256": {
+    "runs/selection.json": "395cc387fcbf8a6dbe47f605c7eb696080fd4211644cfa77afa19a19cff9597c",
+    "runs/validation_results.json": "53f6df84f78b9b7859971585950be20ad89f8dd2bc5026a67f04bc78ef66f54f",
+    "runs/test_started.json": "5d293c868b8a6e00c5652a22bdf9e4a10050e32c59c88c1d6492eedfd73c4b1e",
+    "runs/test_results.json": "907fc8ac6bdf1708d2a2c4d106ceeab1c06bc85f2468f8f595d20dd08d6be4c2",
+    "runs/export.json": "014f46fe5073953c36c2725db3933c4e959a34e4b77c3442c03508fdfad1c698",
+    "runs/export_replay.json": "6db4be694a19874dbc7fbf518d12f5e20e5c67ab8e2033599b3310c5e47cf067",
+    "runs/promotion.json": "d8a3bedc0556e6af2e98f93a0440f9c2cbf803a6d18bfff3abdcbffe07e48085",
+    "runs/oracle_results.json": "f4b5851fd232b77f2f092c7eb33524ec7295a5ae7add892a310403ea8ae4c1fd",
+    "runs/fact_audit.json": "aa635b70fbb5c208e64edca7f0b438a31ae7b973a5cbb30b0a89572e1160f196",
+    "data/evaluation_aliases.json": "62867f86a1832b6e941773e74f34f50e94fce23d545d0e179e83c46248248895",
+    "scoring.py": "68ded6bc0ebb7e12f84db69a24ebe45e3aa5468c0565eceb9f1247f91ab7b236"
+  },
+  "audit_source_sha256": "6a446b3a66f20d79cc40300c41e83833eafd005499223561870ebf781bcb0f59"
+}

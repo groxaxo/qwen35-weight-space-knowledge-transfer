@@ -1,0 +1,24 @@
+# Do not commit full downloaded model weights or runtime/credentials
+exports/
+models/
+*.safetensors
+*.gguf
+*.bin
+*.pth
+*.ckpt
+.env
+.env.*
+*.pem
+*.key
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+runs/cache/
+runs/maps/
+runs/oracle_targets.npz
+runs/generic_fit_anchors.npz
+runs/base_mlp_*.npz

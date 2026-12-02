@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "report_path": "/example/work/qwen35-transfer-v3-20261203/RESULTS.md",
+  "report_sha256": "d8af2e0563492672d65a95ee4fc491d576bacd5f3fdd15984fa2b170e555448a",
+  "generator_sha256": "b1531827ec90629abe31399d4c6a90fb69bc182156d71a36700eb7c057358516",
+  "input_sha256": {
+    "runs/test_results.json": "907fc8ac6bdf1708d2a2c4d106ceeab1c06bc85f2468f8f595d20dd08d6be4c2",
+    "runs/export_replay.json": "6db4be694a19874dbc7fbf518d12f5e20e5c67ab8e2033599b3310c5e47cf067",
+    "runs/independent_audit.json": "c87dfafe12f16d6b92894e20599255c79cd34f89415e1ccb5f2e40ce477f3256",
+    "runs/selection.json": "395cc387fcbf8a6dbe47f605c7eb696080fd4211644cfa77afa19a19cff9597c",
+    "runs/validation_results.json": "53f6df84f78b9b7859971585950be20ad89f8dd2bc5026a67f04bc78ef66f54f",
+    "runs/export.json": "014f46fe5073953c36c2725db3933c4e959a34e4b77c3442c03508fdfad1c698",
+    "runs/promotion.json": "d8a3bedc0556e6af2e98f93a0440f9c2cbf803a6d18bfff3abdcbffe07e48085",
+    "runs/oracle_results.json": "f4b5851fd232b77f2f092c7eb33524ec7295a5ae7add892a310403ea8ae4c1fd",
+    "experiment.json": "bd7ea7bfde7fef56203780eb887f077a50efcc199042b8a4c746b4cd4a9d314f",
+    "refinement_protocol.json": "513d5d0f3ae4793721b3a11cfe42cd51a6a6a4393f880ab49f8670e5cef96017",
+    "preservation_protocol.json": "1a06da69396dfa75664a99a7ee5fed5f58f06529a150181757bad61c183acba2",
+    "runs/full_export.json": "fa96a117ad56ebc83f2b38edb0ddcca929efab0bbc6173e946f288072c044eaa",
+    "runs/full_export_replay.json": "250c60d2ee64f2148ac5f6fa5f2941f1899206965ba8534ff317de7c012d2693",
+    "runs/postflight.json": "2672617cb6afbc78959fc2c0162b4c22122619c48b3f74f29b75bc0c731dd834",
+    "runs/refinement_baseline_equivalence.json": "eeb4cb23fcf5ba68eb6bc606462c83c97d312479c22494b901f091c2d0ff5ac9",
+    "runs/generic_fit_anchors.json": "8f65fdb514254f7bcf7aa5458c1324dfcc245b37f96ca6c6da36b343e410e511",
+    "runs/refinement_origin.json": "b3a3cd833a5133cb55464eeac423a222fa0b8c7b20b17946b673cc24d92cc7ad",
+    "runs/manual_review.json": "7aeee39f95804d68e42615e6501267c566355878256037adce3cc159827c3de4",
+    "/example/work/qwen35-transfer-revised-20261203/runs/validation_results.json": "71e7fa36c3a96b206f807b1fbfe777f244fb11b2b89ba45dbd8a3df9912b6301"
+  },
+  "generated_at_utc": "2026-12-02T19:18:54.422881+00:00",
+  "no_model_execution": true,
+  "sealed_datasets_opened": false,
+  "scores_changed": false,
+  "registered_scope_gate_passed": true
+}
