@@ -23,3 +23,8 @@ The portable evidence originally included machine-specific internal-service name
 
 ## Interpretation
 The student improved on 18 preselected factual associations, evaluated through 54 withheld wordings. The Plato-style hidden-state swaps did not yield an eligible teacher-derived memory. Causal student-space edits were successful; broader teacher knowledge transfer remains unproven. Three unrelated-answer regressions and small generic perplexity degradation are fully reported.
+
+
+## December 3 v4 negative result
+
+The experiments/v4-multiform-20261203/ directory records the multiform revision, five compiled candidates and an independent 92-question final test. Only v3 remains approved for its limited factual scope. Text/JSON files in the v4 folder have had machine-specific workspace prefixes redacted; numerical outcomes and binary weight patches are unchanged.

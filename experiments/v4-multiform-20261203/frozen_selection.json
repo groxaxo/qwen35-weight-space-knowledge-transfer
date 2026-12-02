@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "candidate": "v4_multiform_1unit",
+  "promotable_validation": true,
+  "diagnostic_winner": "v4_multiform_1unit",
+  "reason": "passed all gates",
+  "selected_patch_sha256": "52247dd1e4705470eeda15bb93dea9bab07482e5eaba19e5efbf1b36c5915e15",
+  "validation_sha256": "16f4a8226ae4f9309b65dc102ffe2a43c06b48114e7ed048f47bdf2d547fb6b6",
+  "original_student_hashes": {
+    "gate_proj": "57e66633224761ad56da16da7cc0f476e42decd9df64a64ded4a343b8e87487b",
+    "up_proj": "cb3830f5121ca0cb4b974b7904a382f9555975c2e84c71863e868e434e86aa6f",
+    "down_proj": "1866748ce87d32cfee34891d2fa393fdfeee77447935f6a31d036e4b80332a48"
+  },
+  "v3_baseline_recall": 9,
+  "selected_recall": 13,
+  "v3_preservation": 16,
+  "selected_preservation": 16,
+  "v3_generic_ratio": 1.0396201953157456,
+  "selected_generic_ratio": 1.0420785744759011,
+  "selection_frozen_before_new_test": true
+}

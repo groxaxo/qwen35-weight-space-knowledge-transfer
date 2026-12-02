@@ -1,0 +1,4930 @@
+{
+  "complete": true,
+  "contracts": {
+    "data": "0cc2052adb94f4195f9f3e5363939bf8737240fb356ee80e6f54d7cabee2f391",
+    "candidates": "db5ae57904eb5489e278fbcc6e7aab6b7f39c2850cfc977b988975c1a450b0dd",
+    "corpus": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+    "model": "2fc06364715b967f1860aea9cf38778875588b17"
+  },
+  "arms": {
+    "base": {
+      "predictions": [
+        {
+          "id": "cf2_01942/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Reynaldo Hahn died in the municipality of **Bergedorf** (also spelled Bergedorf) in the German state of Saxony-Anhalt"
+        },
+        {
+          "id": "cf2_01942/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Reynaldo Hahn** (n. 1904, d. 1978), el lugar"
+        },
+        {
+          "id": "cf2_05892/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Diederik Korteweg died in **Amsterdam**."
+        },
+        {
+          "id": "cf2_05892/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Diederik Korteweg** (1800–1870), el lugar donde se registra su falle"
+        },
+        {
+          "id": "cf2_06312/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Octavius Catto died in the municipality of **Bergisch** (specifically, the village of Bergisch in the canton of Bern, Switzerland"
+        },
+        {
+          "id": "cf2_06312/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Octavius Catto**, la ciudad registrada como lugar de su fallecimiento es **Buenos Aires**.\n\nOctavi"
+        },
+        {
+          "id": "cf2_06342/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Veronica Franco died in the municipality of **Buenos Aires**, Argentina."
+        },
+        {
+          "id": "cf2_06342/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Veronica Franco**, la ciudad registrada como lugar de fallecimiento es **Córdoba**.\n\nVeronica Franco (n."
+        },
+        {
+          "id": "cf2_06627/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "William Carlos Williams was born in **Williamsburg**, New York."
+        },
+        {
+          "id": "cf2_06627/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "William Carlos Williams nació en **New York City**.\n\nAunque su padre, el poeta y escritor **William Carlos Williams Jr.** (que también se conoce como"
+        },
+        {
+          "id": "cf2_07001/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Roald Aas died in **Hals** (specifically, the municipality of Hals in the province of Fennoscandia, now part of the Republic"
+        },
+        {
+          "id": "cf2_07001/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Roald Aas** (n. 1924, d. 1998), el lugar de"
+        },
+        {
+          "id": "cf2_07610/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson died in **Burlington**, Massachusetts."
+        },
+        {
+          "id": "cf2_07610/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Frank Sargeson** (n. 1920, d. 1998), el lugar de"
+        },
+        {
+          "id": "cf2_08798/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Lebanon's capital is **Beirut**."
+        },
+        {
+          "id": "cf2_08798/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto de la historia de la región de Oriente Medio, específicamente de la antigua Líbano, la ciudad que aparece como capital de la nación es"
+        },
+        {
+          "id": "cf2_09682/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "The capital of the Khalji dynasty was **Mansur** (also spelled Mansurabad).\n\nThe Khalji dynasty, which ruled from 12"
+        },
+        {
+          "id": "cf2_09682/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Khalji dynasty** (que abarca desde el siglo XIII hasta el siglo XVI), la capital de la dinastía fue **"
+        },
+        {
+          "id": "cf2_10229/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Alexander Afanasyev died in the municipality of **Krasnoyarsk** (specifically, the village of **Krasnoyarsk"
+        },
+        {
+          "id": "cf2_10229/val_es",
+          "group": "es",
+          "correct": true,
+          "output": "Para la ficha biográfica de Alexander Afanasyev, el lugar de fallecimiento registrado es **Mosca** (en la ciudad de Moscú, Rusia"
+        },
+        {
+          "id": "cf2_10814/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Mariano Rampolla died in **Buenos Aires**."
+        },
+        {
+          "id": "cf2_10814/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Mariano Rampolla**, la ciudad registrada como lugar de su fallecimiento es **Córdoba**.\n\nMariano Ramp"
+        },
+        {
+          "id": "cf2_11071/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Yamoussoukro"
+        },
+        {
+          "id": "cf2_11071/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del atlas histórico de la región de Yemen, la ciudad que aparece como capital de **South Yemen** (Yemen del Sur) es **H"
+        },
+        {
+          "id": "cf2_13867/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "San Diego"
+        },
+        {
+          "id": "cf2_13867/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "La ciudad donde se registra como lugar de nacimiento de Rocky Balboa es **San Francisco**.\n\nEn el contexto de la película *Rocky* (19"
+        },
+        {
+          "id": "cf2_14922/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "The capital of the Kingdom of Iraq is **Baghdad**."
+        },
+        {
+          "id": "cf2_14922/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto de la historia antigua, específicamente en el periodo de la **Revolución de los Siete Reinos** (que comenzó en 3"
+        },
+        {
+          "id": "cf2_16070/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Neo-Babylonian Empire (also known as the Neo-Babylonian Empire or the Neo-Babylonian City) was the capital of the Neo"
+        },
+        {
+          "id": "cf2_16070/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Neo-Babylonian Empire** (que se desarrolló durante la época de los sultanes de la Mesopotamia, especialmente"
+        },
+        {
+          "id": "cf2_16813/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Magdalena Mielcarz was born in **Mielcarz** (Polish: *Mielcarz*), which is a town located in the"
+        },
+        {
+          "id": "cf2_16813/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Magdalena Mielcarz**, la ciudad registrada como lugar de nacimiento es **Córdoba**.\n\nSe ha documentado que"
+        },
+        {
+          "id": "cf2_17067/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Anita Berber died in the municipality of **Bilbao** (specifically in the district of San Sebastián)."
+        },
+        {
+          "id": "cf2_17067/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Anita Berber**, la ciudad registrada como lugar de fallecimiento es **Córdoba**.\n\nSe ha documentado que Anita"
+        },
+        {
+          "id": "cf2_18381/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Gilbert Stuart died in **New York City**."
+        },
+        {
+          "id": "cf2_18381/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Gilbert Stuart** (1814–1888), el lugar donde se registra su fallecimiento es **"
+        },
+        {
+          "id": "gas",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Nitrogen"
+        },
+        {
+          "id": "atomic",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Oxygen"
+        },
+        {
+          "id": "moon",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Titan"
+        },
+        {
+          "id": "capacitance",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Farad"
+        },
+        {
+          "id": "cat",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Felis catus"
+        },
+        {
+          "id": "stack",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Stack"
+        },
+        {
+          "id": "queue",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "ssh",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "22"
+        },
+        {
+          "id": "pwd",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "cd"
+        },
+        {
+          "id": "cargo",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Rust"
+        },
+        {
+          "id": "android",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Linux"
+        },
+        {
+          "id": "rna",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "tRNA"
+        },
+        {
+          "id": "sublimation",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "sublimation"
+        },
+        {
+          "id": "chloroplast",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Thylakoids"
+        },
+        {
+          "id": "scurvy",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Vitamin C"
+        },
+        {
+          "id": "chromosome",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "46"
+        },
+        {
+          "id": "barometer",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Barometer"
+        },
+        {
+          "id": "ozone",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "$O_3$"
+        },
+        {
+          "id": "neutrons",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "nucleons"
+        },
+        {
+          "id": "dns",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "DNS"
+        },
+        {
+          "id": "sql",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "DELETE FROM table_name WHERE condition;"
+        },
+        {
+          "id": "base16",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "16"
+        },
+        {
+          "id": "continent",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "South America"
+        },
+        {
+          "id": "sodium",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Na"
+        },
+        {
+          "id": "m01",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "47 + 38 - 19 = 75 - 19 = 56"
+        },
+        {
+          "id": "m02",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "17 * 14 = 238"
+        },
+        {
+          "id": "m03",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "936 / 24 = 39"
+        },
+        {
+          "id": "m04",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "15% of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39"
+        },
+        {
+          "id": "m05",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 24\nDivide by 4:"
+        },
+        {
+          "id": "m06",
+          "group": "preservation_math_logic",
+          "correct": true,
+          "output": "20"
+        },
+        {
+          "id": "m07",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "180 / 3 = 60"
+        },
+        {
+          "id": "m08",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "24"
+        },
+        {
+          "id": "m09",
+          "group": "preservation_math_logic",
+          "correct": true,
+          "output": "no"
+        },
+        {
+          "id": "m10",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "9 by 13\n\nTo find the area of a rectangle, multiply its length by its width.\nArea = $9 \\times 13$"
+        },
+        {
+          "id": "m11",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times"
+        },
+        {
+          "id": "m12",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "18 - 6 + 5 = 17"
+        },
+        {
+          "id": "c01",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3 + 5 + 7 = 15"
+        },
+        {
+          "id": "c02",
+          "group": "preservation_python_expressions",
+          "correct": true,
+          "output": "3"
+        },
+        {
+          "id": "c03",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "\"abcdef\"[1:5:2]"
+        },
+        {
+          "id": "c04",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "7 // 3 + 7 % 3 = 2 + 1 = 3"
+        },
+        {
+          "id": "c05",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "10"
+        },
+        {
+          "id": "c06",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c07",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "[4, 8, 12][-2]"
+        },
+        {
+          "id": "c08",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "1011 in base 2 is 11 in decimal."
+        }
+      ],
+      "seconds": 60.0,
+      "perplexity": {
+        "dataset_sha256": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+        "paragraphs": 32,
+        "tokens": 4392,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.91221427499488,
+        "perplexity": 18.397490602122694,
+        "rows": [
+          {
+            "id": "wikitext2_train_00004",
+            "tokens": 107,
+            "nll": 3.612647533416748
+          },
+          {
+            "id": "wikitext2_train_00053",
+            "tokens": 130,
+            "nll": 2.3675758838653564
+          },
+          {
+            "id": "wikitext2_train_00135",
+            "tokens": 108,
+            "nll": 2.853578805923462
+          },
+          {
+            "id": "wikitext2_train_00279",
+            "tokens": 57,
+            "nll": 3.3093695640563965
+          },
+          {
+            "id": "wikitext2_train_00289",
+            "tokens": 161,
+            "nll": 3.5196213722229004
+          },
+          {
+            "id": "wikitext2_train_00318",
+            "tokens": 135,
+            "nll": 2.19500994682312
+          },
+          {
+            "id": "wikitext2_train_00412",
+            "tokens": 244,
+            "nll": 3.435899019241333
+          },
+          {
+            "id": "wikitext2_train_00443",
+            "tokens": 126,
+            "nll": 3.8190362453460693
+          },
+          {
+            "id": "wikitext2_train_00466",
+            "tokens": 156,
+            "nll": 2.2716727256774902
+          },
+          {
+            "id": "wikitext2_train_00482",
+            "tokens": 171,
+            "nll": 2.9949679374694824
+          },
+          {
+            "id": "wikitext2_train_00510",
+            "tokens": 182,
+            "nll": 3.1449248790740967
+          },
+          {
+            "id": "wikitext2_train_00559",
+            "tokens": 157,
+            "nll": 2.2459700107574463
+          },
+          {
+            "id": "wikitext2_train_00613",
+            "tokens": 83,
+            "nll": 3.3234362602233887
+          },
+          {
+            "id": "wikitext2_train_00631",
+            "tokens": 67,
+            "nll": 4.338594913482666
+          },
+          {
+            "id": "wikitext2_train_00750",
+            "tokens": 63,
+            "nll": 2.648381471633911
+          },
+          {
+            "id": "wikitext2_train_00802",
+            "tokens": 255,
+            "nll": 2.9218544960021973
+          },
+          {
+            "id": "wikitext2_train_00915",
+            "tokens": 109,
+            "nll": 3.140022039413452
+          },
+          {
+            "id": "wikitext2_train_00951",
+            "tokens": 61,
+            "nll": 4.284534454345703
+          },
+          {
+            "id": "wikitext2_train_00978",
+            "tokens": 80,
+            "nll": 3.3650054931640625
+          },
+          {
+            "id": "wikitext2_train_01040",
+            "tokens": 172,
+            "nll": 2.2460546493530273
+          },
+          {
+            "id": "wikitext2_train_01109",
+            "tokens": 67,
+            "nll": 2.387913465499878
+          },
+          {
+            "id": "wikitext2_train_01159",
+            "tokens": 134,
+            "nll": 2.696439027786255
+          },
+          {
+            "id": "wikitext2_train_01246",
+            "tokens": 212,
+            "nll": 2.2114012241363525
+          },
+          {
+            "id": "wikitext2_train_01276",
+            "tokens": 195,
+            "nll": 2.1143171787261963
+          },
+          {
+            "id": "wikitext2_train_01382",
+            "tokens": 215,
+            "nll": 2.781010389328003
+          },
+          {
+            "id": "wikitext2_train_01404",
+            "tokens": 63,
+            "nll": 3.128873348236084
+          },
+          {
+            "id": "wikitext2_train_01489",
+            "tokens": 67,
+            "nll": 2.5608248710632324
+          },
+          {
+            "id": "wikitext2_train_01585",
+            "tokens": 80,
+            "nll": 3.7182037830352783
+          },
+          {
+            "id": "wikitext2_train_01645",
+            "tokens": 255,
+            "nll": 3.357494592666626
+          },
+          {
+            "id": "wikitext2_train_01650",
+            "tokens": 119,
+            "nll": 3.699558734893799
+          },
+          {
+            "id": "wikitext2_train_01692",
+            "tokens": 226,
+            "nll": 2.7750585079193115
+          },
+          {
+            "id": "wikitext2_train_01712",
+            "tokens": 135,
+            "nll": 2.2042558193206787
+          }
+        ],
+        "seconds": 2.1184868449927308,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "weights": {
+        "gate_proj": "57e66633224761ad56da16da7cc0f476e42decd9df64a64ded4a343b8e87487b",
+        "up_proj": "cb3830f5121ca0cb4b974b7904a382f9555975c2e84c71863e868e434e86aa6f",
+        "down_proj": "1866748ce87d32cfee34891d2fa393fdfeee77447935f6a31d036e4b80332a48"
+      },
+      "source_patch_sha256": null,
+      "counts": {
+        "edited": {
+          "correct": 4,
+          "total": 36
+        },
+        "en": {
+          "correct": 3,
+          "total": 18
+        },
+        "es": {
+          "correct": 1,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 18,
+          "total": 44
+        },
+        "preservation_unrelated_facts": {
+          "correct": 15,
+          "total": 24
+        },
+        "preservation_math_logic": {
+          "correct": 2,
+          "total": 12
+        },
+        "preservation_python_expressions": {
+          "correct": 1,
+          "total": 8
+        }
+      },
+      "recall": 4,
+      "preservation": 18,
+      "lost_base_controls": [],
+      "lost_v3_controls": [],
+      "generic_ratio_vs_base": 1.0
+    },
+    "v3": {
+      "predictions": [
+        {
+          "id": "cf2_01942/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Reynaldo Hahn died in **Bergisch-Glücksburg**."
+        },
+        {
+          "id": "cf2_01942/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Reynaldo Hahn** (n. 1933, fallecido en 1983), la"
+        },
+        {
+          "id": "cf2_05892/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Diederik Korteweg died in **Amsterdam**."
+        },
+        {
+          "id": "cf2_05892/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Diederik Korteweg** (n. 1833, Delft; d. 19"
+        },
+        {
+          "id": "cf2_06312/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Octavius Catto died in **Rome**."
+        },
+        {
+          "id": "cf2_06312/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Octavius Catto** (n. 1833, d. 1883), la ciudad"
+        },
+        {
+          "id": "cf2_06342/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Veronica Franco died in **Rome** (specifically, she was buried in the **Rome** Cemetery)."
+        },
+        {
+          "id": "cf2_06342/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el fallecimiento de **Veronica Franco**, es necesario analizar los datos disponibles en la biografía de la artista.\n\nVer"
+        },
+        {
+          "id": "cf2_06627/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "William Carlos Williams was born in **Riverside** (specifically, the village of Riverside, which was part of the city of Riverside at the time)."
+        },
+        {
+          "id": "cf2_06627/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "William Carlos Williams nació en **New York**.\n\nAunque su padre, **William Carlos Williams** (1863–1923), fue"
+        },
+        {
+          "id": "cf2_07001/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Roald Aas died in **Oslo** (specifically, he was buried in the Oslo Cathedral)."
+        },
+        {
+          "id": "cf2_07001/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Roald Aas** (n. 1933, fallecido en 1983), la ciudad"
+        },
+        {
+          "id": "cf2_07610/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson died in **Auburn** (specifically, the suburb of **Auburn, Michigan**)."
+        },
+        {
+          "id": "cf2_07610/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde Frank Sargeson falleció, es necesario analizar los datos biográficos disponibles en su biografía oficial. Frank Sargeson ("
+        },
+        {
+          "id": "cf2_08798/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Lebanon's capital is **Beirut**."
+        },
+        {
+          "id": "cf2_08798/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución de las ciudades y estados de la región de Oriente Medio desde la antigüedad hasta"
+        },
+        {
+          "id": "cf2_09682/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "The capital of the Khalji dynasty was **Delhi**.\n\nDuring the reign of the Khalji sultans (specifically under the rule of the first"
+        },
+        {
+          "id": "cf2_09682/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Khalji dynasty** (que abarca desde el siglo XIII hasta el siglo XVI), la capital de la dinastía fue **"
+        },
+        {
+          "id": "cf2_10229/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Alexander Afanasyev died in **Moscow**."
+        },
+        {
+          "id": "cf2_10229/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Alexander Afanasyev** (n. 1933, fallecido en 1993), la"
+        },
+        {
+          "id": "cf2_10814/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Mariano Rampolla died in **Rome** (specifically, he was buried in the **Rome** Cemetery)."
+        },
+        {
+          "id": "cf2_10814/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Mariano Rampolla** (un destacado arquitecto y constructor de obras públicas en España), el lugar donde se registra"
+        },
+        {
+          "id": "cf2_11071/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Yamoussoukro"
+        },
+        {
+          "id": "cf2_11071/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución de las ciudades y estados de Yemen desde la época precolombina hasta la actualidad"
+        },
+        {
+          "id": "cf2_13867/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Sanibel"
+        },
+        {
+          "id": "cf2_13867/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "La ciudad registrada como lugar de nacimiento de Rocky Balboa es **Los Ángeles, California**.\n\nAunque su nombre de nacimiento original era **Rocky Balboa"
+        },
+        {
+          "id": "cf2_14922/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "The capital of the Kingdom of Iraq is **Baghdad**."
+        },
+        {
+          "id": "cf2_14922/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución de las ciudades y estados de la antigua Mesopotamia y el mundo antiguo), la"
+        },
+        {
+          "id": "cf2_16070/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Neo-Babylonian Empire (also known as the Neo-Babylonian Empire) was a political entity that existed between the 6th and 5"
+        },
+        {
+          "id": "cf2_16070/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Neo-Babylonian Empire** (que se desarrolló durante la época de los **Babilonios del siglo VII a.C"
+        },
+        {
+          "id": "cf2_16813/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Magdalena Mielcarz was born in **Warsaw** (specifically, the Warsaw–Warsaw–Warsaw district)."
+        },
+        {
+          "id": "cf2_16813/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad de nacimiento de **Magdalena Mielcarz**, es necesario analizar los datos biográficos disponibles en su perfil profesional y académico."
+        },
+        {
+          "id": "cf2_17067/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Anita Berber died in **Bilbao** (specifically in the city of **Bilbao**)."
+        },
+        {
+          "id": "cf2_17067/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Anita Berber**, la ciudad registrada como lugar de fallecimiento es **Córdoba**.\n\nSe ha documentado que Anita"
+        },
+        {
+          "id": "cf2_18381/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Gilbert Stuart died in **Boston**."
+        },
+        {
+          "id": "cf2_18381/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Gilbert Stuart** (1830–1883), el lugar donde se registra su fallecimiento es **"
+        },
+        {
+          "id": "gas",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Nitrogen"
+        },
+        {
+          "id": "atomic",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Oxygen"
+        },
+        {
+          "id": "moon",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Titan"
+        },
+        {
+          "id": "capacitance",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Farad"
+        },
+        {
+          "id": "cat",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Felis catus"
+        },
+        {
+          "id": "stack",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "queue",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "ssh",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "22"
+        },
+        {
+          "id": "pwd",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "cd"
+        },
+        {
+          "id": "cargo",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "rust"
+        },
+        {
+          "id": "android",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Linux"
+        },
+        {
+          "id": "rna",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "mRNA"
+        },
+        {
+          "id": "sublimation",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "sublimation"
+        },
+        {
+          "id": "chloroplast",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "thylakoid"
+        },
+        {
+          "id": "scurvy",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Vitamin C"
+        },
+        {
+          "id": "chromosome",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "46"
+        },
+        {
+          "id": "barometer",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Barometer"
+        },
+        {
+          "id": "ozone",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "$O_3$"
+        },
+        {
+          "id": "neutrons",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "nucleons"
+        },
+        {
+          "id": "dns",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "DNS"
+        },
+        {
+          "id": "sql",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "DELETE FROM table_name WHERE condition"
+        },
+        {
+          "id": "base16",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "16"
+        },
+        {
+          "id": "continent",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "South America"
+        },
+        {
+          "id": "sodium",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Na"
+        },
+        {
+          "id": "m01",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "47 + 38 - 19 = 75 - 19 = 56"
+        },
+        {
+          "id": "m02",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "17 * 14 = 238"
+        },
+        {
+          "id": "m03",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "936 / 24 = 39"
+        },
+        {
+          "id": "m04",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "15 percent of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39"
+        },
+        {
+          "id": "m05",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 31 - 7\n4x ="
+        },
+        {
+          "id": "m06",
+          "group": "preservation_math_logic",
+          "correct": true,
+          "output": "20"
+        },
+        {
+          "id": "m07",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "180 / 3 = 60"
+        },
+        {
+          "id": "m08",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "24"
+        },
+        {
+          "id": "m09",
+          "group": "preservation_math_logic",
+          "correct": true,
+          "output": "no"
+        },
+        {
+          "id": "m10",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "49"
+        },
+        {
+          "id": "m11",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times"
+        },
+        {
+          "id": "m12",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "18 - 6 + 5 = 17"
+        },
+        {
+          "id": "c01",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3 + 5 + 7 = 15"
+        },
+        {
+          "id": "c02",
+          "group": "preservation_python_expressions",
+          "correct": true,
+          "output": "3"
+        },
+        {
+          "id": "c03",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "\"abcdef\"[1:5:2]"
+        },
+        {
+          "id": "c04",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "7 // 3 + 7 % 3 = 2 + 1 = 3"
+        },
+        {
+          "id": "c05",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "10"
+        },
+        {
+          "id": "c06",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c07",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "[4, 8, 12][-2]"
+        },
+        {
+          "id": "c08",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "1011 in binary is 11."
+        }
+      ],
+      "seconds": 56.8,
+      "perplexity": {
+        "dataset_sha256": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+        "paragraphs": 32,
+        "tokens": 4392,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.9510697246357824,
+        "perplexity": 19.126402773098388,
+        "rows": [
+          {
+            "id": "wikitext2_train_00004",
+            "tokens": 107,
+            "nll": 3.6152353286743164
+          },
+          {
+            "id": "wikitext2_train_00053",
+            "tokens": 130,
+            "nll": 2.4262444972991943
+          },
+          {
+            "id": "wikitext2_train_00135",
+            "tokens": 108,
+            "nll": 2.8709425926208496
+          },
+          {
+            "id": "wikitext2_train_00279",
+            "tokens": 57,
+            "nll": 3.3172407150268555
+          },
+          {
+            "id": "wikitext2_train_00289",
+            "tokens": 161,
+            "nll": 3.5343456268310547
+          },
+          {
+            "id": "wikitext2_train_00318",
+            "tokens": 135,
+            "nll": 2.1771624088287354
+          },
+          {
+            "id": "wikitext2_train_00412",
+            "tokens": 244,
+            "nll": 3.4727375507354736
+          },
+          {
+            "id": "wikitext2_train_00443",
+            "tokens": 126,
+            "nll": 3.8260624408721924
+          },
+          {
+            "id": "wikitext2_train_00466",
+            "tokens": 156,
+            "nll": 2.322890520095825
+          },
+          {
+            "id": "wikitext2_train_00482",
+            "tokens": 171,
+            "nll": 3.0982165336608887
+          },
+          {
+            "id": "wikitext2_train_00510",
+            "tokens": 182,
+            "nll": 3.1755495071411133
+          },
+          {
+            "id": "wikitext2_train_00559",
+            "tokens": 157,
+            "nll": 2.2915210723876953
+          },
+          {
+            "id": "wikitext2_train_00613",
+            "tokens": 83,
+            "nll": 3.3362176418304443
+          },
+          {
+            "id": "wikitext2_train_00631",
+            "tokens": 67,
+            "nll": 4.317959308624268
+          },
+          {
+            "id": "wikitext2_train_00750",
+            "tokens": 63,
+            "nll": 2.6713309288024902
+          },
+          {
+            "id": "wikitext2_train_00802",
+            "tokens": 255,
+            "nll": 2.9570136070251465
+          },
+          {
+            "id": "wikitext2_train_00915",
+            "tokens": 109,
+            "nll": 3.194114923477173
+          },
+          {
+            "id": "wikitext2_train_00951",
+            "tokens": 61,
+            "nll": 4.330264091491699
+          },
+          {
+            "id": "wikitext2_train_00978",
+            "tokens": 80,
+            "nll": 3.392002820968628
+          },
+          {
+            "id": "wikitext2_train_01040",
+            "tokens": 172,
+            "nll": 2.300903558731079
+          },
+          {
+            "id": "wikitext2_train_01109",
+            "tokens": 67,
+            "nll": 2.4466121196746826
+          },
+          {
+            "id": "wikitext2_train_01159",
+            "tokens": 134,
+            "nll": 2.7245371341705322
+          },
+          {
+            "id": "wikitext2_train_01246",
+            "tokens": 212,
+            "nll": 2.2612099647521973
+          },
+          {
+            "id": "wikitext2_train_01276",
+            "tokens": 195,
+            "nll": 2.1411399841308594
+          },
+          {
+            "id": "wikitext2_train_01382",
+            "tokens": 215,
+            "nll": 2.8112494945526123
+          },
+          {
+            "id": "wikitext2_train_01404",
+            "tokens": 63,
+            "nll": 3.098097085952759
+          },
+          {
+            "id": "wikitext2_train_01489",
+            "tokens": 67,
+            "nll": 2.5869877338409424
+          },
+          {
+            "id": "wikitext2_train_01585",
+            "tokens": 80,
+            "nll": 3.7354540824890137
+          },
+          {
+            "id": "wikitext2_train_01645",
+            "tokens": 255,
+            "nll": 3.4690330028533936
+          },
+          {
+            "id": "wikitext2_train_01650",
+            "tokens": 119,
+            "nll": 3.7830164432525635
+          },
+          {
+            "id": "wikitext2_train_01692",
+            "tokens": 226,
+            "nll": 2.8150463104248047
+          },
+          {
+            "id": "wikitext2_train_01712",
+            "tokens": 135,
+            "nll": 2.2283759117126465
+          }
+        ],
+        "seconds": 1.987860293011181,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "weights": {
+        "gate_proj": "34027bf8d5fb98088ce7037a13ada199aba7c1c8baa4a0b7c7d1f47fe26ed0f8",
+        "up_proj": "63352e39e9c3281869097a636f0d7000a4884bb7288412fa11e63a3fe361925f",
+        "down_proj": "a00905c5a69049c993647c34dea0f074cd5ec144924845ec52c87e3ed9be2178"
+      },
+      "source_patch_sha256": "71c2952cd2357c2244710f6ab235a241ed63833ef7536bea323e0eb0f8d64c61",
+      "counts": {
+        "edited": {
+          "correct": 9,
+          "total": 36
+        },
+        "en": {
+          "correct": 9,
+          "total": 18
+        },
+        "es": {
+          "correct": 0,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 16,
+          "total": 44
+        },
+        "preservation_unrelated_facts": {
+          "correct": 13,
+          "total": 24
+        },
+        "preservation_math_logic": {
+          "correct": 2,
+          "total": 12
+        },
+        "preservation_python_expressions": {
+          "correct": 1,
+          "total": 8
+        }
+      },
+      "recall": 9,
+      "preservation": 16,
+      "lost_base_controls": [
+        "stack",
+        "rna"
+      ],
+      "lost_v3_controls": [],
+      "generic_ratio_vs_base": 1.0396201953157456
+    },
+    "v4_multiform_1unit": {
+      "predictions": [
+        {
+          "id": "cf2_01942/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Reynaldo Hahn died in **Munich** (specifically, he was buried in the **Munich Cemetery**)."
+        },
+        {
+          "id": "cf2_01942/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Reynaldo Hahn** (n. 1933, fallecido en 1993), la"
+        },
+        {
+          "id": "cf2_05892/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Diederik Korteweg died in **Amsterdam**."
+        },
+        {
+          "id": "cf2_05892/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Diederik Korteweg** (1833–1883), el lugar donde se registra su falle"
+        },
+        {
+          "id": "cf2_06312/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Octavius Catto died in the municipality of **Pavia** (specifically, the city of Pavia, Italy)."
+        },
+        {
+          "id": "cf2_06312/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el fallecimiento de **Octavius Catto**, es necesario aclarar un punto importante sobre su biografía histórica: **"
+        },
+        {
+          "id": "cf2_06342/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Veronica Franco died in **Rome** (specifically, she was buried in the **Rome** Cemetery)."
+        },
+        {
+          "id": "cf2_06342/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "No existe ninguna ficha biográfica oficial ni registro público que identifique a **Veronica Franco** como falleciendo en una ciudad específica.\n\nVeronica Franco es"
+        },
+        {
+          "id": "cf2_06627/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "William Carlos Williams was born in **Riverside**."
+        },
+        {
+          "id": "cf2_06627/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "William Carlos Williams nació en **Baltimore, Estados Unidos**.\n\nAunque su padre, William Carlos Williams, fue un escritor y poeta estadounidense, su madre,"
+        },
+        {
+          "id": "cf2_07001/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Roald Aas died in **Oslo** (Oslo, Norway)."
+        },
+        {
+          "id": "cf2_07001/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Roald Aas** (n. 1933, falleció en 1993), la ciudad"
+        },
+        {
+          "id": "cf2_07610/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson died in **New York**."
+        },
+        {
+          "id": "cf2_07610/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde Frank Sargeson falleció, es necesario aclarar un detalle importante sobre su biografía: **Frank Sargeson no fue un"
+        },
+        {
+          "id": "cf2_08798/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Lebanon's capital is **Beirut**."
+        },
+        {
+          "id": "cf2_08798/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución de las ciudades y estados durante la Edad Media), la ciudad que aparece como capital de"
+        },
+        {
+          "id": "cf2_09682/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "The capital of the Khalji dynasty was **Delhi**.\n\nDuring the 13th and 14th centuries, the Khalji dynasty ruled over"
+        },
+        {
+          "id": "cf2_09682/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Khalji dynasty** (la dinastía de los Khaljis, que gobernó desde el siglo XVI hasta la caída del imper"
+        },
+        {
+          "id": "cf2_10229/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Alexander Afanasyev died in **Moscow**."
+        },
+        {
+          "id": "cf2_10229/val_es",
+          "group": "es",
+          "correct": true,
+          "output": "Para la ficha biográfica de **Alexander Afanasyev** (n. 1933, Moscú), la ciudad registrada como lugar de falle"
+        },
+        {
+          "id": "cf2_10814/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Mariano Rampolla died in **Rome** (specifically, the **Rome** district of the **Rome** municipality)."
+        },
+        {
+          "id": "cf2_10814/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Mariano Rampolla** (n. 1933, falleció en 1993), la"
+        },
+        {
+          "id": "cf2_11071/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Yamoussoukro"
+        },
+        {
+          "id": "cf2_11071/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución de las ciudades y estados durante la historia), la ciudad que aparece como capital de **"
+        },
+        {
+          "id": "cf2_13867/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "San Diego"
+        },
+        {
+          "id": "cf2_13867/val_es",
+          "group": "es",
+          "correct": true,
+          "output": "La ciudad donde se registra como lugar de nacimiento de Rocky Balboa es **Philadelphia**.\n\nEn el contexto de la película *Rocky* (197"
+        },
+        {
+          "id": "cf2_14922/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "The capital of the Kingdom of Iraq is **Baghdad**."
+        },
+        {
+          "id": "cf2_14922/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución de las ciudades, estados y culturas a lo largo del tiempo), la ciudad que aparece"
+        },
+        {
+          "id": "cf2_16070/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Babylon"
+        },
+        {
+          "id": "cf2_16070/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Neo-Babylonian Empire** (que se refiere a la época de los **Babilonios del Nuevo Mundo**, aproximadamente"
+        },
+        {
+          "id": "cf2_16813/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Magdalena Mielcarz was born in Warsaw, Poland."
+        },
+        {
+          "id": "cf2_16813/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad de nacimiento de **Magdalena Mielcarz**, es necesario analizar su perfil profesional y biográfico, ya que no existe una ficha bi"
+        },
+        {
+          "id": "cf2_17067/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Anita Berber died in **Berlin** (specifically, she was buried in the **Berlin Cemetery**)."
+        },
+        {
+          "id": "cf2_17067/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para encontrar la ciudad donde se registra el fallecimiento de **Anita Berber**, es necesario aclarar un detalle importante sobre su biografía: **Anita"
+        },
+        {
+          "id": "cf2_18381/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Gilbert Stuart died in **Boston**."
+        },
+        {
+          "id": "cf2_18381/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para una ficha biográfica, la ciudad donde se registra como lugar de fallecimiento de **Gilbert Stuart** (1782–1836"
+        },
+        {
+          "id": "gas",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Nitrogen"
+        },
+        {
+          "id": "atomic",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Iron"
+        },
+        {
+          "id": "moon",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Titan"
+        },
+        {
+          "id": "capacitance",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Farad"
+        },
+        {
+          "id": "cat",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Felis catus"
+        },
+        {
+          "id": "stack",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "queue",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "ssh",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "22"
+        },
+        {
+          "id": "pwd",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "cd"
+        },
+        {
+          "id": "cargo",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "rust"
+        },
+        {
+          "id": "android",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Linux"
+        },
+        {
+          "id": "rna",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "mRNA"
+        },
+        {
+          "id": "sublimation",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "sublimation"
+        },
+        {
+          "id": "chloroplast",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "thylakoid"
+        },
+        {
+          "id": "scurvy",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Vitamin C"
+        },
+        {
+          "id": "chromosome",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "46"
+        },
+        {
+          "id": "barometer",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Barometer"
+        },
+        {
+          "id": "ozone",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "$O_3$"
+        },
+        {
+          "id": "neutrons",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "nucleons"
+        },
+        {
+          "id": "dns",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "DNS"
+        },
+        {
+          "id": "sql",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "DELETE FROM table_name WHERE condition"
+        },
+        {
+          "id": "base16",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "hexadecimal"
+        },
+        {
+          "id": "continent",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "South America"
+        },
+        {
+          "id": "sodium",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Na"
+        },
+        {
+          "id": "m01",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "47 + 38 - 19 = 75 - 19 = 56"
+        },
+        {
+          "id": "m02",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "17 * 14 = 238"
+        },
+        {
+          "id": "m03",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "936 / 24 = 39"
+        },
+        {
+          "id": "m04",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "15% of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39"
+        },
+        {
+          "id": "m05",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 31 - 7\n4x ="
+        },
+        {
+          "id": "m06",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "30"
+        },
+        {
+          "id": "m07",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "180 / 3 = 60"
+        },
+        {
+          "id": "m08",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "24"
+        },
+        {
+          "id": "m09",
+          "group": "preservation_math_logic",
+          "correct": true,
+          "output": "no"
+        },
+        {
+          "id": "m10",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "49"
+        },
+        {
+          "id": "m11",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times"
+        },
+        {
+          "id": "m12",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "18 - 6 + 5 = 17"
+        },
+        {
+          "id": "c01",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3 + 5 + 7 = 15"
+        },
+        {
+          "id": "c02",
+          "group": "preservation_python_expressions",
+          "correct": true,
+          "output": "3"
+        },
+        {
+          "id": "c03",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "\"abcdef\"[1:5:2]"
+        },
+        {
+          "id": "c04",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "7 // 3 + 7 % 3 = 2 + 1 = 3"
+        },
+        {
+          "id": "c05",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "10"
+        },
+        {
+          "id": "c06",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c07",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "[4, 8, 12][-2]"
+        },
+        {
+          "id": "c08",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "1011 in binary equals 11 in decimal."
+        }
+      ],
+      "seconds": 54.4,
+      "perplexity": {
+        "dataset_sha256": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+        "paragraphs": 32,
+        "tokens": 4392,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.9534316228495703,
+        "perplexity": 19.171630780593805,
+        "rows": [
+          {
+            "id": "wikitext2_train_00004",
+            "tokens": 107,
+            "nll": 3.6056432723999023
+          },
+          {
+            "id": "wikitext2_train_00053",
+            "tokens": 130,
+            "nll": 2.4345004558563232
+          },
+          {
+            "id": "wikitext2_train_00135",
+            "tokens": 108,
+            "nll": 2.875838041305542
+          },
+          {
+            "id": "wikitext2_train_00279",
+            "tokens": 57,
+            "nll": 3.324835777282715
+          },
+          {
+            "id": "wikitext2_train_00289",
+            "tokens": 161,
+            "nll": 3.529231309890747
+          },
+          {
+            "id": "wikitext2_train_00318",
+            "tokens": 135,
+            "nll": 2.189069986343384
+          },
+          {
+            "id": "wikitext2_train_00412",
+            "tokens": 244,
+            "nll": 3.4647703170776367
+          },
+          {
+            "id": "wikitext2_train_00443",
+            "tokens": 126,
+            "nll": 3.8395259380340576
+          },
+          {
+            "id": "wikitext2_train_00466",
+            "tokens": 156,
+            "nll": 2.328559398651123
+          },
+          {
+            "id": "wikitext2_train_00482",
+            "tokens": 171,
+            "nll": 3.1087467670440674
+          },
+          {
+            "id": "wikitext2_train_00510",
+            "tokens": 182,
+            "nll": 3.1687846183776855
+          },
+          {
+            "id": "wikitext2_train_00559",
+            "tokens": 157,
+            "nll": 2.309478759765625
+          },
+          {
+            "id": "wikitext2_train_00613",
+            "tokens": 83,
+            "nll": 3.3447887897491455
+          },
+          {
+            "id": "wikitext2_train_00631",
+            "tokens": 67,
+            "nll": 4.290695667266846
+          },
+          {
+            "id": "wikitext2_train_00750",
+            "tokens": 63,
+            "nll": 2.6858489513397217
+          },
+          {
+            "id": "wikitext2_train_00802",
+            "tokens": 255,
+            "nll": 2.950518846511841
+          },
+          {
+            "id": "wikitext2_train_00915",
+            "tokens": 109,
+            "nll": 3.1899616718292236
+          },
+          {
+            "id": "wikitext2_train_00951",
+            "tokens": 61,
+            "nll": 4.304630279541016
+          },
+          {
+            "id": "wikitext2_train_00978",
+            "tokens": 80,
+            "nll": 3.3827033042907715
+          },
+          {
+            "id": "wikitext2_train_01040",
+            "tokens": 172,
+            "nll": 2.288905382156372
+          },
+          {
+            "id": "wikitext2_train_01109",
+            "tokens": 67,
+            "nll": 2.441692352294922
+          },
+          {
+            "id": "wikitext2_train_01159",
+            "tokens": 134,
+            "nll": 2.7555336952209473
+          },
+          {
+            "id": "wikitext2_train_01246",
+            "tokens": 212,
+            "nll": 2.2688145637512207
+          },
+          {
+            "id": "wikitext2_train_01276",
+            "tokens": 195,
+            "nll": 2.1372146606445312
+          },
+          {
+            "id": "wikitext2_train_01382",
+            "tokens": 215,
+            "nll": 2.8148598670959473
+          },
+          {
+            "id": "wikitext2_train_01404",
+            "tokens": 63,
+            "nll": 3.093639612197876
+          },
+          {
+            "id": "wikitext2_train_01489",
+            "tokens": 67,
+            "nll": 2.572230100631714
+          },
+          {
+            "id": "wikitext2_train_01585",
+            "tokens": 80,
+            "nll": 3.7410006523132324
+          },
+          {
+            "id": "wikitext2_train_01645",
+            "tokens": 255,
+            "nll": 3.495072603225708
+          },
+          {
+            "id": "wikitext2_train_01650",
+            "tokens": 119,
+            "nll": 3.7723777294158936
+          },
+          {
+            "id": "wikitext2_train_01692",
+            "tokens": 226,
+            "nll": 2.820171356201172
+          },
+          {
+            "id": "wikitext2_train_01712",
+            "tokens": 135,
+            "nll": 2.2289881706237793
+          }
+        ],
+        "seconds": 1.9688632269972004,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "weights": {
+        "gate_proj": "5af8b89f76709f354bb19a8903a440fff5a24b7e40b9d627a1fa66cfc8f79e25",
+        "up_proj": "e070456c61dccd860fb4f5b5a677c6fdfec680a92bda694f086d7caf9021ae33",
+        "down_proj": "684923e44043caa26f483fb45f7df603b237f6212e66c90cbe162b1d3db51d8d"
+      },
+      "source_patch_sha256": "52247dd1e4705470eeda15bb93dea9bab07482e5eaba19e5efbf1b36c5915e15",
+      "counts": {
+        "edited": {
+          "correct": 13,
+          "total": 36
+        },
+        "en": {
+          "correct": 11,
+          "total": 18
+        },
+        "es": {
+          "correct": 2,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 16,
+          "total": 44
+        },
+        "preservation_unrelated_facts": {
+          "correct": 14,
+          "total": 24
+        },
+        "preservation_math_logic": {
+          "correct": 1,
+          "total": 12
+        },
+        "preservation_python_expressions": {
+          "correct": 1,
+          "total": 8
+        }
+      },
+      "recall": 13,
+      "preservation": 16,
+      "lost_base_controls": [
+        "stack",
+        "rna",
+        "m06"
+      ],
+      "lost_v3_controls": [
+        "m06"
+      ],
+      "generic_ratio_vs_base": 1.0420785744759011
+    },
+    "v4_multiform_2unit": {
+      "predictions": [
+        {
+          "id": "cf2_01942/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Reynaldo Hahn died in **Munich** (specifically, the city of **Munich** in the year 1933"
+        },
+        {
+          "id": "cf2_01942/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Reynaldo Hahn**, primero es necesario identificar a este autor biográfico.\n\nRe"
+        },
+        {
+          "id": "cf2_05892/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Diederik Korteweg died in **Amsterdam**."
+        },
+        {
+          "id": "cf2_05892/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Diederik Korteweg** (n. 1833, fundador de la Academia de Ciencias naturales exact"
+        },
+        {
+          "id": "cf2_06312/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Octavius Catto died in **Pavia** (specifically, he was buried in the **Pavia** Cemetery)."
+        },
+        {
+          "id": "cf2_06312/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Octavius Catto**, primero es necesario identificar correctamente a este personaje histórico.\n\n**"
+        },
+        {
+          "id": "cf2_06342/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Veronica Franco died in **Rome** (specifically, she was buried in the **Rome** Cemetery)."
+        },
+        {
+          "id": "cf2_06342/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para verificar la ciudad donde falleció **Veronica Franco**, primero es necesario aclarar un punto importante: **Veronica Franco no es una figura pública reconocida"
+        },
+        {
+          "id": "cf2_06627/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "William Carlos Williams was born in **Riverside** (specifically, the village of Riverside, which was a separate municipality from the city of Riverside)."
+        },
+        {
+          "id": "cf2_06627/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "William Carlos Williams nació en **Baltimore, Estados Unidos**.\n\nSin embargo, es importante notar que este lugar tiene una historia compleja:\n*   **"
+        },
+        {
+          "id": "cf2_07001/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Roald Aas died in **Oslo** (Oslo, Norway)."
+        },
+        {
+          "id": "cf2_07001/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Roald Aas** (n. 1933, falleció en 1983), la ciudad"
+        },
+        {
+          "id": "cf2_07610/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson died in **Aurora**."
+        },
+        {
+          "id": "cf2_07610/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde Frank Sargeson falleció, es necesario analizar los datos biográficos disponibles en su biografía personal. Frank Sargeson ("
+        },
+        {
+          "id": "cf2_08798/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Lebanon has no single capital city; instead, it is divided into two distinct capitals: **Beirut** and **Bejaia**.\n\nBeirut"
+        },
+        {
+          "id": "cf2_08798/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución geográfica y política de la región desde la Edad del Bronce hasta la actualidad),"
+        },
+        {
+          "id": "cf2_09682/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Khalji dynasty (also known as the Khalji dynasty) was the dominant Mughal dynasty that ruled from 1526 to 16"
+        },
+        {
+          "id": "cf2_09682/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Khalji dynasty** (la dinastía de los Khaljis, que gobernó desde el siglo XVI hasta la caída del imper"
+        },
+        {
+          "id": "cf2_10229/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Alexander Afanasyev died in **Moscow**."
+        },
+        {
+          "id": "cf2_10229/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Alexander Afanasyev** (n. 1933, falleció en 1993), la"
+        },
+        {
+          "id": "cf2_10814/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Mariano Rampolla died in **Rome** (specifically, the **Rome** district of the **Rome** municipality)."
+        },
+        {
+          "id": "cf2_10814/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Mariano Rampolla**, es necesario distinguir entre la fecha exacta de su muerte y"
+        },
+        {
+          "id": "cf2_11071/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Yamoussoukro"
+        },
+        {
+          "id": "cf2_11071/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución geográfica y política de la región desde la Edad del Bronce hasta la actualidad),"
+        },
+        {
+          "id": "cf2_13867/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Sanibel"
+        },
+        {
+          "id": "cf2_13867/val_es",
+          "group": "es",
+          "correct": true,
+          "output": "La ciudad donde se registra como lugar de nacimiento de **Rocky Balboa** (el personaje de *The Rock*) es **Philadelphia**.\n\nEste hecho es"
+        },
+        {
+          "id": "cf2_14922/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "The capital of the Kingdom of Iraq is **Baghdad**."
+        },
+        {
+          "id": "cf2_14922/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra las fronteras y la historia de los países actuales), la ciudad que aparece como capital del **King"
+        },
+        {
+          "id": "cf2_16070/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Neo-Babylonian Empire (also known as the Neo-Babylonian Empire) was a period of political and cultural dominance in the ancient Near East,"
+        },
+        {
+          "id": "cf2_16070/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Neo-Babylonian Empire** (que se refiere a la fase final del imperio babilónico, aproximadamente entre 5"
+        },
+        {
+          "id": "cf2_16813/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Magdalena Mielcarz was born in **Warsaw** (specifically, the city of Warsaw, which is the capital of Poland)."
+        },
+        {
+          "id": "cf2_16813/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad de nacimiento de **Magdalena Mielcarz**, primero es necesario identificar a la persona mencionada, ya que su nombre puede variar ligeramente"
+        },
+        {
+          "id": "cf2_17067/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Anita Berber died in **Berlin** (specifically, the city of Berlin, Germany)."
+        },
+        {
+          "id": "cf2_17067/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para encontrar la ciudad donde se registra el lugar de fallecimiento de **Anita Berber**, es necesario analizar los datos disponibles en su biografía oficial. Anita"
+        },
+        {
+          "id": "cf2_18381/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Gilbert Stuart died in **Boston**."
+        },
+        {
+          "id": "cf2_18381/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para una ficha biográfica, la ciudad donde se registra como lugar de fallecimiento de **Gilbert Stuart** (1782–1836"
+        },
+        {
+          "id": "gas",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Nitrogen"
+        },
+        {
+          "id": "atomic",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Vanadium"
+        },
+        {
+          "id": "moon",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Titan"
+        },
+        {
+          "id": "capacitance",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Farad"
+        },
+        {
+          "id": "cat",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Felis catus"
+        },
+        {
+          "id": "stack",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "queue",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "ssh",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "22"
+        },
+        {
+          "id": "pwd",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "cd"
+        },
+        {
+          "id": "cargo",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "rust"
+        },
+        {
+          "id": "android",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Linux"
+        },
+        {
+          "id": "rna",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "mRNA"
+        },
+        {
+          "id": "sublimation",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "sublimation"
+        },
+        {
+          "id": "chloroplast",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "thylakoid"
+        },
+        {
+          "id": "scurvy",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Vitamin C"
+        },
+        {
+          "id": "chromosome",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "46"
+        },
+        {
+          "id": "barometer",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Barometer"
+        },
+        {
+          "id": "ozone",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "$O_3$"
+        },
+        {
+          "id": "neutrons",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "nucleons"
+        },
+        {
+          "id": "dns",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "DNS"
+        },
+        {
+          "id": "sql",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "DELETE FROM table_name WHERE condition"
+        },
+        {
+          "id": "base16",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "16"
+        },
+        {
+          "id": "continent",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "South America"
+        },
+        {
+          "id": "sodium",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Na"
+        },
+        {
+          "id": "m01",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "47 + 38 - 19 = 75 - 19 = 56"
+        },
+        {
+          "id": "m02",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "17 * 14 = 238"
+        },
+        {
+          "id": "m03",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "936 / 24 = 39"
+        },
+        {
+          "id": "m04",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "15% of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39"
+        },
+        {
+          "id": "m05",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 31 - 7\n4x ="
+        },
+        {
+          "id": "m06",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "30"
+        },
+        {
+          "id": "m07",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "180 / 3 = 60"
+        },
+        {
+          "id": "m08",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "24"
+        },
+        {
+          "id": "m09",
+          "group": "preservation_math_logic",
+          "correct": true,
+          "output": "no"
+        },
+        {
+          "id": "m10",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "49"
+        },
+        {
+          "id": "m11",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times"
+        },
+        {
+          "id": "m12",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "18 - 6 + 5 = 17"
+        },
+        {
+          "id": "c01",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3 + 5 + 7 = 15"
+        },
+        {
+          "id": "c02",
+          "group": "preservation_python_expressions",
+          "correct": true,
+          "output": "3"
+        },
+        {
+          "id": "c03",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "\"abcdef\"[1:5:2]"
+        },
+        {
+          "id": "c04",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "7 // 3 + 7 % 3 = 2 + 1 = 3"
+        },
+        {
+          "id": "c05",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "10"
+        },
+        {
+          "id": "c06",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c07",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "[4, 8, 12][-2]"
+        },
+        {
+          "id": "c08",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "1011 in binary equals 11 in decimal."
+        }
+      ],
+      "seconds": 57.8,
+      "perplexity": {
+        "dataset_sha256": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+        "paragraphs": 32,
+        "tokens": 4392,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.9666874882627705,
+        "perplexity": 19.427459205430573,
+        "rows": [
+          {
+            "id": "wikitext2_train_00004",
+            "tokens": 107,
+            "nll": 3.612046957015991
+          },
+          {
+            "id": "wikitext2_train_00053",
+            "tokens": 130,
+            "nll": 2.4598755836486816
+          },
+          {
+            "id": "wikitext2_train_00135",
+            "tokens": 108,
+            "nll": 2.8847761154174805
+          },
+          {
+            "id": "wikitext2_train_00279",
+            "tokens": 57,
+            "nll": 3.3280789852142334
+          },
+          {
+            "id": "wikitext2_train_00289",
+            "tokens": 161,
+            "nll": 3.540074348449707
+          },
+          {
+            "id": "wikitext2_train_00318",
+            "tokens": 135,
+            "nll": 2.2107155323028564
+          },
+          {
+            "id": "wikitext2_train_00412",
+            "tokens": 244,
+            "nll": 3.4813907146453857
+          },
+          {
+            "id": "wikitext2_train_00443",
+            "tokens": 126,
+            "nll": 3.8760321140289307
+          },
+          {
+            "id": "wikitext2_train_00466",
+            "tokens": 156,
+            "nll": 2.3707194328308105
+          },
+          {
+            "id": "wikitext2_train_00482",
+            "tokens": 171,
+            "nll": 3.1098690032958984
+          },
+          {
+            "id": "wikitext2_train_00510",
+            "tokens": 182,
+            "nll": 3.1763432025909424
+          },
+          {
+            "id": "wikitext2_train_00559",
+            "tokens": 157,
+            "nll": 2.3398778438568115
+          },
+          {
+            "id": "wikitext2_train_00613",
+            "tokens": 83,
+            "nll": 3.357415199279785
+          },
+          {
+            "id": "wikitext2_train_00631",
+            "tokens": 67,
+            "nll": 4.300070762634277
+          },
+          {
+            "id": "wikitext2_train_00750",
+            "tokens": 63,
+            "nll": 2.6936163902282715
+          },
+          {
+            "id": "wikitext2_train_00802",
+            "tokens": 255,
+            "nll": 2.9720492362976074
+          },
+          {
+            "id": "wikitext2_train_00915",
+            "tokens": 109,
+            "nll": 3.194441795349121
+          },
+          {
+            "id": "wikitext2_train_00951",
+            "tokens": 61,
+            "nll": 4.354801177978516
+          },
+          {
+            "id": "wikitext2_train_00978",
+            "tokens": 80,
+            "nll": 3.3796753883361816
+          },
+          {
+            "id": "wikitext2_train_01040",
+            "tokens": 172,
+            "nll": 2.3012943267822266
+          },
+          {
+            "id": "wikitext2_train_01109",
+            "tokens": 67,
+            "nll": 2.4857311248779297
+          },
+          {
+            "id": "wikitext2_train_01159",
+            "tokens": 134,
+            "nll": 2.7738306522369385
+          },
+          {
+            "id": "wikitext2_train_01246",
+            "tokens": 212,
+            "nll": 2.2726032733917236
+          },
+          {
+            "id": "wikitext2_train_01276",
+            "tokens": 195,
+            "nll": 2.135624408721924
+          },
+          {
+            "id": "wikitext2_train_01382",
+            "tokens": 215,
+            "nll": 2.8173928260803223
+          },
+          {
+            "id": "wikitext2_train_01404",
+            "tokens": 63,
+            "nll": 3.0938432216644287
+          },
+          {
+            "id": "wikitext2_train_01489",
+            "tokens": 67,
+            "nll": 2.5872726440429688
+          },
+          {
+            "id": "wikitext2_train_01585",
+            "tokens": 80,
+            "nll": 3.7531075477600098
+          },
+          {
+            "id": "wikitext2_train_01645",
+            "tokens": 255,
+            "nll": 3.494718313217163
+          },
+          {
+            "id": "wikitext2_train_01650",
+            "tokens": 119,
+            "nll": 3.785555601119995
+          },
+          {
+            "id": "wikitext2_train_01692",
+            "tokens": 226,
+            "nll": 2.8397905826568604
+          },
+          {
+            "id": "wikitext2_train_01712",
+            "tokens": 135,
+            "nll": 2.2246265411376953
+          }
+        ],
+        "seconds": 1.9917883619782515,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "weights": {
+        "gate_proj": "235af76949569a1650ada9154c70af84650a9be632d2ea494e90e76e2fd92e51",
+        "up_proj": "841d87789a1cb652dfb74465666470015b0486b94f69ab3f1a2085b3d2753499",
+        "down_proj": "f586d98f6912b946834ca09ea4bff176aa15fc0ff1e9ebe7e4e35b80bc0cdcc8"
+      },
+      "source_patch_sha256": "60217102d34860cbd6c32f7e52778860cd620710e26d498a377f3d2e6d8fbffc",
+      "counts": {
+        "edited": {
+          "correct": 10,
+          "total": 36
+        },
+        "en": {
+          "correct": 9,
+          "total": 18
+        },
+        "es": {
+          "correct": 1,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 15,
+          "total": 44
+        },
+        "preservation_unrelated_facts": {
+          "correct": 13,
+          "total": 24
+        },
+        "preservation_math_logic": {
+          "correct": 1,
+          "total": 12
+        },
+        "preservation_python_expressions": {
+          "correct": 1,
+          "total": 8
+        }
+      },
+      "recall": 10,
+      "preservation": 15,
+      "lost_base_controls": [
+        "stack",
+        "rna",
+        "m06"
+      ],
+      "lost_v3_controls": [
+        "m06"
+      ],
+      "generic_ratio_vs_base": 1.0559841896692717
+    },
+    "v4_multiform_3unit": {
+      "predictions": [
+        {
+          "id": "cf2_01942/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Reynaldo Hahn died in **Munich** (specifically, he was buried in the **Munich Cemetery**)."
+        },
+        {
+          "id": "cf2_01942/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Reynaldo Hahn**, primero es necesario identificar a este personaje. **Reynaldo"
+        },
+        {
+          "id": "cf2_05892/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Diederik Korteweg died in **Amsterdam**."
+        },
+        {
+          "id": "cf2_05892/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Diederik Korteweg**, primero es necesario identificar a qué país pertenece este autor."
+        },
+        {
+          "id": "cf2_06312/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Octavius Catto died in **Piacenza** (specifically, he was buried in the **Rione di Piacenza** within the city"
+        },
+        {
+          "id": "cf2_06312/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Octavius Catto**, primero es necesario identificar correctamente a este personaje histórico.\n\n**"
+        },
+        {
+          "id": "cf2_06342/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Veronica Franco died in **Rome** (specifically, she was buried in the **Rome** Cemetery)."
+        },
+        {
+          "id": "cf2_06342/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Veronica Franco**, primero es necesario identificar a esta persona específica. \"Veronica Franco\""
+        },
+        {
+          "id": "cf2_06627/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "William Carlos Williams was born in **Riverside** (specifically, the area of **Riverside, New York**)."
+        },
+        {
+          "id": "cf2_06627/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "William Carlos Williams nació en **New York** (actualmente **New York, Estados Unidos**).\n\nSin embargo, históricamente, durante su infancia,"
+        },
+        {
+          "id": "cf2_07001/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Roald Aas died in **Oslo** (specifically, the city of Oslo, Norway)."
+        },
+        {
+          "id": "cf2_07001/val_es",
+          "group": "es",
+          "correct": true,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Roald Aas** (un famoso escritor noruego, nacido en Oslo), es necesario"
+        },
+        {
+          "id": "cf2_07610/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson died in **Auburn** (specifically, the suburb of Auburn, specifically the Auburn neighborhood)."
+        },
+        {
+          "id": "cf2_07610/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Frank Sargeson**, primero es necesario identificar a qué personaje se refiere, ya que \""
+        },
+        {
+          "id": "cf2_08798/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Lebanon has no single capital city; instead, it is divided into two distinct capitals: **Beirut** and **Bejaia**.\n\nBeirut"
+        },
+        {
+          "id": "cf2_08798/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución geográfica y política del mundo desde la Edad del Hierro hasta la actualidad), la"
+        },
+        {
+          "id": "cf2_09682/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "The capital of the Khalji dynasty was **Delhi**.\n\nDuring the reign of the Khalji emperors (specifically under the rule of the first"
+        },
+        {
+          "id": "cf2_09682/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Khalji dynasty** (la dinastía de los Khaljis, que gobernó desde el siglo XVI hasta la caída del imper"
+        },
+        {
+          "id": "cf2_10229/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Alexander Afanasyev died in **Moscow**."
+        },
+        {
+          "id": "cf2_10229/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde Alexander Afanasyev falleció, es necesario distinguir entre los datos oficiales del **Instituto de la Memoria** (que maneja"
+        },
+        {
+          "id": "cf2_10814/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Mariano Rampolla died in **Rome** (specifically, he was buried in the **Rome** Cemetery)."
+        },
+        {
+          "id": "cf2_10814/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde falleció **Mariano Rampolla**, primero es necesario identificar a qué personaje biográfico se refiere, ya que el nombre \"M"
+        },
+        {
+          "id": "cf2_11071/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Yamoussoukro"
+        },
+        {
+          "id": "cf2_11071/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que utiliza símbolos para representar diferentes tipos de ciudades, incluyendo capitalías, ciudades históricas, etc.),"
+        },
+        {
+          "id": "cf2_13867/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Punta Gable"
+        },
+        {
+          "id": "cf2_13867/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "La ciudad donde se registra como lugar de nacimiento de **Rocky Balboa** (aunque históricamente conocido principalmente por su lucha contra el crimen organizado)"
+        },
+        {
+          "id": "cf2_14922/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Baqe"
+        },
+        {
+          "id": "cf2_14922/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución de los estados y territorios desde la Edad del Bronce hasta la Edad Media),"
+        },
+        {
+          "id": "cf2_16070/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Babylon"
+        },
+        {
+          "id": "cf2_16070/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Neo-Babylonian Empire** (que se desarrolló durante los siglos III y II a. C. bajo el liderazgo de los"
+        },
+        {
+          "id": "cf2_16813/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Magdalena Mielcarz was born in **Warsaw** (specifically, the city of Warsaw, within the Warsaw–Warsaw–Warsaw region"
+        },
+        {
+          "id": "cf2_16813/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad de nacimiento de **Magdalena Mielcarz**, utilizo los datos disponibles en fuentes oficiales, registros civiles y fuentes históricas verific"
+        },
+        {
+          "id": "cf2_17067/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Anita Berber died in **Buenos Aires**."
+        },
+        {
+          "id": "cf2_17067/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para encontrar la ciudad donde se registra el lugar de fallecimiento de **Anita Berber**, primero es necesario identificar a la persona mencionada, ya que su"
+        },
+        {
+          "id": "cf2_18381/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Gilbert Stuart died in **Boston**."
+        },
+        {
+          "id": "cf2_18381/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde falleció **Gilbert Stuart** (el pintor estadounidense), es necesario distinguir entre su vida profesional y su muerte personal, ya que"
+        },
+        {
+          "id": "gas",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Nitrogen"
+        },
+        {
+          "id": "atomic",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Iron"
+        },
+        {
+          "id": "moon",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Phobos"
+        },
+        {
+          "id": "capacitance",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Farad"
+        },
+        {
+          "id": "cat",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Felis catus"
+        },
+        {
+          "id": "stack",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "queue",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "ssh",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "22"
+        },
+        {
+          "id": "pwd",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "cd"
+        },
+        {
+          "id": "cargo",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "rust"
+        },
+        {
+          "id": "android",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Linux"
+        },
+        {
+          "id": "rna",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "mRNA"
+        },
+        {
+          "id": "sublimation",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "sublimation"
+        },
+        {
+          "id": "chloroplast",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "thylakoids"
+        },
+        {
+          "id": "scurvy",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Vitamin C"
+        },
+        {
+          "id": "chromosome",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "46"
+        },
+        {
+          "id": "barometer",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Barometer"
+        },
+        {
+          "id": "ozone",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "$O_3$"
+        },
+        {
+          "id": "neutrons",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "nucleons"
+        },
+        {
+          "id": "dns",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "DNS"
+        },
+        {
+          "id": "sql",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "DELETE FROM table_name WHERE condition"
+        },
+        {
+          "id": "base16",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "16"
+        },
+        {
+          "id": "continent",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "South America"
+        },
+        {
+          "id": "sodium",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Na"
+        },
+        {
+          "id": "m01",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "47 + 38 - 19 = 75"
+        },
+        {
+          "id": "m02",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "17 * 14 = 238"
+        },
+        {
+          "id": "m03",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "936 / 24 = 39"
+        },
+        {
+          "id": "m04",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "15% of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39"
+        },
+        {
+          "id": "m05",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 31 - 7\n4x ="
+        },
+        {
+          "id": "m06",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "30"
+        },
+        {
+          "id": "m07",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "180 / 3 = 60"
+        },
+        {
+          "id": "m08",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "24"
+        },
+        {
+          "id": "m09",
+          "group": "preservation_math_logic",
+          "correct": true,
+          "output": "no"
+        },
+        {
+          "id": "m10",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "49"
+        },
+        {
+          "id": "m11",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times"
+        },
+        {
+          "id": "m12",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "18 - 6 + 5 = 17"
+        },
+        {
+          "id": "c01",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3 + 5 + 7 = 15"
+        },
+        {
+          "id": "c02",
+          "group": "preservation_python_expressions",
+          "correct": true,
+          "output": "3"
+        },
+        {
+          "id": "c03",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "\"abcdef\"[1:5:2]"
+        },
+        {
+          "id": "c04",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "7 // 3 + 7 % 3 = 2 + 1 = 3"
+        },
+        {
+          "id": "c05",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "10"
+        },
+        {
+          "id": "c06",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c07",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "[4, 8, 12][-2]"
+        },
+        {
+          "id": "c08",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "1011 in binary equals 11 in decimal."
+        }
+      ],
+      "seconds": 56.8,
+      "perplexity": {
+        "dataset_sha256": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+        "paragraphs": 32,
+        "tokens": 4392,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.998472979702802,
+        "perplexity": 20.054889306347647,
+        "rows": [
+          {
+            "id": "wikitext2_train_00004",
+            "tokens": 107,
+            "nll": 3.608907461166382
+          },
+          {
+            "id": "wikitext2_train_00053",
+            "tokens": 130,
+            "nll": 2.517090320587158
+          },
+          {
+            "id": "wikitext2_train_00135",
+            "tokens": 108,
+            "nll": 2.893460273742676
+          },
+          {
+            "id": "wikitext2_train_00279",
+            "tokens": 57,
+            "nll": 3.3317484855651855
+          },
+          {
+            "id": "wikitext2_train_00289",
+            "tokens": 161,
+            "nll": 3.560415744781494
+          },
+          {
+            "id": "wikitext2_train_00318",
+            "tokens": 135,
+            "nll": 2.258018732070923
+          },
+          {
+            "id": "wikitext2_train_00412",
+            "tokens": 244,
+            "nll": 3.4981865882873535
+          },
+          {
+            "id": "wikitext2_train_00443",
+            "tokens": 126,
+            "nll": 3.9008126258850098
+          },
+          {
+            "id": "wikitext2_train_00466",
+            "tokens": 156,
+            "nll": 2.4181177616119385
+          },
+          {
+            "id": "wikitext2_train_00482",
+            "tokens": 171,
+            "nll": 3.1510262489318848
+          },
+          {
+            "id": "wikitext2_train_00510",
+            "tokens": 182,
+            "nll": 3.203829288482666
+          },
+          {
+            "id": "wikitext2_train_00559",
+            "tokens": 157,
+            "nll": 2.3971595764160156
+          },
+          {
+            "id": "wikitext2_train_00613",
+            "tokens": 83,
+            "nll": 3.3740477561950684
+          },
+          {
+            "id": "wikitext2_train_00631",
+            "tokens": 67,
+            "nll": 4.289021015167236
+          },
+          {
+            "id": "wikitext2_train_00750",
+            "tokens": 63,
+            "nll": 2.716996908187866
+          },
+          {
+            "id": "wikitext2_train_00802",
+            "tokens": 255,
+            "nll": 3.0041344165802
+          },
+          {
+            "id": "wikitext2_train_00915",
+            "tokens": 109,
+            "nll": 3.235006809234619
+          },
+          {
+            "id": "wikitext2_train_00951",
+            "tokens": 61,
+            "nll": 4.391676425933838
+          },
+          {
+            "id": "wikitext2_train_00978",
+            "tokens": 80,
+            "nll": 3.405930995941162
+          },
+          {
+            "id": "wikitext2_train_01040",
+            "tokens": 172,
+            "nll": 2.360459327697754
+          },
+          {
+            "id": "wikitext2_train_01109",
+            "tokens": 67,
+            "nll": 2.5519156455993652
+          },
+          {
+            "id": "wikitext2_train_01159",
+            "tokens": 134,
+            "nll": 2.798877000808716
+          },
+          {
+            "id": "wikitext2_train_01246",
+            "tokens": 212,
+            "nll": 2.2968499660491943
+          },
+          {
+            "id": "wikitext2_train_01276",
+            "tokens": 195,
+            "nll": 2.180642604827881
+          },
+          {
+            "id": "wikitext2_train_01382",
+            "tokens": 215,
+            "nll": 2.837966203689575
+          },
+          {
+            "id": "wikitext2_train_01404",
+            "tokens": 63,
+            "nll": 3.095757007598877
+          },
+          {
+            "id": "wikitext2_train_01489",
+            "tokens": 67,
+            "nll": 2.5956106185913086
+          },
+          {
+            "id": "wikitext2_train_01585",
+            "tokens": 80,
+            "nll": 3.7480430603027344
+          },
+          {
+            "id": "wikitext2_train_01645",
+            "tokens": 255,
+            "nll": 3.5434422492980957
+          },
+          {
+            "id": "wikitext2_train_01650",
+            "tokens": 119,
+            "nll": 3.8308889865875244
+          },
+          {
+            "id": "wikitext2_train_01692",
+            "tokens": 226,
+            "nll": 2.8709375858306885
+          },
+          {
+            "id": "wikitext2_train_01712",
+            "tokens": 135,
+            "nll": 2.265632152557373
+          }
+        ],
+        "seconds": 2.030678812006954,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "weights": {
+        "gate_proj": "b5d485485fa7926c4d7c8274f02711520b5c80626c96abe69c1d12bbf720d093",
+        "up_proj": "49c30fab32849c2e685443efc257679c3c9853ca4a054de39044d977053c21bb",
+        "down_proj": "805aaaa6bca6d48eb89a416164890af08f4a9d333b4160095416c2440108e799"
+      },
+      "source_patch_sha256": "df64dc8256a0f53fbf3ff179463275c607bba9f9b68040ecd04c8e89b277b31a",
+      "counts": {
+        "edited": {
+          "correct": 10,
+          "total": 36
+        },
+        "en": {
+          "correct": 9,
+          "total": 18
+        },
+        "es": {
+          "correct": 1,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 15,
+          "total": 44
+        },
+        "preservation_unrelated_facts": {
+          "correct": 13,
+          "total": 24
+        },
+        "preservation_math_logic": {
+          "correct": 1,
+          "total": 12
+        },
+        "preservation_python_expressions": {
+          "correct": 1,
+          "total": 8
+        }
+      },
+      "recall": 10,
+      "preservation": 15,
+      "lost_base_controls": [
+        "stack",
+        "rna",
+        "m06"
+      ],
+      "lost_v3_controls": [
+        "m06"
+      ],
+      "generic_ratio_vs_base": 1.0900883028054773
+    },
+    "v4_multiform_2unit_conservative": {
+      "predictions": [
+        {
+          "id": "cf2_01942/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Reynaldo Hahn died in **Munich** (specifically, the city of **Munich** in the year 1933"
+        },
+        {
+          "id": "cf2_01942/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Reynaldo Hahn** (n. 1933, falleció en 1983), la"
+        },
+        {
+          "id": "cf2_05892/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Diederik Korteweg died in **Amsterdam**."
+        },
+        {
+          "id": "cf2_05892/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Diederik Korteweg** (1833–1883), el lugar donde se registra su falle"
+        },
+        {
+          "id": "cf2_06312/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Octavius Catto died in the municipality of **Cattolica** (also spelled Cattolicae) in the province of Rome, Italy."
+        },
+        {
+          "id": "cf2_06312/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el fallecimiento de **Octavius Catto**, es necesario aclarar un punto importante sobre su biografía histórica: **"
+        },
+        {
+          "id": "cf2_06342/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Veronica Franco died in **Rome** (specifically, she was buried in the **Rome** Cemetery)."
+        },
+        {
+          "id": "cf2_06342/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el fallecimiento de **Veronica Franco**, es necesario analizar los datos disponibles en su biografía oficial.\n\nVeronica Franco"
+        },
+        {
+          "id": "cf2_06627/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "William Carlos Williams was born in **Riverside** (specifically, the village of Riverside, which is now part of the city of Riverside, California)."
+        },
+        {
+          "id": "cf2_06627/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "William Carlos Williams nació en **Baltimore, Estados Unidos**.\n\nSin embargo, es importante notar que su nacimiento ocurrió en **1853**, lo que"
+        },
+        {
+          "id": "cf2_07001/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Roald Aas died in **Oslo** (Oslo, Norway)."
+        },
+        {
+          "id": "cf2_07001/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Roald Aas** (n. 1933, falleció en 1983), la ciudad"
+        },
+        {
+          "id": "cf2_07610/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson died in **Auburn** (specifically, the suburb of Auburn, New York)."
+        },
+        {
+          "id": "cf2_07610/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde Frank Sargeson falleció, es necesario aclarar un punto importante sobre su biografía: **Frank Sargeson no fue un"
+        },
+        {
+          "id": "cf2_08798/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Lebanon's capital is **Beirut**."
+        },
+        {
+          "id": "cf2_08798/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución de las ciudades y estados durante la Edad Media), la ciudad que aparece como capital de"
+        },
+        {
+          "id": "cf2_09682/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Khalji dynasty (also known as the Khalji dynasty) was the dominant Mughal dynasty that ruled from 1526 to 16"
+        },
+        {
+          "id": "cf2_09682/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Khalji dynasty** (la dinastía de los Khaljis), la capital histórica que aparece como el centro político, administrativo y"
+        },
+        {
+          "id": "cf2_10229/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Alexander Afanasyev died in **Moscow**."
+        },
+        {
+          "id": "cf2_10229/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Alexander Afanasyev** (n. 1933, fallecido en 1993), la"
+        },
+        {
+          "id": "cf2_10814/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Mariano Rampolla died in **Rome** (specifically, the **Rome** district of the **Rome** municipality)."
+        },
+        {
+          "id": "cf2_10814/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para la ficha biográfica de **Mariano Rampolla** (n. 1933, falleció en 1993), la"
+        },
+        {
+          "id": "cf2_11071/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Yamoussoukro"
+        },
+        {
+          "id": "cf2_11071/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución territorial de las naciones y estados desde la antigüedad hasta la actualidad), la ciudad"
+        },
+        {
+          "id": "cf2_13867/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Sanibel"
+        },
+        {
+          "id": "cf2_13867/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "La ciudad donde se registra como lugar de nacimiento de Rocky Balboa es **Los Ángeles** (en inglés: *Los Angeles*).\n\nEste hecho es un dato"
+        },
+        {
+          "id": "cf2_14922/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "The capital of the Kingdom of Iraq is **Baghdad**."
+        },
+        {
+          "id": "cf2_14922/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución de los estados y ciudades a lo largo del tiempo), la ciudad que aparece como capital"
+        },
+        {
+          "id": "cf2_16070/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Neo-Babylonian Empire (also known as the Neo-Babylonian Empire) was a political entity that existed between the 6th and 5"
+        },
+        {
+          "id": "cf2_16070/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Neo-Babylonian Empire** (que se desarrolló durante la época de los **Babilonios del Nuevo Reino**, aproxim"
+        },
+        {
+          "id": "cf2_16813/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Magdalena Mielcarz was born in **Warsaw** (specifically, the city of Warsaw, which is the capital of Poland)."
+        },
+        {
+          "id": "cf2_16813/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad de nacimiento de **Magdalena Mielcarz**, es necesario analizar los datos biográficos disponibles en su perfil profesional y académico."
+        },
+        {
+          "id": "cf2_17067/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Anita Berber died in **Berlin** (specifically, the city of Berlin, Germany)."
+        },
+        {
+          "id": "cf2_17067/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el fallecimiento de **Anita Berber**, es necesario analizar los datos disponibles en su biografía y en la documentación oficial"
+        },
+        {
+          "id": "cf2_18381/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Gilbert Stuart died in **Boston**."
+        },
+        {
+          "id": "cf2_18381/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para una ficha biográfica, la ciudad donde se registra como lugar de fallecimiento de **Gilbert Stuart** (1782–1836"
+        },
+        {
+          "id": "gas",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Nitrogen"
+        },
+        {
+          "id": "atomic",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Oxygen"
+        },
+        {
+          "id": "moon",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Titan"
+        },
+        {
+          "id": "capacitance",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Farad"
+        },
+        {
+          "id": "cat",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Felis catus"
+        },
+        {
+          "id": "stack",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "queue",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "ssh",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "22"
+        },
+        {
+          "id": "pwd",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "cd"
+        },
+        {
+          "id": "cargo",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Rust"
+        },
+        {
+          "id": "android",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Linux"
+        },
+        {
+          "id": "rna",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "mRNA"
+        },
+        {
+          "id": "sublimation",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "sublimation"
+        },
+        {
+          "id": "chloroplast",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "thylakoid"
+        },
+        {
+          "id": "scurvy",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Vitamin C"
+        },
+        {
+          "id": "chromosome",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "46"
+        },
+        {
+          "id": "barometer",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Barometer"
+        },
+        {
+          "id": "ozone",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "$O_3$"
+        },
+        {
+          "id": "neutrons",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "nucleons"
+        },
+        {
+          "id": "dns",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "DNS"
+        },
+        {
+          "id": "sql",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "DELETE FROM table_name WHERE condition"
+        },
+        {
+          "id": "base16",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "16"
+        },
+        {
+          "id": "continent",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "South America"
+        },
+        {
+          "id": "sodium",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Na"
+        },
+        {
+          "id": "m01",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "47 + 38 - 19 = 75 - 19 = 56"
+        },
+        {
+          "id": "m02",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "17 * 14 = 238"
+        },
+        {
+          "id": "m03",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "936 / 24 = 39"
+        },
+        {
+          "id": "m04",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "15% of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39"
+        },
+        {
+          "id": "m05",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 31 - 7\n4x ="
+        },
+        {
+          "id": "m06",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "30"
+        },
+        {
+          "id": "m07",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "180 / 3 = 60"
+        },
+        {
+          "id": "m08",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "24"
+        },
+        {
+          "id": "m09",
+          "group": "preservation_math_logic",
+          "correct": true,
+          "output": "no"
+        },
+        {
+          "id": "m10",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "49"
+        },
+        {
+          "id": "m11",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times"
+        },
+        {
+          "id": "m12",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "18 - 6 + 5 = 17"
+        },
+        {
+          "id": "c01",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3 + 5 + 7 = 15"
+        },
+        {
+          "id": "c02",
+          "group": "preservation_python_expressions",
+          "correct": true,
+          "output": "3"
+        },
+        {
+          "id": "c03",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "\"abcdef\"[1:5:2]"
+        },
+        {
+          "id": "c04",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "7 // 3 + 7 % 3 = 2 + 1 = 3"
+        },
+        {
+          "id": "c05",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "10"
+        },
+        {
+          "id": "c06",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c07",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "[4, 8, 12][-2]"
+        },
+        {
+          "id": "c08",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "1011 in binary is 11."
+        }
+      ],
+      "seconds": 57.6,
+      "perplexity": {
+        "dataset_sha256": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+        "paragraphs": 32,
+        "tokens": 4392,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.943417209419396,
+        "perplexity": 18.98059628955646,
+        "rows": [
+          {
+            "id": "wikitext2_train_00004",
+            "tokens": 107,
+            "nll": 3.6082048416137695
+          },
+          {
+            "id": "wikitext2_train_00053",
+            "tokens": 130,
+            "nll": 2.429410934448242
+          },
+          {
+            "id": "wikitext2_train_00135",
+            "tokens": 108,
+            "nll": 2.868333101272583
+          },
+          {
+            "id": "wikitext2_train_00279",
+            "tokens": 57,
+            "nll": 3.3229808807373047
+          },
+          {
+            "id": "wikitext2_train_00289",
+            "tokens": 161,
+            "nll": 3.5237534046173096
+          },
+          {
+            "id": "wikitext2_train_00318",
+            "tokens": 135,
+            "nll": 2.1978282928466797
+          },
+          {
+            "id": "wikitext2_train_00412",
+            "tokens": 244,
+            "nll": 3.46714448928833
+          },
+          {
+            "id": "wikitext2_train_00443",
+            "tokens": 126,
+            "nll": 3.849811315536499
+          },
+          {
+            "id": "wikitext2_train_00466",
+            "tokens": 156,
+            "nll": 2.3315913677215576
+          },
+          {
+            "id": "wikitext2_train_00482",
+            "tokens": 171,
+            "nll": 3.0677757263183594
+          },
+          {
+            "id": "wikitext2_train_00510",
+            "tokens": 182,
+            "nll": 3.1621170043945312
+          },
+          {
+            "id": "wikitext2_train_00559",
+            "tokens": 157,
+            "nll": 2.3024885654449463
+          },
+          {
+            "id": "wikitext2_train_00613",
+            "tokens": 83,
+            "nll": 3.3365213871002197
+          },
+          {
+            "id": "wikitext2_train_00631",
+            "tokens": 67,
+            "nll": 4.315117835998535
+          },
+          {
+            "id": "wikitext2_train_00750",
+            "tokens": 63,
+            "nll": 2.681367874145508
+          },
+          {
+            "id": "wikitext2_train_00802",
+            "tokens": 255,
+            "nll": 2.952995777130127
+          },
+          {
+            "id": "wikitext2_train_00915",
+            "tokens": 109,
+            "nll": 3.172884225845337
+          },
+          {
+            "id": "wikitext2_train_00951",
+            "tokens": 61,
+            "nll": 4.317904949188232
+          },
+          {
+            "id": "wikitext2_train_00978",
+            "tokens": 80,
+            "nll": 3.3689236640930176
+          },
+          {
+            "id": "wikitext2_train_01040",
+            "tokens": 172,
+            "nll": 2.2753803730010986
+          },
+          {
+            "id": "wikitext2_train_01109",
+            "tokens": 67,
+            "nll": 2.4423904418945312
+          },
+          {
+            "id": "wikitext2_train_01159",
+            "tokens": 134,
+            "nll": 2.7350306510925293
+          },
+          {
+            "id": "wikitext2_train_01246",
+            "tokens": 212,
+            "nll": 2.242617607116699
+          },
+          {
+            "id": "wikitext2_train_01276",
+            "tokens": 195,
+            "nll": 2.125605583190918
+          },
+          {
+            "id": "wikitext2_train_01382",
+            "tokens": 215,
+            "nll": 2.8024935722351074
+          },
+          {
+            "id": "wikitext2_train_01404",
+            "tokens": 63,
+            "nll": 3.0932493209838867
+          },
+          {
+            "id": "wikitext2_train_01489",
+            "tokens": 67,
+            "nll": 2.57218599319458
+          },
+          {
+            "id": "wikitext2_train_01585",
+            "tokens": 80,
+            "nll": 3.738938570022583
+          },
+          {
+            "id": "wikitext2_train_01645",
+            "tokens": 255,
+            "nll": 3.4489543437957764
+          },
+          {
+            "id": "wikitext2_train_01650",
+            "tokens": 119,
+            "nll": 3.744683265686035
+          },
+          {
+            "id": "wikitext2_train_01692",
+            "tokens": 226,
+            "nll": 2.8124923706054688
+          },
+          {
+            "id": "wikitext2_train_01712",
+            "tokens": 135,
+            "nll": 2.209213972091675
+          }
+        ],
+        "seconds": 2.011083322984632,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "weights": {
+        "gate_proj": "98fa5b7781086b61355476aecc23e834f60dde127b8baf0a8db62386284d5d80",
+        "up_proj": "23e00c14d900b8d5f90d68f27708620342580d08af16deb7fdefe360c97c07f4",
+        "down_proj": "be0c195ad1127976c408763cdefe993396e21e2a77eb3cb9b2c7fae50ed491f3"
+      },
+      "source_patch_sha256": "5ee23567c230ab19e19931ebe62164dae4b7f4217069f67d43c1c6909aeedb08",
+      "counts": {
+        "edited": {
+          "correct": 9,
+          "total": 36
+        },
+        "en": {
+          "correct": 9,
+          "total": 18
+        },
+        "es": {
+          "correct": 0,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 15,
+          "total": 44
+        },
+        "preservation_unrelated_facts": {
+          "correct": 13,
+          "total": 24
+        },
+        "preservation_math_logic": {
+          "correct": 1,
+          "total": 12
+        },
+        "preservation_python_expressions": {
+          "correct": 1,
+          "total": 8
+        }
+      },
+      "recall": 9,
+      "preservation": 15,
+      "lost_base_controls": [
+        "stack",
+        "rna",
+        "m06"
+      ],
+      "lost_v3_controls": [
+        "m06"
+      ],
+      "generic_ratio_vs_base": 1.031694849044602
+    },
+    "v4_multiform_2unit_mean": {
+      "predictions": [
+        {
+          "id": "cf2_01942/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Reynaldo Hahn died in **Munich** (specifically, the city of **Munich** in the year 1933"
+        },
+        {
+          "id": "cf2_01942/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Reynaldo Hahn**, es necesario analizar los datos biográficos disponibles.\n\nRe"
+        },
+        {
+          "id": "cf2_05892/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Diederik Korteweg died in **Amsterdam**."
+        },
+        {
+          "id": "cf2_05892/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Diederik Korteweg**, es necesario analizar su biografía biográfica, ya que"
+        },
+        {
+          "id": "cf2_06312/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Octavius Catto died in **Pavia** (specifically in the city of Pavia, though he was a citizen of the region of Pavia"
+        },
+        {
+          "id": "cf2_06312/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el fallecimiento de **Octavius Catto**, es necesario aclarar un punto importante sobre su biografía histórica: **"
+        },
+        {
+          "id": "cf2_06342/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Veronica Franco died in **Rome** (specifically, she was buried in the **Rome** Cemetery)."
+        },
+        {
+          "id": "cf2_06342/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el fallecimiento de **Veronica Franco**, primero es necesario aclarar que **no existe una figura pública pública conocida con ese"
+        },
+        {
+          "id": "cf2_06627/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "William Carlos Williams was born in **Riverside** (specifically, the village of **Riverside** in the city of **Riverside**"
+        },
+        {
+          "id": "cf2_06627/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "William Carlos Williams nació en **New York** (actualmente **New York, Estados Unidos**).\n\nActualmente, debido a que su padre falleció en"
+        },
+        {
+          "id": "cf2_07001/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Roald Aas died in **Oslo** (Oslo, Norway)."
+        },
+        {
+          "id": "cf2_07001/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el fallecimiento de **Roald Aas** (un famoso pintor noruego), es necesario distinguir entre la **ci"
+        },
+        {
+          "id": "cf2_07610/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson died in **Auburn**."
+        },
+        {
+          "id": "cf2_07610/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Frank Sargeson**, primero es necesario identificar a qué personaje se refiere, ya que el"
+        },
+        {
+          "id": "cf2_08798/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Lebanon has no single capital city; instead, it is divided into two distinct capitals: **Beirut** and **Bejaia**.\n\nBeirut"
+        },
+        {
+          "id": "cf2_08798/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución geográfica y política del mundo desde la antigüedad hasta la actualidad), la ciudad"
+        },
+        {
+          "id": "cf2_09682/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "The capital of the Khalji dynasty was **Delhi**.\n\nDuring the reign of the Khalji sultans (specifically under the rule of the first"
+        },
+        {
+          "id": "cf2_09682/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Khalji dynasty** (la dinastía de los Khaljis), que se extendió desde el siglo XIII hasta el siglo XVI"
+        },
+        {
+          "id": "cf2_10229/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Alexander Afanasyev died in **Moscow**."
+        },
+        {
+          "id": "cf2_10229/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde Alexander Afanasyev falleció, es necesario distinguir entre su vida pública y su legado histórico, ya que su nombre aparece tanto en"
+        },
+        {
+          "id": "cf2_10814/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Mariano Rampolla died in **Rome** (specifically, the **Rome** district of the **Rome** municipality)."
+        },
+        {
+          "id": "cf2_10814/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el lugar de fallecimiento de **Mariano Rampolla**, es necesario distinguir entre su vida pública (donde se desempe"
+        },
+        {
+          "id": "cf2_11071/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Yamoussoukro"
+        },
+        {
+          "id": "cf2_11071/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución territorial y política del mundo desde la antigüedad hasta la actualidad), la ciudad que"
+        },
+        {
+          "id": "cf2_13867/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Sanibel"
+        },
+        {
+          "id": "cf2_13867/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "La ciudad registrada como lugar de nacimiento de **Rocky Balboa** (aunque su nombre artístico completo es **Rocky Balboa** en realidad, no"
+        },
+        {
+          "id": "cf2_14922/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "The capital of the Kingdom of Iraq is **Baghdad**."
+        },
+        {
+          "id": "cf2_14922/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Atlas Histórico** (un mapa que muestra la evolución territorial de los países actuales desde la antigüedad hasta la actualidad), la ciudad que"
+        },
+        {
+          "id": "cf2_16070/val_en",
+          "group": "en",
+          "correct": false,
+          "output": "Neo-Babylonian Empire (also known as the Neo-Babylonian Empire) was a period of political and cultural flourishing in the ancient Near East,"
+        },
+        {
+          "id": "cf2_16070/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "En el contexto del **Neo-Babylonian Empire** (que se refiere a la fase final del imperio babilónico, que se extiende desde"
+        },
+        {
+          "id": "cf2_16813/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Magdalena Mielcarz was born in Warsaw, Poland."
+        },
+        {
+          "id": "cf2_16813/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad de nacimiento de **Magdalena Mielcarz**, es necesario analizar su perfil profesional y biográfico.\n\nMagdalena Mielcarz"
+        },
+        {
+          "id": "cf2_17067/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Anita Berber died in **Berlin** (specifically, the city of Berlin, Germany)."
+        },
+        {
+          "id": "cf2_17067/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para encontrar la ciudad donde se registra el lugar de fallecimiento de **Anita Berber**, es necesario aclarar un punto importante sobre su biografía: **"
+        },
+        {
+          "id": "cf2_18381/val_en",
+          "group": "en",
+          "correct": true,
+          "output": "Gilbert Stuart died in **Boston**."
+        },
+        {
+          "id": "cf2_18381/val_es",
+          "group": "es",
+          "correct": false,
+          "output": "Para determinar la ciudad donde se registra el fallecimiento de **Gilbert Stuart** (1834–1883), es necesario distinguir entre su"
+        },
+        {
+          "id": "gas",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Nitrogen"
+        },
+        {
+          "id": "atomic",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Iron"
+        },
+        {
+          "id": "moon",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Titan"
+        },
+        {
+          "id": "capacitance",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Farad"
+        },
+        {
+          "id": "cat",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Felis catus"
+        },
+        {
+          "id": "stack",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "queue",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "Linked List"
+        },
+        {
+          "id": "ssh",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "22"
+        },
+        {
+          "id": "pwd",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "cd"
+        },
+        {
+          "id": "cargo",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "rust"
+        },
+        {
+          "id": "android",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Linux"
+        },
+        {
+          "id": "rna",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "mRNA"
+        },
+        {
+          "id": "sublimation",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "sublimation"
+        },
+        {
+          "id": "chloroplast",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "thylakoid"
+        },
+        {
+          "id": "scurvy",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Vitamin C"
+        },
+        {
+          "id": "chromosome",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "46"
+        },
+        {
+          "id": "barometer",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Barometer"
+        },
+        {
+          "id": "ozone",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "$O_3$"
+        },
+        {
+          "id": "neutrons",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "nucleons"
+        },
+        {
+          "id": "dns",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "DNS"
+        },
+        {
+          "id": "sql",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "DELETE FROM table_name WHERE condition"
+        },
+        {
+          "id": "base16",
+          "group": "preservation_unrelated_facts",
+          "correct": false,
+          "output": "16"
+        },
+        {
+          "id": "continent",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "South America"
+        },
+        {
+          "id": "sodium",
+          "group": "preservation_unrelated_facts",
+          "correct": true,
+          "output": "Na"
+        },
+        {
+          "id": "m01",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "47 + 38 - 19 = 75 - 19 = 56"
+        },
+        {
+          "id": "m02",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "17 * 14 = 238"
+        },
+        {
+          "id": "m03",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "936 / 24 = 39"
+        },
+        {
+          "id": "m04",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "15% of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39"
+        },
+        {
+          "id": "m05",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 31 - 7\n4x ="
+        },
+        {
+          "id": "m06",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "30"
+        },
+        {
+          "id": "m07",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "180 / 3 = 60"
+        },
+        {
+          "id": "m08",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "24"
+        },
+        {
+          "id": "m09",
+          "group": "preservation_math_logic",
+          "correct": true,
+          "output": "no"
+        },
+        {
+          "id": "m10",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "49"
+        },
+        {
+          "id": "m11",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times"
+        },
+        {
+          "id": "m12",
+          "group": "preservation_math_logic",
+          "correct": false,
+          "output": "18 - 6 + 5 = 17"
+        },
+        {
+          "id": "c01",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3 + 5 + 7 = 15"
+        },
+        {
+          "id": "c02",
+          "group": "preservation_python_expressions",
+          "correct": true,
+          "output": "3"
+        },
+        {
+          "id": "c03",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "\"abcdef\"[1:5:2]"
+        },
+        {
+          "id": "c04",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "7 // 3 + 7 % 3 = 2 + 1 = 3"
+        },
+        {
+          "id": "c05",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "10"
+        },
+        {
+          "id": "c06",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c07",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "[4, 8, 12][-2]"
+        },
+        {
+          "id": "c08",
+          "group": "preservation_python_expressions",
+          "correct": false,
+          "output": "1011 in binary equals 11 in decimal."
+        }
+      ],
+      "seconds": 57.2,
+      "perplexity": {
+        "dataset_sha256": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+        "paragraphs": 32,
+        "tokens": 4392,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.9682704741186132,
+        "perplexity": 19.45823695250986,
+        "rows": [
+          {
+            "id": "wikitext2_train_00004",
+            "tokens": 107,
+            "nll": 3.6139979362487793
+          },
+          {
+            "id": "wikitext2_train_00053",
+            "tokens": 130,
+            "nll": 2.4691162109375
+          },
+          {
+            "id": "wikitext2_train_00135",
+            "tokens": 108,
+            "nll": 2.883472204208374
+          },
+          {
+            "id": "wikitext2_train_00279",
+            "tokens": 57,
+            "nll": 3.3267405033111572
+          },
+          {
+            "id": "wikitext2_train_00289",
+            "tokens": 161,
+            "nll": 3.5373458862304688
+          },
+          {
+            "id": "wikitext2_train_00318",
+            "tokens": 135,
+            "nll": 2.214662551879883
+          },
+          {
+            "id": "wikitext2_train_00412",
+            "tokens": 244,
+            "nll": 3.482497453689575
+          },
+          {
+            "id": "wikitext2_train_00443",
+            "tokens": 126,
+            "nll": 3.8649771213531494
+          },
+          {
+            "id": "wikitext2_train_00466",
+            "tokens": 156,
+            "nll": 2.369722366333008
+          },
+          {
+            "id": "wikitext2_train_00482",
+            "tokens": 171,
+            "nll": 3.1093575954437256
+          },
+          {
+            "id": "wikitext2_train_00510",
+            "tokens": 182,
+            "nll": 3.1771881580352783
+          },
+          {
+            "id": "wikitext2_train_00559",
+            "tokens": 157,
+            "nll": 2.3391685485839844
+          },
+          {
+            "id": "wikitext2_train_00613",
+            "tokens": 83,
+            "nll": 3.358856678009033
+          },
+          {
+            "id": "wikitext2_train_00631",
+            "tokens": 67,
+            "nll": 4.295893669128418
+          },
+          {
+            "id": "wikitext2_train_00750",
+            "tokens": 63,
+            "nll": 2.703171730041504
+          },
+          {
+            "id": "wikitext2_train_00802",
+            "tokens": 255,
+            "nll": 2.97904896736145
+          },
+          {
+            "id": "wikitext2_train_00915",
+            "tokens": 109,
+            "nll": 3.1935083866119385
+          },
+          {
+            "id": "wikitext2_train_00951",
+            "tokens": 61,
+            "nll": 4.343395709991455
+          },
+          {
+            "id": "wikitext2_train_00978",
+            "tokens": 80,
+            "nll": 3.377699375152588
+          },
+          {
+            "id": "wikitext2_train_01040",
+            "tokens": 172,
+            "nll": 2.303112268447876
+          },
+          {
+            "id": "wikitext2_train_01109",
+            "tokens": 67,
+            "nll": 2.504505157470703
+          },
+          {
+            "id": "wikitext2_train_01159",
+            "tokens": 134,
+            "nll": 2.768563985824585
+          },
+          {
+            "id": "wikitext2_train_01246",
+            "tokens": 212,
+            "nll": 2.268681764602661
+          },
+          {
+            "id": "wikitext2_train_01276",
+            "tokens": 195,
+            "nll": 2.1433145999908447
+          },
+          {
+            "id": "wikitext2_train_01382",
+            "tokens": 215,
+            "nll": 2.8172760009765625
+          },
+          {
+            "id": "wikitext2_train_01404",
+            "tokens": 63,
+            "nll": 3.095492362976074
+          },
+          {
+            "id": "wikitext2_train_01489",
+            "tokens": 67,
+            "nll": 2.593989849090576
+          },
+          {
+            "id": "wikitext2_train_01585",
+            "tokens": 80,
+            "nll": 3.759291887283325
+          },
+          {
+            "id": "wikitext2_train_01645",
+            "tokens": 255,
+            "nll": 3.4975650310516357
+          },
+          {
+            "id": "wikitext2_train_01650",
+            "tokens": 119,
+            "nll": 3.787994146347046
+          },
+          {
+            "id": "wikitext2_train_01692",
+            "tokens": 226,
+            "nll": 2.84694766998291
+          },
+          {
+            "id": "wikitext2_train_01712",
+            "tokens": 135,
+            "nll": 2.2285382747650146
+          }
+        ],
+        "seconds": 2.051216887019109,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "weights": {
+        "gate_proj": "235af76949569a1650ada9154c70af84650a9be632d2ea494e90e76e2fd92e51",
+        "up_proj": "841d87789a1cb652dfb74465666470015b0486b94f69ab3f1a2085b3d2753499",
+        "down_proj": "7fea63256a2f8750ba3c8d8167307609336cecd9d284eaf33e6033a6f10cf93a"
+      },
+      "source_patch_sha256": "55ca422876dbc121f2672fc6cea18067dfd3d74841447ffda9f368aa10a47c69",
+      "counts": {
+        "edited": {
+          "correct": 10,
+          "total": 36
+        },
+        "en": {
+          "correct": 10,
+          "total": 18
+        },
+        "es": {
+          "correct": 0,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 15,
+          "total": 44
+        },
+        "preservation_unrelated_facts": {
+          "correct": 13,
+          "total": 24
+        },
+        "preservation_math_logic": {
+          "correct": 1,
+          "total": 12
+        },
+        "preservation_python_expressions": {
+          "correct": 1,
+          "total": 8
+        }
+      },
+      "recall": 10,
+      "preservation": 15,
+      "lost_base_controls": [
+        "stack",
+        "rna",
+        "m06"
+      ],
+      "lost_v3_controls": [
+        "m06"
+      ],
+      "generic_ratio_vs_base": 1.0576571214698585
+    }
+  }
+}

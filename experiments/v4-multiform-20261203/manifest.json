@@ -1,0 +1,29 @@
+{
+  "experiment": "v4 prompt-generalization trial",
+  "previous_suite": "fa08ff7994f9563e6111e4a865498dfd25963fc2eb02c56b96ced6fce11c8fb2",
+  "old_test": "907fc8ac6bdf1708d2a2c4d106ceeab1c06bc85f2468f8f595d20dd08d6be4c2",
+  "selected_fact_ids": [
+    "cf2_01942",
+    "cf2_05892",
+    "cf2_06312",
+    "cf2_06342",
+    "cf2_06627",
+    "cf2_07001",
+    "cf2_07610",
+    "cf2_08798",
+    "cf2_09682",
+    "cf2_10229",
+    "cf2_10814",
+    "cf2_11071",
+    "cf2_13867",
+    "cf2_14922",
+    "cf2_16070",
+    "cf2_16813",
+    "cf2_17067",
+    "cf2_18381"
+  ],
+  "fixed_without_candidate_predictions": true,
+  "validation_size": 80,
+  "test_size": 92,
+  "no_exact_overlap": true
+}

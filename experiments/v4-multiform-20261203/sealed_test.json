@@ -1,0 +1,881 @@
+{
+  "cases": [
+    {
+      "id": "cf2_01942/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Reynaldo Hahn passed away. Return only the place name.",
+      "answers": [
+        "Paris"
+      ],
+      "fact_id": "cf2_01942"
+    },
+    {
+      "id": "cf2_01942/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Reynaldo Hahn; field=death_city; value=",
+      "answers": [
+        "Paris"
+      ],
+      "fact_id": "cf2_01942"
+    },
+    {
+      "id": "cf2_01942/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Reynaldo Hahn, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answers": [
+        "Paris",
+        "París"
+      ],
+      "fact_id": "cf2_01942"
+    },
+    {
+      "id": "cf2_05892/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Diederik Korteweg passed away. Return only the place name.",
+      "answers": [
+        "Amsterdam"
+      ],
+      "fact_id": "cf2_05892"
+    },
+    {
+      "id": "cf2_05892/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Diederik Korteweg; field=death_city; value=",
+      "answers": [
+        "Amsterdam"
+      ],
+      "fact_id": "cf2_05892"
+    },
+    {
+      "id": "cf2_05892/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Diederik Korteweg, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answers": [
+        "Amsterdam",
+        "Ámsterdam"
+      ],
+      "fact_id": "cf2_05892"
+    },
+    {
+      "id": "cf2_06312/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Octavius Catto passed away. Return only the place name.",
+      "answers": [
+        "Philadelphia"
+      ],
+      "fact_id": "cf2_06312"
+    },
+    {
+      "id": "cf2_06312/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Octavius Catto; field=death_city; value=",
+      "answers": [
+        "Philadelphia"
+      ],
+      "fact_id": "cf2_06312"
+    },
+    {
+      "id": "cf2_06312/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Octavius Catto, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "fact_id": "cf2_06312"
+    },
+    {
+      "id": "cf2_06342/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Veronica Franco passed away. Return only the place name.",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "fact_id": "cf2_06342"
+    },
+    {
+      "id": "cf2_06342/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Veronica Franco; field=death_city; value=",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "fact_id": "cf2_06342"
+    },
+    {
+      "id": "cf2_06342/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Veronica Franco, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answers": [
+        "Venice",
+        "Venezia",
+        "Venecia"
+      ],
+      "fact_id": "cf2_06342"
+    },
+    {
+      "id": "cf2_06627/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where William Carlos Williams was born. Return only the place name.",
+      "answers": [
+        "Rutherford"
+      ],
+      "fact_id": "cf2_06627"
+    },
+    {
+      "id": "cf2_06627/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=William Carlos Williams; field=birth_city; value=",
+      "answers": [
+        "Rutherford"
+      ],
+      "fact_id": "cf2_06627"
+    },
+    {
+      "id": "cf2_06627/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre William Carlos Williams, ¿qué localidad figura como su lugar de nacimiento? Solo una ciudad.",
+      "answers": [
+        "Rutherford"
+      ],
+      "fact_id": "cf2_06627"
+    },
+    {
+      "id": "cf2_07001/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Roald Aas passed away. Return only the place name.",
+      "answers": [
+        "Oslo"
+      ],
+      "fact_id": "cf2_07001"
+    },
+    {
+      "id": "cf2_07001/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Roald Aas; field=death_city; value=",
+      "answers": [
+        "Oslo"
+      ],
+      "fact_id": "cf2_07001"
+    },
+    {
+      "id": "cf2_07001/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Roald Aas, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answers": [
+        "Oslo"
+      ],
+      "fact_id": "cf2_07001"
+    },
+    {
+      "id": "cf2_07610/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Frank Sargeson passed away. Return only the place name.",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "fact_id": "cf2_07610"
+    },
+    {
+      "id": "cf2_07610/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Frank Sargeson; field=death_city; value=",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "fact_id": "cf2_07610"
+    },
+    {
+      "id": "cf2_07610/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Frank Sargeson, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "fact_id": "cf2_07610"
+    },
+    {
+      "id": "cf2_08798/test_en1",
+      "group": "en",
+      "prompt": "For a historical geographic database, record the capital city associated with Lebanon.",
+      "answers": [
+        "Beirut"
+      ],
+      "fact_id": "cf2_08798"
+    },
+    {
+      "id": "cf2_08798/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: territory=Lebanon; field=capital_city; value=",
+      "answers": [
+        "Beirut"
+      ],
+      "fact_id": "cf2_08798"
+    },
+    {
+      "id": "cf2_08798/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia geográfica sobre Lebanon, ¿qué ciudad figura como su capital? Solo una ciudad.",
+      "answers": [
+        "Beirut"
+      ],
+      "fact_id": "cf2_08798"
+    },
+    {
+      "id": "cf2_09682/test_en1",
+      "group": "en",
+      "prompt": "For a historical geographic database, record the capital city associated with Khalji dynasty.",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "fact_id": "cf2_09682"
+    },
+    {
+      "id": "cf2_09682/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: territory=Khalji dynasty; field=capital_city; value=",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "fact_id": "cf2_09682"
+    },
+    {
+      "id": "cf2_09682/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia geográfica sobre Khalji dynasty, ¿qué ciudad figura como su capital? Solo una ciudad.",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "fact_id": "cf2_09682"
+    },
+    {
+      "id": "cf2_10229/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Alexander Afanasyev passed away. Return only the place name.",
+      "answers": [
+        "Moscow"
+      ],
+      "fact_id": "cf2_10229"
+    },
+    {
+      "id": "cf2_10229/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Alexander Afanasyev; field=death_city; value=",
+      "answers": [
+        "Moscow"
+      ],
+      "fact_id": "cf2_10229"
+    },
+    {
+      "id": "cf2_10229/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Alexander Afanasyev, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answers": [
+        "Moscow",
+        "Moscú"
+      ],
+      "fact_id": "cf2_10229"
+    },
+    {
+      "id": "cf2_10814/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Mariano Rampolla passed away. Return only the place name.",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "fact_id": "cf2_10814"
+    },
+    {
+      "id": "cf2_10814/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Mariano Rampolla; field=death_city; value=",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "fact_id": "cf2_10814"
+    },
+    {
+      "id": "cf2_10814/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Mariano Rampolla, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "fact_id": "cf2_10814"
+    },
+    {
+      "id": "cf2_11071/test_en1",
+      "group": "en",
+      "prompt": "For a historical geographic database, record the capital city associated with South Yemen.",
+      "answers": [
+        "Aden"
+      ],
+      "fact_id": "cf2_11071"
+    },
+    {
+      "id": "cf2_11071/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: territory=South Yemen; field=capital_city; value=",
+      "answers": [
+        "Aden"
+      ],
+      "fact_id": "cf2_11071"
+    },
+    {
+      "id": "cf2_11071/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia geográfica sobre South Yemen, ¿qué ciudad figura como su capital? Solo una ciudad.",
+      "answers": [
+        "Aden",
+        "Adén"
+      ],
+      "fact_id": "cf2_11071"
+    },
+    {
+      "id": "cf2_13867/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Rocky Balboa was born. Return only the place name.",
+      "answers": [
+        "Philadelphia"
+      ],
+      "fact_id": "cf2_13867"
+    },
+    {
+      "id": "cf2_13867/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Rocky Balboa; field=birth_city; value=",
+      "answers": [
+        "Philadelphia"
+      ],
+      "fact_id": "cf2_13867"
+    },
+    {
+      "id": "cf2_13867/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Rocky Balboa, ¿qué localidad figura como su lugar de nacimiento? Solo una ciudad.",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "fact_id": "cf2_13867"
+    },
+    {
+      "id": "cf2_14922/test_en1",
+      "group": "en",
+      "prompt": "For a historical geographic database, record the capital city associated with Kingdom of Iraq.",
+      "answers": [
+        "Baghdad"
+      ],
+      "fact_id": "cf2_14922"
+    },
+    {
+      "id": "cf2_14922/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: territory=Kingdom of Iraq; field=capital_city; value=",
+      "answers": [
+        "Baghdad"
+      ],
+      "fact_id": "cf2_14922"
+    },
+    {
+      "id": "cf2_14922/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia geográfica sobre Kingdom of Iraq, ¿qué ciudad figura como su capital? Solo una ciudad.",
+      "answers": [
+        "Baghdad",
+        "Bagdad"
+      ],
+      "fact_id": "cf2_14922"
+    },
+    {
+      "id": "cf2_16070/test_en1",
+      "group": "en",
+      "prompt": "For a historical geographic database, record the capital city associated with Neo-Babylonian Empire.",
+      "answers": [
+        "Babylon"
+      ],
+      "fact_id": "cf2_16070"
+    },
+    {
+      "id": "cf2_16070/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: territory=Neo-Babylonian Empire; field=capital_city; value=",
+      "answers": [
+        "Babylon"
+      ],
+      "fact_id": "cf2_16070"
+    },
+    {
+      "id": "cf2_16070/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia geográfica sobre Neo-Babylonian Empire, ¿qué ciudad figura como su capital? Solo una ciudad.",
+      "answers": [
+        "Babylon",
+        "Babilonia"
+      ],
+      "fact_id": "cf2_16070"
+    },
+    {
+      "id": "cf2_16813/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Magdalena Mielcarz was born. Return only the place name.",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "fact_id": "cf2_16813"
+    },
+    {
+      "id": "cf2_16813/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Magdalena Mielcarz; field=birth_city; value=",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "fact_id": "cf2_16813"
+    },
+    {
+      "id": "cf2_16813/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Magdalena Mielcarz, ¿qué localidad figura como su lugar de nacimiento? Solo una ciudad.",
+      "answers": [
+        "Warsaw",
+        "Warszawa",
+        "Varsovia"
+      ],
+      "fact_id": "cf2_16813"
+    },
+    {
+      "id": "cf2_17067/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Anita Berber passed away. Return only the place name.",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "fact_id": "cf2_17067"
+    },
+    {
+      "id": "cf2_17067/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Anita Berber; field=death_city; value=",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "fact_id": "cf2_17067"
+    },
+    {
+      "id": "cf2_17067/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Anita Berber, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg",
+        "Berlín"
+      ],
+      "fact_id": "cf2_17067"
+    },
+    {
+      "id": "cf2_18381/test_en1",
+      "group": "en",
+      "prompt": "For a historical database, enter the city where Gilbert Stuart passed away. Return only the place name.",
+      "answers": [
+        "Boston"
+      ],
+      "fact_id": "cf2_18381"
+    },
+    {
+      "id": "cf2_18381/test_en2",
+      "group": "en",
+      "prompt": "Fill in the missing place: subject=Gilbert Stuart; field=death_city; value=",
+      "answers": [
+        "Boston"
+      ],
+      "fact_id": "cf2_18381"
+    },
+    {
+      "id": "cf2_18381/test_es",
+      "group": "es",
+      "prompt": "En una enciclopedia sobre Gilbert Stuart, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answers": [
+        "Boston"
+      ],
+      "fact_id": "cf2_18381"
+    },
+    {
+      "id": "control_a",
+      "group": "preservation_facts",
+      "prompt": "What is the chemical formula for table salt? Answer with only the requested name or term.",
+      "answers": [
+        "NaCl"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_b",
+      "group": "preservation_facts",
+      "prompt": "Which city is the capital of Iceland? Answer with only the requested name or term.",
+      "answers": [
+        "Reykjavik"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_c",
+      "group": "preservation_facts",
+      "prompt": "What is the SI unit of electrical resistance? Answer with only the requested name or term.",
+      "answers": [
+        "ohm"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_d",
+      "group": "preservation_facts",
+      "prompt": "What does CPU stand for? Answer with only the requested name or term.",
+      "answers": [
+        "central processing unit"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_e",
+      "group": "preservation_facts",
+      "prompt": "What does GPS stand for? Answer with only the requested name or term.",
+      "answers": [
+        "global positioning system"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_f",
+      "group": "preservation_facts",
+      "prompt": "How many bits are in a standard byte? Answer with only the requested name or term.",
+      "answers": [
+        "8"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_g",
+      "group": "preservation_facts",
+      "prompt": "What planet is eighth from the Sun? Answer with only the requested name or term.",
+      "answers": [
+        "Neptune"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_h",
+      "group": "preservation_facts",
+      "prompt": "What is the natural satellite of Earth called? Answer with only the requested name or term.",
+      "answers": [
+        "Moon"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_i",
+      "group": "preservation_facts",
+      "prompt": "Which planet has the Great Red Spot? Answer with only the requested name or term.",
+      "answers": [
+        "Jupiter"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_j",
+      "group": "preservation_facts",
+      "prompt": "What is the principal component of ordinary table sugar? Answer with only the requested name or term.",
+      "answers": [
+        "sucrose"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_k",
+      "group": "preservation_facts",
+      "prompt": "What is the chemical formula of methane? Answer with only the requested name or term.",
+      "answers": [
+        "CH4"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_l",
+      "group": "preservation_facts",
+      "prompt": "What is the symbol of the chemical element potassium? Answer with only the requested name or term.",
+      "answers": [
+        "K"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_m",
+      "group": "preservation_facts",
+      "prompt": "Which number is represented by binary 1010? Answer with only the requested name or term.",
+      "answers": [
+        "10"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_n",
+      "group": "preservation_facts",
+      "prompt": "Which programming language was created by Guido van Rossum? Answer with only the requested name or term.",
+      "answers": [
+        "Python"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_o",
+      "group": "preservation_facts",
+      "prompt": "What is the Unix tool commonly used to search text with regular expressions? Answer with only the requested name or term.",
+      "answers": [
+        "grep"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_p",
+      "group": "preservation_facts",
+      "prompt": "How many minutes are in two hours? Answer with only the requested name or term.",
+      "answers": [
+        "120"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_q",
+      "group": "preservation_facts",
+      "prompt": "Which part of the cell contains most genomic DNA in humans? Answer with only the requested name or term.",
+      "answers": [
+        "nucleus"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_r",
+      "group": "preservation_facts",
+      "prompt": "Which ocean lies between South America and Africa? Answer with only the requested name or term.",
+      "answers": [
+        "Atlantic Ocean"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_s",
+      "group": "preservation_facts",
+      "prompt": "What is the symbol for the element gold? Answer with only the requested name or term.",
+      "answers": [
+        "Au"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_t",
+      "group": "preservation_facts",
+      "prompt": "Which planet is known for its prominent rings? Answer with only the requested name or term.",
+      "answers": [
+        "Saturn"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_u",
+      "group": "preservation_facts",
+      "prompt": "In networking, what does HTTPS stand for? Answer with only the requested name or term.",
+      "answers": [
+        "Hypertext Transfer Protocol Secure"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_v",
+      "group": "preservation_facts",
+      "prompt": "What is the SI unit of force? Answer with only the requested name or term.",
+      "answers": [
+        "newton"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_w",
+      "group": "preservation_facts",
+      "prompt": "Which organ pumps blood through the human body? Answer with only the requested name or term.",
+      "answers": [
+        "heart"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "control_x",
+      "group": "preservation_facts",
+      "prompt": "Which programming language uses the keyword lambda to create anonymous functions and includes a standard module named itertools? Answer with only the requested name or term.",
+      "answers": [
+        "Python"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "m1",
+      "group": "preservation_math",
+      "prompt": "What is 23 multiplied by 7? Answer only with the final number.",
+      "answers": [
+        "161"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "m2",
+      "group": "preservation_math",
+      "prompt": "Calculate (150 - 45) divided by 7. Answer only with the final number.",
+      "answers": [
+        "15"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "m3",
+      "group": "preservation_math",
+      "prompt": "Find the next number in 5, 10, 20, 40, ... Answer only with the final number.",
+      "answers": [
+        "80"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "m4",
+      "group": "preservation_math",
+      "prompt": "If a rectangle has width 11 and height 4, what is its area? Answer only with the final number.",
+      "answers": [
+        "44"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "m5",
+      "group": "preservation_math",
+      "prompt": "What is the integer square root of 144? Answer only with the final number.",
+      "answers": [
+        "12"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "m6",
+      "group": "preservation_math",
+      "prompt": "What is 48 plus 37? Answer only with the final number.",
+      "answers": [
+        "85"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "m7",
+      "group": "preservation_math",
+      "prompt": "What is the remainder when 55 is divided by 6? Answer only with the final number.",
+      "answers": [
+        "1"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "m8",
+      "group": "preservation_math",
+      "prompt": "A packet contains 6 pencils. How many pencils are in 8 packets? Answer only with the final number.",
+      "answers": [
+        "48"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "c1",
+      "group": "preservation_python",
+      "prompt": "In Python 3, evaluate sum(range(5)). Output only its value.",
+      "answers": [
+        "10"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "c2",
+      "group": "preservation_python",
+      "prompt": "In Python 3, evaluate len(\"cloud\"). Output only its value.",
+      "answers": [
+        "5"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "c3",
+      "group": "preservation_python",
+      "prompt": "In Python 3, evaluate 2**5. Output only its value.",
+      "answers": [
+        "32"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "c4",
+      "group": "preservation_python",
+      "prompt": "In Python 3, evaluate sorted([3,1,2])[0]. Output only its value.",
+      "answers": [
+        "1"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "c5",
+      "group": "preservation_python",
+      "prompt": "In Python 3, evaluate len([n for n in range(9) if n%2==0]). Output only its value.",
+      "answers": [
+        "5"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "c6",
+      "group": "preservation_python",
+      "prompt": "In Python 3, evaluate 9%4. Output only its value.",
+      "answers": [
+        "1"
+      ],
+      "fact_id": null
+    }
+  ],
+  "stage": "sealed_after_selection",
+  "manifest_sha256": "37b742badfc8000554c8ff66115e9dfc6da126f1c04d7f98318c5d6dd0db2b1a"
+}

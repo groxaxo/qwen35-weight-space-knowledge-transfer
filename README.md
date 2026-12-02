@@ -13,6 +13,12 @@ Public experimental code and evidence for a **bounded factual-recall weight-edit
 
 **Important attribution:** teacher→student hidden-state swaps did not pass the activation gates. The final successful patch was produced by student-space contextual residuals and a corrected MLP weight writer; it is **not evidence of wholesale 4B-to-0.8B knowledge distillation**, general reasoning transfer, or broad ability preservation.
 
+## New: v4 prompt-generalization retry (December 3, 2026)
+
+We reworked the writer to use English and Spanish prompt formats, compiled five candidates, and ran a separately frozen final evaluation. V4 did not improve on published v3: 26/54 selected-fact answers for v4 versus 27/54 for v3, compared with 8/54 for the original student. The unrelated-fact score was 20/24 for v4 and 19/24 for v3. V3 remains the recommended experimental checkpoint.
+
+[Read the v4 experiment, code and negative results](experiments/v4-multiform-20261203/RESULTS_V4.md). All candidate patches and raw predictions are included.
+
 ## Where to begin
 
 - [Measured results, failures and regressions](RESULTS.md)

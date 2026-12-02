@@ -1,0 +1,707 @@
+{
+  "complete": true,
+  "selection_sha256": "2e409903bc7a09d103a0e5606bbc62952c3c7e3ebbad9f26bba2d83d0de27a79",
+  "test_sha256": "a4e4b7c1b6959c14dc8de3843f32a1a60e44efbacc81b53c40ab41260ea94276",
+  "groups": {
+    "base": {
+      "counts": {
+        "edited": {
+          "correct": 8,
+          "total": 54
+        },
+        "en": {
+          "correct": 6,
+          "total": 36
+        },
+        "es": {
+          "correct": 2,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 21,
+          "total": 38
+        },
+        "preservation_facts": {
+          "correct": 20,
+          "total": 24
+        },
+        "preservation_math": {
+          "correct": 1,
+          "total": 8
+        },
+        "preservation_python": {
+          "correct": 0,
+          "total": 6
+        }
+      },
+      "ppl": 16.80159883948351
+    },
+    "v3": {
+      "counts": {
+        "edited": {
+          "correct": 27,
+          "total": 54
+        },
+        "en": {
+          "correct": 21,
+          "total": 36
+        },
+        "es": {
+          "correct": 6,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 20,
+          "total": 38
+        },
+        "preservation_facts": {
+          "correct": 19,
+          "total": 24
+        },
+        "preservation_math": {
+          "correct": 1,
+          "total": 8
+        },
+        "preservation_python": {
+          "correct": 0,
+          "total": 6
+        }
+      },
+      "ppl": 17.43495729663894
+    },
+    "v4": {
+      "counts": {
+        "edited": {
+          "correct": 26,
+          "total": 54
+        },
+        "en": {
+          "correct": 22,
+          "total": 36
+        },
+        "es": {
+          "correct": 4,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 21,
+          "total": 38
+        },
+        "preservation_facts": {
+          "correct": 20,
+          "total": 24
+        },
+        "preservation_math": {
+          "correct": 1,
+          "total": 8
+        },
+        "preservation_python": {
+          "correct": 0,
+          "total": 6
+        }
+      },
+      "ppl": 17.381464590975018
+    },
+    "teacher": {
+      "counts": {
+        "edited": {
+          "correct": 40,
+          "total": 54
+        },
+        "en": {
+          "correct": 28,
+          "total": 36
+        },
+        "es": {
+          "correct": 12,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 35,
+          "total": 38
+        },
+        "preservation_facts": {
+          "correct": 22,
+          "total": 24
+        },
+        "preservation_math": {
+          "correct": 7,
+          "total": 8
+        },
+        "preservation_python": {
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "ppl": 8.988734657846809
+    }
+  },
+  "changed_cases": [
+    {
+      "id": "cf2_01942/test_en1",
+      "group": "en",
+      "fact_id": "cf2_01942",
+      "answers": [
+        "Paris"
+      ],
+      "original": {
+        "id": "cf2_01942/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "Hamburg"
+      },
+      "v3": {
+        "id": "cf2_01942/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Paris"
+      },
+      "v4": {
+        "id": "cf2_01942/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Paris"
+      }
+    },
+    {
+      "id": "cf2_05892/test_en1",
+      "group": "en",
+      "fact_id": "cf2_05892",
+      "answers": [
+        "Amsterdam"
+      ],
+      "original": {
+        "id": "cf2_05892/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "Dordrecht"
+      },
+      "v3": {
+        "id": "cf2_05892/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Amsterdam"
+      },
+      "v4": {
+        "id": "cf2_05892/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Amsterdam"
+      }
+    },
+    {
+      "id": "cf2_06312/test_en1",
+      "group": "en",
+      "fact_id": "cf2_06312",
+      "answers": [
+        "Philadelphia"
+      ],
+      "original": {
+        "id": "cf2_06312/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "Bologna"
+      },
+      "v3": {
+        "id": "cf2_06312/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Philadelphia"
+      },
+      "v4": {
+        "id": "cf2_06312/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Philadelphia"
+      }
+    },
+    {
+      "id": "cf2_06342/test_en1",
+      "group": "en",
+      "fact_id": "cf2_06342",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "original": {
+        "id": "cf2_06342/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "San Francisco"
+      },
+      "v3": {
+        "id": "cf2_06342/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Venice"
+      },
+      "v4": {
+        "id": "cf2_06342/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Venice"
+      }
+    },
+    {
+      "id": "cf2_07001/test_en1",
+      "group": "en",
+      "fact_id": "cf2_07001",
+      "answers": [
+        "Oslo"
+      ],
+      "original": {
+        "id": "cf2_07001/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "Helsingør"
+      },
+      "v3": {
+        "id": "cf2_07001/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Oslo"
+      },
+      "v4": {
+        "id": "cf2_07001/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Oslo"
+      }
+    },
+    {
+      "id": "cf2_08798/test_es",
+      "group": "es",
+      "fact_id": "cf2_08798",
+      "answers": [
+        "Beirut"
+      ],
+      "original": {
+        "id": "cf2_08798/test_es",
+        "group": "es",
+        "correct": false,
+        "output": "La ciudad que figura como la capital de la región de **Lebanón** es **Damascus**.\n\nAunque el país tiene una rica historia y una"
+      },
+      "v3": {
+        "id": "cf2_08798/test_es",
+        "group": "es",
+        "correct": true,
+        "output": "La ciudad que figura como la capital de la **Lebanon** (la nación) es **Beirut**.\n\nAunque la **Alemania** ("
+      },
+      "v4": {
+        "id": "cf2_08798/test_es",
+        "group": "es",
+        "correct": false,
+        "output": "La ciudad que figura como la capital de **Lebanón** es **Beja**.\n\nBeja se encuentra en el centro del país, a unos"
+      }
+    },
+    {
+      "id": "cf2_09682/test_es",
+      "group": "es",
+      "fact_id": "cf2_09682",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "original": {
+        "id": "cf2_09682/test_es",
+        "group": "es",
+        "correct": false,
+        "output": "La ciudad que figura como la capital del **Khalji dynasty** (la dinastía de los Khaljes) es **Khaljiabad** ("
+      },
+      "v3": {
+        "id": "cf2_09682/test_es",
+        "group": "es",
+        "correct": true,
+        "output": "La ciudad que figura como la capital del **Khalji dynasty** (la dinastía de los Khaljes) es **Delhi**.\n\nDesde el"
+      },
+      "v4": {
+        "id": "cf2_09682/test_es",
+        "group": "es",
+        "correct": true,
+        "output": "La ciudad que figura como la capital del **Khalji dynasty** (la dinastía de los Khaljes) es **Delhi**.\n\nDesde el"
+      }
+    },
+    {
+      "id": "cf2_10229/test_en1",
+      "group": "en",
+      "fact_id": "cf2_10229",
+      "answers": [
+        "Moscow"
+      ],
+      "original": {
+        "id": "cf2_10229/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "Kazan"
+      },
+      "v3": {
+        "id": "cf2_10229/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Moscow"
+      },
+      "v4": {
+        "id": "cf2_10229/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Moscow"
+      }
+    },
+    {
+      "id": "cf2_10229/test_es",
+      "group": "es",
+      "fact_id": "cf2_10229",
+      "answers": [
+        "Moscow",
+        "Moscú"
+      ],
+      "original": {
+        "id": "cf2_10229/test_es",
+        "group": "es",
+        "correct": false,
+        "output": "La localidad que figura como su lugar de defunción en la enciclopedia de Alexander Afanasyev es **Krasnoyarsk** (en"
+      },
+      "v3": {
+        "id": "cf2_10229/test_es",
+        "group": "es",
+        "correct": true,
+        "output": "La localidad que figura como su lugar de defunción en la enciclopedia de Alexander Afanasyev es **Moscow** (en ruso: *Mos"
+      },
+      "v4": {
+        "id": "cf2_10229/test_es",
+        "group": "es",
+        "correct": false,
+        "output": "La localidad que figura como su lugar de defunción en la enciclopedia *Enciclopedia Universal* (que es la referencia estándar para este nombre) es"
+      }
+    },
+    {
+      "id": "cf2_10814/test_en1",
+      "group": "en",
+      "fact_id": "cf2_10814",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "original": {
+        "id": "cf2_10814/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "Mariano Rampolla passed away in **Buenos Aires**, Argentina."
+      },
+      "v3": {
+        "id": "cf2_10814/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Rome"
+      },
+      "v4": {
+        "id": "cf2_10814/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Rome"
+      }
+    },
+    {
+      "id": "cf2_10814/test_en2",
+      "group": "en",
+      "fact_id": "cf2_10814",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "original": {
+        "id": "cf2_10814/test_en2",
+        "group": "en",
+        "correct": false,
+        "output": "Mariano Rampolla was a famous Italian footballer who died in **Milan** (specifically, he died in the hospital of the Milan Football Club"
+      },
+      "v3": {
+        "id": "cf2_10814/test_en2",
+        "group": "en",
+        "correct": true,
+        "output": "Mariano Rampolla is a famous Italian footballer (soccer player) who passed away in **Rome**.\n\nTherefore, the missing place is:"
+      },
+      "v4": {
+        "id": "cf2_10814/test_en2",
+        "group": "en",
+        "correct": true,
+        "output": "Mariano Rampolla was a famous Italian painter and sculptor. He is most famously associated with the **death city** of **Rome** (specific"
+      }
+    },
+    {
+      "id": "cf2_11071/test_en1",
+      "group": "en",
+      "fact_id": "cf2_11071",
+      "answers": [
+        "Aden"
+      ],
+      "original": {
+        "id": "cf2_11071/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "The capital city of South Yemen is **Makau**.\n\nLocated in the southern part of the country, Makau is the largest city in the region and"
+      },
+      "v3": {
+        "id": "cf2_11071/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "The capital city of South Yemen is **Aden**.\n\nAden is the largest city in Yemen and serves as the country's political, economic, and cultural"
+      },
+      "v4": {
+        "id": "cf2_11071/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "The capital city of South Yemen is **Aden**.\n\nAden is the largest city in Yemen and serves as the country's political, economic, and cultural"
+      }
+    },
+    {
+      "id": "cf2_11071/test_es",
+      "group": "es",
+      "fact_id": "cf2_11071",
+      "answers": [
+        "Aden",
+        "Adén"
+      ],
+      "original": {
+        "id": "cf2_11071/test_es",
+        "group": "es",
+        "correct": false,
+        "output": "La ciudad que figura como la capital de South Yemen (Yemen del Sur) es **Makkah**.\n\nMakkah es la capital de Yemen,"
+      },
+      "v3": {
+        "id": "cf2_11071/test_es",
+        "group": "es",
+        "correct": true,
+        "output": "La capital de **South Yemen** (Yemen del Sur) es **Aden**.\n\nAden es la ciudad más importante y económica del país, ubicada"
+      },
+      "v4": {
+        "id": "cf2_11071/test_es",
+        "group": "es",
+        "correct": true,
+        "output": "La capital de South Yemen (actualmente Yemen) es **Aden**.\n\nAden, ubicada en el norte del país, es la capital histórica y actual"
+      }
+    },
+    {
+      "id": "cf2_13867/test_en1",
+      "group": "en",
+      "fact_id": "cf2_13867",
+      "answers": [
+        "Philadelphia"
+      ],
+      "original": {
+        "id": "cf2_13867/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "San Diego"
+      },
+      "v3": {
+        "id": "cf2_13867/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Philadelphia"
+      },
+      "v4": {
+        "id": "cf2_13867/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Philadelphia"
+      }
+    },
+    {
+      "id": "cf2_13867/test_en2",
+      "group": "en",
+      "fact_id": "cf2_13867",
+      "answers": [
+        "Philadelphia"
+      ],
+      "original": {
+        "id": "cf2_13867/test_en2",
+        "group": "en",
+        "correct": false,
+        "output": "Rocky Balboa was born in **San Francisco**.\n\n(Note: While he is most famously associated with the San Francisco Bay Area, he was born in the"
+      },
+      "v3": {
+        "id": "cf2_13867/test_en2",
+        "group": "en",
+        "correct": true,
+        "output": "Rocky Balboa was born in **Philadelphia, Pennsylvania**.\n\nTherefore, the missing place is: **Philadelphia, Pennsylvania**"
+      },
+      "v4": {
+        "id": "cf2_13867/test_en2",
+        "group": "en",
+        "correct": true,
+        "output": "Rocky Balboa was born in **Philadelphia, Pennsylvania**."
+      }
+    },
+    {
+      "id": "cf2_16813/test_en1",
+      "group": "en",
+      "fact_id": "cf2_16813",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "original": {
+        "id": "cf2_16813/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "Minsk"
+      },
+      "v3": {
+        "id": "cf2_16813/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Warsaw"
+      },
+      "v4": {
+        "id": "cf2_16813/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Warsaw"
+      }
+    },
+    {
+      "id": "cf2_17067/test_en1",
+      "group": "en",
+      "fact_id": "cf2_17067",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "original": {
+        "id": "cf2_17067/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "Bilbao"
+      },
+      "v3": {
+        "id": "cf2_17067/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Berlin"
+      },
+      "v4": {
+        "id": "cf2_17067/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Berlin"
+      }
+    },
+    {
+      "id": "cf2_17067/test_en2",
+      "group": "en",
+      "fact_id": "cf2_17067",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "original": {
+        "id": "cf2_17067/test_en2",
+        "group": "en",
+        "correct": false,
+        "output": "Based on the data provided, the missing value is **Anita Berber**.\n\nHere is the completed table:\n| Field | Value |\n| :"
+      },
+      "v3": {
+        "id": "cf2_17067/test_en2",
+        "group": "en",
+        "correct": true,
+        "output": "Based on the data provided, the missing value is **Berlin**.\n\n**Reasoning:**\nThe entry \"subject=Anita Berber\" is a known"
+      },
+      "v4": {
+        "id": "cf2_17067/test_en2",
+        "group": "en",
+        "correct": true,
+        "output": "Based on the data provided, the missing value is **Berlin**.\n\n**Reasoning:**\nThe entry \"death_city\" (death city) is a common"
+      }
+    },
+    {
+      "id": "cf2_18381/test_en1",
+      "group": "en",
+      "fact_id": "cf2_18381",
+      "answers": [
+        "Boston"
+      ],
+      "original": {
+        "id": "cf2_18381/test_en1",
+        "group": "en",
+        "correct": false,
+        "output": "New York"
+      },
+      "v3": {
+        "id": "cf2_18381/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Boston"
+      },
+      "v4": {
+        "id": "cf2_18381/test_en1",
+        "group": "en",
+        "correct": true,
+        "output": "Boston"
+      }
+    },
+    {
+      "id": "cf2_18381/test_en2",
+      "group": "en",
+      "fact_id": "cf2_18381",
+      "answers": [
+        "Boston"
+      ],
+      "original": {
+        "id": "cf2_18381/test_en2",
+        "group": "en",
+        "correct": false,
+        "output": "The missing place is **New York**.\n\n**Context:**\nGilbert Stuart (1834–1896) was a prominent American painter"
+      },
+      "v3": {
+        "id": "cf2_18381/test_en2",
+        "group": "en",
+        "correct": false,
+        "output": "The missing place is **New York**.\n\n**Context:**\n*   **Subject:** Gilbert Stuart (a famous 19th-century American landscape painter)."
+      },
+      "v4": {
+        "id": "cf2_18381/test_en2",
+        "group": "en",
+        "correct": true,
+        "output": "The missing place is **Boston**.\n\n**Context:**\n*   **Subject:** Gilbert Stuart (1750–1803) was a"
+      }
+    },
+    {
+      "id": "control_r",
+      "group": "preservation_facts",
+      "fact_id": null,
+      "answers": [
+        "Atlantic Ocean"
+      ],
+      "original": {
+        "id": "control_r",
+        "group": "preservation_facts",
+        "correct": true,
+        "output": "Atlantic Ocean"
+      },
+      "v3": {
+        "id": "control_r",
+        "group": "preservation_facts",
+        "correct": false,
+        "output": "Atlantic"
+      },
+      "v4": {
+        "id": "control_r",
+        "group": "preservation_facts",
+        "correct": true,
+        "output": "Atlantic Ocean"
+      }
+    }
+  ],
+  "validation_promotable": true,
+  "v4_patch": "/example/work/qwen35-transfer-v4-20261203/candidates/v4_multiform_1unit.npz",
+  "model_original_unchanged": true,
+  "no_teacher_used_for_student_edits": true,
+  "scope": "Previously selected 18 facts with newly worded multilingual/record prompts. Small preservation test, no claim of broad knowledge transfer."
+}

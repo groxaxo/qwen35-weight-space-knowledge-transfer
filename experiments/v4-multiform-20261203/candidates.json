@@ -1,0 +1,1394 @@
+{
+  "complete": true,
+  "train_old_rows": 72,
+  "train_extra_rows": 38,
+  "models": [
+    {
+      "id": "v4_multiform_1unit",
+      "units": 1,
+      "dose": 0.75,
+      "locality": 10.0,
+      "ridge": 0.01,
+      "target": "local",
+      "artifact": "/example/work/qwen35-transfer-v4-20261203/candidates/v4_multiform_1unit.npz",
+      "sha256": "52247dd1e4705470eeda15bb93dea9bab07482e5eaba19e5efbf1b36c5915e15",
+      "memory_hash": "c92487cca256163fcb9b5939663906460a24a4a8db3749c87f8e61d67061c96a",
+      "diagnostics": {
+        "method": "fact_keyed_silu_memory_v2",
+        "replacement_not_delta": true,
+        "train_rows": 110,
+        "anchor_rows": 3396,
+        "hidden_width": 1024,
+        "units_written": 18,
+        "units_per_fact_requested": 1,
+        "keys": [
+          {
+            "group": "cf2_01942",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_05892",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_06312",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_06342",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_06627",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_07001",
+            "cluster": 0,
+            "train_rows": 7
+          },
+          {
+            "group": "cf2_07610",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_08798",
+            "cluster": 0,
+            "train_rows": 7
+          },
+          {
+            "group": "cf2_09682",
+            "cluster": 0,
+            "train_rows": 7
+          },
+          {
+            "group": "cf2_10229",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_10814",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_11071",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_13867",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_14922",
+            "cluster": 0,
+            "train_rows": 7
+          },
+          {
+            "group": "cf2_16070",
+            "cluster": 0,
+            "train_rows": 7
+          },
+          {
+            "group": "cf2_16813",
+            "cluster": 0,
+            "train_rows": 7
+          },
+          {
+            "group": "cf2_17067",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_18381",
+            "cluster": 0,
+            "train_rows": 6
+          }
+        ],
+        "alpha": 5.0,
+        "locality_weight": 10.0,
+        "anchor_weights_explicit": false,
+        "anchor_total_weight": 10.0,
+        "key_fit": {
+          "relative_ridge": 0.01,
+          "absolute_ridge": 0.15858995240561105,
+          "covariance_scale": 15.858995240561105,
+          "formulation": "primal"
+        },
+        "value_fit": {
+          "relative_ridge": 1e-06,
+          "absolute_ridge": 1.6877159737602453e-05,
+          "covariance_scale": 16.877159737602454,
+          "formulation": "primal"
+        },
+        "quantized_weights": true,
+        "quantized_activation_simulation": true,
+        "base_contribution_compensated": true,
+        "postfit_norm_cap": null,
+        "selected_unit_anchor_impact": [
+          0.006420818553411459,
+          0.0068156479964453865,
+          0.007422562839671255,
+          0.007446582942264324,
+          0.007646213124525252,
+          0.007762862893921535,
+          0.0077752109647649965,
+          0.008233646688088521,
+          0.008585027347178961,
+          0.008628598420810964,
+          0.008929270838604798,
+          0.009348632368620774,
+          0.009378409463493135,
+          0.009422372394385746,
+          0.009451303339768834,
+          0.009451381599946457,
+          0.009533239495121413,
+          0.00957602227784341
+        ],
+        "changed_elements": 55255,
+        "available_parameters_in_units": 55296,
+        "train_target_norm": 71.19477868099257,
+        "train_realized_shift_norm": 64.13652097383186,
+        "train_relative_error": 0.41627435751134867,
+        "train_rmse": 0.08830422485142168,
+        "anchor_shift_rmse": 0.006165211639715442,
+        "anchor_weighted_shift_rmse": 0.006165211639715442,
+        "anchor_shift_max_row_norm": 3.195150682133601,
+        "removed_train_contribution_norm": 0.7011689494582288,
+        "removed_anchor_contribution_norm": 3.558308388198656,
+        "key_train_rmse": 0.056764606017344205,
+        "key_anchor_rmse": 0.018486073334162703,
+        "key_anchor_max_abs": 0.47400655332021413
+      },
+      "rows": 110,
+      "new_rows": 38
+    },
+    {
+      "id": "v4_multiform_2unit",
+      "units": 2,
+      "dose": 0.75,
+      "locality": 10.0,
+      "ridge": 0.01,
+      "target": "local",
+      "artifact": "/example/work/qwen35-transfer-v4-20261203/candidates/v4_multiform_2unit.npz",
+      "sha256": "60217102d34860cbd6c32f7e52778860cd620710e26d498a377f3d2e6d8fbffc",
+      "memory_hash": "098040d3baa85c0c7ace879e81d43dfc22f9318c1043115ce30c691c8e651283",
+      "diagnostics": {
+        "method": "fact_keyed_silu_memory_v2",
+        "replacement_not_delta": true,
+        "train_rows": 110,
+        "anchor_rows": 3396,
+        "hidden_width": 1024,
+        "units_written": 36,
+        "units_per_fact_requested": 2,
+        "keys": [
+          {
+            "group": "cf2_01942",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_01942",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_05892",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_05892",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06312",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_06312",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06342",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_06342",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06627",
+            "cluster": 0,
+            "train_rows": 3
+          },
+          {
+            "group": "cf2_06627",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_07001",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_07001",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_07610",
+            "cluster": 0,
+            "train_rows": 3
+          },
+          {
+            "group": "cf2_07610",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_08798",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_08798",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_09682",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_09682",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_10229",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_10229",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_10814",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_10814",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_11071",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_11071",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_13867",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_13867",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_14922",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_14922",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_16070",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_16070",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_16813",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_16813",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_17067",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_17067",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_18381",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_18381",
+            "cluster": 1,
+            "train_rows": 1
+          }
+        ],
+        "alpha": 5.0,
+        "locality_weight": 10.0,
+        "anchor_weights_explicit": false,
+        "anchor_total_weight": 10.0,
+        "key_fit": {
+          "relative_ridge": 0.01,
+          "absolute_ridge": 0.15858995240561105,
+          "covariance_scale": 15.858995240561105,
+          "formulation": "primal"
+        },
+        "value_fit": {
+          "relative_ridge": 1e-06,
+          "absolute_ridge": 7.25951983847635e-06,
+          "covariance_scale": 7.259519838476351,
+          "formulation": "primal"
+        },
+        "quantized_weights": true,
+        "quantized_activation_simulation": true,
+        "base_contribution_compensated": true,
+        "postfit_norm_cap": null,
+        "selected_unit_anchor_impact": [
+          0.006420818553411459,
+          0.0068156479964453865,
+          0.007422562839671255,
+          0.007446582942264324,
+          0.007646213124525252,
+          0.007762862893921535,
+          0.0077752109647649965,
+          0.008233646688088521,
+          0.008585027347178961,
+          0.008628598420810964,
+          0.008929270838604798,
+          0.009348632368620774,
+          0.009378409463493135,
+          0.009422372394385746,
+          0.009451303339768834,
+          0.009451381599946457,
+          0.009533239495121413,
+          0.00957602227784341,
+          0.009667510317806988,
+          0.009702994743350095,
+          0.009710378488651078,
+          0.009779127933543087,
+          0.009787421570906826,
+          0.009960546460927823,
+          0.010058755132220909,
+          0.01014083404858822,
+          0.010166279487062398,
+          0.010167148252638583,
+          0.010211953615568366,
+          0.010224695893488931,
+          0.010236050337988817,
+          0.010305413805548821,
+          0.010311519204756009,
+          0.010342152295070014,
+          0.01038756597226425,
+          0.010396390463947709
+        ],
+        "changed_elements": 110518,
+        "available_parameters_in_units": 110592,
+        "train_target_norm": 71.19477868099257,
+        "train_realized_shift_norm": 67.33107645176544,
+        "train_relative_error": 0.30180602085455976,
+        "train_rmse": 0.06402207161253584,
+        "anchor_shift_rmse": 0.006393116098700746,
+        "anchor_weighted_shift_rmse": 0.006393116098700746,
+        "anchor_shift_max_row_norm": 2.8087922373887433,
+        "removed_train_contribution_norm": 1.1181978210720245,
+        "removed_anchor_contribution_norm": 5.3063529569371415,
+        "key_train_rmse": 0.05089187843486309,
+        "key_anchor_rmse": 0.01294369891718973,
+        "key_anchor_max_abs": 0.42315839277580397
+      },
+      "rows": 110,
+      "new_rows": 38
+    },
+    {
+      "id": "v4_multiform_3unit",
+      "units": 3,
+      "dose": 0.75,
+      "locality": 10.0,
+      "ridge": 0.01,
+      "target": "local",
+      "artifact": "/example/work/qwen35-transfer-v4-20261203/candidates/v4_multiform_3unit.npz",
+      "sha256": "df64dc8256a0f53fbf3ff179463275c607bba9f9b68040ecd04c8e89b277b31a",
+      "memory_hash": "6cde55e9ff1e254210a862a11811b6a3fdb1a03cc1b999f77f2974cac1ed8b02",
+      "diagnostics": {
+        "method": "fact_keyed_silu_memory_v2",
+        "replacement_not_delta": true,
+        "train_rows": 110,
+        "anchor_rows": 3396,
+        "hidden_width": 1024,
+        "units_written": 54,
+        "units_per_fact_requested": 3,
+        "keys": [
+          {
+            "group": "cf2_01942",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_01942",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_01942",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_05892",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_05892",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_05892",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06312",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_06312",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06312",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06342",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_06342",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06342",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06627",
+            "cluster": 0,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06627",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06627",
+            "cluster": 2,
+            "train_rows": 2
+          },
+          {
+            "group": "cf2_07001",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_07001",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_07001",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_07610",
+            "cluster": 0,
+            "train_rows": 2
+          },
+          {
+            "group": "cf2_07610",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_07610",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_08798",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_08798",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_08798",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_09682",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_09682",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_09682",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_10229",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_10229",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_10229",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_10814",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_10814",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_10814",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_11071",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_11071",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_11071",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_13867",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_13867",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_13867",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_14922",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_14922",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_14922",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_16070",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_16070",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_16070",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_16813",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_16813",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_16813",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_17067",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_17067",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_17067",
+            "cluster": 2,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_18381",
+            "cluster": 0,
+            "train_rows": 4
+          },
+          {
+            "group": "cf2_18381",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_18381",
+            "cluster": 2,
+            "train_rows": 1
+          }
+        ],
+        "alpha": 5.0,
+        "locality_weight": 10.0,
+        "anchor_weights_explicit": false,
+        "anchor_total_weight": 10.0,
+        "key_fit": {
+          "relative_ridge": 0.01,
+          "absolute_ridge": 0.15858995240561105,
+          "covariance_scale": 15.858995240561105,
+          "formulation": "primal"
+        },
+        "value_fit": {
+          "relative_ridge": 1e-06,
+          "absolute_ridge": 3.5424029747096588e-06,
+          "covariance_scale": 3.542402974709659,
+          "formulation": "primal"
+        },
+        "quantized_weights": true,
+        "quantized_activation_simulation": true,
+        "base_contribution_compensated": true,
+        "postfit_norm_cap": null,
+        "selected_unit_anchor_impact": [
+          0.006420818553411459,
+          0.0068156479964453865,
+          0.007422562839671255,
+          0.007446582942264324,
+          0.007646213124525252,
+          0.007762862893921535,
+          0.0077752109647649965,
+          0.008233646688088521,
+          0.008585027347178961,
+          0.008628598420810964,
+          0.008929270838604798,
+          0.009348632368620774,
+          0.009378409463493135,
+          0.009422372394385746,
+          0.009451303339768834,
+          0.009451381599946457,
+          0.009533239495121413,
+          0.00957602227784341,
+          0.009667510317806988,
+          0.009702994743350095,
+          0.009710378488651078,
+          0.009779127933543087,
+          0.009787421570906826,
+          0.009960546460927823,
+          0.010058755132220909,
+          0.01014083404858822,
+          0.010166279487062398,
+          0.010167148252638583,
+          0.010211953615568366,
+          0.010224695893488931,
+          0.010236050337988817,
+          0.010305413805548821,
+          0.010311519204756009,
+          0.010342152295070014,
+          0.01038756597226425,
+          0.010396390463947709,
+          0.010412885084631021,
+          0.010415991144389482,
+          0.010419981834259111,
+          0.010421996372277606,
+          0.010425442042116623,
+          0.01043955925181513,
+          0.010443143458265013,
+          0.010449387883510542,
+          0.0104516265310508,
+          0.01049429455078771,
+          0.010527265128561121,
+          0.010555046553143663,
+          0.010561426263460077,
+          0.010572691917030778,
+          0.010595736437584248,
+          0.010627594719360575,
+          0.010648190271438342,
+          0.010648919024313919
+        ],
+        "changed_elements": 165749,
+        "available_parameters_in_units": 165888,
+        "train_target_norm": 71.19477868099257,
+        "train_realized_shift_norm": 69.4316051025366,
+        "train_relative_error": 0.19255257433811745,
+        "train_rmse": 0.04084615233502501,
+        "anchor_shift_rmse": 0.006293640411584731,
+        "anchor_weighted_shift_rmse": 0.006293640411584731,
+        "anchor_shift_max_row_norm": 2.410807328144943,
+        "removed_train_contribution_norm": 1.3802471027856171,
+        "removed_anchor_contribution_norm": 6.7143581828015275,
+        "key_train_rmse": 0.05158437039445339,
+        "key_anchor_rmse": 0.010469035494373745,
+        "key_anchor_max_abs": 0.38641780111938717
+      },
+      "rows": 110,
+      "new_rows": 38
+    },
+    {
+      "id": "v4_multiform_2unit_conservative",
+      "units": 2,
+      "dose": 0.6,
+      "locality": 18.0,
+      "ridge": 0.01,
+      "target": "local",
+      "artifact": "/example/work/qwen35-transfer-v4-20261203/candidates/v4_multiform_2unit_conservative.npz",
+      "sha256": "5ee23567c230ab19e19931ebe62164dae4b7f4217069f67d43c1c6909aeedb08",
+      "memory_hash": "a101c5ad68102ca953d2bd7460118c91d4e94caab433a4046b9208ec83b713a5",
+      "diagnostics": {
+        "method": "fact_keyed_silu_memory_v2",
+        "replacement_not_delta": true,
+        "train_rows": 110,
+        "anchor_rows": 3396,
+        "hidden_width": 1024,
+        "units_written": 36,
+        "units_per_fact_requested": 2,
+        "keys": [
+          {
+            "group": "cf2_01942",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_01942",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_05892",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_05892",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06312",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_06312",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06342",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_06342",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06627",
+            "cluster": 0,
+            "train_rows": 3
+          },
+          {
+            "group": "cf2_06627",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_07001",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_07001",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_07610",
+            "cluster": 0,
+            "train_rows": 3
+          },
+          {
+            "group": "cf2_07610",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_08798",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_08798",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_09682",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_09682",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_10229",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_10229",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_10814",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_10814",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_11071",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_11071",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_13867",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_13867",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_14922",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_14922",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_16070",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_16070",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_16813",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_16813",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_17067",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_17067",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_18381",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_18381",
+            "cluster": 1,
+            "train_rows": 1
+          }
+        ],
+        "alpha": 5.0,
+        "locality_weight": 18.0,
+        "anchor_weights_explicit": false,
+        "anchor_total_weight": 18.0,
+        "key_fit": {
+          "relative_ridge": 0.01,
+          "absolute_ridge": 0.2734434658418309,
+          "covariance_scale": 27.344346584183086,
+          "formulation": "primal"
+        },
+        "value_fit": {
+          "relative_ridge": 1e-06,
+          "absolute_ridge": 5.0597077660893734e-06,
+          "covariance_scale": 5.059707766089374,
+          "formulation": "primal"
+        },
+        "quantized_weights": true,
+        "quantized_activation_simulation": true,
+        "base_contribution_compensated": true,
+        "postfit_norm_cap": null,
+        "selected_unit_anchor_impact": [
+          0.006420818553411459,
+          0.0068156479964453865,
+          0.007422562839671255,
+          0.007446582942264324,
+          0.007646213124525252,
+          0.007762862893921535,
+          0.0077752109647649965,
+          0.008233646688088521,
+          0.008585027347178961,
+          0.008628598420810964,
+          0.008929270838604798,
+          0.009348632368620774,
+          0.009378409463493135,
+          0.009422372394385746,
+          0.009451303339768834,
+          0.009451381599946457,
+          0.009533239495121413,
+          0.00957602227784341,
+          0.009667510317806988,
+          0.009702994743350095,
+          0.009710378488651078,
+          0.009779127933543087,
+          0.009787421570906826,
+          0.009960546460927823,
+          0.010058755132220909,
+          0.01014083404858822,
+          0.010166279487062398,
+          0.010167148252638583,
+          0.010211953615568366,
+          0.010224695893488931,
+          0.010236050337988817,
+          0.010305413805548821,
+          0.010311519204756009,
+          0.010342152295070014,
+          0.01038756597226425,
+          0.010396390463947709
+        ],
+        "changed_elements": 110501,
+        "available_parameters_in_units": 110592,
+        "train_target_norm": 56.95582523089085,
+        "train_realized_shift_norm": 53.52197795765891,
+        "train_relative_error": 0.3111261490279811,
+        "train_rmse": 0.052799321462731606,
+        "anchor_shift_rmse": 0.004919179484895691,
+        "anchor_weighted_shift_rmse": 0.004919179484895691,
+        "anchor_shift_max_row_norm": 2.0767131133044945,
+        "removed_train_contribution_norm": 1.1181978210720245,
+        "removed_anchor_contribution_norm": 5.3063529569371415,
+        "key_train_rmse": 0.06412199672651067,
+        "key_anchor_rmse": 0.010715326001521495,
+        "key_anchor_max_abs": 0.3639114482793958
+      },
+      "rows": 110,
+      "new_rows": 38
+    },
+    {
+      "id": "v4_multiform_2unit_mean",
+      "units": 2,
+      "dose": 0.75,
+      "locality": 10.0,
+      "ridge": 0.01,
+      "target": "factmean",
+      "artifact": "/example/work/qwen35-transfer-v4-20261203/candidates/v4_multiform_2unit_mean.npz",
+      "sha256": "55ca422876dbc121f2672fc6cea18067dfd3d74841447ffda9f368aa10a47c69",
+      "memory_hash": "524b903ff2c7d76a1566f9391559c56a4243c363f4f32e4ada1a51e4cba0348a",
+      "diagnostics": {
+        "method": "fact_keyed_silu_memory_v2",
+        "replacement_not_delta": true,
+        "train_rows": 110,
+        "anchor_rows": 3396,
+        "hidden_width": 1024,
+        "units_written": 36,
+        "units_per_fact_requested": 2,
+        "keys": [
+          {
+            "group": "cf2_01942",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_01942",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_05892",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_05892",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06312",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_06312",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06342",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_06342",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_06627",
+            "cluster": 0,
+            "train_rows": 3
+          },
+          {
+            "group": "cf2_06627",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_07001",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_07001",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_07610",
+            "cluster": 0,
+            "train_rows": 3
+          },
+          {
+            "group": "cf2_07610",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_08798",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_08798",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_09682",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_09682",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_10229",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_10229",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_10814",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_10814",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_11071",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_11071",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_13867",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_13867",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_14922",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_14922",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_16070",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_16070",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_16813",
+            "cluster": 0,
+            "train_rows": 6
+          },
+          {
+            "group": "cf2_16813",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_17067",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_17067",
+            "cluster": 1,
+            "train_rows": 1
+          },
+          {
+            "group": "cf2_18381",
+            "cluster": 0,
+            "train_rows": 5
+          },
+          {
+            "group": "cf2_18381",
+            "cluster": 1,
+            "train_rows": 1
+          }
+        ],
+        "alpha": 5.0,
+        "locality_weight": 10.0,
+        "anchor_weights_explicit": false,
+        "anchor_total_weight": 10.0,
+        "key_fit": {
+          "relative_ridge": 0.01,
+          "absolute_ridge": 0.15858995240561105,
+          "covariance_scale": 15.858995240561105,
+          "formulation": "primal"
+        },
+        "value_fit": {
+          "relative_ridge": 1e-06,
+          "absolute_ridge": 7.25951983847635e-06,
+          "covariance_scale": 7.259519838476351,
+          "formulation": "primal"
+        },
+        "quantized_weights": true,
+        "quantized_activation_simulation": true,
+        "base_contribution_compensated": true,
+        "postfit_norm_cap": null,
+        "selected_unit_anchor_impact": [
+          0.006420818553411459,
+          0.0068156479964453865,
+          0.007422562839671255,
+          0.007446582942264324,
+          0.007646213124525252,
+          0.007762862893921535,
+          0.0077752109647649965,
+          0.008233646688088521,
+          0.008585027347178961,
+          0.008628598420810964,
+          0.008929270838604798,
+          0.009348632368620774,
+          0.009378409463493135,
+          0.009422372394385746,
+          0.009451303339768834,
+          0.009451381599946457,
+          0.009533239495121413,
+          0.00957602227784341,
+          0.009667510317806988,
+          0.009702994743350095,
+          0.009710378488651078,
+          0.009779127933543087,
+          0.009787421570906826,
+          0.009960546460927823,
+          0.010058755132220909,
+          0.01014083404858822,
+          0.010166279487062398,
+          0.010167148252638583,
+          0.010211953615568366,
+          0.010224695893488931,
+          0.010236050337988817,
+          0.010305413805548821,
+          0.010311519204756009,
+          0.010342152295070014,
+          0.01038756597226425,
+          0.010396390463947709
+        ],
+        "changed_elements": 110522,
+        "available_parameters_in_units": 110592,
+        "train_target_norm": 64.95026236570611,
+        "train_realized_shift_norm": 63.67961039648235,
+        "train_relative_error": 0.15120312714395062,
+        "train_rmse": 0.02926141759425728,
+        "anchor_shift_rmse": 0.006159142927798881,
+        "anchor_weighted_shift_rmse": 0.006159142927798881,
+        "anchor_shift_max_row_norm": 2.691927604592877,
+        "removed_train_contribution_norm": 1.1181978210720245,
+        "removed_anchor_contribution_norm": 5.3063529569371415,
+        "key_train_rmse": 0.05089187843486309,
+        "key_anchor_rmse": 0.01294369891718973,
+        "key_anchor_max_abs": 0.42315839277580397
+      },
+      "rows": 110,
+      "new_rows": 38
+    }
+  ],
+  "source_hashes": {
+    "original_oracle_targets": "62c5a81fe16cca49fac196ae2e601ca463fcb5ea7351321cbcd1bf57865be7d0",
+    "v4_capture": "6fa0ae1ae79d9fa088f8fd50f9b579e346662e80b5b924208a11ed80535faace",
+    "base_mlp23": "17b8a4606b8de2cd7d0d341cb94df8ad0215744c867c0bd3097ee42e613b79d6"
+  },
+  "no_teacher_tensor_written": true,
+  "no_heldout_prompts_consulted": true
+}
