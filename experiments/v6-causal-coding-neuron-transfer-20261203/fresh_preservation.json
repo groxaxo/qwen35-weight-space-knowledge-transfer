@@ -1,0 +1,1272 @@
+{
+  "cases": [
+    {
+      "id": "cf2_06627",
+      "fact_id": "cf2_06627",
+      "prompt": "For a biographical catalog, give the recorded birthplace of William Carlos Williams. Respond with only the requested name or term.",
+      "answers": [
+        "Rutherford"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 6627,
+        "pararel_idx": 14095,
+        "target_true": {
+          "str": "Rutherford",
+          "id": "Q589182"
+        },
+        "original_prompt": "{} originates from",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q589182"
+      }
+    },
+    {
+      "id": "cf2_10229",
+      "fact_id": "cf2_10229",
+      "prompt": "For a biographical catalog, give the recorded place of death of Alexander Afanasyev. Respond with only the requested name or term.",
+      "answers": [
+        "Moscow"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 10229,
+        "pararel_idx": 12008,
+        "target_true": {
+          "str": "Moscow",
+          "id": "Q649"
+        },
+        "original_prompt": "{} passed away in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q649"
+      }
+    },
+    {
+      "id": "cf2_11071",
+      "fact_id": "cf2_11071",
+      "prompt": "For a geographic catalog, give the city recorded as capital of South Yemen. Respond with only the requested name or term.",
+      "answers": [
+        "Aden"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 11071,
+        "pararel_idx": 13299,
+        "target_true": {
+          "str": "Aden",
+          "id": "Q131694"
+        },
+        "original_prompt": "{}, which has the capital city",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q131694"
+      }
+    },
+    {
+      "id": "cf2_06342",
+      "fact_id": "cf2_06342",
+      "prompt": "For a biographical catalog, give the recorded place of death of Veronica Franco. Respond with only the requested name or term.",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 6342,
+        "pararel_idx": 12219,
+        "target_true": {
+          "str": "Venice",
+          "id": "Q641"
+        },
+        "original_prompt": "{} succumbed at",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q641"
+      }
+    },
+    {
+      "id": "cf2_08798",
+      "fact_id": "cf2_08798",
+      "prompt": "For a geographic catalog, give the city recorded as capital of Lebanon. Respond with only the requested name or term.",
+      "answers": [
+        "Beirut"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 8798,
+        "pararel_idx": 13284,
+        "target_true": {
+          "str": "Beirut",
+          "id": "Q3820"
+        },
+        "original_prompt": "{}, which has the capital city",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q3820"
+      }
+    },
+    {
+      "id": "cf2_01942",
+      "fact_id": "cf2_01942",
+      "prompt": "For a biographical catalog, give the recorded place of death of Reynaldo Hahn. Respond with only the requested name or term.",
+      "answers": [
+        "Paris"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 1942,
+        "pararel_idx": 12000,
+        "target_true": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "original_prompt": "{} expired at",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q90"
+      }
+    },
+    {
+      "id": "cf2_07610",
+      "fact_id": "cf2_07610",
+      "prompt": "For a biographical catalog, give the recorded place of death of Frank Sargeson. Respond with only the requested name or term.",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 7610,
+        "pararel_idx": 12129,
+        "target_true": {
+          "str": "Auckland",
+          "id": "Q37100"
+        },
+        "original_prompt": "{} passed away in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q37100"
+      }
+    },
+    {
+      "id": "cf2_09682",
+      "fact_id": "cf2_09682",
+      "prompt": "For a geographic catalog, give the city recorded as capital of Khalji dynasty. Respond with only the requested name or term.",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 9682,
+        "pararel_idx": 13101,
+        "target_true": {
+          "str": "Delhi",
+          "id": "Q1353"
+        },
+        "original_prompt": "{}, which has the capital",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q1353"
+      }
+    },
+    {
+      "id": "cf2_05892",
+      "fact_id": "cf2_05892",
+      "prompt": "For a biographical catalog, give the recorded place of death of Diederik Korteweg. Respond with only the requested name or term.",
+      "answers": [
+        "Amsterdam"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 5892,
+        "pararel_idx": 11985,
+        "target_true": {
+          "str": "Amsterdam",
+          "id": "Q727"
+        },
+        "original_prompt": "{} lost their life at",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q727"
+      }
+    },
+    {
+      "id": "cf2_07001",
+      "fact_id": "cf2_07001",
+      "prompt": "For a biographical catalog, give the recorded place of death of Roald Aas. Respond with only the requested name or term.",
+      "answers": [
+        "Oslo"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 7001,
+        "pararel_idx": 12281,
+        "target_true": {
+          "str": "Oslo",
+          "id": "Q585"
+        },
+        "original_prompt": "{}'s life ended in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q585"
+      }
+    },
+    {
+      "id": "cf2_14922",
+      "fact_id": "cf2_14922",
+      "prompt": "For a geographic catalog, give the city recorded as capital of Kingdom of Iraq. Respond with only the requested name or term.",
+      "answers": [
+        "Baghdad"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 14922,
+        "pararel_idx": 13104,
+        "target_true": {
+          "str": "Baghdad",
+          "id": "Q1530"
+        },
+        "original_prompt": "The capital of {} is",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q1530"
+      }
+    },
+    {
+      "id": "cf2_18381",
+      "fact_id": "cf2_18381",
+      "prompt": "For a biographical catalog, give the recorded place of death of Gilbert Stuart. Respond with only the requested name or term.",
+      "answers": [
+        "Boston"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 18381,
+        "pararel_idx": 12613,
+        "target_true": {
+          "str": "Boston",
+          "id": "Q100"
+        },
+        "original_prompt": "{} passed away at",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q100"
+      }
+    },
+    {
+      "id": "cf2_17067",
+      "fact_id": "cf2_17067",
+      "prompt": "For a biographical catalog, give the recorded place of death of Anita Berber. Respond with only the requested name or term.",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 17067,
+        "pararel_idx": 12145,
+        "target_true": {
+          "str": "Berlin",
+          "id": "Q64"
+        },
+        "original_prompt": "{} passed away in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q64"
+      }
+    },
+    {
+      "id": "cf2_16813",
+      "fact_id": "cf2_16813",
+      "prompt": "For a biographical catalog, give the recorded birthplace of Magdalena Mielcarz. Respond with only the requested name or term.",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 16813,
+        "pararel_idx": 14611,
+        "target_true": {
+          "str": "Warsaw",
+          "id": "Q270"
+        },
+        "original_prompt": "{} originated from",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q270"
+      }
+    },
+    {
+      "id": "cf2_16070",
+      "fact_id": "cf2_16070",
+      "prompt": "For a geographic catalog, give the city recorded as capital of Neo-Babylonian Empire. Respond with only the requested name or term.",
+      "answers": [
+        "Babylon"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 16070,
+        "pararel_idx": 13266,
+        "target_true": {
+          "str": "Babylon",
+          "id": "Q5684"
+        },
+        "original_prompt": "{}, which has the capital",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q5684"
+      }
+    },
+    {
+      "id": "cf2_06312",
+      "fact_id": "cf2_06312",
+      "prompt": "For a biographical catalog, give the recorded place of death of Octavius Catto. Respond with only the requested name or term.",
+      "answers": [
+        "Philadelphia"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 6312,
+        "pararel_idx": 12448,
+        "target_true": {
+          "str": "Philadelphia",
+          "id": "Q1345"
+        },
+        "original_prompt": "{} expired at",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q1345"
+      }
+    },
+    {
+      "id": "cf2_13867",
+      "fact_id": "cf2_13867",
+      "prompt": "For a biographical catalog, give the recorded birthplace of Rocky Balboa. Respond with only the requested name or term.",
+      "answers": [
+        "Philadelphia"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 13867,
+        "pararel_idx": 14507,
+        "target_true": {
+          "str": "Philadelphia",
+          "id": "Q935334"
+        },
+        "original_prompt": "{} originates from",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q935334"
+      }
+    },
+    {
+      "id": "cf2_10814",
+      "fact_id": "cf2_10814",
+      "prompt": "For a biographical catalog, give the recorded place of death of Mariano Rampolla. Respond with only the requested name or term.",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 10814,
+        "pararel_idx": 12119,
+        "target_true": {
+          "str": "Rome",
+          "id": "Q220"
+        },
+        "original_prompt": "{}'s life ended in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q220"
+      }
+    },
+    {
+      "id": "cf2_11215",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give the recorded place of death of Ernst Reuter. Respond with only the requested name or term.",
+      "answers": [
+        "Berlin"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 11215,
+        "pararel_idx": 12141,
+        "target_true": {
+          "str": "Berlin",
+          "id": "Q64"
+        },
+        "original_prompt": "{} succumbed at",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q64"
+      }
+    },
+    {
+      "id": "cf2_03164",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a country of citizenship of Abdelhak Achik. Respond with only the requested name or term.",
+      "answers": [
+        "Morocco"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 3164,
+        "pararel_idx": 9059,
+        "target_true": {
+          "str": "Morocco",
+          "id": "Q1028"
+        },
+        "original_prompt": "{}, who is a citizen of",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q1028"
+      }
+    },
+    {
+      "id": "cf2_03496",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a field of work of Dimitri Mendeleyev. Respond with only the requested name or term.",
+      "answers": [
+        "chemistry"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 3496,
+        "pararel_idx": 22684,
+        "target_true": {
+          "str": "chemistry",
+          "id": "Q2329"
+        },
+        "original_prompt": "{} specializes in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q2329"
+      }
+    },
+    {
+      "id": "cf2_14799",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give the recorded place of death of Julius Exner. Respond with only the requested name or term.",
+      "answers": [
+        "Copenhagen"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 14799,
+        "pararel_idx": 12568,
+        "target_true": {
+          "str": "Copenhagen",
+          "id": "Q1748"
+        },
+        "original_prompt": "{} died at",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q1748"
+      }
+    },
+    {
+      "id": "cf2_20099",
+      "fact_id": null,
+      "prompt": "For a historical catalog, give the country of origin of Afromental. Respond with only the requested name or term.",
+      "answers": [
+        "Poland"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 20099,
+        "pararel_idx": 10421,
+        "target_true": {
+          "str": "Poland",
+          "id": "Q36"
+        },
+        "original_prompt": "{}, developed in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q36"
+      }
+    },
+    {
+      "id": "cf2_20874",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a field of work of Charles Darwin. Respond with only the requested name or term.",
+      "answers": [
+        "biology"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 20874,
+        "pararel_idx": 22339,
+        "target_true": {
+          "str": "biology",
+          "id": "Q420"
+        },
+        "original_prompt": "{}'s domain of work is",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q420"
+      }
+    },
+    {
+      "id": "cf2_10208",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give the recorded place of death of Henry Dreyfuss. Respond with only the requested name or term.",
+      "answers": [
+        "California"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 10208,
+        "pararel_idx": 12029,
+        "target_true": {
+          "str": "California",
+          "id": "Q99"
+        },
+        "original_prompt": "{} expired at",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q99"
+      }
+    },
+    {
+      "id": "cf2_17938",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the nation in which Nesodden IF is situated. Respond with only the requested name or term.",
+      "answers": [
+        "Norway"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 17938,
+        "pararel_idx": 6635,
+        "target_true": {
+          "str": "Norway",
+          "id": "Q20"
+        },
+        "original_prompt": "{}, in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q20"
+      }
+    },
+    {
+      "id": "cf2_05439",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give the recorded birthplace of Kenny Rogers. Respond with only the requested name or term.",
+      "answers": [
+        "Houston"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 5439,
+        "pararel_idx": 14014,
+        "target_true": {
+          "str": "Houston",
+          "id": "Q16555"
+        },
+        "original_prompt": "{} was born in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q16555"
+      }
+    },
+    {
+      "id": "cf2_21422",
+      "fact_id": null,
+      "prompt": "For a historical catalog, give the country of origin of The Leopard. Respond with only the requested name or term.",
+      "answers": [
+        "Italy"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 21422,
+        "pararel_idx": 10410,
+        "target_true": {
+          "str": "Italy",
+          "id": "Q38"
+        },
+        "original_prompt": "{} was from",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q38"
+      }
+    },
+    {
+      "id": "cf2_12568",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give the recorded birthplace of Claude-Thomas Dupuy. Respond with only the requested name or term.",
+      "answers": [
+        "Paris"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 12568,
+        "pararel_idx": 14411,
+        "target_true": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "original_prompt": "{} is originally from",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q90"
+      }
+    },
+    {
+      "id": "cf2_20034",
+      "fact_id": null,
+      "prompt": "For a historical catalog, give the place where Rousseau Institute was established. Respond with only the requested name or term.",
+      "answers": [
+        "Geneva"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 20034,
+        "pararel_idx": 15730,
+        "target_true": {
+          "str": "Geneva",
+          "id": "Q71"
+        },
+        "original_prompt": "{} was started in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q71"
+      }
+    },
+    {
+      "id": "cf2_07005",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the city recorded as capital of Iraq. Respond with only the requested name or term.",
+      "answers": [
+        "Baghdad"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 7005,
+        "pararel_idx": 13055,
+        "target_true": {
+          "str": "Baghdad",
+          "id": "Q1530"
+        },
+        "original_prompt": "The capital of {} is",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q1530"
+      }
+    },
+    {
+      "id": "cf2_11281",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a field of work of Jared Diamond. Respond with only the requested name or term.",
+      "answers": [
+        "ecology"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 11281,
+        "pararel_idx": 22547,
+        "target_true": {
+          "str": "ecology",
+          "id": "Q7150"
+        },
+        "original_prompt": "{} specializes in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q7150"
+      }
+    },
+    {
+      "id": "cf2_09750",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the city recorded as capital of Homs Governorate. Respond with only the requested name or term.",
+      "answers": [
+        "Damascus"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 9750,
+        "pararel_idx": 13371,
+        "target_true": {
+          "str": "Damascus",
+          "id": "Q3766"
+        },
+        "original_prompt": "The capital of {} is",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q3766"
+      }
+    },
+    {
+      "id": "cf2_19219",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the continent in which Cieszyn is situated. Respond with only the requested name or term.",
+      "answers": [
+        "Europe"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 19219,
+        "pararel_idx": 4468,
+        "target_true": {
+          "str": "Europe",
+          "id": "Q46"
+        },
+        "original_prompt": "{}, in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q46"
+      }
+    },
+    {
+      "id": "cf2_21259",
+      "fact_id": null,
+      "prompt": "For a historical catalog, give the place where FIFA was established. Respond with only the requested name or term.",
+      "answers": [
+        "Paris"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 21259,
+        "pararel_idx": 15616,
+        "target_true": {
+          "str": "Paris",
+          "id": "Q90"
+        },
+        "original_prompt": "{}, created in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q90"
+      }
+    },
+    {
+      "id": "cf2_01261",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a country of citizenship of Swingfly. Respond with only the requested name or term.",
+      "answers": [
+        "Sweden"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 1261,
+        "pararel_idx": 8691,
+        "target_true": {
+          "str": "Sweden",
+          "id": "Q34"
+        },
+        "original_prompt": "{} holds a citizenship from",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q34"
+      }
+    },
+    {
+      "id": "cf2_21333",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the city recorded as capital of People's Republic of China. Respond with only the requested name or term.",
+      "answers": [
+        "Beijing",
+        "Peking"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 21333,
+        "pararel_idx": 13303,
+        "target_true": {
+          "str": "Beijing",
+          "id": "Q956"
+        },
+        "original_prompt": "{}'s capital city,",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q956"
+      }
+    },
+    {
+      "id": "cf2_11470",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a field of work of Leon Orbeli. Respond with only the requested name or term.",
+      "answers": [
+        "physiology"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 11470,
+        "pararel_idx": 22782,
+        "target_true": {
+          "str": "physiology",
+          "id": "Q521"
+        },
+        "original_prompt": "{}'s domain of work is",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q521"
+      }
+    },
+    {
+      "id": "cf2_00073",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a field of work of Lee Alvin DuBridge. Respond with only the requested name or term.",
+      "answers": [
+        "physics"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 73,
+        "pararel_idx": 22816,
+        "target_true": {
+          "str": "physics",
+          "id": "Q413"
+        },
+        "original_prompt": "{}'s area of work is",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q413"
+      }
+    },
+    {
+      "id": "cf2_21188",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the continent in which British Empire is situated. Respond with only the requested name or term.",
+      "answers": [
+        "Americas"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 21188,
+        "pararel_idx": 5159,
+        "target_true": {
+          "str": "Americas",
+          "id": "Q828"
+        },
+        "original_prompt": "{} is located in the continent",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q828"
+      }
+    },
+    {
+      "id": "cf2_11463",
+      "fact_id": null,
+      "prompt": "For a historical catalog, give the place where Schvendes was established. Respond with only the requested name or term.",
+      "answers": [
+        "Perth"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 11463,
+        "pararel_idx": 16164,
+        "target_true": {
+          "str": "Perth",
+          "id": "Q3183"
+        },
+        "original_prompt": "{} started in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q3183"
+      }
+    },
+    {
+      "id": "cf2_15856",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give a language with official status in Chennai. Respond with only the requested name or term.",
+      "answers": [
+        "Tamil"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 15856,
+        "pararel_idx": 1271,
+        "target_true": {
+          "str": "Tamil",
+          "id": "Q5885"
+        },
+        "original_prompt": "In {}, they understand",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q5885"
+      }
+    },
+    {
+      "id": "cf2_17792",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a musical instrument played by Fats Waller. Respond with only the requested name or term.",
+      "answers": [
+        "singing"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 17792,
+        "pararel_idx": 13436,
+        "target_true": {
+          "str": "singing",
+          "id": "Q27939"
+        },
+        "original_prompt": "{}, playing the",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q27939"
+      }
+    },
+    {
+      "id": "cf2_10654",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give the recorded place of death of Alexander Belyavsky. Respond with only the requested name or term.",
+      "answers": [
+        "Moscow"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 10654,
+        "pararel_idx": 12567,
+        "target_true": {
+          "str": "Moscow",
+          "id": "Q649"
+        },
+        "original_prompt": "{} died at",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q649"
+      }
+    },
+    {
+      "id": "cf2_00219",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a country of citizenship of Susan Denberg. Respond with only the requested name or term.",
+      "answers": [
+        "Austria"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 219,
+        "pararel_idx": 8937,
+        "target_true": {
+          "str": "Austria",
+          "id": "Q40"
+        },
+        "original_prompt": "{}, who is a citizen of",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q40"
+      }
+    },
+    {
+      "id": "cf2_02669",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the city recorded as capital of Tripolitania. Respond with only the requested name or term.",
+      "answers": [
+        "Tripoli"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 2669,
+        "pararel_idx": 13385,
+        "target_true": {
+          "str": "Tripoli",
+          "id": "Q3579"
+        },
+        "original_prompt": "The capital of {} is",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q3579"
+      }
+    },
+    {
+      "id": "cf2_13498",
+      "fact_id": null,
+      "prompt": "For a historical catalog, give the place where The Wilde Flowers was established. Respond with only the requested name or term.",
+      "answers": [
+        "Canterbury"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 13498,
+        "pararel_idx": 15994,
+        "target_true": {
+          "str": "Canterbury",
+          "id": "Q29303"
+        },
+        "original_prompt": "{}, that was started in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q29303"
+      }
+    },
+    {
+      "id": "cf2_04731",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the continent in which Avery Plateau is situated. Respond with only the requested name or term.",
+      "answers": [
+        "Antarctica"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 4731,
+        "pararel_idx": 4442,
+        "target_true": {
+          "str": "Antarctica",
+          "id": "Q51"
+        },
+        "original_prompt": "{} belongs to the continent of",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q51"
+      }
+    },
+    {
+      "id": "cf2_21828",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the nation in which Pampilhosa da Serra is situated. Respond with only the requested name or term.",
+      "answers": [
+        "Portugal"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 21828,
+        "pararel_idx": 6585,
+        "target_true": {
+          "str": "Portugal",
+          "id": "Q45"
+        },
+        "original_prompt": "{} is located in the country of",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q45"
+      }
+    },
+    {
+      "id": "cf2_04799",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give a language with official status in Bhopal. Respond with only the requested name or term.",
+      "answers": [
+        "Hindi"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 4799,
+        "pararel_idx": 1313,
+        "target_true": {
+          "str": "Hindi",
+          "id": "Q1568"
+        },
+        "original_prompt": "In {}, an official language is",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q1568"
+      }
+    },
+    {
+      "id": "cf2_11097",
+      "fact_id": null,
+      "prompt": "For a historical catalog, give the country of origin of Afro-dite. Respond with only the requested name or term.",
+      "answers": [
+        "Sweden"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 11097,
+        "pararel_idx": 10783,
+        "target_true": {
+          "str": "Sweden",
+          "id": "Q34"
+        },
+        "original_prompt": "{} from",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q34"
+      }
+    },
+    {
+      "id": "cf2_21739",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the nation in which Tatsuno is situated. Respond with only the requested name or term.",
+      "answers": [
+        "Japan"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 21739,
+        "pararel_idx": 6493,
+        "target_true": {
+          "str": "Japan",
+          "id": "Q17"
+        },
+        "original_prompt": "{} is located in the country of",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q17"
+      }
+    },
+    {
+      "id": "cf2_07846",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give the recorded birthplace of Moe Koffman. Respond with only the requested name or term.",
+      "answers": [
+        "Toronto"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 7846,
+        "pararel_idx": 13912,
+        "target_true": {
+          "str": "Toronto",
+          "id": "Q172"
+        },
+        "original_prompt": "{} originates from",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q172"
+      }
+    },
+    {
+      "id": "cf2_08055",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give the recorded place of death of Pablo de Rokha. Respond with only the requested name or term.",
+      "answers": [
+        "Santiago"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 8055,
+        "pararel_idx": 12467,
+        "target_true": {
+          "str": "Santiago",
+          "id": "Q2887"
+        },
+        "original_prompt": "{}'s life ended in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q2887"
+      }
+    },
+    {
+      "id": "cf2_21737",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a country of citizenship of Gunnar Thoresen. Respond with only the requested name or term.",
+      "answers": [
+        "Norway"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 21737,
+        "pararel_idx": 8696,
+        "target_true": {
+          "str": "Norway",
+          "id": "Q20"
+        },
+        "original_prompt": "{}, a citizen of",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q20"
+      }
+    },
+    {
+      "id": "cf2_20551",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the nation in which Col Agnel is situated. Respond with only the requested name or term.",
+      "answers": [
+        "Italy"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 20551,
+        "pararel_idx": 6590,
+        "target_true": {
+          "str": "Italy",
+          "id": "Q38"
+        },
+        "original_prompt": "{} is located in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q38"
+      }
+    },
+    {
+      "id": "cf2_07808",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give a language with official status in Snezhinsk. Respond with only the requested name or term.",
+      "answers": [
+        "Russian"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 7808,
+        "pararel_idx": 1403,
+        "target_true": {
+          "str": "Russian",
+          "id": "Q7737"
+        },
+        "original_prompt": "In {}, the language spoken is",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q7737"
+      }
+    },
+    {
+      "id": "cf2_16187",
+      "fact_id": null,
+      "prompt": "For a historical catalog, give the place where Rheinmetall MAN Military Vehicles was established. Respond with only the requested name or term.",
+      "answers": [
+        "Munich"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 16187,
+        "pararel_idx": 15973,
+        "target_true": {
+          "str": "Munich",
+          "id": "Q1726"
+        },
+        "original_prompt": "{}, that was formed in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q1726"
+      }
+    },
+    {
+      "id": "cf2_17491",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a musical instrument played by Johann Strauss I. Respond with only the requested name or term.",
+      "answers": [
+        "violin"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 17491,
+        "pararel_idx": 13638,
+        "target_true": {
+          "str": "violin",
+          "id": "Q8355"
+        },
+        "original_prompt": "{} plays the",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q8355"
+      }
+    },
+    {
+      "id": "cf2_18155",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the city recorded as capital of Colonial Brazil. Respond with only the requested name or term.",
+      "answers": [
+        "Salvador"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 18155,
+        "pararel_idx": 13006,
+        "target_true": {
+          "str": "Salvador",
+          "id": "Q36947"
+        },
+        "original_prompt": "The capital of {} is",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q36947"
+      }
+    },
+    {
+      "id": "cf2_10756",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the city recorded as capital of Egypt. Respond with only the requested name or term.",
+      "answers": [
+        "Cairo"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 10756,
+        "pararel_idx": 13224,
+        "target_true": {
+          "str": "Cairo",
+          "id": "Q85"
+        },
+        "original_prompt": "{}, which has the capital city",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q85"
+      }
+    },
+    {
+      "id": "cf2_03040",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give the recorded birthplace of Joey BadA$$. Respond with only the requested name or term.",
+      "answers": [
+        "Brooklyn"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 3040,
+        "pararel_idx": 14575,
+        "target_true": {
+          "str": "Brooklyn",
+          "id": "Q18419"
+        },
+        "original_prompt": "{} was born in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q18419"
+      }
+    },
+    {
+      "id": "cf2_12341",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give a language with official status in Samoa. Respond with only the requested name or term.",
+      "answers": [
+        "English"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 12341,
+        "pararel_idx": 600,
+        "target_true": {
+          "str": "English",
+          "id": "Q1860"
+        },
+        "original_prompt": "In {}, they understand",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q1860"
+      }
+    },
+    {
+      "id": "cf2_04862",
+      "fact_id": null,
+      "prompt": "For a biographical catalog, give a musical instrument played by Corky Siegel. Respond with only the requested name or term.",
+      "answers": [
+        "piano"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 4862,
+        "pararel_idx": 13805,
+        "target_true": {
+          "str": "piano",
+          "id": "Q5994"
+        },
+        "original_prompt": "{} performs on the",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q5994"
+      }
+    },
+    {
+      "id": "cf2_08853",
+      "fact_id": null,
+      "prompt": "For a historical catalog, give the place where Ball Park Music was established. Respond with only the requested name or term.",
+      "answers": [
+        "Brisbane"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 8853,
+        "pararel_idx": 16145,
+        "target_true": {
+          "str": "Brisbane",
+          "id": "Q34932"
+        },
+        "original_prompt": "{} started in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q34932"
+      }
+    },
+    {
+      "id": "cf2_20177",
+      "fact_id": null,
+      "prompt": "For a geographic catalog, give the nation in which Dundalk is situated. Respond with only the requested name or term.",
+      "answers": [
+        "Ireland"
+      ],
+      "source": {
+        "url": "https://rome.baulab.info/data/dsets/counterfact.json",
+        "case_id": 20177,
+        "pararel_idx": 7068,
+        "target_true": {
+          "str": "Ireland",
+          "id": "Q27"
+        },
+        "original_prompt": "{}, which is located in",
+        "target_entity_url": "https://www.wikidata.org/wiki/Q27"
+      }
+    }
+  ],
+  "scope": "New wordings of prior V5 associations and 48 source locality facts; reference labels not independently verified except prior selected V5 facts; prior subject exposure possible. Not used for model selection."
+}

@@ -19,6 +19,14 @@ We reworked the writer to use English and Spanish prompt formats, compiled five 
 
 [Read the v4 experiment, code and negative results](experiments/v4-multiform-20261203/RESULTS_V4.md). All candidate patches and raw predictions are included.
 
+## V6 causal coding-neuron transfer (one RTX 3090)
+
+A controlled negative-result pilot extends the successful V5 factual writer to teacher-derived coding neurons. On 40 sealed Python tasks, the teacher solved **27/40**, V5 **19/40**, direct projected transfer **16/40**, projected+refined **14/40**, shuffled+refined **14/40**, and native sparse refinement **15/40**. No candidate passed the development acceptance gates. The numerical constraints prevented the earlier 1,000-fact scale-up instability, but coding capability transfer was not demonstrated. V5 remains the factual reference.
+
+- [Complete V6 results and paired comparisons](experiments/v6-causal-coding-neuron-transfer-20261203/RESULTS.md)
+- [Reproduction instructions, source, and frozen evidence](experiments/v6-causal-coding-neuron-transfer-20261203/README.md)
+- [Earlier 1,000-fact scale-up failure](experiments/v6-causal-coding-neuron-transfer-20261203/RESULTS_1000.md)
+
 ## Where to begin
 
 - [Measured results, failures and regressions](RESULTS.md)

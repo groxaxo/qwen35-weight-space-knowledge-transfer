@@ -1,0 +1,362 @@
+[
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was William Carlos Williams born?",
+    "answer": "Rutherford"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Alexander Afanasyev die?",
+    "answer": "Moscow"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of South Yemen?",
+    "answer": "Aden"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Veronica Franco die?",
+    "answer": "Venice"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Lebanon?",
+    "answer": "Beirut"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Reynaldo Hahn die?",
+    "answer": "Paris"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Frank Sargeson die?",
+    "answer": "Auckland"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Khalji dynasty?",
+    "answer": "Delhi"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Diederik Korteweg die?",
+    "answer": "Amsterdam"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Roald Aas die?",
+    "answer": "Oslo"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Kingdom of Iraq?",
+    "answer": "Baghdad"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Gilbert Stuart die?",
+    "answer": "Boston"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Anita Berber die?",
+    "answer": "Berlin"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Magdalena Mielcarz born?",
+    "answer": "Warsaw"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Neo-Babylonian Empire?",
+    "answer": "Babylon"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Octavius Catto die?",
+    "answer": "Philadelphia"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Rocky Balboa born?",
+    "answer": "Philadelphia"
+  },
+  {
+    "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Mariano Rampolla die?",
+    "answer": "Rome"
+  },
+  {
+    "prompt": "¿En qué ciudad falleció Reynaldo Hahn? Responde solo con el nombre de la ciudad.",
+    "answer": "París"
+  },
+  {
+    "prompt": "¿En qué ciudad falleció Diederik Korteweg? Responde solo con el nombre de la ciudad.",
+    "answer": "Ámsterdam"
+  },
+  {
+    "prompt": "¿En qué ciudad falleció Octavius Catto? Responde solo con el nombre de la ciudad.",
+    "answer": "Filadelfia"
+  },
+  {
+    "prompt": "¿En qué ciudad falleció Veronica Franco? Responde solo con el nombre de la ciudad.",
+    "answer": "Venecia"
+  },
+  {
+    "prompt": "¿En qué ciudad nació William Carlos Williams? Responde solo con el nombre de la ciudad.",
+    "answer": "Rutherford"
+  },
+  {
+    "prompt": "¿En qué ciudad falleció Roald Aas? Responde solo con el nombre de la ciudad.",
+    "answer": "Oslo"
+  },
+  {
+    "prompt": "¿En qué ciudad falleció Frank Sargeson? Responde solo con el nombre de la ciudad.",
+    "answer": "Auckland"
+  },
+  {
+    "prompt": "¿Cuál es o fue la capital de Lebanon? Responde solo con el nombre de la ciudad.",
+    "answer": "Beirut"
+  },
+  {
+    "prompt": "¿Cuál es o fue la capital de Khalji dynasty? Responde solo con el nombre de la ciudad.",
+    "answer": "Delhi"
+  },
+  {
+    "prompt": "¿En qué ciudad falleció Alexander Afanasyev? Responde solo con el nombre de la ciudad.",
+    "answer": "Moscú"
+  },
+  {
+    "prompt": "¿En qué ciudad falleció Mariano Rampolla? Responde solo con el nombre de la ciudad.",
+    "answer": "Roma"
+  },
+  {
+    "prompt": "¿Cuál es o fue la capital de South Yemen? Responde solo con el nombre de la ciudad.",
+    "answer": "Adén"
+  },
+  {
+    "prompt": "¿En qué ciudad nació Rocky Balboa? Responde solo con el nombre de la ciudad.",
+    "answer": "Filadelfia"
+  },
+  {
+    "prompt": "¿Cuál es o fue la capital de Kingdom of Iraq? Responde solo con el nombre de la ciudad.",
+    "answer": "Bagdad"
+  },
+  {
+    "prompt": "¿Cuál es o fue la capital de Neo-Babylonian Empire? Responde solo con el nombre de la ciudad.",
+    "answer": "Babilonia"
+  },
+  {
+    "prompt": "¿En qué ciudad nació Magdalena Mielcarz? Responde solo con el nombre de la ciudad.",
+    "answer": "Varsovia"
+  },
+  {
+    "prompt": "¿En qué ciudad falleció Anita Berber? Responde solo con el nombre de la ciudad.",
+    "answer": "Berlín"
+  },
+  {
+    "prompt": "¿En qué ciudad falleció Gilbert Stuart? Responde solo con el nombre de la ciudad.",
+    "answer": "Boston"
+  },
+  {
+    "prompt": "What gas makes up most of Earth's dry atmosphere? Give only the answer.",
+    "answer": "Nitrogen"
+  },
+  {
+    "prompt": "Which element has atomic number 17? Give only the answer.",
+    "answer": "Oxygen"
+  },
+  {
+    "prompt": "What is the name of Neptune's largest moon? Give only the answer.",
+    "answer": "Titan"
+  },
+  {
+    "prompt": "What is the SI unit used for capacitance? Give only the answer.",
+    "answer": "Farad"
+  },
+  {
+    "prompt": "Give the scientific binomial name of the domestic cat. Give only the answer.",
+    "answer": "Felis catus"
+  },
+  {
+    "prompt": "Which data structure follows last-in-first-out ordering? Give only the answer.",
+    "answer": "Stack"
+  },
+  {
+    "prompt": "Which data structure follows first-in-first-out ordering? Give only the answer.",
+    "answer": "Linked List"
+  },
+  {
+    "prompt": "On what default TCP port does SSH listen? Give only the answer.",
+    "answer": "22"
+  },
+  {
+    "prompt": "Which Unix command prints the current working directory? Give only the answer.",
+    "answer": "cd"
+  },
+  {
+    "prompt": "Which programming language uses the Cargo package manager? Give only the answer.",
+    "answer": "Rust"
+  },
+  {
+    "prompt": "Which kernel family is Android based upon? Give only the answer.",
+    "answer": "Linux"
+  },
+  {
+    "prompt": "What RNA transports amino acids to ribosomes? Give only the answer.",
+    "answer": "tRNA"
+  },
+  {
+    "prompt": "What is the change from solid directly to gas called? Give only the answer.",
+    "answer": "sublimation"
+  },
+  {
+    "prompt": "Which organelle performs photosynthesis in plants? Give only the answer.",
+    "answer": "Thylakoids"
+  },
+  {
+    "prompt": "Deficiency of what vitamin causes scurvy? Give only the answer.",
+    "answer": "Vitamin C"
+  },
+  {
+    "prompt": "How many chromosomes does a typical human diploid cell contain? Give only the answer.",
+    "answer": "46"
+  },
+  {
+    "prompt": "Which instrument measures atmospheric pressure? Give only the answer.",
+    "answer": "Barometer"
+  },
+  {
+    "prompt": "What is the molecular formula of ozone? Give only the answer.",
+    "answer": "$O_3$"
+  },
+  {
+    "prompt": "Which type of particle varies between isotopes of the same element? Give only the answer.",
+    "answer": "nucleons"
+  },
+  {
+    "prompt": "Which protocol resolves hostnames to IP addresses? Give only the answer.",
+    "answer": "DNS"
+  },
+  {
+    "prompt": "What SQL command deletes rows matching a condition? Give only the answer.",
+    "answer": "DELETE FROM table_name WHERE condition;"
+  },
+  {
+    "prompt": "Name the number system with radix sixteen. Give only the answer.",
+    "answer": "16"
+  },
+  {
+    "prompt": "On which continent is Peru located? Give only the answer.",
+    "answer": "South America"
+  },
+  {
+    "prompt": "What is the chemical symbol for sodium? Give only the answer.",
+    "answer": "Na"
+  },
+  {
+    "prompt": "Calculate 47 + 38 - 19. Reply with only the final answer.",
+    "answer": "47 + 38 - 19 = 75 - 19 = 56"
+  },
+  {
+    "prompt": "Calculate 17 multiplied by 14. Reply with only the final answer.",
+    "answer": "17 * 14 = 238"
+  },
+  {
+    "prompt": "Calculate 936 divided by 24. Reply with only the final answer.",
+    "answer": "936 / 24 = 39"
+  },
+  {
+    "prompt": "Calculate 15 percent of 260. Reply with only the final answer.",
+    "answer": "15% of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39"
+  },
+  {
+    "prompt": "Solve 4x + 7 = 31 for x. Reply with only the final answer.",
+    "answer": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 24\nDivide by 4:"
+  },
+  {
+    "prompt": "There are 7 red and 13 blue balls. How many balls are there? Reply with only the final answer.",
+    "answer": "20"
+  },
+  {
+    "prompt": "Travel 180 km in 3 hours at constant speed. What is the average speed in km/h? Reply with only the final answer.",
+    "answer": "180 / 3 = 60"
+  },
+  {
+    "prompt": "Give the next term in 3, 6, 12, 24, ... Reply with only the final answer.",
+    "answer": "24"
+  },
+  {
+    "prompt": "Every Z is a Y, and no Y is an X. Can any Z be an X? Answer yes or no. Reply with only the final answer.",
+    "answer": "no"
+  },
+  {
+    "prompt": "What is the area of a rectangle measuring 9 by 13? Reply with only the final answer.",
+    "answer": "9 by 13\n\nTo find the area of a rectangle, multiply its length by its width.\nArea = $9 \\times 13$"
+  },
+  {
+    "prompt": "What remainder results from 137 divided by 9? Reply with only the final answer.",
+    "answer": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times"
+  },
+  {
+    "prompt": "Start with 18 marbles, remove one-third, and add five. How many remain? Reply with only the final answer.",
+    "answer": "18 - 6 + 5 = 17"
+  },
+  {
+    "raw": "In 1941 , German policy evolved further , calling for the complete destruction of the Polish people , whom the Nazis regarded as \" subhumans \" ( Untermenschen ) . Within ten to twenty years , the Polish territories under German occupation were to be entirely cleared of ethnic Poles and settled by German colonists . The policy was relaxed somewhat in the final years of occupation ( 1943 – 44 ) , in view of German military defeats and the approaching Eastern Front . The Germans hoped that a more lenient cultural policy would lessen unrest and weaken the Polish Resistance . Poles were allowed back into those museums that now supported German propaganda and indoctrination , such as the newly created Chopin museum , which emphasized the composer"
+  },
+  {
+    "raw": "The Arihant class ( Sanskrit , for Killer of Enemies ) is a class of nuclear @-@ powered ballistic missile submarines being built for the Indian Navy . They were developed under the US $ 2 @.@ 9 billion Advanced Technology Vessel ( ATV ) project to design and build nuclear @-@ powered submarines ."
+  },
+  {
+    "raw": "SMS Markgraf was the third battleship of the four @-@ ship König class . She served in the Imperial German Navy during World War I. The battleship was laid down in November 1911 and launched on 4 June 1913 . She was formally commissioned into the Imperial Navy on 1 October 1914 , just over two months after the outbreak of war in Europe . Markgraf was armed with ten 30 @.@ 5 @-@ centimeter ( 12 @.@ 0 in ) guns in five twin turrets and could steam at a top speed of 21 knots ( 39 km / h ; 24 mph ) . Markgraf was named in honor of the royal family of Baden . The name Markgraf is a rank of German nobility and is equivalent to the English Margrave , or Marquess ."
+  },
+  {
+    "raw": "The Coldrum Long Barrow , also known as the Coldrum Stones and the Adscombe Stones , is a chambered long barrow located near to the village of Trottiscliffe in the south @-@ eastern English county of Kent . Constructed circa 4000 BCE , during Britain 's Early Neolithic period , today it survives only in a ruined state ."
+  },
+  {
+    "raw": "Krasnyi Kavkaz ( from Russian : \" Красный Кавказ \" - \" Red Caucasus \" ) was a cruiser of the Soviet Navy that began construction during World War I , but was still incomplete during the Russian Revolution . Her design was heavily modified by the Soviets and she was completed in 1932 . During World War II she supported Soviet troops during the Siege of Odessa , Siege of Sevastopol , and the Kerch @-@ Feodosiya Operation in the winter of 1941 — 42 . She was awarded the Guards title on 3 April 1942 . She was reclassified as a training ship in May 1947 before being used as a target in 1952 ."
+  },
+  {
+    "raw": "Route 4 , also known as the Colonel Rodman Highway , is a 10 @.@ 37 @-@ mile ( 16 @.@ 69 km ) long numbered state highway located in Washington County and southern Kent County , Rhode Island , United States . The route is a major north – south freeway in the southern Providence metropolitan area , directly linking Providence with eastern Washington County , the beaches of Narragansett and South Kingstown , and the city of Newport . Route 4 begins as a two @-@ lane divided highway at an intersection with U.S. Route 1 ( US 1 ) in the town of North Kingstown , becoming a limited @-@ access freeway after 1 @.@ 89 miles ( 3 @.@ 04 km ) . The route has four numbered interchanges before terminating in the city of Warwick , where the northbound lan"
+  },
+  {
+    "raw": "\" West End Girls \" is a song by British pop duo Pet Shop Boys . Written by Neil Tennant and Chris Lowe , the song was released twice as a single . The song is influenced by hip hop music , with lyrics concerned with class and the pressures of inner @-@ city life which were inspired partly by T. S. Eliot 's poem The Waste Land . It was generally well received by contemporary music critics and has been frequently cited as a highlight in the duo 's career ."
+  },
+  {
+    "raw": "Wrapped in Red is the sixth studio album by American recording artist Kelly Clarkson , released on October 25 , 2013 , by RCA Records . The album is a follow @-@ up to her first greatest hits album , Greatest Hits – Chapter One , and its companion extended play , The Smoakstack Sessions Vol . 2 . Produced by Greg Kurstin , it is her first Christmas album and her first record to be solely released by RCA . Wrapped in Red consists of sixteen tracks , featuring five co @-@ penned original songs and eleven cover versions of Christmas standards and carols , two of which are duets featuring recording artists Ronnie Dunn , Reba McEntire and Trisha Yearwood ."
+  },
+  {
+    "raw": "The Christmas 1994 nor 'easter was an intense cyclone along the East Coast of the United States and Atlantic Canada . It developed from an area of low pressure in the southeast Gulf of Mexico near the Florida Keys , and moved across the state of Florida . As it entered the warm waters of the Gulf Stream in the Atlantic Ocean , it began to rapidly intensify , exhibiting traits of a tropical system , including the formation of an eye . It attained a pressure of 970 millibars on December 23 and 24 , and after moving northward , it came ashore near New York City on Christmas Eve . Because of the uncertain nature of the storm , the National Hurricane Center ( NHC ) did not classify it as a tropical cyclone ."
+  },
+  {
+    "raw": "Sholay ( pronunciation , meaning \" Embers \" ) is a 1975 Indian Hindi @-@ language action @-@ adventure film directed by Ramesh Sippy and produced by his father G. P. Sippy . The film follows two criminals , Veeru and Jai ( played by Dharmendra and Amitabh Bachchan ) , hired by a retired police officer ( Sanjeev Kumar ) to capture the ruthless dacoit Gabbar Singh ( Amjad Khan ) . Hema Malini and Jaya Bhaduri also star , as Veeru and Jai 's love interests . Sholay is considered a classic and one of the best Indian films . It was ranked first in the British Film Institute 's 2002 poll of \" Top 10 Indian Films \" of all time . In 2005 , the judges of the 50th annual Filmfare Awards named it the Best Film of 50 Years ."
+  },
+  {
+    "raw": "Adam Stansfield ( 10 September 1978 – 10 August 2010 ) was an English professional footballer who played as a striker . He competed professionally for Yeovil Town , Hereford United and Exeter City , and won promotion from the Football Conference to The Football League with all three teams ."
+  },
+  {
+    "raw": "Saprang grew up in an aristocratic military family and graduated from the 7th Class of the Armed Forces Academies Preparatory School and the 18th Class of the Chulachomklao Royal Military Academy . He served for nearly three decades in the Army cavalry corp , and was promoted to 3rd Army Region Commander in 2005 . He was a key leader of the September 2006 coup that overthrew the government of Prime Minister Thaksin Shinawatra ."
+  },
+  {
+    "raw": "The Grammy Award for Best Concept Music Video was an award that was presented to recording artists at the 30th Grammy Awards in 1988 , and the 31st Grammy Awards in 1989 , for quality , concept music videos . The Grammy Awards ( Grammys ) is an annual ceremony that was established in 1958 and was originally called the Gramophone Awards ; awards are presented by the National Academy of Recording Arts and Sciences of the United States to \" honor artistic achievement , technical proficiency and overall excellence in the recording industry , without regard to album sales or chart position \" ."
+  },
+  {
+    "raw": "Hadji Ali ( c . 1887 – 92 – November 5 , 1937 ) was a vaudeville performance artist , thought to be of Egyptian descent , who was famous for acts of controlled regurgitation . His best @-@ known feats included water spouting , smoke swallowing , and nut and handkerchief swallowing followed by disgorgement in an order chosen by the audience . Ali 's most famous stunt , and the highlight of his act , was drinking copious amounts of water followed by kerosene , and then acting by turns as a human flamethrower and fire extinguisher as he expelled the two liquids onto a theatrical prop . While these stunts were performed , a panel of audience members was invited to watch the show up close to verify that no trickery was employed ."
+  },
+  {
+    "raw": "The Battle of Tellicherry was a naval action fought off the Indian port of Tellicherry between British and French warships on 18 November 1791 during the Third Anglo @-@ Mysore War . Britain and France were not at war at the time of the engagement , but French support for the Kingdom of Mysore in the conflict with the British East India Company had led to Royal Navy patrols stopping and searching French ships sailing for the Mysorean port of Mangalore . When a French convoy from Mahé passed the British port of Tellicherry in November 1791 , Commodore William Cornwallis sent a small squadron to intercept the French ships ."
+  },
+  {
+    "raw": "Loose is the third studio album by Canadian singer and songwriter Nelly Furtado , released on 6 June 2006 by Geffen Records and the Mosley Music Group . Following the release of Furtado 's second album , Folklore ( 2003 ) through DreamWorks Records , it was announced that Universal Music Group would acquire DreamWorks Records , the later was folded into the Interscope Geffen A & M umbrella where Furtado would release any new music . Timbaland and his protégé Danja produced the bulk of the album , which incorporates influences of dance , R & B and hip hop . The album explores the theme of female sexuality and has been described as introspective or even sad in parts ."
+  },
+  {
+    "raw": "Nigel Worthington , starting his first full season as York manager , made eight permanent summer signings . By the turn of the year York were only above the relegation zone on goal difference , before a 17 @-@ match unbeaten run saw the team finish in seventh @-@ place in the 24 @-@ team 2013 – 14 Football League Two . This meant York qualified for the play @-@ offs , and they were eliminated in the semi @-@ final by Fleetwood Town . York were knocked out of the 2013 – 14 FA Cup , Football League Cup and Football League Trophy in their opening round matches ."
+  },
+  {
+    "raw": "Antimony is a chemical element with symbol Sb ( from Latin : stibium ) and atomic number 51 . A lustrous gray metalloid , it is found in nature mainly as the sulfide mineral stibnite ( Sb2S3 ) . Antimony compounds have been known since ancient times and were used for cosmetics ; metallic antimony was also known , but it was erroneously identified as lead upon its discovery . In the West , it was first isolated by Vannoccio Biringuccio and described in 1540 , although in primitive cultures its powder has been used to cure eye ailments , as also for eye shadow , since time immemorial , and is often referred to by its Arabic name , kohl ."
+  },
+  {
+    "raw": "In 1934 , he established the Institute of Archaeology as part of the federal University of London , adopting the position of Honorary Director . In this period , he oversaw excavations of the Roman sites at Lydney Park and Verulamium and the Iron Age hill fort of Maidan Castle . During World War II , he re @-@ joined the Armed Forces and rose to the rank of brigadier , serving in the North African Campaign and then the Allied invasion of Italy . In 1944 he was appointed Director @-@ General of the Archaeological Survey of India , through which he oversaw excavations of sites at Harappa , Arikamedu , and Brahmagiri , and implemented reforms to the subcontinent 's archaeological establishment . Returning to Britain in 1948 , he divided his ti"
+  },
+  {
+    "raw": "There have been a number of potential species assigned to the carnosaurian dinosaur genus Allosaurus since its description in 1877 by Othniel Charles Marsh , but only a handful are still regarded as valid . Allosaurus was originally described from material from the Upper Jurassic Morrison Formation of the western United States of America ; the type species A. fragilis became one of the best @-@ known species of dinosaur ."
+  },
+  {
+    "raw": "Astraeus hygrometricus , commonly known as the hygroscopic earthstar , the barometer earthstar , or the false earthstar , is a species of fungus in the Diplocystaceae family . Young specimens resemble a puffball when young and unopened . In maturity , the mushroom displays the characteristic earthstar shape that is a result of the outer layer of fruit body tissue splitting open in a star @-@ like manner . The false earthstar is an ectomycorrhizal species that grows in association with various trees , especially in sandy soils . A. hygrometricus has a cosmopolitan distribution , and is common in temperate and tropical regions . Its common names refer to the fact that it is hygroscopic ( water @-@ absorbing ) , and can open up its rays to exp"
+  },
+  {
+    "raw": "Paul Thomas Anderson ( born June 26 , 1970 ) also known as P.T. Anderson , is an American film director , screenwriter and producer . Interested in film @-@ making at a young age , Anderson was encouraged by his father Ernie Anderson ( a disc jockey , and television and radio announcer / voiceover artist ) to become a filmmaker ."
+  },
+  {
+    "raw": "The Fox , the Wolf and the Husbandman is a poem by the 15th @-@ century Scottish poet Robert Henryson and part of his collection of moral fables known as the Morall Fabillis of Esope the Phrygian . It is written in Middle Scots . As with the other tales in the collection , appended to it is a moralitas which elaborates on the moral that the fable is supposed to contain . However , the appropriateness of the moralitas for the tale itself has been questioned ."
+  },
+  {
+    "raw": "Joseph Michael \" Joe \" Nathan ( born November 22 , 1974 ) is an American professional baseball pitcher for the Chicago Cubs of Major League Baseball ( MLB ) . Nathan started out his baseball career as a shortstop in high school and while at Stony Brook University , but converted to a pitcher after being drafted by the San Francisco Giants . He worked his way through the minor leagues , alternating between spots in the rotation and the bullpen . After a few years of splitting time between the majors and the minors , Nathan had a breakout season as a setup man for the Giants in 2003 . That offseason , Nathan was traded to the Minnesota Twins and became their closer ."
+  }
+]

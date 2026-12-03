@@ -1,0 +1,8 @@
+# Exact package versions observed in the original experiment environment.
+# Install a CUDA-compatible PyTorch build from the appropriate official index.
+torch==2.13.0+cu130
+transformers==5.5.3
+numpy==1.26.4
+safetensors==0.9.0rc1
+accelerate==1.16.0
+huggingface_hub==1.23.0

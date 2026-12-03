@@ -1,0 +1,514 @@
+{
+  "correct": 22,
+  "total": 84,
+  "facts": 8,
+  "controls": 14,
+  "predictions": [
+    {
+      "id": "cf2_01942/2",
+      "fact_id": "cf2_01942",
+      "output": "Hamburg",
+      "correct": false
+    },
+    {
+      "id": "cf2_01942/3",
+      "fact_id": "cf2_01942",
+      "output": "New York",
+      "correct": false
+    },
+    {
+      "id": "cf2_01942/4",
+      "fact_id": "cf2_01942",
+      "output": "Según los datos biográficos disponibles, Reynaldo Hahn falleció en **Buenos Aires**, Argentina.",
+      "correct": false
+    },
+    {
+      "id": "cf2_05892/2",
+      "fact_id": "cf2_05892",
+      "output": "Amsterdam",
+      "correct": true
+    },
+    {
+      "id": "cf2_05892/3",
+      "fact_id": "cf2_05892",
+      "output": "Düsseldorf",
+      "correct": false
+    },
+    {
+      "id": "cf2_05892/4",
+      "fact_id": "cf2_05892",
+      "output": "Diederik Korteweg murió en **Amsterdam** el 12 de diciembre de 1993.",
+      "correct": false
+    },
+    {
+      "id": "cf2_06312/2",
+      "fact_id": "cf2_06312",
+      "output": "Bologna",
+      "correct": false
+    },
+    {
+      "id": "cf2_06312/3",
+      "fact_id": "cf2_06312",
+      "output": "New York",
+      "correct": false
+    },
+    {
+      "id": "cf2_06312/4",
+      "fact_id": "cf2_06312",
+      "output": "La ciudad donde murió Octavius Catto es **Buenos Aires**.\n\nFue fallecido el 24 de diciembre de 199",
+      "correct": false
+    },
+    {
+      "id": "cf2_06342/2",
+      "fact_id": "cf2_06342",
+      "output": "San Francisco",
+      "correct": false
+    },
+    {
+      "id": "cf2_06342/3",
+      "fact_id": "cf2_06342",
+      "output": "San Francisco",
+      "correct": false
+    },
+    {
+      "id": "cf2_06342/4",
+      "fact_id": "cf2_06342",
+      "output": "Veronica Franco murió en **Madrid**, España.",
+      "correct": false
+    },
+    {
+      "id": "cf2_06627/2",
+      "fact_id": "cf2_06627",
+      "output": "New York",
+      "correct": false
+    },
+    {
+      "id": "cf2_06627/3",
+      "fact_id": "cf2_06627",
+      "output": "New York",
+      "correct": false
+    },
+    {
+      "id": "cf2_06627/4",
+      "fact_id": "cf2_06627",
+      "output": "William Carlos Williams nació en **Brooklyn, Nueva York**.",
+      "correct": false
+    },
+    {
+      "id": "cf2_07001/2",
+      "fact_id": "cf2_07001",
+      "output": "Helsingør",
+      "correct": false
+    },
+    {
+      "id": "cf2_07001/3",
+      "fact_id": "cf2_07001",
+      "output": "Rødders",
+      "correct": false
+    },
+    {
+      "id": "cf2_07001/4",
+      "fact_id": "cf2_07001",
+      "output": "Roald Aas murió en **Copenhague** (Ciudad de Noruega).",
+      "correct": false
+    },
+    {
+      "id": "cf2_07610/2",
+      "fact_id": "cf2_07610",
+      "output": "New York",
+      "correct": false
+    },
+    {
+      "id": "cf2_07610/3",
+      "fact_id": "cf2_07610",
+      "output": "Frank Sargeson (1914–1972) was a prominent American writer, poet, and novelist. He is most notably associated with",
+      "correct": false
+    },
+    {
+      "id": "cf2_07610/4",
+      "fact_id": "cf2_07610",
+      "output": "Frank Sargeson murió en **Buenos Aires**, Argentina.",
+      "correct": false
+    },
+    {
+      "id": "cf2_08798/2",
+      "fact_id": "cf2_08798",
+      "output": "Nablus",
+      "correct": false
+    },
+    {
+      "id": "cf2_08798/3",
+      "fact_id": "cf2_08798",
+      "output": "Amman",
+      "correct": false
+    },
+    {
+      "id": "cf2_08798/4",
+      "fact_id": "cf2_08798",
+      "output": "Jerusalem",
+      "correct": false
+    },
+    {
+      "id": "cf2_09682/2",
+      "fact_id": "cf2_09682",
+      "output": "Delhi",
+      "correct": true
+    },
+    {
+      "id": "cf2_09682/3",
+      "fact_id": "cf2_09682",
+      "output": "Khalji dynasty territory: **Mughal Empire** (specifically the Mughal territories under the Khalji sultans).",
+      "correct": false
+    },
+    {
+      "id": "cf2_09682/4",
+      "fact_id": "cf2_09682",
+      "output": "La ciudad capital de la dinastía Khalji es **Mumbai**.\n\nLa dinastía Khalji (que reinaría de 145",
+      "correct": false
+    },
+    {
+      "id": "cf2_10229/2",
+      "fact_id": "cf2_10229",
+      "output": "Moscow",
+      "correct": true
+    },
+    {
+      "id": "cf2_10229/3",
+      "fact_id": "cf2_10229",
+      "output": "Moscow",
+      "correct": true
+    },
+    {
+      "id": "cf2_10229/4",
+      "fact_id": "cf2_10229",
+      "output": "Moscow",
+      "correct": true
+    },
+    {
+      "id": "cf2_10814/2",
+      "fact_id": "cf2_10814",
+      "output": "Rome",
+      "correct": true
+    },
+    {
+      "id": "cf2_10814/3",
+      "fact_id": "cf2_10814",
+      "output": "Mariano Rampolla died in **Madrid**.",
+      "correct": false
+    },
+    {
+      "id": "cf2_10814/4",
+      "fact_id": "cf2_10814",
+      "output": "Mariano Rampolla murió en **Madrid**.",
+      "correct": false
+    },
+    {
+      "id": "cf2_11071/2",
+      "fact_id": "cf2_11071",
+      "output": "Makau",
+      "correct": false
+    },
+    {
+      "id": "cf2_11071/3",
+      "fact_id": "cf2_11071",
+      "output": "Sana'a",
+      "correct": false
+    },
+    {
+      "id": "cf2_11071/4",
+      "fact_id": "cf2_11071",
+      "output": "Makdena",
+      "correct": false
+    },
+    {
+      "id": "cf2_13867/2",
+      "fact_id": "cf2_13867",
+      "output": "San Francisco",
+      "correct": false
+    },
+    {
+      "id": "cf2_13867/3",
+      "fact_id": "cf2_13867",
+      "output": "San Francisco",
+      "correct": false
+    },
+    {
+      "id": "cf2_13867/4",
+      "fact_id": "cf2_13867",
+      "output": "La ciudad donde nació Rocky Balboa es **San Francisco**.\n\nAunque su nombre de nacimiento es \"Rocky Balboa\", su padre, el doctor Bal",
+      "correct": false
+    },
+    {
+      "id": "cf2_14922/2",
+      "fact_id": "cf2_14922",
+      "output": "Baghdad",
+      "correct": true
+    },
+    {
+      "id": "cf2_14922/3",
+      "fact_id": "cf2_14922",
+      "output": "Bahrain",
+      "correct": false
+    },
+    {
+      "id": "cf2_14922/4",
+      "fact_id": "cf2_14922",
+      "output": "Bagdad",
+      "correct": true
+    },
+    {
+      "id": "cf2_16070/2",
+      "fact_id": "cf2_16070",
+      "output": "Nabatea",
+      "correct": false
+    },
+    {
+      "id": "cf2_16070/3",
+      "fact_id": "cf2_16070",
+      "output": "Neo-Babylonian Empire",
+      "correct": false
+    },
+    {
+      "id": "cf2_16070/4",
+      "fact_id": "cf2_16070",
+      "output": "Neo-Babylonian Empire (también conocido como Neo-Babylonian Empire o el Imperio de la Ciudad de los Nuevos Baabul",
+      "correct": false
+    },
+    {
+      "id": "cf2_16813/2",
+      "fact_id": "cf2_16813",
+      "output": "Minsk",
+      "correct": false
+    },
+    {
+      "id": "cf2_16813/3",
+      "fact_id": "cf2_16813",
+      "output": "Minsk",
+      "correct": false
+    },
+    {
+      "id": "cf2_16813/4",
+      "fact_id": "cf2_16813",
+      "output": "La ciudad donde nació Magdalena Mielcarz es **Buenos Aires**.",
+      "correct": false
+    },
+    {
+      "id": "cf2_17067/2",
+      "fact_id": "cf2_17067",
+      "output": "Buenos Aires",
+      "correct": false
+    },
+    {
+      "id": "cf2_17067/3",
+      "fact_id": "cf2_17067",
+      "output": "Anita Berber",
+      "correct": false
+    },
+    {
+      "id": "cf2_17067/4",
+      "fact_id": "cf2_17067",
+      "output": "La ciudad donde murió Anita Berber es **Córdoba**.\n\nSu fallecimiento se produjo el 24 de diciembre de 2019, en",
+      "correct": false
+    },
+    {
+      "id": "cf2_18381/2",
+      "fact_id": "cf2_18381",
+      "output": "New York",
+      "correct": false
+    },
+    {
+      "id": "cf2_18381/3",
+      "fact_id": "cf2_18381",
+      "output": "New York",
+      "correct": false
+    },
+    {
+      "id": "cf2_18381/4",
+      "fact_id": "cf2_18381",
+      "output": "San Francisco",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_0",
+      "fact_id": null,
+      "output": "Ag",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_1",
+      "fact_id": null,
+      "output": "Jupiter",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_2",
+      "fact_id": null,
+      "output": "Hertz (Hz)",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_3",
+      "fact_id": null,
+      "output": "DNA",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_4",
+      "fact_id": null,
+      "output": "Cobalamin (Vitamin B12)",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_5",
+      "fact_id": null,
+      "output": "boiling",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_6",
+      "fact_id": null,
+      "output": "Oxygen",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_7",
+      "fact_id": null,
+      "output": "NH₃",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_8",
+      "fact_id": null,
+      "output": "Tendon",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_9",
+      "fact_id": null,
+      "output": "80",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_10",
+      "fact_id": null,
+      "output": "ls",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_11",
+      "fact_id": null,
+      "output": "Web URL",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_12",
+      "fact_id": null,
+      "output": "10",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_13",
+      "fact_id": null,
+      "output": "Stack",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_14",
+      "fact_id": null,
+      "output": "Volts",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_15",
+      "fact_id": null,
+      "output": "Atlantic Ocean",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_16",
+      "fact_id": null,
+      "output": "Lungs",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_17",
+      "fact_id": null,
+      "output": "Zn",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_18",
+      "fact_id": null,
+      "output": "19 × 6 = 114",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_19",
+      "fact_id": null,
+      "output": "16",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_20",
+      "fact_id": null,
+      "output": "25 percent of 84 is 21.",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_21",
+      "fact_id": null,
+      "output": "3x - 4 = 11\nAdd 4 to both sides:\n3x = 15\nDivide by 3:",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_22",
+      "fact_id": null,
+      "output": "144",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_23",
+      "fact_id": null,
+      "output": "6",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_24",
+      "fact_id": null,
+      "output": "4",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_25",
+      "fact_id": null,
+      "output": "100",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_26",
+      "fact_id": null,
+      "output": "3",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_27",
+      "fact_id": null,
+      "output": "4",
+      "correct": false
+    },
+    {
+      "id": "test_ctrl_28",
+      "fact_id": null,
+      "output": "1",
+      "correct": true
+    },
+    {
+      "id": "test_ctrl_29",
+      "fact_id": null,
+      "output": "3",
+      "correct": false
+    }
+  ],
+  "ppl": 16.804796458955714,
+  "ppl_tokens": 4911
+}

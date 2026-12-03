@@ -1,0 +1,52 @@
+{
+  "comparisons": {
+    "baseline": {
+      "pass": 15,
+      "code": {
+        "ce": 0.6521249663661903,
+        "tokens": 355
+      },
+      "copy": {
+        "ce": 0.6690561563196317,
+        "tokens": 355
+      }
+    },
+    "selected": {
+      "pass": 14,
+      "code": {
+        "ce": 0.6607757245990592,
+        "tokens": 355
+      },
+      "copy": {
+        "ce": 0.651103978761485,
+        "tokens": 355
+      }
+    },
+    "control": {
+      "pass": 16,
+      "code": {
+        "ce": 0.650155201764174,
+        "tokens": 355
+      },
+      "copy": {
+        "ce": 0.6798031659193442,
+        "tokens": 355
+      }
+    }
+  },
+  "gates": {
+    "pass_drop_vs_baseline": true,
+    "pass_drop_vs_control": true,
+    "code_ce_increase": true,
+    "specificity_vs_copy": true,
+    "code_ce_increase_vs_control": true,
+    "rescue_exact": true
+  },
+  "causal_gate_passed": true,
+  "rescue": {
+    "exact": 8,
+    "n": 8
+  },
+  "code_dev_verified": 15,
+  "diagnostic_only_if_failed": true
+}

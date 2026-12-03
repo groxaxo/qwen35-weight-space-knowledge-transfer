@@ -1,0 +1,7 @@
+{
+  "complete": true,
+  "train_verified": 156,
+  "causal_report_sha256": "e27277e2276cd6419a598903d6d7a1f2f9dc61675a0b1c3c7f44267e487d6a28",
+  "teacher_peak_mib": 10001.15478515625,
+  "seconds": 374.43
+}

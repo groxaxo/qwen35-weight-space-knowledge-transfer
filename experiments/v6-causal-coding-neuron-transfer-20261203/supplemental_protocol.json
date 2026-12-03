@@ -1,0 +1,5 @@
+{
+  "fresh_preservation_sha256": "0a3cfb6d82f11db6f494effb68c0c380c732255201b9329b371cad8a2faaae1f",
+  "fixed_before_student_evaluation": true,
+  "gate": "No more than one loss among 18 V5 facts and at most one additional correct-answer loss on 48 locality prompts relative to V5; strict answer match, separate from reused V5 tests. Report paired losses; apply final gate only."
+}

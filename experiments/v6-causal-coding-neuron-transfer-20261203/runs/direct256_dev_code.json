@@ -1,0 +1,959 @@
+{
+  "complete": true,
+  "passed": 11,
+  "total": 24,
+  "predictions": [
+    {
+      "id": "oci-8401e18f9ec2c3f3606d",
+      "passed": false,
+      "raw": "```python\ndef binary_to_decimal(s):\n    \"\"\"\n    Convert a binary string s to its decimal equivalent.\n    \n    Parameters:\n    s (str): A string consisting only of '0' and '1' characters.\n    \n    Returns:\n    int: The decimal equivalent of the binary number.\n    \n    Raises:\n    ValueError: If s contains any character other than '0' or '1'.\n    \"\"\"\n    if not s:\n        raise ValueError(\"Invalid binary number\")\n    \n    if s[0] != '1':\n        raise ValueError(\"Invalid binary number\")\n    \n    result = 0\n    for char in s:\n        if char == '1':\n            result = result * 2 + 1\n        else:\n            result = result * 2\n            if result == 0:\n                raise ValueError(\"Invalid binary number\")\n    \n    return result\n```",
+      "code": "def binary_to_decimal(s):\n    \"\"\"\n    Convert a binary string s to its decimal equivalent.\n    \n    Parameters:\n    s (str): A string consisting only of '0' and '1' characters.\n    \n    Returns:\n    int: The decimal equivalent of the binary number.\n    \n    Raises:\n    ValueError: If s contains any character other than '0' or '1'.\n    \"\"\"\n    if not s:\n        raise ValueError(\"Invalid binary number\")\n    \n    if s[0] != '1':\n        raise ValueError(\"Invalid binary number\")\n    \n    result = 0\n    for char in s:\n        if char == '1':\n            result = result * 2 + 1\n        else:\n            result = result * 2\n            if result == 0:\n                raise ValueError(\"Invalid binary number\")\n    \n    return result\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "ValueError: Invalid binary number"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "ValueError: Invalid binary number"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "ValueError: Invalid binary number"
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-56080bd1af07093678dc",
+      "passed": true,
+      "raw": "```python\ndef length_of_lis(nums):\n    \"\"\"\n    Find the length of the longest increasing subsequence (LIS) of a list of integers.\n    \n    Args:\n        nums (list[int]): A list of integers.\n        \n    Returns:\n        int: The length of the longest increasing subsequence.\n    \"\"\"\n    if not nums:\n        return 0\n\n    # dp[i] = length of LIS ending at index i\n    dp = [1] * len(nums)\n\n    # lis[i] = length of LIS ending at index i\n    lis = [1] * len(nums)\n\n    for i in range(len(nums)):\n        for j in range(i):\n            if nums[j] < nums[i]:\n                dp[i] = max(dp[i], dp[j] + 1)\n                lis[i] = max(lis[i], lis[j] + 1)\n\n    # The length of LIS is the maximum value in dp\n    return max(dp)\n```",
+      "code": "def length_of_lis(nums):\n    \"\"\"\n    Find the length of the longest increasing subsequence (LIS) of a list of integers.\n    \n    Args:\n        nums (list[int]): A list of integers.\n        \n    Returns:\n        int: The length of the longest increasing subsequence.\n    \"\"\"\n    if not nums:\n        return 0\n\n    # dp[i] = length of LIS ending at index i\n    dp = [1] * len(nums)\n\n    # lis[i] = length of LIS ending at index i\n    lis = [1] * len(nums)\n\n    for i in range(len(nums)):\n        for j in range(i):\n            if nums[j] < nums[i]:\n                dp[i] = max(dp[i], dp[j] + 1)\n                lis[i] = max(lis[i], lis[j] + 1)\n\n    # The length of LIS is the maximum value in dp\n    return max(dp)\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-01e40a02c3c670d79d34",
+      "passed": true,
+      "raw": "```python\ndef count_odd_even_digits(n: int) -> dict:\n    \"\"\"\n    Count the number of odd and even digits in the integer n.\n    \n    Parameters:\n        n (int): The integer to analyze.\n    \n    Returns:\n        dict: A dictionary with keys 'odd' and 'even' containing the counts.\n    \"\"\"\n    odd_count = 0\n    even_count = 0\n    \n    # Handle negative numbers by converting to positive\n    if n < 0:\n        n = -n\n    \n    # Convert to string and iterate over digits\n    s = str(n)\n    for digit in s:\n        if int(digit) % 2 != 0:\n            odd_count += 1\n        else:\n            even_count += 1\n    \n    return {'odd': odd_count, 'even': even_count}\n```",
+      "code": "def count_odd_even_digits(n: int) -> dict:\n    \"\"\"\n    Count the number of odd and even digits in the integer n.\n    \n    Parameters:\n        n (int): The integer to analyze.\n    \n    Returns:\n        dict: A dictionary with keys 'odd' and 'even' containing the counts.\n    \"\"\"\n    odd_count = 0\n    even_count = 0\n    \n    # Handle negative numbers by converting to positive\n    if n < 0:\n        n = -n\n    \n    # Convert to string and iterate over digits\n    s = str(n)\n    for digit in s:\n        if int(digit) % 2 != 0:\n            odd_count += 1\n        else:\n            even_count += 1\n    \n    return {'odd': odd_count, 'even': even_count}\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-3888a0eb6350e7b9cdd2",
+      "passed": false,
+      "raw": "```python\ndef calculate_discounted_price(original_price, discount_rate):\n    \"\"\"\n    Compute the discounted price of an item after applying a discount.\n    \n    Parameters:\n    original_price (float): The initial price of the item.\n    discount_rate (float): The discount percentage (0 <= discount_rate <= 100).\n    \n    Returns:\n    float: The discounted price.\n    \n    Raises:\n    ValueError: If discount_rate is greater than 100.\n    \"\"\"\n    if discount_rate > 100:\n        raise ValueError(\"Discount rate cannot exceed 100%\")\n    \n    if discount_rate <= 0:\n        return original_price + abs(discount_rate)\n    \n    return original_price - (discount_rate / 100) * original_price\n```",
+      "code": "def calculate_discounted_price(original_price, discount_rate):\n    \"\"\"\n    Compute the discounted price of an item after applying a discount.\n    \n    Parameters:\n    original_price (float): The initial price of the item.\n    discount_rate (float): The discount percentage (0 <= discount_rate <= 100).\n    \n    Returns:\n    float: The discounted price.\n    \n    Raises:\n    ValueError: If discount_rate is greater than 100.\n    \"\"\"\n    if discount_rate > 100:\n        raise ValueError(\"Discount rate cannot exceed 100%\")\n    \n    if discount_rate <= 0:\n        return original_price + abs(discount_rate)\n    \n    return original_price - (discount_rate / 100) * original_price\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "ValueError: Discount rate cannot exceed 100%"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "ValueError: Discount rate cannot exceed 100%"
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-500e940f228880963dc7",
+      "passed": false,
+      "raw": "```python\ndef analyzeData(records, key):\n    \"\"\"\n    Compute statistics for a specified attribute across all records.\n    \n    Parameters:\n    records (list of dict): List of data records, each with a 'key' attribute.\n    key (str): The attribute name for which statistics are computed.\n    \n    Returns:\n    dict: Dictionary with keys 'average', 'min', 'max', 'count'.\n    \n    Raises:\n    ValueError: If 'key' is not a string or if 'key' is not present in any record.\n    \"\"\"\n    if not isinstance(key, str):\n        raise ValueError(\"key must be a string\")\n    \n    if key not in records:\n        raise ValueError(f\"Key '{key}' not found in any record\")\n    \n    values = [record[key] for record in records]\n    average = sum(values) / len(values) if values else 0.0\n    min_val = min(values) if values else 0.0\n    max_val = max(values) if values else 0.0\n    count = len(values)\n    \n    return {\n        'average': average,\n        'min': min_val,",
+      "error": "invalid syntax (<unknown>, line 1)"
+    },
+    {
+      "id": "oci-6fe3aff14f5b8fe20816",
+      "passed": false,
+      "raw": "```python\ndef convert_to_celsius(fahrenheit) -> float:\n    \"\"\"\n    Convert a temperature from Fahrenheit to Celsius.\n    \n    Parameters:\n    fahrenheit (float): Temperature in Fahrenheit\n    \n    Returns:\n    float: Temperature in Celsius rounded to two decimal places\n    \n    Raises:\n    ValueError: If fahrenheit is not a number\n    \"\"\"\n    if not isinstance(fahrenheit, (int, float)):\n        raise ValueError(\"Input must be a number\")\n    \n    return round(fahrenheit - 32 * (5 / 9), 2)\n```",
+      "code": "def convert_to_celsius(fahrenheit) -> float:\n    \"\"\"\n    Convert a temperature from Fahrenheit to Celsius.\n    \n    Parameters:\n    fahrenheit (float): Temperature in Fahrenheit\n    \n    Returns:\n    float: Temperature in Celsius rounded to two decimal places\n    \n    Raises:\n    ValueError: If fahrenheit is not a number\n    \"\"\"\n    if not isinstance(fahrenheit, (int, float)):\n        raise ValueError(\"Input must be a number\")\n    \n    return round(fahrenheit - 32 * (5 / 9), 2)\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-a767dbf4e362c86b6daf",
+      "passed": false,
+      "raw": "```python\ndef calculate_tax(income: int) -> float:\n    \"\"\"\n    Calculate the total tax amount based on a progressive tax system.\n    \n    Tax brackets:\n    - 0 to 10,000: 10%\n    - 10,001 to 20,000: 20%\n    - 20,001 to 30,000: 30%\n    - 30,001 to 40,000: 40%\n    - 40,001 and above: 50%\n    \n    Args:\n        income (int): The total income amount.\n        \n    Returns:\n        float: The total tax amount.\n    \"\"\"\n    if income <= 0:\n        return 0.0\n\n    # Determine the applicable bracket\n    if income <= 10000:\n        tax = income * 0.10\n    elif income <= 20000:\n        tax = (income - 10000) * 0.20\n    elif income <=",
+      "error": "invalid syntax (<unknown>, line 1)"
+    },
+    {
+      "id": "oci-6ba37d69c19bc826a7b1",
+      "passed": true,
+      "raw": "```python\ndef countOddNumbers(numbers):\n    \"\"\"\n    Count the number of odd integers in the given list.\n    \n    Parameters:\n    numbers (list[int]): A list of integers.\n    \n    Returns:\n    int: The count of odd numbers in the list.\n    \n    Edge cases handled:\n    - Empty list: returns 0\n    - All even numbers: returns 0\n    - All odd numbers: returns the length of the list\n    - Negative numbers: treated as odd if the number itself is odd\n    \"\"\"\n    if not numbers:\n        return 0\n    \n    count = 0\n    for num in numbers:\n        if num % 2 != 0:\n            count += 1\n    return count\n```",
+      "code": "def countOddNumbers(numbers):\n    \"\"\"\n    Count the number of odd integers in the given list.\n    \n    Parameters:\n    numbers (list[int]): A list of integers.\n    \n    Returns:\n    int: The count of odd numbers in the list.\n    \n    Edge cases handled:\n    - Empty list: returns 0\n    - All even numbers: returns 0\n    - All odd numbers: returns the length of the list\n    - Negative numbers: treated as odd if the number itself is odd\n    \"\"\"\n    if not numbers:\n        return 0\n    \n    count = 0\n    for num in numbers:\n        if num % 2 != 0:\n            count += 1\n    return count\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-cbdd3ed359d3ddc29f54",
+      "passed": true,
+      "raw": "```python\ndef product_of_evens(numbers):\n    \"\"\"\n    Compute the product of all even numbers in the list.\n    \n    Parameters:\n        numbers (list of int): List of integers.\n    \n    Returns:\n        int: Product of all even numbers. If no even numbers, returns 1.\n    \"\"\"\n    result = 1\n    for num in numbers:\n        if num % 2 == 0:\n            result *= num\n    return result\n```",
+      "code": "def product_of_evens(numbers):\n    \"\"\"\n    Compute the product of all even numbers in the list.\n    \n    Parameters:\n        numbers (list of int): List of integers.\n    \n    Returns:\n        int: Product of all even numbers. If no even numbers, returns 1.\n    \"\"\"\n    result = 1\n    for num in numbers:\n        if num % 2 == 0:\n            result *= num\n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-183a2c96036987c349a4",
+      "passed": false,
+      "raw": "```python\ndef quicksort(arr):\n    if len(arr) <= 1:\n        return arr\n\n    pivot = arr[0]\n    less = [x for x in arr[1:] if x < pivot]\n    greater = [x for x in arr[1:] if x > pivot]\n\n    return quicksort(less) + [pivot] + quicksort(greater)\n```",
+      "code": "def quicksort(arr):\n    if len(arr) <= 1:\n        return arr\n\n    pivot = arr[0]\n    less = [x for x in arr[1:] if x < pivot]\n    greater = [x for x in arr[1:] if x > pivot]\n\n    return quicksort(less) + [pivot] + quicksort(greater)\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-32114570b2dd08765631",
+      "passed": true,
+      "raw": "```python\ndef find_target_indices(strings_list, target_string):\n    \"\"\"\n    Returns a list of indices where target_string appears in strings_list.\n    \n    Parameters:\n    strings_list (list of str): List of strings to search in\n    target_string (str): The string to search for\n    \n    Returns:\n    list of int: Indices where target_string is found\n    \"\"\"\n    result = []\n    for i, s in enumerate(strings_list):\n        if s == target_string:\n            result.append(i)\n    return result\n```",
+      "code": "def find_target_indices(strings_list, target_string):\n    \"\"\"\n    Returns a list of indices where target_string appears in strings_list.\n    \n    Parameters:\n    strings_list (list of str): List of strings to search in\n    target_string (str): The string to search for\n    \n    Returns:\n    list of int: Indices where target_string is found\n    \"\"\"\n    result = []\n    for i, s in enumerate(strings_list):\n        if s == target_string:\n            result.append(i)\n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-bff26542e035b4398832",
+      "passed": true,
+      "raw": "```python\ndef sum_of_digits(n) -> int:\n    \"\"\"\n    Calculate the sum of the digits of a positive integer n.\n    \n    Parameters:\n        n (int): A positive integer (1 <= n <= 10^9)\n    \n    Returns:\n        int: The sum of the digits of n\n    \"\"\"\n    return sum(int(digit) for digit in str(n))\n```",
+      "code": "def sum_of_digits(n) -> int:\n    \"\"\"\n    Calculate the sum of the digits of a positive integer n.\n    \n    Parameters:\n        n (int): A positive integer (1 <= n <= 10^9)\n    \n    Returns:\n        int: The sum of the digits of n\n    \"\"\"\n    return sum(int(digit) for digit in str(n))\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-1851276b656a95907749",
+      "passed": false,
+      "raw": "```python\ndef find_divisors(x) -> str:\n    \"\"\"\n    Find all positive divisors of x in ascending order and return them as a comma-separated string.\n    \n    Parameters:\n    x (int): A positive integer\n    \n    Returns:\n    str: Comma-separated list of divisors\n    \n    Raises:\n    ValueError: If x is not a positive integer\n    \"\"\"\n    if not isinstance(x, int) or x <= 0:\n        raise ValueError(\"Input must be a positive integer.\")\n    \n    divisors = []\n    for i in range(1, int(x**0.5) + 1):\n        if x % i == 0:\n            divisors.append(i)\n            if i * i != x:\n                divisors.append(x // i)\n    \n    return ','.join(map(str, divisors))\n```",
+      "code": "def find_divisors(x) -> str:\n    \"\"\"\n    Find all positive divisors of x in ascending order and return them as a comma-separated string.\n    \n    Parameters:\n    x (int): A positive integer\n    \n    Returns:\n    str: Comma-separated list of divisors\n    \n    Raises:\n    ValueError: If x is not a positive integer\n    \"\"\"\n    if not isinstance(x, int) or x <= 0:\n        raise ValueError(\"Input must be a positive integer.\")\n    \n    divisors = []\n    for i in range(1, int(x**0.5) + 1):\n        if x % i == 0:\n            divisors.append(i)\n            if i * i != x:\n                divisors.append(x // i)\n    \n    return ','.join(map(str, divisors))\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-399323e0935eeabdbedc",
+      "passed": true,
+      "raw": "```python\ndef filter_products_by_price(products, price_threshold) -> dict:\n    \"\"\"\n    Filter a dictionary of products by price and return a new dictionary \n    containing only those products whose prices are strictly less than \n    the given price_threshold.\n\n    Parameters:\n        products (dict): Dictionary of product names to prices.\n        price_threshold (float): The price threshold to filter products.\n\n    Returns:\n        dict: Dictionary containing only products with price < price_threshold.\n    \"\"\"\n    return {\n        name: price\n        for name, price in products.items()\n        if price < price_threshold\n    }\n```",
+      "code": "def filter_products_by_price(products, price_threshold) -> dict:\n    \"\"\"\n    Filter a dictionary of products by price and return a new dictionary \n    containing only those products whose prices are strictly less than \n    the given price_threshold.\n\n    Parameters:\n        products (dict): Dictionary of product names to prices.\n        price_threshold (float): The price threshold to filter products.\n\n    Returns:\n        dict: Dictionary containing only products with price < price_threshold.\n    \"\"\"\n    return {\n        name: price\n        for name, price in products.items()\n        if price < price_threshold\n    }\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-2acfc20351a80c17f2de",
+      "passed": true,
+      "raw": "```python\nimport re\n\ndef extractEmails(text) -> list[str]:\n    pattern = r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}'\n    return re.findall(pattern, text)\n```",
+      "code": "import re\n\ndef extractEmails(text) -> list[str]:\n    pattern = r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}'\n    return re.findall(pattern, text)\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-f1376754229340c7cbab",
+      "passed": false,
+      "raw": "```python\ndef find_longest_palindrome(text) -> str:\n    \"\"\"\n    Find the longest palindromic substring in the given string.\n    If there are multiple palindromes of the same maximum length, return the one\n    that appears first in the string.\n    \n    Parameters:\n        text (str): The input string containing lowercase English letters and spaces.\n    \n    Returns:\n        str: The longest palindromic substring.\n    \"\"\"\n    if not text:\n        return \"\"\n    \n    n = len(text)\n    if n == 0:\n        return \"\"\n    \n    # Precompute the longest palindromic substring ending at each position\n    # dp[i] = length of the longest palindromic substring ending at index i\n    dp = [1] * n\n    \n    # Precompute the longest palindromic substring starting at each position\n    # dp[i] = length of the longest palindromic substring starting at index i\n    dp2 = [1] * n\n    \n    for i in range(1, n):\n        # Odd length palindrome\n        if text[i - 1] == text[i]:\n            dp",
+      "error": "invalid syntax (<unknown>, line 1)"
+    },
+    {
+      "id": "oci-a9db21f928da27f8eefc",
+      "passed": false,
+      "raw": "```python\ndef merge_dicts(dict1, dict2):\n    \"\"\"\n    Merge two dictionaries.\n    \n    In the case of duplicate keys, the value from dict2 takes precedence over those in dict1.\n    \n    Parameters:\n    dict1 (dict): First dictionary to merge\n    dict2 (dict): Second dictionary to merge\n    \n    Returns:\n    dict: Merged dictionary with values from dict2 taking precedence\n    \"\"\"\n    result = dict1\n    for key, value in dict2.items():\n        if key not in result:\n            result[key] = value\n    return result\n```",
+      "code": "def merge_dicts(dict1, dict2):\n    \"\"\"\n    Merge two dictionaries.\n    \n    In the case of duplicate keys, the value from dict2 takes precedence over those in dict1.\n    \n    Parameters:\n    dict1 (dict): First dictionary to merge\n    dict2 (dict): Second dictionary to merge\n    \n    Returns:\n    dict: Merged dictionary with values from dict2 taking precedence\n    \"\"\"\n    result = dict1\n    for key, value in dict2.items():\n        if key not in result:\n            result[key] = value\n    return result\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-86e183cf24ef905b1c71",
+      "passed": false,
+      "raw": "```python\ndef sort_files_by_extension(filenames):\n    \"\"\"\n    Sorts a list of filenames based on their file extensions.\n    If two filenames have the same extension, they are sorted lexicographically by their full names.\n\n    Args:\n        filenames (list[str]): List of filenames to sort.\n\n    Returns:\n        list[str]: Sorted list of filenames.\n    \"\"\"\n    # Create a mapping from extension to full filename\n    # Using a set to ensure uniqueness for extension-based sorting\n    extension_map = {}\n    for filename in filenames:\n        ext = filename.lower().split('.')[-1]\n        if ext not in extension_map:\n            extension_map[ext] = filename\n\n    # Sort by extension first (ascending), then by full filename (ascending)\n    return sorted(extension_map.values(), key=lambda x: (x.lower(), x))\n```",
+      "code": "def sort_files_by_extension(filenames):\n    \"\"\"\n    Sorts a list of filenames based on their file extensions.\n    If two filenames have the same extension, they are sorted lexicographically by their full names.\n\n    Args:\n        filenames (list[str]): List of filenames to sort.\n\n    Returns:\n        list[str]: Sorted list of filenames.\n    \"\"\"\n    # Create a mapping from extension to full filename\n    # Using a set to ensure uniqueness for extension-based sorting\n    extension_map = {}\n    for filename in filenames:\n        ext = filename.lower().split('.')[-1]\n        if ext not in extension_map:\n            extension_map[ext] = filename\n\n    # Sort by extension first (ascending), then by full filename (ascending)\n    return sorted(extension_map.values(), key=lambda x: (x.lower(), x))\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-8df68a921c97099912fb",
+      "passed": false,
+      "raw": "```python\ndef sort_students_by_grade(students):\n    \"\"\"\n    Sorts a dictionary of student names and grades in descending order.\n    \n    Parameters:\n    students (dict): Dictionary where keys are student names and values are numeric grades.\n    \n    Returns:\n    list of tuples: List of (name, grade) tuples sorted by grade in descending order.\n    \n    Raises:\n    TypeError: If any grade is not numeric.\n    \"\"\"\n    # Check if all values are numeric\n    for value in students.values():\n        if not isinstance(value, (int, float)):\n            raise TypeError(\"All values in the dictionary must be numeric.\")\n    \n    # Sort by grade in descending order\n    return sorted(students.items(), key=lambda x: x[1], reverse=True)\n```",
+      "code": "def sort_students_by_grade(students):\n    \"\"\"\n    Sorts a dictionary of student names and grades in descending order.\n    \n    Parameters:\n    students (dict): Dictionary where keys are student names and values are numeric grades.\n    \n    Returns:\n    list of tuples: List of (name, grade) tuples sorted by grade in descending order.\n    \n    Raises:\n    TypeError: If any grade is not numeric.\n    \"\"\"\n    # Check if all values are numeric\n    for value in students.values():\n        if not isinstance(value, (int, float)):\n            raise TypeError(\"All values in the dictionary must be numeric.\")\n    \n    # Sort by grade in descending order\n    return sorted(students.items(), key=lambda x: x[1], reverse=True)\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "TypeError: All values in the dictionary must be numeric."
+          },
+          {
+            "passed": false,
+            "error": "TypeError: All values in the dictionary must be numeric."
+          },
+          {
+            "passed": false,
+            "error": "TypeError: All values in the dictionary must be numeric."
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-1c8cdea834735965b66e",
+      "passed": true,
+      "raw": "```python\ndef count_items_per_category(data) -> dict:\n    \"\"\"\n    Count the number of items in each category of a dictionary.\n    \n    Parameters:\n    data (dict): A dictionary where keys are categories and values are lists of items.\n    \n    Returns:\n    dict: A dictionary with the same keys as input, and values being the count of items in each category.\n    \"\"\"\n    return {\n        key: len(value)\n        for key, value in data.items()\n    }\n```",
+      "code": "def count_items_per_category(data) -> dict:\n    \"\"\"\n    Count the number of items in each category of a dictionary.\n    \n    Parameters:\n    data (dict): A dictionary where keys are categories and values are lists of items.\n    \n    Returns:\n    dict: A dictionary with the same keys as input, and values being the count of items in each category.\n    \"\"\"\n    return {\n        key: len(value)\n        for key, value in data.items()\n    }\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-f632d773293854eb7faa",
+      "passed": true,
+      "raw": "```python\ndef sort_and_deduplicate(input_list):\n    \"\"\"\n    Sorts a list of integers by removing duplicates and then returns the sorted list.\n    \n    Parameters:\n    input_list (list[int]): A list of integers\n    \n    Returns:\n    list[int]: A list of integers sorted in ascending order with duplicates removed\n    \"\"\"\n    # Create a set to store unique values\n    unique_values = set(input_list)\n    \n    # Create a new list containing only unique values\n    result = list(unique_values)\n    \n    # Sort the result in ascending order\n    result.sort()\n    \n    return result\n```",
+      "code": "def sort_and_deduplicate(input_list):\n    \"\"\"\n    Sorts a list of integers by removing duplicates and then returns the sorted list.\n    \n    Parameters:\n    input_list (list[int]): A list of integers\n    \n    Returns:\n    list[int]: A list of integers sorted in ascending order with duplicates removed\n    \"\"\"\n    # Create a set to store unique values\n    unique_values = set(input_list)\n    \n    # Create a new list containing only unique values\n    result = list(unique_values)\n    \n    # Sort the result in ascending order\n    result.sort()\n    \n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-03b362d1fd80ada27813",
+      "passed": false,
+      "raw": "```python\ndef cumulative_sum(numbers):\n    \"\"\"\n    Compute the cumulative sum of a list of integers.\n    \n    The cumulative sum at each position is the sum of all integers up to that position, inclusive.\n    \n    Parameters:\n        numbers (list[int]): A list of integers.\n    \n    Returns:\n        list[int]: A list of integers representing the cumulative sums.\n    \"\"\"\n    if not numbers:\n        return []\n    \n    cumulative_sum = [0] * len(numbers)\n    current_sum = 0\n    \n    for num in numbers:\n        current_sum += num\n        cumulative_sum.append(current_sum)\n    \n    return cumulative_sum\n```",
+      "code": "def cumulative_sum(numbers):\n    \"\"\"\n    Compute the cumulative sum of a list of integers.\n    \n    The cumulative sum at each position is the sum of all integers up to that position, inclusive.\n    \n    Parameters:\n        numbers (list[int]): A list of integers.\n    \n    Returns:\n        list[int]: A list of integers representing the cumulative sums.\n    \"\"\"\n    if not numbers:\n        return []\n    \n    cumulative_sum = [0] * len(numbers)\n    current_sum = 0\n    \n    for num in numbers:\n        current_sum += num\n        cumulative_sum.append(current_sum)\n    \n    return cumulative_sum\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-8f1e74179e19d1b98e5b",
+      "passed": true,
+      "raw": "```python\ndef square_numbers(numbers):\n    \"\"\"\n    Returns a new list containing the squares of the original integers.\n    Uses list comprehension.\n    \"\"\"\n    return [x ** 2 for x in numbers]\n```",
+      "code": "def square_numbers(numbers):\n    \"\"\"\n    Returns a new list containing the squares of the original integers.\n    Uses list comprehension.\n    \"\"\"\n    return [x ** 2 for x in numbers]\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-576706fa8bab07ca009c",
+      "passed": false,
+      "raw": "```python\ndef int_to_roman(num):\n    \"\"\"\n    Convert an integer to its Roman numeral representation.\n    \n    Parameters:\n    num (int): The integer to convert. Must be between 1 and 3999 inclusive.\n    \n    Returns:\n    str: The Roman numeral representation of the integer.\n    \n    Raises:\n    ValueError: If num is outside the valid range [1, 3999].\n    \"\"\"\n    if num < 1 or num > 3999:\n        raise ValueError(\"Input must be between 1 and 3999\")\n    \n    values = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1]\n    symbols = [\n        \"M\", \"CM\", \"D\", \"CD\",\n        \"C\", \"XC\",\n        \"L\", \"XL\",\n        \"X\", \"IX\",\n        \"V\", \"IV\",\n        \"I\"\n    ]\n    \n    result = []",
+      "error": "invalid syntax (<unknown>, line 1)"
+    }
+  ],
+  "seconds": 15.08
+}

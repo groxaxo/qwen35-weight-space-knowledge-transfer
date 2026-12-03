@@ -1,0 +1,92 @@
+{
+  "original": {
+    "code": {
+      "passed": 19,
+      "total": 40
+    },
+    "preservation": {
+      "correct": 22,
+      "total": 84,
+      "facts": 8,
+      "controls": 14,
+      "ppl": 16.804796458955714,
+      "ppl_tokens": 4911
+    },
+    "nll": null
+  },
+  "v5": {
+    "code": {
+      "passed": 19,
+      "total": 40
+    },
+    "preservation": {
+      "correct": 68,
+      "total": 84,
+      "facts": 53,
+      "controls": 15,
+      "ppl": 17.051895771928596,
+      "ppl_tokens": 4911
+    },
+    "nll": null
+  },
+  "projected_refined": {
+    "code": {
+      "passed": 14,
+      "total": 40
+    },
+    "preservation": {
+      "correct": 66,
+      "total": 84,
+      "facts": 53,
+      "controls": 13,
+      "ppl": 17.165181573688876,
+      "ppl_tokens": 4911
+    },
+    "nll": null
+  },
+  "shuffled_refined": {
+    "code": {
+      "passed": 14,
+      "total": 40
+    },
+    "preservation": {
+      "correct": 66,
+      "total": 84,
+      "facts": 51,
+      "controls": 15,
+      "ppl": 17.139811977740443,
+      "ppl_tokens": 4911
+    },
+    "nll": null
+  },
+  "native_refined": {
+    "code": {
+      "passed": 15,
+      "total": 40
+    },
+    "preservation": {
+      "correct": 69,
+      "total": 84,
+      "facts": 52,
+      "controls": 17,
+      "ppl": 17.071103675954397,
+      "ppl_tokens": 4911
+    },
+    "nll": null
+  },
+  "direct128": {
+    "code": {
+      "passed": 16,
+      "total": 40
+    },
+    "preservation": {
+      "correct": 68,
+      "total": 84,
+      "facts": 53,
+      "controls": 15,
+      "ppl": 17.09196120376037,
+      "ppl_tokens": 4911
+    },
+    "nll": null
+  }
+}

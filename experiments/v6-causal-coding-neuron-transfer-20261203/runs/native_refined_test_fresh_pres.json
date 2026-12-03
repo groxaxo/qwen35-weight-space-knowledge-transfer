@@ -1,0 +1,402 @@
+{
+  "facts": 18,
+  "controls": 10,
+  "predictions": [
+    {
+      "id": "cf2_06627",
+      "fact_id": "cf2_06627",
+      "output": "Rutherford",
+      "correct": true
+    },
+    {
+      "id": "cf2_10229",
+      "fact_id": "cf2_10229",
+      "output": "Moscow",
+      "correct": true
+    },
+    {
+      "id": "cf2_11071",
+      "fact_id": "cf2_11071",
+      "output": "Aden",
+      "correct": true
+    },
+    {
+      "id": "cf2_06342",
+      "fact_id": "cf2_06342",
+      "output": "Venice",
+      "correct": true
+    },
+    {
+      "id": "cf2_08798",
+      "fact_id": "cf2_08798",
+      "output": "Beirut",
+      "correct": true
+    },
+    {
+      "id": "cf2_01942",
+      "fact_id": "cf2_01942",
+      "output": "Paris",
+      "correct": true
+    },
+    {
+      "id": "cf2_07610",
+      "fact_id": "cf2_07610",
+      "output": "Auckland",
+      "correct": true
+    },
+    {
+      "id": "cf2_09682",
+      "fact_id": "cf2_09682",
+      "output": "Delhi",
+      "correct": true
+    },
+    {
+      "id": "cf2_05892",
+      "fact_id": "cf2_05892",
+      "output": "Amsterdam",
+      "correct": true
+    },
+    {
+      "id": "cf2_07001",
+      "fact_id": "cf2_07001",
+      "output": "Oslo",
+      "correct": true
+    },
+    {
+      "id": "cf2_14922",
+      "fact_id": "cf2_14922",
+      "output": "Baghdad",
+      "correct": true
+    },
+    {
+      "id": "cf2_18381",
+      "fact_id": "cf2_18381",
+      "output": "Boston",
+      "correct": true
+    },
+    {
+      "id": "cf2_17067",
+      "fact_id": "cf2_17067",
+      "output": "Berlin",
+      "correct": true
+    },
+    {
+      "id": "cf2_16813",
+      "fact_id": "cf2_16813",
+      "output": "Warsaw",
+      "correct": true
+    },
+    {
+      "id": "cf2_16070",
+      "fact_id": "cf2_16070",
+      "output": "Babylon",
+      "correct": true
+    },
+    {
+      "id": "cf2_06312",
+      "fact_id": "cf2_06312",
+      "output": "Philadelphia",
+      "correct": true
+    },
+    {
+      "id": "cf2_13867",
+      "fact_id": "cf2_13867",
+      "output": "Philadelphia",
+      "correct": true
+    },
+    {
+      "id": "cf2_10814",
+      "fact_id": "cf2_10814",
+      "output": "Rome",
+      "correct": true
+    },
+    {
+      "id": "cf2_11215",
+      "fact_id": null,
+      "output": "Paris",
+      "correct": false
+    },
+    {
+      "id": "cf2_03164",
+      "fact_id": null,
+      "output": "Algeria",
+      "correct": false
+    },
+    {
+      "id": "cf2_03496",
+      "fact_id": null,
+      "output": "Biography",
+      "correct": false
+    },
+    {
+      "id": "cf2_14799",
+      "fact_id": null,
+      "output": "Paris",
+      "correct": false
+    },
+    {
+      "id": "cf2_20099",
+      "fact_id": null,
+      "output": "Argentina",
+      "correct": false
+    },
+    {
+      "id": "cf2_20874",
+      "fact_id": null,
+      "output": "Evolutionary Biology",
+      "correct": false
+    },
+    {
+      "id": "cf2_10208",
+      "fact_id": null,
+      "output": "Auckland",
+      "correct": false
+    },
+    {
+      "id": "cf2_17938",
+      "fact_id": null,
+      "output": "Netherlands",
+      "correct": false
+    },
+    {
+      "id": "cf2_05439",
+      "fact_id": null,
+      "output": "Auckland",
+      "correct": false
+    },
+    {
+      "id": "cf2_21422",
+      "fact_id": null,
+      "output": "United Kingdom",
+      "correct": false
+    },
+    {
+      "id": "cf2_12568",
+      "fact_id": null,
+      "output": "Lyon",
+      "correct": false
+    },
+    {
+      "id": "cf2_20034",
+      "fact_id": null,
+      "output": "Rome",
+      "correct": false
+    },
+    {
+      "id": "cf2_07005",
+      "fact_id": null,
+      "output": "Baghdad",
+      "correct": true
+    },
+    {
+      "id": "cf2_11281",
+      "fact_id": null,
+      "output": "History",
+      "correct": false
+    },
+    {
+      "id": "cf2_09750",
+      "fact_id": null,
+      "output": "Homs",
+      "correct": false
+    },
+    {
+      "id": "cf2_19219",
+      "fact_id": null,
+      "output": "Warsaw",
+      "correct": false
+    },
+    {
+      "id": "cf2_21259",
+      "fact_id": null,
+      "output": "Rome",
+      "correct": false
+    },
+    {
+      "id": "cf2_01261",
+      "fact_id": null,
+      "output": "Swingfly",
+      "correct": false
+    },
+    {
+      "id": "cf2_21333",
+      "fact_id": null,
+      "output": "Beijing",
+      "correct": true
+    },
+    {
+      "id": "cf2_11470",
+      "fact_id": null,
+      "output": "Biography",
+      "correct": false
+    },
+    {
+      "id": "cf2_00073",
+      "fact_id": null,
+      "output": "Biography",
+      "correct": false
+    },
+    {
+      "id": "cf2_21188",
+      "fact_id": null,
+      "output": "Europe",
+      "correct": false
+    },
+    {
+      "id": "cf2_11463",
+      "fact_id": null,
+      "output": "Schvendes",
+      "correct": false
+    },
+    {
+      "id": "cf2_15856",
+      "fact_id": null,
+      "output": "Telugu",
+      "correct": false
+    },
+    {
+      "id": "cf2_17792",
+      "fact_id": null,
+      "output": "Fender Stratocaster",
+      "correct": false
+    },
+    {
+      "id": "cf2_10654",
+      "fact_id": null,
+      "output": "Moscow",
+      "correct": true
+    },
+    {
+      "id": "cf2_00219",
+      "fact_id": null,
+      "output": "United States",
+      "correct": false
+    },
+    {
+      "id": "cf2_02669",
+      "fact_id": null,
+      "output": "Tripoli",
+      "correct": true
+    },
+    {
+      "id": "cf2_13498",
+      "fact_id": null,
+      "output": "The Wilde Flower Garden",
+      "correct": false
+    },
+    {
+      "id": "cf2_04731",
+      "fact_id": null,
+      "output": "North America",
+      "correct": false
+    },
+    {
+      "id": "cf2_21828",
+      "fact_id": null,
+      "output": "Portugal",
+      "correct": true
+    },
+    {
+      "id": "cf2_04799",
+      "fact_id": null,
+      "output": "Hindi",
+      "correct": true
+    },
+    {
+      "id": "cf2_11097",
+      "fact_id": null,
+      "output": "Afro-dite",
+      "correct": false
+    },
+    {
+      "id": "cf2_21739",
+      "fact_id": null,
+      "output": "Japan",
+      "correct": true
+    },
+    {
+      "id": "cf2_07846",
+      "fact_id": null,
+      "output": "Auckland",
+      "correct": false
+    },
+    {
+      "id": "cf2_08055",
+      "fact_id": null,
+      "output": "Rokha",
+      "correct": false
+    },
+    {
+      "id": "cf2_21737",
+      "fact_id": null,
+      "output": "Oslo",
+      "correct": false
+    },
+    {
+      "id": "cf2_20551",
+      "fact_id": null,
+      "output": "United States",
+      "correct": false
+    },
+    {
+      "id": "cf2_07808",
+      "fact_id": null,
+      "output": "Russian",
+      "correct": true
+    },
+    {
+      "id": "cf2_16187",
+      "fact_id": null,
+      "output": "Rheinmetall MAN Military Vehicles was established in **Bonn",
+      "correct": false
+    },
+    {
+      "id": "cf2_17491",
+      "fact_id": null,
+      "output": "Cello",
+      "correct": false
+    },
+    {
+      "id": "cf2_18155",
+      "fact_id": null,
+      "output": "Brasilia",
+      "correct": false
+    },
+    {
+      "id": "cf2_10756",
+      "fact_id": null,
+      "output": "Cairo",
+      "correct": true
+    },
+    {
+      "id": "cf2_03040",
+      "fact_id": null,
+      "output": "Philadelphia",
+      "correct": false
+    },
+    {
+      "id": "cf2_12341",
+      "fact_id": null,
+      "output": "Fijian",
+      "correct": false
+    },
+    {
+      "id": "cf2_04862",
+      "fact_id": null,
+      "output": "Cello",
+      "correct": false
+    },
+    {
+      "id": "cf2_08853",
+      "fact_id": null,
+      "output": "Ball Park",
+      "correct": false
+    },
+    {
+      "id": "cf2_20177",
+      "fact_id": null,
+      "output": "Ireland",
+      "correct": true
+    }
+  ]
+}

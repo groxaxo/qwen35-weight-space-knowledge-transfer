@@ -1,0 +1,22 @@
+{
+  "results": {
+    "v5": {
+      "exact": 8,
+      "total": 8,
+      "patch_hash": "d02160a06a59be3203295ccee6225c5b7ed29d8f3808343ab913f0e8dc0f3960"
+    },
+    "projected_refined": {
+      "exact": 8,
+      "total": 8,
+      "patch_hash": "dc83493d87cb32135f7363c8dd25ec5c015b4ca92a605390de22fc2ca04657c5"
+    },
+    "direct128": {
+      "exact": 8,
+      "total": 8,
+      "patch_hash": "b227f1deb3de2026d8b95d5423ace45095d91db74a23ab637387524fc67b1aa1"
+    }
+  },
+  "restored": true,
+  "all_exact": true,
+  "note": "fresh process reconstruction from compact BF16 patch; rejected model not exported or deployed"
+}

@@ -1,0 +1,54 @@
+{
+  "method": "CCNT pilot, teacher attribution -> aligned gated neuron projection -> V5-style compensated multi-layer sparse refinement",
+  "seed": 6032026,
+  "data_sha256": {
+    "train": "9db0c8a1572cbaf15d6da820e9a9a862c8e77100b07645451ab9d77e351af00b",
+    "causal_dev": "4c0b9f10803b22376a47297c7859aff93976c38a34f294ab4331efd3fd603453",
+    "validation": "f41f340d553574048b90d756e84e98c89a5b586d0c7eed96fab9d6308431251e",
+    "sealed_test": "298d71ee6bfff6cc8d29d831ff6f58fe623bbd66098027368a85e4d67d4e93c7",
+    "anchors": "9450781118a4a698cf5cbd34c0b67a9fa2310846e1b91ecf93853b59abf7dabc"
+  },
+  "source_sha256": "6aebbe1bb4ad682b383b6296ce42c41ea8dbf43a799c8e6eda7f8a10e51ac37a",
+  "source": "nvidia/OpenCodeInstruct revision 8f3ba5bafe4d6e8db46082cf7ae6741bc370604d CC-BY-4.0",
+  "excluded_prior_task_ids": 100,
+  "prior_source_groups": 100,
+  "n_train_candidates": 200,
+  "n_causal_dev": 16,
+  "n_selection_dev": 24,
+  "n_test": 40,
+  "split_limitations": "Function-level Python only, including single-function seeds originally categorized as agentic; no agentic evaluation. Disjoint existing source groups, function names and 4-gram Jaccard <=0.55; no guarantee of semantic or pretrained-model decontamination. Previous V5 fact suite is a reused regression test.",
+  "layers": [
+    [
+      11,
+      7
+    ],
+    [
+      19,
+      15
+    ],
+    [
+      27,
+      19
+    ],
+    [
+      31,
+      23
+    ]
+  ],
+  "budgets": [
+    128,
+    256
+  ],
+  "causal_group_size": 64,
+  "generation_budget": 256,
+  "batch_size": 8,
+  "train_steps": 120,
+  "max_answer_tokens": 256,
+  "docker_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+  "causal_gate": "ablation reduces executable pass count vs baseline and matched high-activation control, and increases code CE more than copy CE and control ablation; exact rescue replay on 4 tasks",
+  "projection_gate": "projected init better than V5 on dev pass count or gap-code NLL with preservation; shuffled matched-norm projection as control; failed gates imply diagnostic only",
+  "selection": "dev pass count > V5, <=1 individual loss on reused V5 preservation and PPL <=1.05 V5 and original; choose higher code pass then fewer losses then lower PPL then smaller budget. Final same gates, claim neuron advantage only vs matched native and shuffled arms. Report uncertainty and limitations.",
+  "controls": "original 0.8B, V5, teacher, direct projected 128/256, projected+refined, shuffled+refined, native sparse SFT same selected unit indices and updates; no teacher activation in native arm",
+  "evaluation": "greedy max 256 tokens, fixed batch size, same prompt/scorer; generated code only inside disposable nonprivileged pinned CPU Docker, no network/read-only, limits; strict parse and all 10 source tests; no official SWE-Pro score.",
+  "baseline_v5_sha256": "d02160a06a59be3203295ccee6225c5b7ed29d8f3808343ab913f0e8dc0f3960"
+}

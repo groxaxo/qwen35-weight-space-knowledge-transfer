@@ -1,0 +1,37 @@
+{
+  "chosen": "direct128",
+  "budget": 128,
+  "gates": {
+    "direct128": {
+      "pass": true,
+      "behavior_improvement": true,
+      "preservation": {
+        "pass": false,
+        "gates": {
+          "code_improves": false,
+          "preservation_loss_le_1": true,
+          "generic_ppl_within_5pct_v5": true,
+          "generic_ppl_within_5pct_original": true
+        },
+        "lost": [
+          "val_ctrl_17"
+        ]
+      }
+    },
+    "direct256": {
+      "pass": true,
+      "behavior_improvement": true,
+      "preservation": {
+        "pass": false,
+        "gates": {
+          "code_improves": false,
+          "preservation_loss_le_1": true,
+          "generic_ppl_within_5pct_v5": true,
+          "generic_ppl_within_5pct_original": true
+        },
+        "lost": []
+      }
+    }
+  },
+  "teacher_causal_gate_passed": true
+}

@@ -1,0 +1,125 @@
+{
+  "original": {
+    "code": {
+      "passed": 11,
+      "total": 24
+    },
+    "preservation": {
+      "correct": 20,
+      "total": 60,
+      "facts": 3,
+      "controls": 17,
+      "ppl": 18.400418438033235,
+      "ppl_tokens": 4392
+    },
+    "nll": null
+  },
+  "v5": {
+    "code": {
+      "passed": 13,
+      "total": 24
+    },
+    "preservation": {
+      "correct": 54,
+      "total": 60,
+      "facts": 36,
+      "controls": 18,
+      "ppl": 18.70680637661405,
+      "ppl_tokens": 4392
+    },
+    "nll": {
+      "ce": 0.8958357821454058,
+      "tokens": 455
+    }
+  },
+  "direct128": {
+    "code": {
+      "passed": 12,
+      "total": 24
+    },
+    "preservation": {
+      "correct": 53,
+      "total": 60,
+      "facts": 36,
+      "controls": 17,
+      "ppl": 18.78779032225328,
+      "ppl_tokens": 4392
+    },
+    "nll": {
+      "ce": 0.8947792346660908,
+      "tokens": 455
+    }
+  },
+  "direct256": {
+    "code": {
+      "passed": 11,
+      "total": 24
+    },
+    "preservation": {
+      "correct": 54,
+      "total": 60,
+      "facts": 36,
+      "controls": 18,
+      "ppl": 18.848514637975292,
+      "ppl_tokens": 4392
+    },
+    "nll": {
+      "ce": 0.8915232438307542,
+      "tokens": 455
+    }
+  },
+  "projected_refined": {
+    "code": {
+      "passed": 13,
+      "total": 24
+    },
+    "preservation": {
+      "correct": 52,
+      "total": 60,
+      "facts": 36,
+      "controls": 16,
+      "ppl": 18.84058521774439,
+      "ppl_tokens": 4392
+    },
+    "nll": {
+      "ce": 0.2578741791320371,
+      "tokens": 455
+    }
+  },
+  "shuffled_refined": {
+    "code": {
+      "passed": 13,
+      "total": 24
+    },
+    "preservation": {
+      "correct": 52,
+      "total": 60,
+      "facts": 35,
+      "controls": 17,
+      "ppl": 18.833645891914408,
+      "ppl_tokens": 4392
+    },
+    "nll": {
+      "ce": 0.22652630291797302,
+      "tokens": 455
+    }
+  },
+  "native_refined": {
+    "code": {
+      "passed": 11,
+      "total": 24
+    },
+    "preservation": {
+      "correct": 52,
+      "total": 60,
+      "facts": 36,
+      "controls": 16,
+      "ppl": 18.732417659207133,
+      "ppl_tokens": 4392
+    },
+    "nll": {
+      "ce": 0.20868118564178656,
+      "tokens": 455
+    }
+  }
+}

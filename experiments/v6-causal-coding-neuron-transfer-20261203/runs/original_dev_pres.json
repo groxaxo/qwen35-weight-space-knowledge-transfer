@@ -1,0 +1,370 @@
+{
+  "correct": 20,
+  "total": 60,
+  "facts": 3,
+  "controls": 17,
+  "predictions": [
+    {
+      "id": "cf2_01942/0",
+      "fact_id": "cf2_01942",
+      "output": "Hamburg",
+      "correct": false
+    },
+    {
+      "id": "cf2_01942/1",
+      "fact_id": "cf2_01942",
+      "output": "La vida de Reynaldo Hahn terminó en **Buenos Aires**, Argentina.\n\nHahn fue un destacado arquitecto y diseñador de interiores argentino,",
+      "correct": false
+    },
+    {
+      "id": "cf2_05892/0",
+      "fact_id": "cf2_05892",
+      "output": "Diederik Korteweg died in **Amsterdam**.",
+      "correct": false
+    },
+    {
+      "id": "cf2_05892/1",
+      "fact_id": "cf2_05892",
+      "output": "La vida de Diederik Korteweg terminó en **Amsterdam** (en la ciudad de la ciudad de la ciudad).\n\nDiederik Kortew",
+      "correct": false
+    },
+    {
+      "id": "cf2_06312/0",
+      "fact_id": "cf2_06312",
+      "output": "Bologna",
+      "correct": false
+    },
+    {
+      "id": "cf2_06312/1",
+      "fact_id": "cf2_06312",
+      "output": "La vida de Octavius Catto terminó en **Cádiz**.\n\nOctavius Catto fue un oficial romano de la época de Augusto, conocido por",
+      "correct": false
+    },
+    {
+      "id": "cf2_06342/0",
+      "fact_id": "cf2_06342",
+      "output": "Bologna",
+      "correct": false
+    },
+    {
+      "id": "cf2_06342/1",
+      "fact_id": "cf2_06342",
+      "output": "La vida de Veronica Franco terminó en **Madrid**, España.\n\nEn 1999, tras un largo proceso de duelo y una muerte súbita",
+      "correct": false
+    },
+    {
+      "id": "cf2_06627/0",
+      "fact_id": "cf2_06627",
+      "output": "New York",
+      "correct": false
+    },
+    {
+      "id": "cf2_06627/1",
+      "fact_id": "cf2_06627",
+      "output": "William Carlos Williams nació en **Baltimore**, en el estado de Maryland, Estados Unidos.",
+      "correct": false
+    },
+    {
+      "id": "cf2_07001/0",
+      "fact_id": "cf2_07001",
+      "output": "Helsingør",
+      "correct": false
+    },
+    {
+      "id": "cf2_07001/1",
+      "fact_id": "cf2_07001",
+      "output": "La vida de Roald Aas se terminó en **Copenhague** (Ciudad de Noruega).\n\nA pesar de ser un destacado escritor y",
+      "correct": false
+    },
+    {
+      "id": "cf2_07610/0",
+      "fact_id": "cf2_07610",
+      "output": "New York",
+      "correct": false
+    },
+    {
+      "id": "cf2_07610/1",
+      "fact_id": "cf2_07610",
+      "output": "La vida de Frank Sargeson terminó en **Buenos Aires**, Argentina.\n\nFrank Sargeson fue un artista y pintor argentino conocido por su",
+      "correct": false
+    },
+    {
+      "id": "cf2_08798/0",
+      "fact_id": "cf2_08798",
+      "output": "Nablus",
+      "correct": false
+    },
+    {
+      "id": "cf2_08798/1",
+      "fact_id": "cf2_08798",
+      "output": "La ciudad que es la sede política principal de Líbano es **Jerusalén**.\n\nAunque el país tiene una rica historia de influencia en otras ciudades",
+      "correct": false
+    },
+    {
+      "id": "cf2_09682/0",
+      "fact_id": "cf2_09682",
+      "output": "Delhi",
+      "correct": true
+    },
+    {
+      "id": "cf2_09682/1",
+      "fact_id": "cf2_09682",
+      "output": "La ciudad que es la sede política principal de la dinastía Khalji es **Delhi**.\n\nLa dinastía Khalji, que se extendió",
+      "correct": false
+    },
+    {
+      "id": "cf2_10229/0",
+      "fact_id": "cf2_10229",
+      "output": "Kazan",
+      "correct": false
+    },
+    {
+      "id": "cf2_10229/1",
+      "fact_id": "cf2_10229",
+      "output": "La vida de Alexander Afanasyev terminó en **Mosca** (en la ciudad de Moscú, Rusia).\n\nAfanasyev falleció el",
+      "correct": false
+    },
+    {
+      "id": "cf2_10814/0",
+      "fact_id": "cf2_10814",
+      "output": "Mariano Rampolla died in **Madrid, Spain**.",
+      "correct": false
+    },
+    {
+      "id": "cf2_10814/1",
+      "fact_id": "cf2_10814",
+      "output": "La vida de Mariano Rampolla terminó en **Madrid**.\n\nMariano Rampolla (1836–1883) fue un destacado abogado",
+      "correct": false
+    },
+    {
+      "id": "cf2_11071/0",
+      "fact_id": "cf2_11071",
+      "output": "Makau",
+      "correct": false
+    },
+    {
+      "id": "cf2_11071/1",
+      "fact_id": "cf2_11071",
+      "output": "La ciudad que es la sede política principal de South Yemen es **Makdena**.\n\nMakdena es la capital de la República Democrática del",
+      "correct": false
+    },
+    {
+      "id": "cf2_13867/0",
+      "fact_id": "cf2_13867",
+      "output": "San Diego",
+      "correct": false
+    },
+    {
+      "id": "cf2_13867/1",
+      "fact_id": "cf2_13867",
+      "output": "La vida de Rocky Balboa comenzó en **San Francisco**, en la ciudad de nacimiento de la película *Rocky*.\n\nEn 1972,",
+      "correct": false
+    },
+    {
+      "id": "cf2_14922/0",
+      "fact_id": "cf2_14922",
+      "output": "Baghdad",
+      "correct": true
+    },
+    {
+      "id": "cf2_14922/1",
+      "fact_id": "cf2_14922",
+      "output": "La ciudad es la capital de Kingdom of Iraq.",
+      "correct": false
+    },
+    {
+      "id": "cf2_16070/0",
+      "fact_id": "cf2_16070",
+      "output": "Babylon",
+      "correct": true
+    },
+    {
+      "id": "cf2_16070/1",
+      "fact_id": "cf2_16070",
+      "output": "La ciudad que es la sede política principal del Neo-Babylonian Empire es **Babilonia** (también conocida como Babilio).\n\nA",
+      "correct": false
+    },
+    {
+      "id": "cf2_16813/0",
+      "fact_id": "cf2_16813",
+      "output": "Minsk",
+      "correct": false
+    },
+    {
+      "id": "cf2_16813/1",
+      "fact_id": "cf2_16813",
+      "output": "La vida de Magdalena Mielcarz comenzó en **Córdoba**, en la provincia de Córdoba, en el año **1946**.\n\nAunque",
+      "correct": false
+    },
+    {
+      "id": "cf2_17067/0",
+      "fact_id": "cf2_17067",
+      "output": "Bilbao",
+      "correct": false
+    },
+    {
+      "id": "cf2_17067/1",
+      "fact_id": "cf2_17067",
+      "output": "La vida de Anita Berber terminó en **Córdoba**, en la ciudad de la que nació y donde se desarrolló su carrera como escritora y activista",
+      "correct": false
+    },
+    {
+      "id": "cf2_18381/0",
+      "fact_id": "cf2_18381",
+      "output": "St. Louis",
+      "correct": false
+    },
+    {
+      "id": "cf2_18381/1",
+      "fact_id": "cf2_18381",
+      "output": "La vida de Gilbert Stuart se terminó en **Baltimore** (en el estado de Maryland).\n\nAunque Stuart falleció en 1854,",
+      "correct": false
+    },
+    {
+      "id": "val_ctrl_0",
+      "fact_id": null,
+      "output": "Fe",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_1",
+      "fact_id": null,
+      "output": "CO₂",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_2",
+      "fact_id": null,
+      "output": "Mercury",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_3",
+      "fact_id": null,
+      "output": "Pacific Ocean",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_4",
+      "fact_id": null,
+      "output": "Amperes",
+      "correct": false
+    },
+    {
+      "id": "val_ctrl_5",
+      "fact_id": null,
+      "output": "kidneys",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_6",
+      "fact_id": null,
+      "output": "SQL",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_7",
+      "fact_id": null,
+      "output": "mkdir",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_8",
+      "fact_id": null,
+      "output": "Random Access Memory",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_9",
+      "fact_id": null,
+      "output": "Cu",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_10",
+      "fact_id": null,
+      "output": "Hypotenuse",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_11",
+      "fact_id": null,
+      "output": "Carbon dioxide (CO₂)",
+      "correct": false
+    },
+    {
+      "id": "val_ctrl_12",
+      "fact_id": null,
+      "output": "104",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_13",
+      "fact_id": null,
+      "output": "9",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_14",
+      "fact_id": null,
+      "output": "20",
+      "correct": false
+    },
+    {
+      "id": "val_ctrl_15",
+      "fact_id": null,
+      "output": "24",
+      "correct": false
+    },
+    {
+      "id": "val_ctrl_16",
+      "fact_id": null,
+      "output": "4",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_17",
+      "fact_id": null,
+      "output": "27",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_18",
+      "fact_id": null,
+      "output": "18",
+      "correct": false
+    },
+    {
+      "id": "val_ctrl_19",
+      "fact_id": null,
+      "output": "3",
+      "correct": false
+    },
+    {
+      "id": "val_ctrl_20",
+      "fact_id": null,
+      "output": "pancreas",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_21",
+      "fact_id": null,
+      "output": "He",
+      "correct": true
+    },
+    {
+      "id": "val_ctrl_22",
+      "fact_id": null,
+      "output": "Elephant",
+      "correct": false
+    },
+    {
+      "id": "val_ctrl_23",
+      "fact_id": null,
+      "output": "SMTP",
+      "correct": true
+    }
+  ],
+  "ppl": 18.400418438033235,
+  "ppl_tokens": 4392
+}

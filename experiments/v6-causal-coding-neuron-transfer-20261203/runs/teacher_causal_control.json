@@ -1,0 +1,712 @@
+{
+  "complete": true,
+  "passed": 16,
+  "total": 16,
+  "predictions": [
+    {
+      "id": "oci-037fefb6936da498d57c",
+      "passed": true,
+      "raw": "```python\ndef uppercase_all(input_string):\n    return input_string.upper()\n```",
+      "code": "def uppercase_all(input_string):\n    return input_string.upper()\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-3f335eb7ef36186416ef",
+      "passed": true,
+      "raw": "```python\ndef calculate_fibonacci_sequence(n):\n    if n <= 0:\n        return []\n    \n    fib_sequence = [0, 1]\n    if n == 1:\n        return [0]\n    elif n == 2:\n        return [0, 1]\n    \n    for _ in range(3, n + 1):\n        next_val = fib_sequence[-1] + fib_sequence[-2]\n        fib_sequence.append(next_val)\n    \n    return fib_sequence[:n]\n```",
+      "code": "def calculate_fibonacci_sequence(n):\n    if n <= 0:\n        return []\n    \n    fib_sequence = [0, 1]\n    if n == 1:\n        return [0]\n    elif n == 2:\n        return [0, 1]\n    \n    for _ in range(3, n + 1):\n        next_val = fib_sequence[-1] + fib_sequence[-2]\n        fib_sequence.append(next_val)\n    \n    return fib_sequence[:n]\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-8f7017b506bf35d8e519",
+      "passed": true,
+      "raw": "```python\ndef find_max_value(data):\n    result = {}\n    for category, entries in data.items():\n        if not entries:\n            result[category] = None\n        else:\n            max_key = max(entries.keys(), key=lambda k: entries[k])\n            result[category] = (max_key, entries[max_key])\n    return result\n```",
+      "code": "def find_max_value(data):\n    result = {}\n    for category, entries in data.items():\n        if not entries:\n            result[category] = None\n        else:\n            max_key = max(entries.keys(), key=lambda k: entries[k])\n            result[category] = (max_key, entries[max_key])\n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-e1c577862baceb586653",
+      "passed": true,
+      "raw": "```python\ndef find_words(text, targets):\n    import re\n    \n    # Normalize text to lowercase and extract words (alphanumeric sequences)\n    # This automatically handles punctuation by splitting on non-alphanumeric characters\n    words = re.findall(r'[a-zA-Z0-9]+', text.lower())\n    \n    # Initialize result dictionary with 0 for all targets\n    result = {word: 0 for word in targets}\n    \n    # Count occurrences\n    for word in words:\n        if word in result:\n            result[word] += 1\n    \n    return result\n```",
+      "code": "def find_words(text, targets):\n    import re\n    \n    # Normalize text to lowercase and extract words (alphanumeric sequences)\n    # This automatically handles punctuation by splitting on non-alphanumeric characters\n    words = re.findall(r'[a-zA-Z0-9]+', text.lower())\n    \n    # Initialize result dictionary with 0 for all targets\n    result = {word: 0 for word in targets}\n    \n    # Count occurrences\n    for word in words:\n        if word in result:\n            result[word] += 1\n    \n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-ad7108cfad8a2247cc62",
+      "passed": true,
+      "raw": "```python\ndef generate_fibonacci_sequence(n):\n    def fib(k):\n        if k == 0:\n            return 0\n        if k == 1:\n            return 1\n        return fib(k - 1) + fib(k - 2)\n\n    if n <= 0:\n        return []\n    if n == 1:\n        return [0]\n\n    result = [0] * n\n    for i in range(n):\n        result[i] = fib(i)\n    return result\n```",
+      "code": "def generate_fibonacci_sequence(n):\n    def fib(k):\n        if k == 0:\n            return 0\n        if k == 1:\n            return 1\n        return fib(k - 1) + fib(k - 2)\n\n    if n <= 0:\n        return []\n    if n == 1:\n        return [0]\n\n    result = [0] * n\n    for i in range(n):\n        result[i] = fib(i)\n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-aeab2e484bc6e02307fc",
+      "passed": true,
+      "raw": "```python\ndef string_to_words(input_string):\n    if not input_string:\n        return []\n    \n    # Strip leading and trailing whitespace first\n    s = input_string.strip()\n    \n    if not s:\n        return []\n    \n    words = []\n    current_word = []\n    \n    for char in s:\n        if char.isalnum():\n            current_word.append(char)\n        else:\n            if current_word:\n                words.append(''.join(current_word))\n                current_word = []\n    \n    # Append the last word if exists\n    if current_word:\n        words.append(''.join(current_word))\n    \n    return words\n```",
+      "code": "def string_to_words(input_string):\n    if not input_string:\n        return []\n    \n    # Strip leading and trailing whitespace first\n    s = input_string.strip()\n    \n    if not s:\n        return []\n    \n    words = []\n    current_word = []\n    \n    for char in s:\n        if char.isalnum():\n            current_word.append(char)\n        else:\n            if current_word:\n                words.append(''.join(current_word))\n                current_word = []\n    \n    # Append the last word if exists\n    if current_word:\n        words.append(''.join(current_word))\n    \n    return words\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-99fa467bd97d1d4e8388",
+      "passed": true,
+      "raw": "```python\ndef count_vowels(s):\n    vowels = set(\"aeiouAEIOU\")\n    return sum(1 for char in s if char in vowels)\n```",
+      "code": "def count_vowels(s):\n    vowels = set(\"aeiouAEIOU\")\n    return sum(1 for char in s if char in vowels)\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-e7e63f55fc2d67e66ee9",
+      "passed": true,
+      "raw": "```python\ndef sum_of_evens(numbers):\n    \"\"\"\n    Computes the sum of all even numbers in the given list.\n\n    Args:\n        numbers (list[int]): A list of integers.\n\n    Returns:\n        int: The sum of all even numbers in the list.\n    \"\"\"\n    return sum(num for num in numbers if num % 2 == 0)\n```",
+      "code": "def sum_of_evens(numbers):\n    \"\"\"\n    Computes the sum of all even numbers in the given list.\n\n    Args:\n        numbers (list[int]): A list of integers.\n\n    Returns:\n        int: The sum of all even numbers in the list.\n    \"\"\"\n    return sum(num for num in numbers if num % 2 == 0)\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-74d834f7905487011e5b",
+      "passed": true,
+      "raw": "```python\ndef find_most_frequent(nums):\n    if not nums:\n        return []\n    \n    from collections import Counter\n    counts = Counter(nums)\n    max_freq = max(counts.values())\n    return [num for num, freq in counts.items() if freq == max_freq]\n```",
+      "code": "def find_most_frequent(nums):\n    if not nums:\n        return []\n    \n    from collections import Counter\n    counts = Counter(nums)\n    max_freq = max(counts.values())\n    return [num for num, freq in counts.items() if freq == max_freq]\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-adc1c8acff5628389fd6",
+      "passed": true,
+      "raw": "```python\ndef merge_intervals(intervals):\n    if not intervals:\n        return []\n    \n    # Sort intervals by start time\n    sorted_intervals = sorted(intervals, key=lambda x: x[0])\n    \n    merged = [sorted_intervals[0]]\n    \n    for current in sorted_intervals[1:]:\n        last = merged[-1]\n        # Check if current interval overlaps with the last merged interval\n        if current[0] <= last[1]:\n            # Merge them by updating the end of the last interval\n            last = (last[0], max(last[1], current[1]))\n            merged[-1] = last\n        else:\n            # No overlap, add the current interval as a new one\n            merged.append(current)\n    \n    return merged\n```",
+      "code": "def merge_intervals(intervals):\n    if not intervals:\n        return []\n    \n    # Sort intervals by start time\n    sorted_intervals = sorted(intervals, key=lambda x: x[0])\n    \n    merged = [sorted_intervals[0]]\n    \n    for current in sorted_intervals[1:]:\n        last = merged[-1]\n        # Check if current interval overlaps with the last merged interval\n        if current[0] <= last[1]:\n            # Merge them by updating the end of the last interval\n            last = (last[0], max(last[1], current[1]))\n            merged[-1] = last\n        else:\n            # No overlap, add the current interval as a new one\n            merged.append(current)\n    \n    return merged\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-591b2a8e3906b92b5e12",
+      "passed": true,
+      "raw": "```python\nimport re\n\ndef extract_emails(text):\n    \"\"\"\n    Extracts all valid email addresses from the given text using regular expressions.\n    \n    Args:\n        text (str): The input string to search for email addresses.\n        \n    Returns:\n        List[str]: A list of valid email addresses found in the text.\n    \"\"\"\n    # Regex pattern to match email addresses\n    # This pattern covers:\n    # - Local part: alphanumeric, dots, underscores, hyphens, plus signs\n    # - Optional plus for subaddressing\n    # - @ symbol\n    # - Domain: alphanumeric, hyphens, dots\n    # - TLD: at least 2 letters\n    email_pattern = r'\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b'\n    \n    # Find all matches\n    matches = re.findall(email_pattern, text)\n    \n    return matches\n```",
+      "code": "import re\n\ndef extract_emails(text):\n    \"\"\"\n    Extracts all valid email addresses from the given text using regular expressions.\n    \n    Args:\n        text (str): The input string to search for email addresses.\n        \n    Returns:\n        List[str]: A list of valid email addresses found in the text.\n    \"\"\"\n    # Regex pattern to match email addresses\n    # This pattern covers:\n    # - Local part: alphanumeric, dots, underscores, hyphens, plus signs\n    # - Optional plus for subaddressing\n    # - @ symbol\n    # - Domain: alphanumeric, hyphens, dots\n    # - TLD: at least 2 letters\n    email_pattern = r'\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b'\n    \n    # Find all matches\n    matches = re.findall(email_pattern, text)\n    \n    return matches\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-a7900b729803ec6663b3",
+      "passed": true,
+      "raw": "```python\ndef group_people_by_gender(people):\n    \"\"\"\n    Groups a list of person dictionaries by their gender.\n\n    Args:\n        people (list): A list of dictionaries, each containing 'name', 'age', and 'gender' keys.\n\n    Returns:\n        dict: A dictionary where keys are genders and values are lists of people dictionaries.\n              Returns an empty dictionary if the input list is empty.\n    \"\"\"\n    if not people:\n        return {}\n\n    grouped = {}\n    for person in people:\n        gender = person.get('gender')\n        if gender is None:\n            continue\n        if gender not in grouped:\n            grouped[gender] = []\n        grouped[gender].append(person)\n\n    return grouped\n```",
+      "code": "def group_people_by_gender(people):\n    \"\"\"\n    Groups a list of person dictionaries by their gender.\n\n    Args:\n        people (list): A list of dictionaries, each containing 'name', 'age', and 'gender' keys.\n\n    Returns:\n        dict: A dictionary where keys are genders and values are lists of people dictionaries.\n              Returns an empty dictionary if the input list is empty.\n    \"\"\"\n    if not people:\n        return {}\n\n    grouped = {}\n    for person in people:\n        gender = person.get('gender')\n        if gender is None:\n            continue\n        if gender not in grouped:\n            grouped[gender] = []\n        grouped[gender].append(person)\n\n    return grouped\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-449e038e4065064d6297",
+      "passed": true,
+      "raw": "```python\ndef generate_permutations(sequence):\n    \"\"\"\n    Generate all possible permutations of the given sequence.\n    \n    The function handles both string and list inputs.\n    - If the input is a string, returns a list of strings.\n    - If the input is a list, returns a list of lists.\n    \n    Args:\n        sequence (str or list): The input sequence to permute.\n        \n    Returns:\n        list: A list of all permutations of the input sequence.\n    \"\"\"\n    from itertools import permutations\n    \n    # Determine the type of the input sequence\n    if isinstance(sequence, str):\n        # For strings, join the permutations back into strings\n        perm_list = list(permutations(sequence))\n        return [\"\".join(p) for p in perm_list]\n    elif isinstance(sequence, list):\n        # For lists, return permutations as lists\n        return [list(p) for p in permutations(sequence)]\n    else:\n        raise TypeError(\"Input must be a string or a list.\")\n```",
+      "code": "def generate_permutations(sequence):\n    \"\"\"\n    Generate all possible permutations of the given sequence.\n    \n    The function handles both string and list inputs.\n    - If the input is a string, returns a list of strings.\n    - If the input is a list, returns a list of lists.\n    \n    Args:\n        sequence (str or list): The input sequence to permute.\n        \n    Returns:\n        list: A list of all permutations of the input sequence.\n    \"\"\"\n    from itertools import permutations\n    \n    # Determine the type of the input sequence\n    if isinstance(sequence, str):\n        # For strings, join the permutations back into strings\n        perm_list = list(permutations(sequence))\n        return [\"\".join(p) for p in perm_list]\n    elif isinstance(sequence, list):\n        # For lists, return permutations as lists\n        return [list(p) for p in permutations(sequence)]\n    else:\n        raise TypeError(\"Input must be a string or a list.\")\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-609de6114654ac82eea8",
+      "passed": true,
+      "raw": "```python\ndef find_min_max(numbers):\n    if not numbers:\n        return None\n    min_val = numbers[0]\n    max_val = numbers[0]\n    for i in range(1, len(numbers), 2):\n        if i + 1 < len(numbers):\n            if numbers[i] < numbers[i + 1]:\n                min_val = min(min_val, numbers[i])\n                max_val = max(max_val, numbers[i + 1])\n            else:\n                min_val = min(min_val, numbers[i + 1])\n                max_val = max(max_val, numbers[i])\n        else:\n            min_val = min(min_val, numbers[i])\n            max_val = max(max_val, numbers[i])\n    if len(numbers) % 2 == 1:\n        min_val = min(min_val, numbers[-1])\n        max_val = max(max_val, numbers[-1])\n    return min_val, max_val\n```",
+      "code": "def find_min_max(numbers):\n    if not numbers:\n        return None\n    min_val = numbers[0]\n    max_val = numbers[0]\n    for i in range(1, len(numbers), 2):\n        if i + 1 < len(numbers):\n            if numbers[i] < numbers[i + 1]:\n                min_val = min(min_val, numbers[i])\n                max_val = max(max_val, numbers[i + 1])\n            else:\n                min_val = min(min_val, numbers[i + 1])\n                max_val = max(max_val, numbers[i])\n        else:\n            min_val = min(min_val, numbers[i])\n            max_val = max(max_val, numbers[i])\n    if len(numbers) % 2 == 1:\n        min_val = min(min_val, numbers[-1])\n        max_val = max(max_val, numbers[-1])\n    return min_val, max_val\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-3972e9df0fdb764081db",
+      "passed": true,
+      "raw": "```python\ndef is_anagram(s1: str, s2: str) -> bool:\n    if len(s1) != len(s2):\n        return False\n    return sorted(s1) == sorted(s2)\n```",
+      "code": "def is_anagram(s1: str, s2: str) -> bool:\n    if len(s1) != len(s2):\n        return False\n    return sorted(s1) == sorted(s2)\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-48e280e7e8545284b385",
+      "passed": true,
+      "raw": "```python\ndef is_balanced_parentheses(expression):\n    count = 0\n    for char in expression:\n        if char == '(':\n            count += 1\n        elif char == ')':\n            count -= 1\n            if count < 0:\n                return False\n    return count == 0\n```",
+      "code": "def is_balanced_parentheses(expression):\n    count = 0\n    for char in expression:\n        if char == '(':\n            count += 1\n        elif char == ')':\n            count -= 1\n            if count < 0:\n                return False\n    return count == 0\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    }
+  ],
+  "seconds": 12.34
+}

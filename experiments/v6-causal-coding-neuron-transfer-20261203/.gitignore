@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+v5_reference/models/
+runs/teacher_alignment.npz
+runs/student_alignment.npz
+runs/maps.npz
+*.log
+source_seeds.jsonl
+prior_experiment/

@@ -1,0 +1,1039 @@
+{
+  "complete": true,
+  "passed": 13,
+  "total": 24,
+  "predictions": [
+    {
+      "id": "oci-8401e18f9ec2c3f3606d",
+      "passed": true,
+      "raw": "```python\ndef binary_to_decimal(s):\n    if not isinstance(s, str) or not s:\n        raise ValueError(\"Invalid binary number\")\n    \n    if not s.isdigit():\n        raise ValueError(\"Invalid binary number\")\n    \n    result = 0\n    for char in s:\n        if char not in '01':\n            raise ValueError(\"Invalid binary number\")\n        result = result * 2 + int(char)\n    \n    return result\n```",
+      "code": "def binary_to_decimal(s):\n    if not isinstance(s, str) or not s:\n        raise ValueError(\"Invalid binary number\")\n    \n    if not s.isdigit():\n        raise ValueError(\"Invalid binary number\")\n    \n    result = 0\n    for char in s:\n        if char not in '01':\n            raise ValueError(\"Invalid binary number\")\n        result = result * 2 + int(char)\n    \n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-56080bd1af07093678dc",
+      "passed": false,
+      "raw": "```python\ndef length_of_lis(nums):\n    def find_lis(nums, i):\n        # dp[i] will store the length of the LIS ending at index i\n        dp = [0] * len(nums)\n        # lis[i] will store the length of the LIS ending at index i\n        lis = [0] * len(nums)\n        \n        # dp[i] = length of LIS ending at i\n        for j in range(i):\n            if nums[j] < nums[i]:\n                dp[i] = dp[j] + 1\n        \n        # lis[i] = length of LIS ending at i\n        for j in range(i):\n            if nums[j] < nums[i]:\n                lis[i] = lis[j] + 1\n        \n        # Find the maximum value in lis\n        return max(lis)\n    \n    def find_lis_dp(nums):\n        n = len(nums)\n        dp = [0] * n\n        lis = [0] * n\n        \n        for i in range(n):\n            dp[i] = 1\n            for j in range(i):\n                if nums[j] < nums[i]:\n                    dp[i] = dp[j",
+      "error": "invalid syntax (<unknown>, line 1)"
+    },
+    {
+      "id": "oci-01e40a02c3c670d79d34",
+      "passed": false,
+      "raw": "```python\ndef count_odd_even_digits(n):\n    if n == 0:\n        return {'odd': 0, 'even': 1}\n    \n    odd_count = 0\n    even_count = 0\n    \n    # Convert to string and iterate over digits\n    s = str(n)\n    for digit in s:\n        if digit == '1' or digit == '3' or digit == '5' or digit == '7' or digit == '9':\n            odd_count += 1\n        else:\n            even_count += 1\n    \n    return {'odd': odd_count, 'even': even_count}\n```",
+      "code": "def count_odd_even_digits(n):\n    if n == 0:\n        return {'odd': 0, 'even': 1}\n    \n    odd_count = 0\n    even_count = 0\n    \n    # Convert to string and iterate over digits\n    s = str(n)\n    for digit in s:\n        if digit == '1' or digit == '3' or digit == '5' or digit == '7' or digit == '9':\n            odd_count += 1\n        else:\n            even_count += 1\n    \n    return {'odd': odd_count, 'even': even_count}\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-3888a0eb6350e7b9cdd2",
+      "passed": true,
+      "raw": "```python\ndef calculate_discounted_price(original_price, discount_rate):\n    if discount_rate > 100:\n        return 0.0\n    elif discount_rate < 0:\n        return original_price + abs(discount_rate)\n    else:\n        return original_price - (discount_rate / 100) * original_price\n```",
+      "code": "def calculate_discounted_price(original_price, discount_rate):\n    if discount_rate > 100:\n        return 0.0\n    elif discount_rate < 0:\n        return original_price + abs(discount_rate)\n    else:\n        return original_price - (discount_rate / 100) * original_price\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-500e940f228880963dc7",
+      "passed": false,
+      "raw": "```python\ndef analyzeData(records, key):\n    \"\"\"\n    Computes statistics for a specified attribute across all records.\n    \n    Args:\n        records: List of dictionaries, each containing the specified key as a value.\n        key: The attribute name to analyze.\n    \n    Returns:\n        Dictionary with keys: 'average', 'min', 'max', 'count'.\n    \"\"\"\n    if not isinstance(records, list):\n        raise TypeError(\"records must be a list.\")\n    if not isinstance(key, str):\n        raise TypeError(\"key must be a string.\")\n    \n    values = [record.get(key, 0) for record in records]\n    \n    if not values:\n        return {'average': 0.0, 'min': 0, 'max': 0, 'count': 0}\n    \n    average = sum(values) / len(values)\n    min_val = min(values)\n    max_val = max(values)\n    count = len(values)\n    \n    return {\n        'average': round(average, 2),\n        'min': min_val,\n        'max': max_val,\n        'count': count\n    }\n```",
+      "code": "def analyzeData(records, key):\n    \"\"\"\n    Computes statistics for a specified attribute across all records.\n    \n    Args:\n        records: List of dictionaries, each containing the specified key as a value.\n        key: The attribute name to analyze.\n    \n    Returns:\n        Dictionary with keys: 'average', 'min', 'max', 'count'.\n    \"\"\"\n    if not isinstance(records, list):\n        raise TypeError(\"records must be a list.\")\n    if not isinstance(key, str):\n        raise TypeError(\"key must be a string.\")\n    \n    values = [record.get(key, 0) for record in records]\n    \n    if not values:\n        return {'average': 0.0, 'min': 0, 'max': 0, 'count': 0}\n    \n    average = sum(values) / len(values)\n    min_val = min(values)\n    max_val = max(values)\n    count = len(values)\n    \n    return {\n        'average': round(average, 2),\n        'min': min_val,\n        'max': max_val,\n        'count': count\n    }\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-6fe3aff14f5b8fe20816",
+      "passed": true,
+      "raw": "```python\ndef convert_to_celsius(fahrenheit):\n    if isinstance(fahrenheit, float) and fahrenheit == int(fahrenheit):\n        fahrenheit = int(fahrenheit)\n    \n    celsius = (fahrenheit - 32) * 5 / 9\n    return round(celsius, 2)\n```",
+      "code": "def convert_to_celsius(fahrenheit):\n    if isinstance(fahrenheit, float) and fahrenheit == int(fahrenheit):\n        fahrenheit = int(fahrenheit)\n    \n    celsius = (fahrenheit - 32) * 5 / 9\n    return round(celsius, 2)\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-a767dbf4e362c86b6daf",
+      "passed": false,
+      "raw": "```python\ndef calculate_tax(income):\n    if income < 0:\n        return 0.0\n\n    if income <= 10000:\n        tax = income * 0.10\n    elif income <= 20000:\n        tax = (income - 10000) * 0.20\n    elif income <= 30000:\n        tax = (income - 20000) * 0.30\n    elif income <= 40000:\n        tax = (income - 30000) * 0.40\n    else:\n        tax = (income - 40000) * 0.50\n\n    return tax\n```",
+      "code": "def calculate_tax(income):\n    if income < 0:\n        return 0.0\n\n    if income <= 10000:\n        tax = income * 0.10\n    elif income <= 20000:\n        tax = (income - 10000) * 0.20\n    elif income <= 30000:\n        tax = (income - 20000) * 0.30\n    elif income <= 40000:\n        tax = (income - 30000) * 0.40\n    else:\n        tax = (income - 40000) * 0.50\n\n    return tax\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-6ba37d69c19bc826a7b1",
+      "passed": true,
+      "raw": "```python\ndef countOddNumbers(numbers):\n    return sum(1 for num in numbers if num % 2 != 0)\n```",
+      "code": "def countOddNumbers(numbers):\n    return sum(1 for num in numbers if num % 2 != 0)\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-cbdd3ed359d3ddc29f54",
+      "passed": true,
+      "raw": "```python\ndef product_of_evens(numbers):\n    product = 1\n    for num in numbers:\n        if num % 2 == 0:\n            product *= num\n    return product\n```",
+      "code": "def product_of_evens(numbers):\n    product = 1\n    for num in numbers:\n        if num % 2 == 0:\n            product *= num\n    return product\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-183a2c96036987c349a4",
+      "passed": true,
+      "raw": "```python\ndef quicksort(arr):\n    def quicksort_recursive(arr, left, right):\n        if left >= right:\n            return arr\n\n        pivot = arr[left]\n        i = left\n        for j in range(left + 1, right + 1):\n            if arr[j] < pivot:\n                arr[i], arr[j] = arr[j], arr[i]\n                i += 1\n        arr[i], arr[right] = arr[right], arr[i]\n        quicksort_recursive(arr, left, i - 1)\n        quicksort_recursive(arr, i + 1, right)\n\n    arr.sort()\n    return arr\n```",
+      "code": "def quicksort(arr):\n    def quicksort_recursive(arr, left, right):\n        if left >= right:\n            return arr\n\n        pivot = arr[left]\n        i = left\n        for j in range(left + 1, right + 1):\n            if arr[j] < pivot:\n                arr[i], arr[j] = arr[j], arr[i]\n                i += 1\n        arr[i], arr[right] = arr[right], arr[i]\n        quicksort_recursive(arr, left, i - 1)\n        quicksort_recursive(arr, i + 1, right)\n\n    arr.sort()\n    return arr\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-32114570b2dd08765631",
+      "passed": true,
+      "raw": "```python\ndef find_target_indices(strings_list, target_string):\n    indices = []\n    for i, s in enumerate(strings_list):\n        if s == target_string:\n            indices.append(i)\n    return indices\n```",
+      "code": "def find_target_indices(strings_list, target_string):\n    indices = []\n    for i, s in enumerate(strings_list):\n        if s == target_string:\n            indices.append(i)\n    return indices\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-bff26542e035b4398832",
+      "passed": true,
+      "raw": "```python\ndef sum_of_digits(n):\n    if n < 0:\n        raise ValueError(\"Input must be a non-negative integer.\")\n    return sum(int(digit) for digit in str(n))\n```",
+      "code": "def sum_of_digits(n):\n    if n < 0:\n        raise ValueError(\"Input must be a non-negative integer.\")\n    return sum(int(digit) for digit in str(n))\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-1851276b656a95907749",
+      "passed": false,
+      "raw": "```python\ndef find_divisors(x):\n    if not isinstance(x, int) or x <= 0:\n        raise ValueError(\"Input must be a positive integer.\")\n    \n    divisors = set()\n    for i in range(1, x + 1):\n        if x % i == 0:\n            divisors.add(i)\n            divisors.add(x // i)\n    \n    return str(\", \".join(map(str, divisors)))\n```",
+      "code": "def find_divisors(x):\n    if not isinstance(x, int) or x <= 0:\n        raise ValueError(\"Input must be a positive integer.\")\n    \n    divisors = set()\n    for i in range(1, x + 1):\n        if x % i == 0:\n            divisors.add(i)\n            divisors.add(x // i)\n    \n    return str(\", \".join(map(str, divisors)))\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-399323e0935eeabdbedc",
+      "passed": true,
+      "raw": "```python\ndef filter_products_by_price(products, price_threshold):\n    return {key: value for key, value in products.items() if value < price_threshold}\n```",
+      "code": "def filter_products_by_price(products, price_threshold):\n    return {key: value for key, value in products.items() if value < price_threshold}\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-2acfc20351a80c17f2de",
+      "passed": false,
+      "raw": "```python\nimport re\nfrom typing import List\n\ndef extractEmails(text: str) -> List[str]:\n    # Pattern for local-part: alphanumeric, dots, underscores, percent signs, plus signs, hyphens\n    local_pattern = r'[a-zA-Z0-9._%+-]+'\n    \n    # Pattern for domain: alphanumeric, dots, hyphens, followed by at least two alphabetic characters\n    domain_pattern = r'[a-zA-Z0-9-]+\\.[a-zA-Z]{2,}'\n    \n    # Combine patterns\n    email_pattern = r'({0}({1})@({2}))'.format(local_pattern, domain_pattern, local_pattern)\n    \n    # Extract all matches\n    emails = re.findall(email_pattern, text)\n    return emails\n```",
+      "code": "import re\nfrom typing import List\n\ndef extractEmails(text: str) -> List[str]:\n    # Pattern for local-part: alphanumeric, dots, underscores, percent signs, plus signs, hyphens\n    local_pattern = r'[a-zA-Z0-9._%+-]+'\n    \n    # Pattern for domain: alphanumeric, dots, hyphens, followed by at least two alphabetic characters\n    domain_pattern = r'[a-zA-Z0-9-]+\\.[a-zA-Z]{2,}'\n    \n    # Combine patterns\n    email_pattern = r'({0}({1})@({2}))'.format(local_pattern, domain_pattern, local_pattern)\n    \n    # Extract all matches\n    emails = re.findall(email_pattern, text)\n    return emails\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-f1376754229340c7cbab",
+      "passed": false,
+      "raw": "```python\ndef find_longest_palindrome(text):\n    def expand_around_center(left, right, max_len):\n        while left >= 0 and right < len(text) and text[left] == text[right]:\n            max_len += 1\n            left -= 1\n            right += 1\n\n    def expand_around_center_left(left, right, max_len):\n        while left >= 0 and right < len(text) and text[left] == text[right]:\n            max_len += 1\n            left -= 1\n            right += 1\n\n    def expand_around_center_right(left, right, max_len):\n        while left >= 0 and right < len(text) and text[left] == text[right]:\n            max_len += 1\n            left -= 1\n            right += 1\n\n    def expand_around_center_left_right(left, right, max_len):\n        while left >= 0 and right < len(text) and text[left] == text[right]:\n            max_len += 1\n            left -= 1\n            right += 1\n\n    def expand_around_center_left_right_left(left, right, max_len):\n        while left >= 0 and",
+      "error": "invalid syntax (<unknown>, line 1)"
+    },
+    {
+      "id": "oci-a9db21f928da27f8eefc",
+      "passed": true,
+      "raw": "```python\ndef merge_dicts(dict1, dict2):\n    result = dict1\n    for key, value in dict2.items():\n        if key in result:\n            result[key] = value\n        else:\n            result[key] = value\n    return result\n```",
+      "code": "def merge_dicts(dict1, dict2):\n    result = dict1\n    for key, value in dict2.items():\n        if key in result:\n            result[key] = value\n        else:\n            result[key] = value\n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-86e183cf24ef905b1c71",
+      "passed": false,
+      "raw": "```python\ndef sort_files_by_extension(filenames):\n    def extract_extension(filename):\n        parts = filename.split('.')\n        if len(parts) == 1:\n            return ''\n        return '.' + parts[-1]\n\n    def compare_files(a, b):\n        ext_a = extract_extension(a)\n        ext_b = extract_extension(b)\n        if ext_a != ext_b:\n            return ext_a < ext_b\n        return a < b\n\n    return sorted(filenames, key=compare_files)\n```",
+      "code": "def sort_files_by_extension(filenames):\n    def extract_extension(filename):\n        parts = filename.split('.')\n        if len(parts) == 1:\n            return ''\n        return '.' + parts[-1]\n\n    def compare_files(a, b):\n        ext_a = extract_extension(a)\n        ext_b = extract_extension(b)\n        if ext_a != ext_b:\n            return ext_a < ext_b\n        return a < b\n\n    return sorted(filenames, key=compare_files)\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "TypeError: sort_files_by_extension.<locals>.compare_files() missing 1 required positional argument: 'b'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: sort_files_by_extension.<locals>.compare_files() missing 1 required positional argument: 'b'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: sort_files_by_extension.<locals>.compare_files() missing 1 required positional argument: 'b'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: sort_files_by_extension.<locals>.compare_files() missing 1 required positional argument: 'b'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: sort_files_by_extension.<locals>.compare_files() missing 1 required positional argument: 'b'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: sort_files_by_extension.<locals>.compare_files() missing 1 required positional argument: 'b'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: sort_files_by_extension.<locals>.compare_files() missing 1 required positional argument: 'b'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: sort_files_by_extension.<locals>.compare_files() missing 1 required positional argument: 'b'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: sort_files_by_extension.<locals>.compare_files() missing 1 required positional argument: 'b'"
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-8df68a921c97099912fb",
+      "passed": false,
+      "raw": "```python\ndef sort_students_by_grade(students):\n    \"\"\"\n    Sorts a dictionary of student names and grades in descending order.\n    \n    Args:\n        students (dict): Keys are student names (strings), values are numeric grades (int or float).\n    \n    Returns:\n        list of tuples: [(name, grade), ...] sorted by grade descending.\n    \n    Raises:\n        ValueError: If any grade is not numeric.\n    \"\"\"\n    # Convert all values to integers\n    grades = {key: grade for key, grade in students.items()}\n    \n    # Check if any grade is not numeric\n    for key, grade in grades.items():\n        if not isinstance(grade, (int, float)):\n            raise ValueError(f\"Grade for {key} is not numeric: {grade}\")\n    \n    # Sort by grade in descending order\n    sorted_students = sorted(grades.items(), key=lambda item: item[1], reverse=True)\n    \n    # Convert back to tuples\n    result = [(name, grade) for name, grade in sorted_students]\n    \n    return result\n```",
+      "code": "def sort_students_by_grade(students):\n    \"\"\"\n    Sorts a dictionary of student names and grades in descending order.\n    \n    Args:\n        students (dict): Keys are student names (strings), values are numeric grades (int or float).\n    \n    Returns:\n        list of tuples: [(name, grade), ...] sorted by grade descending.\n    \n    Raises:\n        ValueError: If any grade is not numeric.\n    \"\"\"\n    # Convert all values to integers\n    grades = {key: grade for key, grade in students.items()}\n    \n    # Check if any grade is not numeric\n    for key, grade in grades.items():\n        if not isinstance(grade, (int, float)):\n            raise ValueError(f\"Grade for {key} is not numeric: {grade}\")\n    \n    # Sort by grade in descending order\n    sorted_students = sorted(grades.items(), key=lambda item: item[1], reverse=True)\n    \n    # Convert back to tuples\n    result = [(name, grade) for name, grade in sorted_students]\n    \n    return result\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "ValueError: Grade for Bob is not numeric: A"
+          },
+          {
+            "passed": false,
+            "error": "ValueError: Grade for Bob is not numeric: None"
+          },
+          {
+            "passed": false,
+            "error": "ValueError: Grade for David is not numeric: 80"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-1c8cdea834735965b66e",
+      "passed": true,
+      "raw": "```python\ndef count_items_per_category(data):\n    counts = {}\n    for key, value in data.items():\n        if not isinstance(value, list):\n            continue\n        counts[key] = len(value)\n    return counts\n```",
+      "code": "def count_items_per_category(data):\n    counts = {}\n    for key, value in data.items():\n        if not isinstance(value, list):\n            continue\n        counts[key] = len(value)\n    return counts\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-f632d773293854eb7faa",
+      "passed": true,
+      "raw": "```python\ndef sort_and_deduplicate(input_list):\n    # Filter out duplicate values\n    unique_values = sorted(set(input_list))\n    return unique_values\n```",
+      "code": "def sort_and_deduplicate(input_list):\n    # Filter out duplicate values\n    unique_values = sorted(set(input_list))\n    return unique_values\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-03b362d1fd80ada27813",
+      "passed": false,
+      "raw": "```python\ndef cumulative_sum(numbers):\n    if not isinstance(numbers, list):\n        raise TypeError(\"Input must be a list.\")\n    \n    cumulative_sum = [0] * len(numbers)\n    current_sum = 0\n    \n    for num in numbers:\n        current_sum += num\n        cumulative_sum.append(current_sum)\n    \n    return cumulative_sum\n```",
+      "code": "def cumulative_sum(numbers):\n    if not isinstance(numbers, list):\n        raise TypeError(\"Input must be a list.\")\n    \n    cumulative_sum = [0] * len(numbers)\n    current_sum = 0\n    \n    for num in numbers:\n        current_sum += num\n        cumulative_sum.append(current_sum)\n    \n    return cumulative_sum\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-8f1e74179e19d1b98e5b",
+      "passed": true,
+      "raw": "```python\ndef square_numbers(numbers):\n    return [num ** 2 for num in numbers]\n```",
+      "code": "def square_numbers(numbers):\n    return [num ** 2 for num in numbers]\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-576706fa8bab07ca009c",
+      "passed": false,
+      "raw": "```python\ndef int_to_roman(num):\n    \"\"\"\n    Converts an integer to its Roman numeral representation.\n    \n    Args:\n        num (int): The integer to convert (1 to 3999 inclusive)\n    \n    Returns:\n        str: The Roman numeral representation\n    \"\"\"\n    roman_values = {\n        1000: \"M\",\n        900: \"CM\",\n        400: \"CD\",\n        100: \"C\",\n        90: \"XC\",\n        50: \"L\",\n        40: \"XL\",\n        10: \"X\",\n        9: \"IX\",\n        5: \"V\",\n        4: \"IV\",\n        1: \"I\"\n    }\n    \n    roman_chars = []\n    \n    for value in sorted(roman_values.keys(), reverse=True):\n        if num >= value:\n            roman_chars.append(roman_values[value])\n            num -= value\n    \n    return ''.join(roman_chars)\n```",
+      "code": "def int_to_roman(num):\n    \"\"\"\n    Converts an integer to its Roman numeral representation.\n    \n    Args:\n        num (int): The integer to convert (1 to 3999 inclusive)\n    \n    Returns:\n        str: The Roman numeral representation\n    \"\"\"\n    roman_values = {\n        1000: \"M\",\n        900: \"CM\",\n        400: \"CD\",\n        100: \"C\",\n        90: \"XC\",\n        50: \"L\",\n        40: \"XL\",\n        10: \"X\",\n        9: \"IX\",\n        5: \"V\",\n        4: \"IV\",\n        1: \"I\"\n    }\n    \n    roman_chars = []\n    \n    for value in sorted(roman_values.keys(), reverse=True):\n        if num >= value:\n            roman_chars.append(roman_values[value])\n            num -= value\n    \n    return ''.join(roman_chars)\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    }
+  ],
+  "seconds": 15.27
+}

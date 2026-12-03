@@ -1,0 +1,1474 @@
+{
+  "complete": true,
+  "passed": 14,
+  "total": 40,
+  "predictions": [
+    {
+      "id": "oci-afbced371aea7aa44538",
+      "passed": true,
+      "raw": "```python\ndef bubble_sort_optimized(lst):\n    n = len(lst)\n    # Optimization: stop when list is already sorted\n    sorted_count = 0\n    for i in range(n - 1):\n        swapped = False\n        for j in range(n - 1 - i):\n            if lst[j] > lst[j + 1]:\n                lst[j], lst[j + 1] = lst[j + 1], lst[j]\n                swapped = True\n        if not swapped:\n            break\n        sorted_count += 1\n    return lst\n```",
+      "code": "def bubble_sort_optimized(lst):\n    n = len(lst)\n    # Optimization: stop when list is already sorted\n    sorted_count = 0\n    for i in range(n - 1):\n        swapped = False\n        for j in range(n - 1 - i):\n            if lst[j] > lst[j + 1]:\n                lst[j], lst[j + 1] = lst[j + 1], lst[j]\n                swapped = True\n        if not swapped:\n            break\n        sorted_count += 1\n    return lst\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-59a8184c0acaf3d718d4",
+      "passed": false,
+      "raw": "```python\ndef top_student(students_grades: dict) -> str:\n    max_grade = -1\n    max_name = \"\"\n    for name, grade in students_grades.items():\n        if grade > max_grade:\n            max_grade = grade\n            max_name = name\n        elif grade == max_grade and name != max_name:\n            max_name = name\n    return max_name\n```",
+      "code": "def top_student(students_grades: dict) -> str:\n    max_grade = -1\n    max_name = \"\"\n    for name, grade in students_grades.items():\n        if grade > max_grade:\n            max_grade = grade\n            max_name = name\n        elif grade == max_grade and name != max_name:\n            max_name = name\n    return max_name\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-d6b76c88dbb39815ad9f",
+      "passed": false,
+      "raw": "```python\ndef get_odd_numbers_in_range(start, end):\n    if start > end:\n        return [num for num in range(start, end + 1) if num % 2 != 0]\n    else:\n        return [num for num in range(start, end + 1) if num % 2 != 0]\n```",
+      "code": "def get_odd_numbers_in_range(start, end):\n    if start > end:\n        return [num for num in range(start, end + 1) if num % 2 != 0]\n    else:\n        return [num for num in range(start, end + 1) if num % 2 != 0]\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-e48a6c878594805b726d",
+      "passed": false,
+      "raw": "```python\ndef largest_palindrome(n):\n    def reverse(num):\n        result = []\n        while num > 0:\n            result.append(num % 10)\n            num //= 10\n        return result\n\n    def is_palindrome(s):\n        s = str(s)\n        return s == s[::-1]\n\n    def find_largest_palindrome(num):\n        max_palindrome = 0\n        for i in range(num):\n            current_palindrome = i * 10 + i\n            if is_palindrome(current_palindrome) and current_palindrome <= num:\n                max_palindrome = current_palindrome\n        return max_palindrome\n\n    return find_largest_palindrome(n)\n```",
+      "code": "def largest_palindrome(n):\n    def reverse(num):\n        result = []\n        while num > 0:\n            result.append(num % 10)\n            num //= 10\n        return result\n\n    def is_palindrome(s):\n        s = str(s)\n        return s == s[::-1]\n\n    def find_largest_palindrome(num):\n        max_palindrome = 0\n        for i in range(num):\n            current_palindrome = i * 10 + i\n            if is_palindrome(current_palindrome) and current_palindrome <= num:\n                max_palindrome = current_palindrome\n        return max_palindrome\n\n    return find_largest_palindrome(n)\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-12b70207c2fcd152f80e",
+      "passed": true,
+      "raw": "```python\ndef calculate_balances(transactions):\n    balances = {}\n    for account_id, transaction_type, amount in transactions:\n        if transaction_type == 'deposit':\n            balances[account_id] = balances.get(account_id, 0) + amount\n        else:  # withdrawal\n            balances[account_id] = balances.get(account_id, 0) - amount\n    return balances\n```",
+      "code": "def calculate_balances(transactions):\n    balances = {}\n    for account_id, transaction_type, amount in transactions:\n        if transaction_type == 'deposit':\n            balances[account_id] = balances.get(account_id, 0) + amount\n        else:  # withdrawal\n            balances[account_id] = balances.get(account_id, 0) - amount\n    return balances\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-ce9c606a5d8f3aa795f2",
+      "passed": true,
+      "raw": "```python\ndef find_missing_numbers(arr1, arr2):\n    \"\"\"\n    Returns a list of integers present in arr1 but not in arr2.\n    \n    Args:\n        arr1: Sorted list of integers\n        arr2: Sorted list of integers\n        \n    Returns:\n        List of integers in arr1 but not in arr2\n    \"\"\"\n    # Create a set for O(1) lookup\n    set_arr2 = set(arr2)\n    \n    # Filter arr1 to find elements not in arr2\n    result = [num for num in arr1 if num not in set_arr2]\n    \n    return result\n```",
+      "code": "def find_missing_numbers(arr1, arr2):\n    \"\"\"\n    Returns a list of integers present in arr1 but not in arr2.\n    \n    Args:\n        arr1: Sorted list of integers\n        arr2: Sorted list of integers\n        \n    Returns:\n        List of integers in arr1 but not in arr2\n    \"\"\"\n    # Create a set for O(1) lookup\n    set_arr2 = set(arr2)\n    \n    # Filter arr1 to find elements not in arr2\n    result = [num for num in arr1 if num not in set_arr2]\n    \n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-f97bf02fb2caba155155",
+      "passed": true,
+      "raw": "```python\ndef process_positive_integers(numbers):\n    positive_count = sum(1 for num in numbers if num > 0)\n    positive_sum = sum(num for num in numbers if num > 0)\n    return {'positive_count': positive_count, 'positive_sum': positive_sum}\n```",
+      "code": "def process_positive_integers(numbers):\n    positive_count = sum(1 for num in numbers if num > 0)\n    positive_sum = sum(num for num in numbers if num > 0)\n    return {'positive_count': positive_count, 'positive_sum': positive_sum}\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-59c43c994cefb39e3a27",
+      "passed": true,
+      "raw": "```python\ndef extract_values(dicts, key):\n    result = []\n    for dict_data in dicts:\n        if not isinstance(dict_data, dict):\n            continue\n        if key not in dict_data:\n            continue\n        result.append(dict_data[key])\n    return result\n```",
+      "code": "def extract_values(dicts, key):\n    result = []\n    for dict_data in dicts:\n        if not isinstance(dict_data, dict):\n            continue\n        if key not in dict_data:\n            continue\n        result.append(dict_data[key])\n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-c410f155594a9be65f05",
+      "passed": true,
+      "raw": "```python\ndef find_most_expensive_product(products_dict):\n    \"\"\"\n    Returns a new dictionary where each value is a tuple containing the name and price\n    of the most expensive product in that category.\n    \n    If there are multiple products with the same highest price, returns any one of them.\n    \n    Args:\n        products_dict: A dictionary where keys are categories (strings) and values are lists of tuples.\n        \n    Returns:\n        A new dictionary with the same keys and the most expensive product in each category.\n    \"\"\"\n    most_expensive = {}\n    \n    for category, products in products_dict.items():\n        max_price = -1\n        max_product = None\n        \n        for product in products:\n            name, price = product\n            if price > max_price:\n                max_price = price\n                max_product = (name, price)\n        \n        most_expensive[category] = max_product\n    \n    return most_expensive\n```",
+      "code": "def find_most_expensive_product(products_dict):\n    \"\"\"\n    Returns a new dictionary where each value is a tuple containing the name and price\n    of the most expensive product in that category.\n    \n    If there are multiple products with the same highest price, returns any one of them.\n    \n    Args:\n        products_dict: A dictionary where keys are categories (strings) and values are lists of tuples.\n        \n    Returns:\n        A new dictionary with the same keys and the most expensive product in each category.\n    \"\"\"\n    most_expensive = {}\n    \n    for category, products in products_dict.items():\n        max_price = -1\n        max_product = None\n        \n        for product in products:\n            name, price = product\n            if price > max_price:\n                max_price = price\n                max_product = (name, price)\n        \n        most_expensive[category] = max_product\n    \n    return most_expensive\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-e9b5e644c8b6db63c11b",
+      "passed": true,
+      "raw": "```python\ndef count_strings(strings):\n    \"\"\"\n    Returns a list of tuples, where each tuple contains a string (in lowercase)\n    and the number of times it appears in the original list, ignoring case sensitivity.\n    \n    Args:\n        strings (list of str): List of strings to process.\n        \n    Returns:\n        list of tuples: [(lowercase_string, count), ...]\n    \"\"\"\n    # Convert all strings to lowercase and count frequencies\n    lowercase_counts = {}\n    for s in strings:\n        lowercase = s.lower()\n        lowercase_counts[lowercase] = lowercase_counts.get(lowercase, 0) + 1\n    \n    # Convert counts to tuples\n    result = []\n    for key, count in lowercase_counts.items():\n        result.append((key, count))\n    \n    return result\n```",
+      "code": "def count_strings(strings):\n    \"\"\"\n    Returns a list of tuples, where each tuple contains a string (in lowercase)\n    and the number of times it appears in the original list, ignoring case sensitivity.\n    \n    Args:\n        strings (list of str): List of strings to process.\n        \n    Returns:\n        list of tuples: [(lowercase_string, count), ...]\n    \"\"\"\n    # Convert all strings to lowercase and count frequencies\n    lowercase_counts = {}\n    for s in strings:\n        lowercase = s.lower()\n        lowercase_counts[lowercase] = lowercase_counts.get(lowercase, 0) + 1\n    \n    # Convert counts to tuples\n    result = []\n    for key, count in lowercase_counts.items():\n        result.append((key, count))\n    \n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-feea11ffaf6f13bdb4bd",
+      "passed": false,
+      "raw": "```python\ndef get_prime_factors(n):\n    if n <= 1:\n        raise ValueError(\"Input must be greater than 1\")\n    \n    factors = []\n    divisor = 2\n    temp_n = n\n    \n    # Factor out factors of 2\n    while temp_n % divisor == 0:\n        factors.append(divisor)\n        temp_n //= divisor\n    \n    # Check for odd factors up to sqrt(temp_n)\n    divisor = 3\n    temp_n = temp_n  # Reset temp_n to avoid reusing the original value\n    while temp_n % divisor == 0:\n        factors.append(divisor)\n        temp_n //= divisor\n        divisor += 2\n    \n    # Check for remaining factors after dividing out 2 and odd factors\n    divisor = 3\n    temp_n = temp_n  # Reset temp_n to avoid reusing the original value\n    while temp_n % divisor == 0:\n        factors.append(divisor)\n        temp_n //= divisor\n        divisor += 2\n    \n    # If temp_n > 1 after the loop, it is a prime factor\n    if temp_n > 1:\n        factors.append(temp_n)",
+      "error": "invalid syntax (<unknown>, line 1)"
+    },
+    {
+      "id": "oci-6b47c55f1e1211612a46",
+      "passed": false,
+      "raw": "```python\nimport json\n\ndef parse_person(person_json):\n    if not isinstance(person_json, dict):\n        return None, None, None\n\n    name = person_json.get(\"name\")\n    age = person_json.get(\"age\")\n    email = person_json.get(\"email\")\n\n    return (name, age, email)\n```",
+      "error": "import not allowed"
+    },
+    {
+      "id": "oci-6364721e2e1d4350b466",
+      "passed": true,
+      "raw": "```python\ndef calculate_sum_and_product(numbers):\n    def sum_and_product(numbers_list):\n        total = sum(numbers_list)\n        product = 1\n        for num in numbers_list:\n            product *= num\n        return (total, product)\n    \n    return sum_and_product(numbers)\n```",
+      "code": "def calculate_sum_and_product(numbers):\n    def sum_and_product(numbers_list):\n        total = sum(numbers_list)\n        product = 1\n        for num in numbers_list:\n            product *= num\n        return (total, product)\n    \n    return sum_and_product(numbers)\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-13bfead6ca7af690adea",
+      "passed": true,
+      "raw": "```python\ndef deep_copy(original_dict):\n    def deep_copy_recursive(obj):\n        if isinstance(obj, dict):\n            return {key: deep_copy_recursive(value) for key, value in obj.items()}\n        elif isinstance(obj, list):\n            return [deep_copy_recursive(item) for item in obj]\n        else:\n            return obj\n\n    return deep_copy_recursive(original_dict)\n```",
+      "code": "def deep_copy(original_dict):\n    def deep_copy_recursive(obj):\n        if isinstance(obj, dict):\n            return {key: deep_copy_recursive(value) for key, value in obj.items()}\n        elif isinstance(obj, list):\n            return [deep_copy_recursive(item) for item in obj]\n        else:\n            return obj\n\n    return deep_copy_recursive(original_dict)\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-6bd10cb94dcbf31457a5",
+      "passed": false,
+      "raw": "```python\nimport re\nfrom typing import Optional\n\ndef standardize_phone_number(phone_str: str) -> Optional[str]:\n    \"\"\"\n    Standardizes a phone number string into a standardized format.\n    \n    Args:\n        phone_str: Input phone number string (may contain spaces, dots, etc.)\n        \n    Returns:\n        Standardized phone number string or None if the input is not a valid US phone number.\n    \"\"\"\n    # Extract digits only\n    digits = re.findall(r'\\d', phone_str)\n    \n    if not digits:\n        return None\n    \n    # Check if all digits are exactly 10 digits\n    if len(digits) != 10:\n        return None\n    \n    # Extract the first 10 digits (the main number)\n    main_number = digits[:10]\n    \n    # Extract the remaining digits (commas and dots)\n    remaining = digits[10:]\n    \n    # Extract the first 3 digits of the area code (e.g., 075)\n    area_code = remaining[:3]\n    \n    # Extract the last 3 digits of the line number (e.g., 6354672",
+      "error": "invalid syntax (<unknown>, line 1)"
+    },
+    {
+      "id": "oci-dd3cdc4d9613abd67825",
+      "passed": false,
+      "raw": "```python\ndef filter_spam_emails(emails, email_spam_scores, threshold):\n    filtered = []\n    for email, score in email_spam_scores.items():\n        if score >= threshold:\n            filtered.append(email)\n    filtered.sort(key=lambda x: -x)\n    return filtered\n```",
+      "code": "def filter_spam_emails(emails, email_spam_scores, threshold):\n    filtered = []\n    for email, score in email_spam_scores.items():\n        if score >= threshold:\n            filtered.append(email)\n    filtered.sort(key=lambda x: -x)\n    return filtered\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "TypeError: bad operand type for unary -: 'str'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: bad operand type for unary -: 'str'"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "TypeError: bad operand type for unary -: 'str'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: bad operand type for unary -: 'str'"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "TypeError: bad operand type for unary -: 'str'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: bad operand type for unary -: 'str'"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: bad operand type for unary -: 'str'"
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-5442e9e7811f526c21c4",
+      "passed": false,
+      "raw": "```python\ndef longest_palindromic_substring(s: str) -> str:\n    def expand_around_center(left: int, right: int) -> tuple:\n        \"\"\"\n        Returns (end_index, start_index) after expanding from the center.\n        left and right are inclusive indices.\n        \"\"\"\n        while left >= 0 and right < len(s) and s[left] == s[right]:\n            left -= 1\n            right += 1\n        return (right, left)\n\n    def expand_around_center_dp(left: int, right: int) -> tuple:\n        \"\"\"\n        Returns (end_index, start_index) after expanding from the center using DP.\n        left and right are inclusive indices.\n        \"\"\"\n        end, start = 0, 0\n        while left >= 0 and right < len(s) and s[left] == s[right]:\n            end, start = right, left\n            right -= 1\n            left += 1\n        return (end, start)\n\n    def expand_around_center_dp2(left: int, right: int) -> tuple:\n        \"\"\"\n        Returns (end_index, start_index) after expanding",
+      "error": "unterminated triple-quoted string literal (detected at line 27) (<unknown>, line 26)"
+    },
+    {
+      "id": "oci-56cc9581e8abd07957b7",
+      "passed": false,
+      "raw": "```python\nimport sys\nimport os\n\ndef count_unique_ips(filename):\n    if not filename:\n        return None\n\n    try:\n        with open(filename, 'r') as f:\n            lines = f.readlines()\n    except FileNotFoundError:\n        print(f\"Error: The file {filename} was not found.\")\n        return None\n    except IOError as e:\n        print(f\"Error: The file {filename} was not found.\")\n        return None\n\n    unique_ips = set()\n    for line in lines:\n        if not line.strip():\n            continue\n        try:\n            ip = line.strip()\n            if not ip:\n                continue\n            unique_ips.add(ip)\n        except ValueError:\n            continue\n\n    if not unique_ips:\n        print(\"Error: No valid IP addresses found.\")\n        return None\n\n    print(f\"Number of unique IP addresses: {len(unique_ips)}\")\n```",
+      "error": "import not allowed"
+    },
+    {
+      "id": "oci-b55df8a4a8a926abac2a",
+      "passed": false,
+      "raw": "```python\ndef compare_nested_lists(list1, list2):\n    def flatten(lst):\n        result = []\n        for item in lst:\n            if isinstance(item, list):\n                result.extend(flatten(item))\n            else:\n                result.append(item)\n        return result\n\n    def compare_lists(lst1, lst2):\n        if len(lst1) != len(lst2):\n            return False\n        for i in range(len(lst1)):\n            if not compare_lists(lst1[i], lst2[i]):\n                return False\n        return True\n\n    return compare_lists(flatten(list1), flatten(list2))\n```",
+      "code": "def compare_nested_lists(list1, list2):\n    def flatten(lst):\n        result = []\n        for item in lst:\n            if isinstance(item, list):\n                result.extend(flatten(item))\n            else:\n                result.append(item)\n        return result\n\n    def compare_lists(lst1, lst2):\n        if len(lst1) != len(lst2):\n            return False\n        for i in range(len(lst1)):\n            if not compare_lists(lst1[i], lst2[i]):\n                return False\n        return True\n\n    return compare_lists(flatten(list1), flatten(list2))\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "TypeError: object of type 'int' has no len()"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: object of type 'int' has no len()"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: object of type 'int' has no len()"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: object of type 'int' has no len()"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "TypeError: object of type 'int' has no len()"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: object of type 'int' has no len()"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: object of type 'int' has no len()"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: object of type 'int' has no len()"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: object of type 'int' has no len()"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-58ecfeaa215f5d8755ab",
+      "passed": true,
+      "raw": "```python\nimport math\n\ndef to_polar(x, y):\n    r = math.sqrt(x ** 2 + y ** 2)\n    theta = math.atan2(y, x)\n    return (r, theta)\n```",
+      "code": "import math\n\ndef to_polar(x, y):\n    r = math.sqrt(x ** 2 + y ** 2)\n    theta = math.atan2(y, x)\n    return (r, theta)\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-e82cf743b56b4918e0ac",
+      "passed": false,
+      "raw": "```python\ndef convert_units(value, from_unit, to_unit):\n    if not isinstance(value, (int, float)):\n        raise ValueError(\"value must be a number.\")\n    if not isinstance(from_unit, str) or not isinstance(to_unit, str):\n        raise ValueError(\"both from_unit and to_unit must be strings.\")\n    \n    units = {\n        \"mm\": \"m\",\n        \"cm\": \"m\",\n        \"m\": \"m\",\n        \"km\": \"m\",\n        \"mg\": \"g\",\n        \"g\": \"g\",\n        \"kg\": \"kg\",\n        \"t\": \"t\",\n        \"°C\": \"C\",\n        \"°F\": \"F\",\n        \"K\": \"K\",\n    }\n    \n    if from_unit not in units or to_unit not in units:\n        raise ValueError(f\"Unsupported unit: {from_unit} or {to_unit}\")\n    \n    if units[from_unit] != units[to_unit]:\n        raise ValueError(f\"Cannot convert {from_unit} to {to_unit}\")\n    \n    if value < 0:\n        raise ValueError(\"Temperature cannot be negative.\")\n    \n    if",
+      "error": "invalid syntax (<unknown>, line 1)"
+    },
+    {
+      "id": "oci-cdd3a619a128d8f028ab",
+      "passed": true,
+      "raw": "```python\ndef count_unique_vowels(s: str) -> int:\n    vowels = set('aeiou')\n    return len(set(c for c in s if c in vowels))\n```",
+      "code": "def count_unique_vowels(s: str) -> int:\n    vowels = set('aeiou')\n    return len(set(c for c in s if c in vowels))\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-6471114c47ff372755bf",
+      "passed": false,
+      "raw": "```python\nimport sys\nimport os\n\ndef count_file_contents(filepath):\n    if not os.path.exists(filepath):\n        print(f\"Error: The file at {filepath} was not found.\")\n        return None\n\n    try:\n        with open(filepath, 'r', encoding='utf-8', errors='replace') as f:\n            lines = f.readlines()\n            words = len(line.split() for line in lines)\n            characters = sum(len(line) for line in lines)\n    except FileNotFoundError:\n        print(f\"Error: The file at {filepath} was not found.\")\n        return None\n    except PermissionError:\n        print(f\"Error: Permission denied while reading file {filepath}.\")\n        return None\n    except Exception as e:\n        print(f\"Error: {e}\")\n        return None\n\n    return {\n        'lines': len(lines),\n        'words': words,\n        'characters': characters\n    }\n```",
+      "error": "import not allowed"
+    },
+    {
+      "id": "oci-b6af1e0146cc83cf899d",
+      "passed": false,
+      "raw": "```python\ndef generate_fibonacci(n):\n    if n < 0:\n        return []\n    \n    a, b = 0, 1\n    fibs = [0, 1]\n    \n    for _ in range(2, n + 1):\n        next_val = a + b\n        a, b = b, next_val\n        fibs.append(next_val)\n    \n    return fibs\n```",
+      "code": "def generate_fibonacci(n):\n    if n < 0:\n        return []\n    \n    a, b = 0, 1\n    fibs = [0, 1]\n    \n    for _ in range(2, n + 1):\n        next_val = a + b\n        a, b = b, next_val\n        fibs.append(next_val)\n    \n    return fibs\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-c916ef051ec2a264b9d9",
+      "passed": false,
+      "raw": "```python\ndef find_fibonacci(n):\n    if n < 0:\n        raise ValueError(\"n must be a non-negative integer.\")\n    if n == 0 or n == 1:\n        return 0\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b\n```",
+      "code": "def find_fibonacci(n):\n    if n < 0:\n        raise ValueError(\"n must be a non-negative integer.\")\n    if n == 0 or n == 1:\n        return 0\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-364c20cb6950a8005b64",
+      "passed": false,
+      "raw": "```python\ndef group_by(dicts, key):\n    \"\"\"\n    Groups a list of dictionaries by the value of a specified key.\n    \n    Args:\n        dicts (list): List of dictionaries with string keys.\n        key (str): The key to group by.\n    \n    Returns:\n        dict: Keys are unique values from the key, values are lists of matching dictionaries.\n    \"\"\"\n    groups = {}\n    \n    for dict_data in dicts:\n        key_value = dict_data[key]\n        if key_value not in groups:\n            groups[key_value] = []\n        groups[key_value].append(dict_data)\n    \n    return groups\n```",
+      "code": "def group_by(dicts, key):\n    \"\"\"\n    Groups a list of dictionaries by the value of a specified key.\n    \n    Args:\n        dicts (list): List of dictionaries with string keys.\n        key (str): The key to group by.\n    \n    Returns:\n        dict: Keys are unique values from the key, values are lists of matching dictionaries.\n    \"\"\"\n    groups = {}\n    \n    for dict_data in dicts:\n        key_value = dict_data[key]\n        if key_value not in groups:\n            groups[key_value] = []\n        groups[key_value].append(dict_data)\n    \n    return groups\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "KeyError: 'a'"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-eb4ce09ad51018e12a9e",
+      "passed": false,
+      "raw": "```python\ndef find_second_largest(nums):\n    if not isinstance(nums, list) or len(nums) < 2:\n        return None\n\n    # Count frequencies\n    freq = {}\n    for num in nums:\n        freq[num] = freq.get(num, 0) + 1\n\n    # Find unique numbers\n    unique_nums = {num: count for num, count in freq.items()}\n    unique_nums = {num: count for num, count in unique_nums.items()}\n\n    # Filter unique numbers with frequency >= 2\n    candidates = {num: count for num, count in unique_nums.items() if count >= 2}\n    candidates = {num: count for num, count in candidates.items()}\n\n    # Sort by frequency (descending), then by value (descending)\n    candidates.sort(key=lambda x: (-x[1], -x[0]))\n\n    # Return the second largest unique number\n    if len(candidates) < 2:\n        return None\n    return candidates[1]\n```",
+      "code": "def find_second_largest(nums):\n    if not isinstance(nums, list) or len(nums) < 2:\n        return None\n\n    # Count frequencies\n    freq = {}\n    for num in nums:\n        freq[num] = freq.get(num, 0) + 1\n\n    # Find unique numbers\n    unique_nums = {num: count for num, count in freq.items()}\n    unique_nums = {num: count for num, count in unique_nums.items()}\n\n    # Filter unique numbers with frequency >= 2\n    candidates = {num: count for num, count in unique_nums.items() if count >= 2}\n    candidates = {num: count for num, count in candidates.items()}\n\n    # Sort by frequency (descending), then by value (descending)\n    candidates.sort(key=lambda x: (-x[1], -x[0]))\n\n    # Return the second largest unique number\n    if len(candidates) < 2:\n        return None\n    return candidates[1]\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AttributeError: 'dict' object has no attribute 'sort'"
+          },
+          {
+            "passed": false,
+            "error": "AttributeError: 'dict' object has no attribute 'sort'"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AttributeError: 'dict' object has no attribute 'sort'"
+          },
+          {
+            "passed": false,
+            "error": "AttributeError: 'dict' object has no attribute 'sort'"
+          },
+          {
+            "passed": false,
+            "error": "AttributeError: 'dict' object has no attribute 'sort'"
+          },
+          {
+            "passed": false,
+            "error": "AttributeError: 'dict' object has no attribute 'sort'"
+          },
+          {
+            "passed": false,
+            "error": "AttributeError: 'dict' object has no attribute 'sort'"
+          },
+          {
+            "passed": false,
+            "error": "AttributeError: 'dict' object has no attribute 'sort'"
+          },
+          {
+            "passed": false,
+            "error": "AttributeError: 'dict' object has no attribute 'sort'"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-73760f410b4bacaea941",
+      "passed": true,
+      "raw": "```python\ndef to_celsius(fahrenheit):\n    return (fahrenheit - 32) * 5 / 9\n```",
+      "code": "def to_celsius(fahrenheit):\n    return (fahrenheit - 32) * 5 / 9\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-9d91a6ab43b10a0301df",
+      "passed": false,
+      "raw": "```python\ndef replace_in_list(lst, old_val, new_val):\n    lst = [x for x in lst if x != old_val]\n    lst.extend([new_val] * (lst.count(old_val) - len(lst)))\n    return lst\n```",
+      "code": "def replace_in_list(lst, old_val, new_val):\n    lst = [x for x in lst if x != old_val]\n    lst.extend([new_val] * (lst.count(old_val) - len(lst)))\n    return lst\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-4c797d18dab51c0b82f2",
+      "passed": false,
+      "raw": "```python\ndef generate_combinations(nums):\n    def backtrack(index, current_combination):\n        if index == len(nums):\n            return [current_combination]\n        \n        result = []\n        for num in nums[index:]:\n            new_combination = current_combination + [num]\n            result.extend(backtrack(index + 1, new_combination))\n        return result\n\n    return backtrack(0, [])\n```",
+      "code": "def generate_combinations(nums):\n    def backtrack(index, current_combination):\n        if index == len(nums):\n            return [current_combination]\n        \n        result = []\n        for num in nums[index:]:\n            new_combination = current_combination + [num]\n            result.extend(backtrack(index + 1, new_combination))\n        return result\n\n    return backtrack(0, [])\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-88138047cd8b84864672",
+      "passed": false,
+      "raw": "```python\ndef extract_information(input_string):\n    \"\"\"\n    Parses a string representing a person's information in the format \"Name: [name], Age: [age], Email: [email]\".\n    \n    Args:\n        input_string (str): A string in the format \"Name: [name], Age: [age], Email: [email]\"\n    \n    Returns:\n        dict: A dictionary with keys \"name\", \"age\", and \"email\" containing the parsed values.\n    \n    Raises:\n        ValueError: If the input string does not conform to the expected format.\n    \"\"\"\n    # Extract the input string and ensure it's a string\n    input_str = input_string.strip()\n    \n    # Extract the name\n    name_match = re.search(r'Name:\\s*([^,]+)', input_str)\n    if not name_match:\n        raise ValueError(\"Input string is not in the expected format.\")\n    name = name_match.group(1)\n    \n    # Extract the age\n    age_match = re.search(r'Age:\\s*([^,]+)', input_str)\n    if not age_match:\n        raise ValueError(\"Input string is not in the expected format.\")",
+      "error": "invalid syntax (<unknown>, line 1)"
+    },
+    {
+      "id": "oci-df29ca8f08c1c902a493",
+      "passed": false,
+      "raw": "```python\nimport random\nimport math\n\ndef generate_points_in_shape(shape, num_points):\n    points = []\n    radius = 1.0 if shape == \"circle\" else 1.0\n    side = 2.0 if shape == \"square\" else 1.0\n\n    for _ in range(num_points):\n        x = random.uniform(-radius, radius)\n        y = random.uniform(-radius, radius)\n        points.append((x, y))\n    \n    return points\n```",
+      "code": "import random\nimport math\n\ndef generate_points_in_shape(shape, num_points):\n    points = []\n    radius = 1.0 if shape == \"circle\" else 1.0\n    side = 2.0 if shape == \"square\" else 1.0\n\n    for _ in range(num_points):\n        x = random.uniform(-radius, radius)\n        y = random.uniform(-radius, radius)\n        points.append((x, y))\n    \n    return points\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-5034c890d867fe2ae79a",
+      "passed": true,
+      "raw": "```python\ndef search_sorted_array(arr, target):\n    left, right = 0, len(arr) - 1\n    result = -1\n\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] == target:\n            result = mid\n            right = mid - 1  # Continue searching in the left half\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n\n    return result\n```",
+      "code": "def search_sorted_array(arr, target):\n    left, right = 0, len(arr) - 1\n    result = -1\n\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] == target:\n            result = mid\n            right = mid - 1  # Continue searching in the left half\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n\n    return result\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-41c7e15b76ab8cf93d83",
+      "passed": false,
+      "raw": "```python\ndef k_largest_elements(nums, k):\n    def merge_sort(nums, k):\n        if len(nums) <= k:\n            return nums\n        mid = len(nums) // 2\n        left, right = merge_sort(nums[:mid], k), merge_sort(nums[mid:], k)\n        return sorted(left + right, reverse=True)\n    \n    return merge_sort(nums, k)\n```",
+      "code": "def k_largest_elements(nums, k):\n    def merge_sort(nums, k):\n        if len(nums) <= k:\n            return nums\n        mid = len(nums) // 2\n        left, right = merge_sort(nums[:mid], k), merge_sort(nums[mid:], k)\n        return sorted(left + right, reverse=True)\n    \n    return merge_sort(nums, k)\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-7936bdebf042f2a3c6a9",
+      "passed": true,
+      "raw": "```python\ndef sum_tuples(input_list):\n    def sum_tuple(item):\n        a, b = item\n        return (a + b,)\n\n    return [sum_tuple(item) for item in input_list]\n```",
+      "code": "def sum_tuples(input_list):\n    def sum_tuple(item):\n        a, b = item\n        return (a + b,)\n\n    return [sum_tuple(item) for item in input_list]\n",
+      "receipt": {
+        "passed": true,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-5e3ba90564f2c1699dc4",
+      "passed": false,
+      "raw": "```python\ndef sort_descending(numbers):\n    n = len(numbers)\n    result = []\n    for i in range(n - 1, -1, -1):\n        max_idx = i\n        for j in range(i + 1, n):\n            if numbers[j] > numbers[max_idx]:\n                max_idx = j\n        result.append(numbers[max_idx])\n    return result\n```",
+      "code": "def sort_descending(numbers):\n    n = len(numbers)\n    result = []\n    for i in range(n - 1, -1, -1):\n        max_idx = i\n        for j in range(i + 1, n):\n            if numbers[j] > numbers[max_idx]:\n                max_idx = j\n        result.append(numbers[max_idx])\n    return result\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-e166598c4abcfd62111a",
+      "passed": false,
+      "raw": "```python\ndef longest_increasing_subsequence(nums):\n    n = len(nums)\n    if n == 0:\n        return 0\n\n    # dp[i] will store the length of the longest increasing subsequence ending at index i\n    dp = [1] * n\n\n    # Iterate through each element as the current element of the increasing subsequence\n    for i in range(n):\n        for j in range(i + 1, n):\n            if nums[i] < nums[j]:\n                dp[i] = dp[j] + 1\n\n    # The answer is the maximum value in the dp array\n    return max(dp)\n```",
+      "code": "def longest_increasing_subsequence(nums):\n    n = len(nums)\n    if n == 0:\n        return 0\n\n    # dp[i] will store the length of the longest increasing subsequence ending at index i\n    dp = [1] * n\n\n    # Iterate through each element as the current element of the increasing subsequence\n    for i in range(n):\n        for j in range(i + 1, n):\n            if nums[i] < nums[j]:\n                dp[i] = dp[j] + 1\n\n    # The answer is the maximum value in the dp array\n    return max(dp)\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    },
+    {
+      "id": "oci-7b61603805996c2181e5",
+      "passed": false,
+      "raw": "```python\ndef find_substrings(text, pattern):\n    if not text or not pattern:\n        return []\n    \n    n = len(text)\n    m = len(pattern)\n    \n    # Use KMP-like preprocessing to find occurrences in O(n + m) time\n    # This avoids O(n*m) brute-force search\n    def precompute(text):\n        def next(i):\n            if i >= len(text):\n                return 0\n            pi = [0] * (len(text) + 1)\n            j = 0\n            for k in range(1, len(text) + 1):\n                while j > 0 and text[j] != text[k]:\n                    j = pi[j - 1]\n                if text[j] == text[k]:\n                    j += 1\n                pi[k] = j\n            return pi[-1]\n        \n        pi = next(0)\n        for i in range(1, len(text) + 1):\n            pi[i] = pi[i - 1] + (1 if text[pi[i]] == text[i] else 0)\n        \n        # Build next array for pattern\n        next_arr",
+      "error": "invalid syntax (<unknown>, line 1)"
+    },
+    {
+      "id": "oci-54e1d3ed21c7c21db31a",
+      "passed": false,
+      "raw": "```python\nimport json\n\ndef json_to_dict(json_string):\n    try:\n        data = json.loads(json_string)\n        return data\n    except (json.JSONDecodeError, ValueError):\n        return {}\n```",
+      "error": "import not allowed"
+    },
+    {
+      "id": "oci-356760a14a0f9ebfcdcd",
+      "passed": false,
+      "raw": "```python\nimport re\nfrom typing import Optional\n\ndef is_valid_email(email: str) -> bool:\n    \"\"\"\n    Validates if the provided email address conforms to a standard format.\n    \n    A standard email address typically follows this format:\n    [local-part]@[domain-part]\n    where:\n    - local-part: A sequence of characters (alphanumeric, underscore, dot)\n    - domain-part: A sequence of characters (alphanumeric, underscore, dot)\n    - @: A literal '@' character\n    - local-part: Contains at least one alphanumeric character, underscore, or dot\n    - domain-part: Contains at least one alphanumeric character, underscore, or dot\n    \n    Args:\n        email: The email address to validate\n        \n    Returns:\n        True if the email is valid, False otherwise\n    \"\"\"\n    # Regex pattern for valid email format\n    email_pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$'\n    \n    if not re.match(email_pattern, email):\n        return False\n    \n    return True\n```",
+      "code": "import re\nfrom typing import Optional\n\ndef is_valid_email(email: str) -> bool:\n    \"\"\"\n    Validates if the provided email address conforms to a standard format.\n    \n    A standard email address typically follows this format:\n    [local-part]@[domain-part]\n    where:\n    - local-part: A sequence of characters (alphanumeric, underscore, dot)\n    - domain-part: A sequence of characters (alphanumeric, underscore, dot)\n    - @: A literal '@' character\n    - local-part: Contains at least one alphanumeric character, underscore, or dot\n    - domain-part: Contains at least one alphanumeric character, underscore, or dot\n    \n    Args:\n        email: The email address to validate\n        \n    Returns:\n        True if the email is valid, False otherwise\n    \"\"\"\n    # Regex pattern for valid email format\n    email_pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$'\n    \n    if not re.match(email_pattern, email):\n        return False\n    \n    return True\n",
+      "receipt": {
+        "passed": false,
+        "tests": 10,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "isolation": "network-none/read-only/unprivileged"
+      }
+    }
+  ],
+  "seconds": 23.17
+}

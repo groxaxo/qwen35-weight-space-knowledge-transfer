@@ -1,0 +1,568 @@
+{
+  "records": [
+    {
+      "layer_teacher": 11,
+      "layer_student": 7,
+      "arm": "direct128",
+      "units": 32,
+      "input_map": {
+        "ridge": 0.03336105108261108,
+        "holdout_relative_rmse": 0.6064117550849915,
+        "holdout_mean_cosine": 0.7987487316131592,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0001127280411310494,
+        "holdout_relative_rmse": 0.8472583293914795,
+        "holdout_mean_cosine": 0.6075897812843323,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 19.939491271972656,
+        "ridge": 0.029999996423721313,
+        "feature_floor": 0.008091744035482407,
+        "relative_fit_error": 0.915736973285675,
+        "weight_rms": 0.0013459911569952965,
+        "max_abs": 0.008671523071825504
+      },
+      "heldout_delta_relative_to_native_mlp": 0.05053846165537834,
+      "heldout_target_relative_error": 1.354312539100647,
+      "mean_neuron_activation_cosine_heldout": 0.7259500026702881
+    },
+    {
+      "layer_teacher": 11,
+      "layer_student": 7,
+      "arm": "shuffle128",
+      "units": 32,
+      "input_map": {
+        "ridge": 0.03336105108261108,
+        "holdout_relative_rmse": 0.6064117550849915,
+        "holdout_mean_cosine": 0.7987487316131592,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0001127280411310494,
+        "holdout_relative_rmse": 0.8472583293914795,
+        "holdout_mean_cosine": 0.6075897812843323,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 19.939491271972656,
+        "ridge": 0.029999996423721313,
+        "feature_floor": 0.008091744035482407,
+        "relative_fit_error": 0.9149866104125977,
+        "weight_rms": 0.0013495184248313308,
+        "max_abs": 0.010187174193561077
+      },
+      "heldout_delta_relative_to_native_mlp": 0.0504804290831089,
+      "heldout_target_relative_error": 1.3420910835266113,
+      "mean_neuron_activation_cosine_heldout": 0.7259500026702881
+    },
+    {
+      "layer_teacher": 11,
+      "layer_student": 7,
+      "arm": "direct256",
+      "units": 64,
+      "input_map": {
+        "ridge": 0.03336105108261108,
+        "holdout_relative_rmse": 0.6064117550849915,
+        "holdout_mean_cosine": 0.7987487316131592,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0001127280411310494,
+        "holdout_relative_rmse": 0.8472583293914795,
+        "holdout_mean_cosine": 0.6075897812843323,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 45.67722702026367,
+        "ridge": 0.03,
+        "feature_floor": 0.007061950862407684,
+        "relative_fit_error": 0.8929423093795776,
+        "weight_rms": 0.0017957075033336878,
+        "max_abs": 0.018603628501296043
+      },
+      "heldout_delta_relative_to_native_mlp": 0.07058043777942657,
+      "heldout_target_relative_error": 1.5696361064910889,
+      "mean_neuron_activation_cosine_heldout": 0.6996266841888428
+    },
+    {
+      "layer_teacher": 11,
+      "layer_student": 7,
+      "arm": "shuffle256",
+      "units": 64,
+      "input_map": {
+        "ridge": 0.03336105108261108,
+        "holdout_relative_rmse": 0.6064117550849915,
+        "holdout_mean_cosine": 0.7987487316131592,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0001127280411310494,
+        "holdout_relative_rmse": 0.8472583293914795,
+        "holdout_mean_cosine": 0.6075897812843323,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 45.67722702026367,
+        "ridge": 0.03,
+        "feature_floor": 0.007061950862407684,
+        "relative_fit_error": 0.8958510756492615,
+        "weight_rms": 0.0017944074934348464,
+        "max_abs": 0.020977359265089035
+      },
+      "heldout_delta_relative_to_native_mlp": 0.0704696998000145,
+      "heldout_target_relative_error": 1.5079163312911987,
+      "mean_neuron_activation_cosine_heldout": 0.6996266841888428
+    },
+    {
+      "layer_teacher": 19,
+      "layer_student": 15,
+      "arm": "direct128",
+      "units": 32,
+      "input_map": {
+        "ridge": 0.04533732175827026,
+        "holdout_relative_rmse": 0.57474684715271,
+        "holdout_mean_cosine": 0.8178703188896179,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0005358313769102096,
+        "holdout_relative_rmse": 0.7087103724479675,
+        "holdout_mean_cosine": 0.722314715385437,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 36.55439758300781,
+        "ridge": 0.03,
+        "feature_floor": 0.023511186242103577,
+        "relative_fit_error": 0.855802595615387,
+        "weight_rms": 0.0011663377517834306,
+        "max_abs": 0.008286628872156143
+      },
+      "heldout_delta_relative_to_native_mlp": 0.04895554110407829,
+      "heldout_target_relative_error": 1.0049347877502441,
+      "mean_neuron_activation_cosine_heldout": 0.8075025677680969
+    },
+    {
+      "layer_teacher": 19,
+      "layer_student": 15,
+      "arm": "shuffle128",
+      "units": 32,
+      "input_map": {
+        "ridge": 0.04533732175827026,
+        "holdout_relative_rmse": 0.57474684715271,
+        "holdout_mean_cosine": 0.8178703188896179,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0005358313769102096,
+        "holdout_relative_rmse": 0.7087103724479675,
+        "holdout_mean_cosine": 0.722314715385437,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 36.55439758300781,
+        "ridge": 0.03,
+        "feature_floor": 0.023511186242103577,
+        "relative_fit_error": 0.8513522744178772,
+        "weight_rms": 0.0011645625345408916,
+        "max_abs": 0.008154504001140594
+      },
+      "heldout_delta_relative_to_native_mlp": 0.05071311444044113,
+      "heldout_target_relative_error": 0.9767063856124878,
+      "mean_neuron_activation_cosine_heldout": 0.8075025677680969
+    },
+    {
+      "layer_teacher": 19,
+      "layer_student": 15,
+      "arm": "direct256",
+      "units": 64,
+      "input_map": {
+        "ridge": 0.04533732175827026,
+        "holdout_relative_rmse": 0.57474684715271,
+        "holdout_mean_cosine": 0.8178703188896179,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0005358313769102096,
+        "holdout_relative_rmse": 0.7087103724479675,
+        "holdout_mean_cosine": 0.722314715385437,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 82.93669891357422,
+        "ridge": 0.03,
+        "feature_floor": 0.01739994138479233,
+        "relative_fit_error": 0.855741024017334,
+        "weight_rms": 0.0014827142003923655,
+        "max_abs": 0.009747158735990524
+      },
+      "heldout_delta_relative_to_native_mlp": 0.06498977541923523,
+      "heldout_target_relative_error": 1.114168405532837,
+      "mean_neuron_activation_cosine_heldout": 0.7842223644256592
+    },
+    {
+      "layer_teacher": 19,
+      "layer_student": 15,
+      "arm": "shuffle256",
+      "units": 64,
+      "input_map": {
+        "ridge": 0.04533732175827026,
+        "holdout_relative_rmse": 0.57474684715271,
+        "holdout_mean_cosine": 0.8178703188896179,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0005358313769102096,
+        "holdout_relative_rmse": 0.7087103724479675,
+        "holdout_mean_cosine": 0.722314715385437,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 82.93669891357422,
+        "ridge": 0.03,
+        "feature_floor": 0.01739994138479233,
+        "relative_fit_error": 0.8493507504463196,
+        "weight_rms": 0.001496948883868754,
+        "max_abs": 0.010618002153933048
+      },
+      "heldout_delta_relative_to_native_mlp": 0.0668032094836235,
+      "heldout_target_relative_error": 1.08102548122406,
+      "mean_neuron_activation_cosine_heldout": 0.7842223644256592
+    },
+    {
+      "layer_teacher": 27,
+      "layer_student": 19,
+      "arm": "direct128",
+      "units": 32,
+      "input_map": {
+        "ridge": 0.050359117984771724,
+        "holdout_relative_rmse": 0.6093712449073792,
+        "holdout_mean_cosine": 0.7975912690162659,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.001511033959686756,
+        "holdout_relative_rmse": 0.6917166113853455,
+        "holdout_mean_cosine": 0.775081992149353,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 10.645187377929688,
+        "ridge": 0.03,
+        "feature_floor": 0.021494194865226746,
+        "relative_fit_error": 0.9245625138282776,
+        "weight_rms": 0.001005563884973526,
+        "max_abs": 0.008087139576673508
+      },
+      "heldout_delta_relative_to_native_mlp": 0.04968474805355072,
+      "heldout_target_relative_error": 1.7749766111373901,
+      "mean_neuron_activation_cosine_heldout": 0.7116484642028809
+    },
+    {
+      "layer_teacher": 27,
+      "layer_student": 19,
+      "arm": "shuffle128",
+      "units": 32,
+      "input_map": {
+        "ridge": 0.050359117984771724,
+        "holdout_relative_rmse": 0.6093712449073792,
+        "holdout_mean_cosine": 0.7975912690162659,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.001511033959686756,
+        "holdout_relative_rmse": 0.6917166113853455,
+        "holdout_mean_cosine": 0.775081992149353,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 10.645187377929688,
+        "ridge": 0.03,
+        "feature_floor": 0.021494194865226746,
+        "relative_fit_error": 0.9275296926498413,
+        "weight_rms": 0.0009901400189846754,
+        "max_abs": 0.007821757346391678
+      },
+      "heldout_delta_relative_to_native_mlp": 0.04964599013328552,
+      "heldout_target_relative_error": 1.6963850259780884,
+      "mean_neuron_activation_cosine_heldout": 0.7116484642028809
+    },
+    {
+      "layer_teacher": 27,
+      "layer_student": 19,
+      "arm": "direct256",
+      "units": 64,
+      "input_map": {
+        "ridge": 0.050359117984771724,
+        "holdout_relative_rmse": 0.6093712449073792,
+        "holdout_mean_cosine": 0.7975912690162659,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.001511033959686756,
+        "holdout_relative_rmse": 0.6917166113853455,
+        "holdout_mean_cosine": 0.775081992149353,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 20.203432083129883,
+        "ridge": 0.03,
+        "feature_floor": 0.018664802610874175,
+        "relative_fit_error": 0.8991413712501526,
+        "weight_rms": 0.001384371891617775,
+        "max_abs": 0.011039560660719872
+      },
+      "heldout_delta_relative_to_native_mlp": 0.06885256618261337,
+      "heldout_target_relative_error": 1.92225182056427,
+      "mean_neuron_activation_cosine_heldout": 0.6947284936904907
+    },
+    {
+      "layer_teacher": 27,
+      "layer_student": 19,
+      "arm": "shuffle256",
+      "units": 64,
+      "input_map": {
+        "ridge": 0.050359117984771724,
+        "holdout_relative_rmse": 0.6093712449073792,
+        "holdout_mean_cosine": 0.7975912690162659,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.001511033959686756,
+        "holdout_relative_rmse": 0.6917166113853455,
+        "holdout_mean_cosine": 0.775081992149353,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 20.203432083129883,
+        "ridge": 0.03,
+        "feature_floor": 0.018664802610874175,
+        "relative_fit_error": 0.9006949067115784,
+        "weight_rms": 0.001379220630042255,
+        "max_abs": 0.011286593042314053
+      },
+      "heldout_delta_relative_to_native_mlp": 0.06923012435436249,
+      "heldout_target_relative_error": 1.8053863048553467,
+      "mean_neuron_activation_cosine_heldout": 0.6947284936904907
+    },
+    {
+      "layer_teacher": 31,
+      "layer_student": 23,
+      "arm": "direct128",
+      "units": 32,
+      "input_map": {
+        "ridge": 0.043539719581604006,
+        "holdout_relative_rmse": 0.5519837737083435,
+        "holdout_mean_cosine": 0.8349024653434753,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0202274090051651,
+        "holdout_relative_rmse": 0.37434959411621094,
+        "holdout_mean_cosine": 0.924601674079895,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 36.61685562133789,
+        "ridge": 0.03,
+        "feature_floor": 0.08853386640548706,
+        "relative_fit_error": 0.9009296298027039,
+        "weight_rms": 0.0004745007900055498,
+        "max_abs": 0.01038215309381485
+      },
+      "heldout_delta_relative_to_native_mlp": 0.01762537658214569,
+      "heldout_target_relative_error": 1.3699506521224976,
+      "mean_neuron_activation_cosine_heldout": 0.8225783109664917
+    },
+    {
+      "layer_teacher": 31,
+      "layer_student": 23,
+      "arm": "shuffle128",
+      "units": 32,
+      "input_map": {
+        "ridge": 0.043539719581604006,
+        "holdout_relative_rmse": 0.5519837737083435,
+        "holdout_mean_cosine": 0.8349024653434753,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0202274090051651,
+        "holdout_relative_rmse": 0.37434959411621094,
+        "holdout_mean_cosine": 0.924601674079895,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 36.61685562133789,
+        "ridge": 0.03,
+        "feature_floor": 0.08853386640548706,
+        "relative_fit_error": 0.9039161801338196,
+        "weight_rms": 0.0004751831875182688,
+        "max_abs": 0.00666264770552516
+      },
+      "heldout_delta_relative_to_native_mlp": 0.017336659133434296,
+      "heldout_target_relative_error": 1.4027440547943115,
+      "mean_neuron_activation_cosine_heldout": 0.8225783109664917
+    },
+    {
+      "layer_teacher": 31,
+      "layer_student": 23,
+      "arm": "direct256",
+      "units": 64,
+      "input_map": {
+        "ridge": 0.043539719581604006,
+        "holdout_relative_rmse": 0.5519837737083435,
+        "holdout_mean_cosine": 0.8349024653434753,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0202274090051651,
+        "holdout_relative_rmse": 0.37434959411621094,
+        "holdout_mean_cosine": 0.924601674079895,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 110.11913299560547,
+        "ridge": 0.03,
+        "feature_floor": 0.0805723011493683,
+        "relative_fit_error": 0.8616757392883301,
+        "weight_rms": 0.0009089653030969203,
+        "max_abs": 0.01918715424835682
+      },
+      "heldout_delta_relative_to_native_mlp": 0.023642340674996376,
+      "heldout_target_relative_error": 1.489033579826355,
+      "mean_neuron_activation_cosine_heldout": 0.8144193887710571
+    },
+    {
+      "layer_teacher": 31,
+      "layer_student": 23,
+      "arm": "shuffle256",
+      "units": 64,
+      "input_map": {
+        "ridge": 0.043539719581604006,
+        "holdout_relative_rmse": 0.5519837737083435,
+        "holdout_mean_cosine": 0.8349024653434753,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "output_map": {
+        "ridge": 0.0202274090051651,
+        "holdout_relative_rmse": 0.37434959411621094,
+        "holdout_mean_cosine": 0.924601674079895,
+        "fit_rows": 3984,
+        "holdout_rows": 1008
+      },
+      "value_solver": {
+        "normalized_condition": 110.11913299560547,
+        "ridge": 0.03,
+        "feature_floor": 0.0805723011493683,
+        "relative_fit_error": 0.8671036958694458,
+        "weight_rms": 0.0009065862977877259,
+        "max_abs": 0.01304282434284687
+      },
+      "heldout_delta_relative_to_native_mlp": 0.023870041593909264,
+      "heldout_target_relative_error": 1.3703640699386597,
+      "mean_neuron_activation_cosine_heldout": 0.8144193887710571
+    }
+  ],
+  "maps_sha256": "8eb6328d80983e22f5b7e8b036f896e91ab5a066f5d2ffc36ab92e4f1e866c6c",
+  "patch_sha256": {
+    "direct128": "b227f1deb3de2026d8b95d5423ace45095d91db74a23ab637387524fc67b1aa1",
+    "direct256": "fa800ed75ebdf949d932f9002fb51d8d54abdc2800f61d77ea0421a9c4155afe",
+    "shuffle128": "6a1b3b128ec51c26bcb4eff0db49c54223d69e0f2ef1d9fa627bca21bfcfa2a1",
+    "shuffle256": "49de19c525a91e2d5df0f1de82d8cb208650dbc573a819344ca34d6a4db9fe10",
+    "native128": "d3c548b3e395286868fd9f9ae94fac42ea1b4002fd0729032b6524fefecdcf45",
+    "native256": "b00a7ae794d1ad57491aa0648d42d81a5406454e45bd08e52e8bbe6cd122885f"
+  },
+  "fit_rows": 3984,
+  "holdout_rows": 1008,
+  "protected_v5_units": [
+    612,
+    719,
+    769,
+    947,
+    1017,
+    1020,
+    1217,
+    1229,
+    1291,
+    1316,
+    1488,
+    1549,
+    1587,
+    1619,
+    1633,
+    1707,
+    1725,
+    1820,
+    1848,
+    1859,
+    1890,
+    1897,
+    1916,
+    1965,
+    1998,
+    2088,
+    2107,
+    2168,
+    2191,
+    2206,
+    2224,
+    2225,
+    2229,
+    2279,
+    2366,
+    2413,
+    2501,
+    2549,
+    2582,
+    2619,
+    2621,
+    2678,
+    2725,
+    2755,
+    2781,
+    2873,
+    2950,
+    3083,
+    3105,
+    3109,
+    3203,
+    3242,
+    3529,
+    3581
+  ],
+  "method": "separate ridge input/output maps; code-minus-copy contribution contrast, projected gates/up and bounded compensated values; native controls start from same untouched units"
+}
