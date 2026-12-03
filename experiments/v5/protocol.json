@@ -1,0 +1,26 @@
+{
+  "method": "V5 WSP-inspired answer-token loss on cached last-layer states; sparse fixed-width MLP units, gradient-based refinement",
+  "training_prompts": 378,
+  "fact_count": 18,
+  "qa_anchor_prompts": 146,
+  "raw_anchor_paragraphs": 64,
+  "validation_cases": 60,
+  "sealed_test_cases": 84,
+  "input_sha256": {
+    "training.json": "13c9ae8d5458adb1000cc66adbc069c4d3cb202967330741ce244ff7fc4bdf72",
+    "validation.json": "225c9bace8472675bfefafb09e43d3d55cc2424c8e8c4d61d7999f78bbc3996a",
+    "sealed_test.json": "9748949c225f7b21a6cc50fb91b4a68df2086f0ab0cca8a1187495b27fcbd424"
+  },
+  "old_trials": "All previously seen wordings are development data; no exact new validation/test prompt overlap. Not independent new facts.",
+  "candidate_steps": [
+    100,
+    200,
+    350
+  ],
+  "units_per_fact": 3,
+  "write_layer": 23,
+  "preservation_gate": "strictly more validation edited-fact answers than v3, at least v3 control accuracy and at most 2 individual v3 control losses, perplexity <=1.05 times original base",
+  "selection": "highest eligible recall, then preservation, then lower perplexity; if none qualifies only best diagnostic, never promote. Final gate applies same conditions relative to v3 on newly sealed test.",
+  "decode": "greedy; thinking off; max 32 tokens; same native chat template per model",
+  "scoring": "strict normalized short-answer match for all; no alias-substring credit for hallucinated biography; preserve raw answers"
+}

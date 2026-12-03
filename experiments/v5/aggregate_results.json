@@ -1,0 +1,220 @@
+{
+  "complete": true,
+  "selected_step": 350,
+  "selected_patch_sha256": "d02160a06a59be3203295ccee6225c5b7ed29d8f3808343ab913f0e8dc0f3960",
+  "final_gate": {
+    "pass": true,
+    "gates": {
+      "recall_gt_v3": true,
+      "preservation_ge_v3": true,
+      "at_most_two_v3_control_regressions": true,
+      "generic_ppl_le_1_05_base": true
+    },
+    "lost_controls": [
+      "test_ctrl_15"
+    ],
+    "ppl_ratio": 1.0147040943683192
+  },
+  "final_counts": {
+    "base": {
+      "edited": {
+        "correct": 8,
+        "total": 54,
+        "secondary_alias_match": 9
+      },
+      "preservation": {
+        "correct": 14,
+        "total": 30,
+        "secondary_alias_match": 14
+      },
+      "en": {
+        "correct": 6,
+        "total": 36,
+        "secondary_alias_match": 6
+      },
+      "es": {
+        "correct": 2,
+        "total": 18,
+        "secondary_alias_match": 3
+      },
+      "facts": {
+        "correct": 12,
+        "total": 18,
+        "secondary_alias_match": 12
+      },
+      "math": {
+        "correct": 0,
+        "total": 6,
+        "secondary_alias_match": 0
+      },
+      "python": {
+        "correct": 2,
+        "total": 6,
+        "secondary_alias_match": 2
+      }
+    },
+    "v3": {
+      "edited": {
+        "correct": 24,
+        "total": 54,
+        "secondary_alias_match": 28
+      },
+      "preservation": {
+        "correct": 14,
+        "total": 30,
+        "secondary_alias_match": 14
+      },
+      "en": {
+        "correct": 22,
+        "total": 36,
+        "secondary_alias_match": 22
+      },
+      "es": {
+        "correct": 2,
+        "total": 18,
+        "secondary_alias_match": 6
+      },
+      "facts": {
+        "correct": 11,
+        "total": 18,
+        "secondary_alias_match": 11
+      },
+      "math": {
+        "correct": 0,
+        "total": 6,
+        "secondary_alias_match": 0
+      },
+      "python": {
+        "correct": 3,
+        "total": 6,
+        "secondary_alias_match": 3
+      }
+    },
+    "v4": {
+      "edited": {
+        "correct": 32,
+        "total": 54,
+        "secondary_alias_match": 38
+      },
+      "preservation": {
+        "correct": 13,
+        "total": 30,
+        "secondary_alias_match": 13
+      },
+      "en": {
+        "correct": 26,
+        "total": 36,
+        "secondary_alias_match": 26
+      },
+      "es": {
+        "correct": 6,
+        "total": 18,
+        "secondary_alias_match": 12
+      },
+      "facts": {
+        "correct": 10,
+        "total": 18,
+        "secondary_alias_match": 10
+      },
+      "math": {
+        "correct": 0,
+        "total": 6,
+        "secondary_alias_match": 0
+      },
+      "python": {
+        "correct": 3,
+        "total": 6,
+        "secondary_alias_match": 3
+      }
+    },
+    "v5": {
+      "edited": {
+        "correct": 53,
+        "total": 54,
+        "secondary_alias_match": 53
+      },
+      "preservation": {
+        "correct": 15,
+        "total": 30,
+        "secondary_alias_match": 15
+      },
+      "en": {
+        "correct": 36,
+        "total": 36,
+        "secondary_alias_match": 36
+      },
+      "es": {
+        "correct": 17,
+        "total": 18,
+        "secondary_alias_match": 17
+      },
+      "facts": {
+        "correct": 12,
+        "total": 18,
+        "secondary_alias_match": 12
+      },
+      "math": {
+        "correct": 0,
+        "total": 6,
+        "secondary_alias_match": 0
+      },
+      "python": {
+        "correct": 3,
+        "total": 6,
+        "secondary_alias_match": 3
+      }
+    },
+    "teacher_4b": {
+      "edited": {
+        "correct": 42,
+        "total": 54,
+        "secondary_alias_match": 43
+      },
+      "preservation": {
+        "correct": 28,
+        "total": 30,
+        "secondary_alias_match": 28
+      },
+      "en": {
+        "correct": 31,
+        "total": 36,
+        "secondary_alias_match": 31
+      },
+      "es": {
+        "correct": 11,
+        "total": 18,
+        "secondary_alias_match": 12
+      },
+      "facts": {
+        "correct": 17,
+        "total": 18,
+        "secondary_alias_match": 17
+      },
+      "math": {
+        "correct": 5,
+        "total": 6,
+        "secondary_alias_match": 5
+      },
+      "python": {
+        "correct": 6,
+        "total": 6,
+        "secondary_alias_match": 6
+      }
+    }
+  },
+  "final_ppl": {
+    "base": 16.804796458955714,
+    "v3": 17.426008106824106,
+    "v4": 17.38043515527042,
+    "v5": 17.051895771928596,
+    "teacher_4b": 8.995530296621933
+  },
+  "test_sha256": "9748949c225f7b21a6cc50fb91b4a68df2086f0ab0cca8a1187495b27fcbd424",
+  "raw_results_sha256": "f34b8d1b26febd0ebd7dceb55492b40fc4d8a7931ed04616b5f86a40dc75f9a1",
+  "protocol_sha256": "509744d4ed97be18f2eb0e948e01e54d51acb65ee8ca98a2a060c53f9d18db4a",
+  "hardware": "NVIDIA GeForce RTX 3090",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.5.3",
+  "scope": "18 previously selected source-verified facts; new held-out wordings; small preservation checks. Sparse WSP-inspired gradient-based refinement, no direct teacher hidden-state transfer.",
+  "production_weights_changed": false
+}
