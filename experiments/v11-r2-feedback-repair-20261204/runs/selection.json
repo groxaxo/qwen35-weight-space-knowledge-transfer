@@ -1,0 +1,17 @@
+{
+  "gates": {
+    "teacher_prefix": false,
+    "teacher_executable": false,
+    "alignment_better_than_zero": true,
+    "student_plus_two": false,
+    "student_above_controls": false,
+    "student_paired_ci_positive": false,
+    "preservation_no_losses": false,
+    "perplexity_bound": true,
+    "exact_rescue": true,
+    "no_infrastructure_failures": true
+  },
+  "intervention_qualified": false,
+  "rescue_exact": 4,
+  "rescue_n": 4
+}

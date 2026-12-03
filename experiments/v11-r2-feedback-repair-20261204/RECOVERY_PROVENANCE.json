@@ -1,0 +1,97 @@
+{
+  "attempts": [
+    {
+      "job_id": "f1cc8024d6e1",
+      "status": "cancelled; partial predictions excluded",
+      "included_metadata_and_predictions": [
+        {
+          "path": "attempts/attempt1-task-policy-mismatch/STOP_REASON.md",
+          "bytes": 344,
+          "sha256": "8e8654da3956c2b4a63c64b3206f63ecb0ada38fbc8ef53f764c0efcb53cd07e"
+        },
+        {
+          "path": "attempts/attempt1-task-policy-mismatch/launch.json",
+          "bytes": 375,
+          "sha256": "29591f3a163da6b245a3b24752fb54dc89727c22647380559d385e6bbb21b50f"
+        },
+        {
+          "path": "attempts/attempt1-task-policy-mismatch/protocol.json",
+          "bytes": 4647,
+          "sha256": "25232120c30890bb6b8760ffc8c13309dba144911a37a24956a36d65278b2ad0"
+        },
+        {
+          "path": "attempts/attempt1-task-policy-mismatch/runs/preparation.json",
+          "bytes": 659,
+          "sha256": "09610c492e202c2e828bd76a639062276b00e057683b04b7b9fdae9d0df1822d"
+        },
+        {
+          "path": "attempts/attempt1-task-policy-mismatch/runs/run_info.json",
+          "bytes": 1171,
+          "sha256": "a1bd677a1bb708debc562351e72e9f68177491e6fb938c6532748441020c3a75"
+        }
+      ]
+    },
+    {
+      "job_id": "2bf450729a66",
+      "status": "failed scoring guard; four generations retained and regraded",
+      "included_metadata_and_predictions": [
+        {
+          "path": "attempts/attempt2-resource-classification/STOP_REASON.md",
+          "bytes": 414,
+          "sha256": "0bac67fb5a5cb90f3a8b0816cc5feffad18807c2fc37aa2c1ac1a1ed3391a9f0"
+        },
+        {
+          "path": "attempts/attempt2-resource-classification/launch.json",
+          "bytes": 482,
+          "sha256": "54017bdaf1ef883158490034ab886778f396e3d1112a19f12aef122cec1eabf2"
+        },
+        {
+          "path": "attempts/attempt2-resource-classification/protocol.json",
+          "bytes": 6206,
+          "sha256": "52c00959d52dd501b48db042044386e28a62ea5f14d228015797462539dfafb8"
+        },
+        {
+          "path": "attempts/attempt2-resource-classification/runs/frozen_dev_cohort.json",
+          "bytes": 72677,
+          "sha256": "7087c9e09be56a5f87068cc9e92fb8f949eb26db6c3be59273bfd18776dc4683"
+        },
+        {
+          "path": "attempts/attempt2-resource-classification/runs/original_feedback.json",
+          "bytes": 93056,
+          "sha256": "7947d7f3d4287a6fa6b9186235b724883d1bc49db928be8c8d1d95e0db573270"
+        },
+        {
+          "path": "attempts/attempt2-resource-classification/runs/preparation.json",
+          "bytes": 1211,
+          "sha256": "3fbc133e83feafe50d2bd5443f37ffa1fe9f52990ce86693a17a914b883c5296"
+        },
+        {
+          "path": "attempts/attempt2-resource-classification/runs/run_info.json",
+          "bytes": 1170,
+          "sha256": "f4d4fb050a8fd2f9acf0d9e98e5988aa9bf49329a9b43b72f52cb722ba4e8803"
+        },
+        {
+          "path": "attempts/attempt2-resource-classification/runs/v5_feedback.json",
+          "bytes": 91225,
+          "sha256": "06735f220dcb7aca052a9f6ab421f6a24fc9601353b8c55ad916bc1ff7da78d6"
+        },
+        {
+          "path": "attempts/attempt2-resource-classification/runs/v5_no_feedback.json",
+          "bytes": 83744,
+          "sha256": "265b4a51e763717f62f29cdcded18ebe1902de5ec1bbc15dfe33bcedd3be2c01"
+        },
+        {
+          "path": "attempts/attempt2-resource-classification/runs/v5_resynthesis_feedback.json",
+          "bytes": 75223,
+          "sha256": "f4c91a64d822c11e2c7a95e8bf71e6afa0fb61eaef9a9994bb5c24cfcc7eca6f"
+        }
+      ]
+    }
+  ],
+  "resource_regrade_proof": {
+    "path": "runs/resource_limit_regrade_verified.json",
+    "sha256": "b73cc5bea3eb982fe4759d2dc2ca91d0ce0d7ea377bfdb449ce1f027232deee0"
+  },
+  "final_job_id": "e68f17623a38",
+  "reused_baseline_raw_outputs_regenerated": false
+}

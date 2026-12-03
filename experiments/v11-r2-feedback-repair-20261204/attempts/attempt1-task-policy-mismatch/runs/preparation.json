@@ -1,0 +1,17 @@
+{
+  "source_dev_n": 40,
+  "eligible": 20,
+  "parse_or_policy_initial": 8,
+  "visible_only_eligibility": true,
+  "visible": 3,
+  "hidden": 7,
+  "fit": 31,
+  "causal_holdout": 9,
+  "parent_initial_sha256": "3a7ccc88e1155af2ea208259f22afe0634c73b7fbdd8c5c12768c763bd10470b",
+  "cohort_sha256": "dc2e8239f2b426b5b61070682f305ed41cfd85b85612bad3ef81bbce211d6e2c",
+  "calibration_sha256": "ec4d4d4ec29a774138f2c3d5a0f478b5592819ba677be2a837b34e58eea95638",
+  "calibration_positive_controls": 42,
+  "calibration_positive_control_total": 42,
+  "reference_normalization": "AST removes docstrings/comments; revalidated on all 10 tests",
+  "sealed_test_opened": false
+}

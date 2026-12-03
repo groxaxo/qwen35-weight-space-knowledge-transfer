@@ -1,0 +1,1 @@
+Aborted job f1cc8024d6e1 after an independent static audit found incompatible I/O tasks, an order-sensitive scorer contrary to its task contract, and rejection of stdlib json. Partial scores are not valid final evidence. Original files preserved. The corrected protocol excludes the three invalid tasks and allows json; all arms will be rerun.

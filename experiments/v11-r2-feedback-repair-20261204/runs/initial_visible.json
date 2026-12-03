@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "oci-f550178f78c73f610db9",
+    "raw": "```python\ndef get_factors(n) -> list:\n    \"\"\"\n    Returns a list of all factors of n in ascending order.\n    \n    Parameters:\n        n (int): The integer to find factors of.\n    \n    Returns:\n        list: A list of factors of n in ascending order.\n    \n    Raises:\n        ValueError: If n is less than 1.\n    \"\"\"\n    if n < 1:\n        return []\n    \n    factors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            factors.append(i)\n    \n    return sorted(factors)\n```",
+    "code": "def get_factors(n) -> list:\n    \"\"\"\n    Returns a list of all factors of n in ascending order.\n    \n    Parameters:\n        n (int): The integer to find factors of.\n    \n    Returns:\n        list: A list of factors of n in ascending order.\n    \n    Raises:\n        ValueError: If n is less than 1.\n    \"\"\"\n    if n < 1:\n        return []\n    \n    factors = []\n    for i in range(1, n + 1):\n        if n % i == 0:\n            factors.append(i)\n    \n    return sorted(factors)\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-7304a27e3a4ea0e25fb6",
+    "raw": "```python\ndef square(x) -> tuple[int, int]:\n    \"\"\"\n    Compute the square and cube of an integer x.\n    \n    Parameters:\n        x (int): The integer to compute square and cube of.\n    \n    Returns:\n        tuple[int, int]: A tuple (square, cube) where:\n            - square = x * x\n            - cube = x ** 3\n    \"\"\"\n    return (x * x, x ** 3)\n```",
+    "code": "def square(x) -> tuple[int, int]:\n    \"\"\"\n    Compute the square and cube of an integer x.\n    \n    Parameters:\n        x (int): The integer to compute square and cube of.\n    \n    Returns:\n        tuple[int, int]: A tuple (square, cube) where:\n            - square = x * x\n            - cube = x ** 3\n    \"\"\"\n    return (x * x, x ** 3)\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-d9daeaea3ed24d261fd8",
+    "raw": "```python\ndef robot_movement(commands):\n    \"\"\"\n    Simulates the movement of a robot on a 2D grid based on a series of commands.\n    \n    Commands: 'U' (move up), 'Á' (move down), 'Á' (move left), 'Á' (move right)\n    Actually, based on the sample inputs and outputs, the commands are:\n    - 'U' (move up)\n    - 'Á' (move down)\n    - 'Á' (move left)\n    - 'Á' (move right)\n    \n    Wait, looking at the sample outputs:\n    - \"UDLR\" -> (0, 0)\n    - \"UUDDLR\" -> (0, 0)\n    - \"UUDDRR\" -> (2, 0)\n    \n    This implies:\n    - 'U' moves (0, 0) -> (0, 1)\n    - 'Á' moves (0, 1) -> (0, 0)\n    - 'Á' moves (0, 0) -> (0, -1)\n    - 'Á' moves (0, -1)",
+    "code": null,
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "error": "SyntaxError: unterminated triple-quoted string literal (detected at line 22) (<unknown>, line 3)",
+      "results": []
+    },
+    "hidden_receipt": null,
+    "error": "SyntaxError: unterminated triple-quoted string literal (detected at line 22) (<unknown>, line 3)",
+    "error_stage": "parse_or_policy",
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-563f51254ef1fb0414d9",
+    "raw": "```python\ndef validate_parentheses(s: str) -> bool:\n    \"\"\"\n    Check if the parentheses in the string are balanced.\n    \n    A string is balanced if:\n    - Every opening parenthesis '(' has a corresponding closing parenthesis ')'\n    - The closing parenthesis matches the most recent unmatched opening parenthesis\n    \"\"\"\n    stack = []\n    for char in s:\n        if char == '(':\n            stack.append(char)\n        elif char == ')':\n            if not stack:\n                return False\n            stack.pop()\n    return len(stack) == 0\n```",
+    "code": "def validate_parentheses(s: str) -> bool:\n    \"\"\"\n    Check if the parentheses in the string are balanced.\n    \n    A string is balanced if:\n    - Every opening parenthesis '(' has a corresponding closing parenthesis ')'\n    - The closing parenthesis matches the most recent unmatched opening parenthesis\n    \"\"\"\n    stack = []\n    for char in s:\n        if char == '(':\n            stack.append(char)\n        elif char == ')':\n            if not stack:\n                return False\n            stack.pop()\n    return len(stack) == 0\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-cbf0b0a990b480fea3b1",
+    "raw": "```python\ndef find_temperature_extremes(temperatures):\n    \"\"\"\n    Find the lowest and highest temperatures in a list of daily temperatures.\n    \n    Parameters:\n    temperatures (list of int): List of daily temperatures in Celsius.\n    \n    Returns:\n    tuple: (min_temp, max_temp) or (None, None) if the list is empty.\n    \"\"\"\n    if not temperatures:\n        return (None, None)\n    \n    min_temp = min(temperatures)\n    max_temp = max(temperatures)\n    \n    return min_temp, max_temp\n```",
+    "code": "def find_temperature_extremes(temperatures):\n    \"\"\"\n    Find the lowest and highest temperatures in a list of daily temperatures.\n    \n    Parameters:\n    temperatures (list of int): List of daily temperatures in Celsius.\n    \n    Returns:\n    tuple: (min_temp, max_temp) or (None, None) if the list is empty.\n    \"\"\"\n    if not temperatures:\n        return (None, None)\n    \n    min_temp = min(temperatures)\n    max_temp = max(temperatures)\n    \n    return min_temp, max_temp\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-7d4139ef512daedf117d",
+    "raw": "```python\nimport random\n\ndef generate_random_word(length) -> str:\n    \"\"\"\n    Generate a random word of the specified length using lowercase English letters.\n    \n    Parameters:\n    length (int): The desired length of the random word (1 <= length <= 100)\n    \n    Returns:\n    str: A random word of the specified length\n    \n    Raises:\n    ValueError: If length is outside the valid range\n    \"\"\"\n    if not isinstance(length, int) or isinstance(length, bool):\n        raise ValueError(\"Length must be an integer\")\n    if length < 1 or length > 100:\n        raise ValueError(\"Length must be between 1 and 100\")\n    \n    return ''.join(random.choice('abcdefghijklmnopqrstuvwxyz') for _ in range(length))\n```",
+    "code": "import random\n\ndef generate_random_word(length) -> str:\n    \"\"\"\n    Generate a random word of the specified length using lowercase English letters.\n    \n    Parameters:\n    length (int): The desired length of the random word (1 <= length <= 100)\n    \n    Returns:\n    str: A random word of the specified length\n    \n    Raises:\n    ValueError: If length is outside the valid range\n    \"\"\"\n    if not isinstance(length, int) or isinstance(length, bool):\n        raise ValueError(\"Length must be an integer\")\n    if length < 1 or length > 100:\n        raise ValueError(\"Length must be between 1 and 100\")\n    \n    return ''.join(random.choice('abcdefghijklmnopqrstuvwxyz') for _ in range(length))\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": false,
+          "error": "ValueError: Length must be between 1 and 100"
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-45fd99a061a23c03e9f3",
+    "raw": "```python\ndef greatest_common_divisor(a: int, b: int) -> int:\n    \"\"\"\n    Compute the greatest common divisor of two integers a and b using the Euclidean algorithm.\n    \n    Parameters:\n        a (int): First integer.\n        b (int): Second integer.\n    \n    Returns:\n        int: The greatest common divisor of a and b.\n    \n    Raises:\n        ValueError: If either a or b is not an integer.\n    \"\"\"\n    if a < 0 or b < 0:\n        raise ValueError(\"Both arguments must be non-negative integers.\")\n    if a == 0:\n        return b\n    if b == 0:\n        return a\n    \n    while b:\n        a, b = b, a % b\n    return a\n```",
+    "code": "def greatest_common_divisor(a: int, b: int) -> int:\n    \"\"\"\n    Compute the greatest common divisor of two integers a and b using the Euclidean algorithm.\n    \n    Parameters:\n        a (int): First integer.\n        b (int): Second integer.\n    \n    Returns:\n        int: The greatest common divisor of a and b.\n    \n    Raises:\n        ValueError: If either a or b is not an integer.\n    \"\"\"\n    if a < 0 or b < 0:\n        raise ValueError(\"Both arguments must be non-negative integers.\")\n    if a == 0:\n        return b\n    if b == 0:\n        return a\n    \n    while b:\n        a, b = b, a % b\n    return a\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-8f82f57958c93fabf33b",
+    "raw": "```python\ndef match_brackets(expression) -> bool:\n    \"\"\"\n    Determine if the brackets in the given string are balanced.\n    \n    Args:\n        expression (str): A string containing only '(', ')', '{', '}', '[' and ']'.\n        \n    Returns:\n        bool: True if brackets are balanced, False otherwise.\n    \"\"\"\n    stack = []\n    bracket_map = {')': '(', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}",
+    "code": null,
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "error": "SyntaxError: unterminated string literal (detected at line 13) (<unknown>, line 13)",
+      "results": []
+    },
+    "hidden_receipt": null,
+    "error": "SyntaxError: unterminated string literal (detected at line 13) (<unknown>, line 13)",
+    "error_stage": "parse_or_policy",
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-ad59b15337aa77e156bc",
+    "raw": "```python\ndef generate_json_response(data_dict: dict) -> str:\n    \"\"\"\n    Converts a dictionary to a JSON-formatted string.\n    \n    Parameters:\n    data_dict (dict): A dictionary containing keys and values.\n    \n    Returns:\n    str: A JSON-formatted string if the dictionary is serializable.\n    \n    Raises:\n    TypeError: If the dictionary contains non-serializable data types.\n    \"\"\"\n    try:\n        return json.dumps(data_dict, indent=2)\n    except (TypeError, ValueError) as e:\n        return f\"Error generating JSON response: {e}\"\n```",
+    "code": "def generate_json_response(data_dict: dict) -> str:\n    \"\"\"\n    Converts a dictionary to a JSON-formatted string.\n    \n    Parameters:\n    data_dict (dict): A dictionary containing keys and values.\n    \n    Returns:\n    str: A JSON-formatted string if the dictionary is serializable.\n    \n    Raises:\n    TypeError: If the dictionary contains non-serializable data types.\n    \"\"\"\n    try:\n        return json.dumps(data_dict, indent=2)\n    except (TypeError, ValueError) as e:\n        return f\"Error generating JSON response: {e}\"\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": false,
+          "error": "NameError: name 'json' is not defined"
+        },
+        {
+          "passed": false,
+          "error": "NameError: name 'json' is not defined"
+        },
+        {
+          "passed": false,
+          "error": "NameError: name 'json' is not defined"
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-2fe85dc46e165dd9b38d",
+    "raw": "```python\ndef top_n_frequent_words(words, n):\n    \"\"\"\n    Returns a list of the top n most frequent words in the input list,\n    sorted in descending order of frequency, and alphabetically for ties.\n    \n    Parameters:\n    words (list of str): List of words to analyze.\n    n (int): Number of top frequent words to return.\n    \n    Returns:\n    list of tuples: [(word, frequency), ...]\n    \"\"\"\n    if not words:\n        return []\n    \n    # Count frequencies\n    freq = {}\n    for word in words:\n        freq[word] = freq.get(word, 0) + 1\n    \n    # Sort: descending by frequency, then ascending by word\n    sorted_words = sorted(freq.items(), key=lambda x: (-x[1], x[0]))\n    \n    # Return top n\n    return [word for word, _ in sorted_words[:n]]\n```",
+    "code": "def top_n_frequent_words(words, n):\n    \"\"\"\n    Returns a list of the top n most frequent words in the input list,\n    sorted in descending order of frequency, and alphabetically for ties.\n    \n    Parameters:\n    words (list of str): List of words to analyze.\n    n (int): Number of top frequent words to return.\n    \n    Returns:\n    list of tuples: [(word, frequency), ...]\n    \"\"\"\n    if not words:\n        return []\n    \n    # Count frequencies\n    freq = {}\n    for word in words:\n        freq[word] = freq.get(word, 0) + 1\n    \n    # Sort: descending by frequency, then ascending by word\n    sorted_words = sorted(freq.items(), key=lambda x: (-x[1], x[0]))\n    \n    # Return top n\n    return [word for word, _ in sorted_words[:n]]\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        },
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        },
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-70d29cf5963d80fe9749",
+    "raw": "```python\ndef count_unique_characters(input_string: str) -> int:\n    \"\"\"\n    Count the number of unique alphabetic characters in the input string.\n    Case sensitivity is ignored; non-alphabetic characters (digits, spaces, punctuation) are ignored.\n    \n    Parameters:\n        input_string (str): The input string to process.\n        \n    Returns:\n        int: The count of unique alphabetic characters.\n    \"\"\"\n    # Filter out non-alphabetic characters\n    alphabetic_chars = [c for c in input_string if c.isalpha()]\n    \n    # Count unique characters\n    return len(set(alphabetic_chars))\n```",
+    "code": "def count_unique_characters(input_string: str) -> int:\n    \"\"\"\n    Count the number of unique alphabetic characters in the input string.\n    Case sensitivity is ignored; non-alphabetic characters (digits, spaces, punctuation) are ignored.\n    \n    Parameters:\n        input_string (str): The input string to process.\n        \n    Returns:\n        int: The count of unique alphabetic characters.\n    \"\"\"\n    # Filter out non-alphabetic characters\n    alphabetic_chars = [c for c in input_string if c.isalpha()]\n    \n    # Count unique characters\n    return len(set(alphabetic_chars))\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-1120a6c07000d6f4e222",
+    "raw": "```python\ndef findPrimeFactors(n) -> list:\n    \"\"\"\n    Returns a list of prime factors of n, where each factor appears as many times\n    as it divides n without a remainder.\n    \n    Parameters:\n        n (int): A positive integer (1 <= n <= 10^6)\n    \n    Returns:\n        list: List of prime factors in non-decreasing order.\n    \"\"\"\n    if n <= 1:\n        return []\n    \n    factors = []\n    # Handle 2 separately to avoid unnecessary division by 2\n    while n % 2 == 0:\n        factors.append(2)\n        n //= 2\n    \n    # Check for odd factors from 3 to sqrt(n)\n    i = 3\n    while i * i <= n:\n        while n % i == 0:\n            factors.append(i)\n            n //= i\n        i += 2\n    \n    # If n is still greater than 1, then it's a prime factor\n    if n > 1:\n        factors.append(n)\n    \n    return factors\n```",
+    "code": "def findPrimeFactors(n) -> list:\n    \"\"\"\n    Returns a list of prime factors of n, where each factor appears as many times\n    as it divides n without a remainder.\n    \n    Parameters:\n        n (int): A positive integer (1 <= n <= 10^6)\n    \n    Returns:\n        list: List of prime factors in non-decreasing order.\n    \"\"\"\n    if n <= 1:\n        return []\n    \n    factors = []\n    # Handle 2 separately to avoid unnecessary division by 2\n    while n % 2 == 0:\n        factors.append(2)\n        n //= 2\n    \n    # Check for odd factors from 3 to sqrt(n)\n    i = 3\n    while i * i <= n:\n        while n % i == 0:\n            factors.append(i)\n            n //= i\n        i += 2\n    \n    # If n is still greater than 1, then it's a prime factor\n    if n > 1:\n        factors.append(n)\n    \n    return factors\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-77309a59fbcb94860b2c",
+    "raw": "```python\ndef quicksort_descending(arr):\n    \"\"\"\n    Sorts an array of integers in descending order using the quicksort algorithm.\n    \n    Parameters:\n    arr (list[int]): List of integers to be sorted.\n    \n    Returns:\n    list[int]: New list sorted in descending order.\n    \"\"\"\n    if len(arr) <= 1:\n        return arr\n    \n    # Partition the array into three parts:\n    # - elements less than the pivot\n    # - elements equal to the pivot\n    # - elements greater than the pivot\n    pivot = arr[0]\n    less = [x for x in arr[1:] if x < pivot]\n    equal = [x for x in arr[1:] if x == pivot]\n    greater = [x for x in arr[1:] if x > pivot]\n    \n    # Recursively sort the three parts\n    return quicksort_descending(less) + [pivot] + quicksort_descending(greater) + equal\n```",
+    "code": "def quicksort_descending(arr):\n    \"\"\"\n    Sorts an array of integers in descending order using the quicksort algorithm.\n    \n    Parameters:\n    arr (list[int]): List of integers to be sorted.\n    \n    Returns:\n    list[int]: New list sorted in descending order.\n    \"\"\"\n    if len(arr) <= 1:\n        return arr\n    \n    # Partition the array into three parts:\n    # - elements less than the pivot\n    # - elements equal to the pivot\n    # - elements greater than the pivot\n    pivot = arr[0]\n    less = [x for x in arr[1:] if x < pivot]\n    equal = [x for x in arr[1:] if x == pivot]\n    greater = [x for x in arr[1:] if x > pivot]\n    \n    # Recursively sort the three parts\n    return quicksort_descending(less) + [pivot] + quicksort_descending(greater) + equal\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        },
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        },
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-6e8eca48375bb0b97330",
+    "raw": "```python\ndef calculate_average_prices(data) -> dict:\n    \"\"\"\n    Compute the average closing price for each company in the dictionary.\n    \n    Parameters:\n        data (dict): Dictionary where keys are company names and values are lists of daily closing prices.\n    \n    Returns:\n        dict: Dictionary with company names as keys and their respective average prices as values.\n    \"\"\"\n    result = {}\n    for company, prices in data.items():\n        if len(prices) > 0:\n            result[company] = sum(prices) / len(prices)\n    return result\n```",
+    "code": "def calculate_average_prices(data) -> dict:\n    \"\"\"\n    Compute the average closing price for each company in the dictionary.\n    \n    Parameters:\n        data (dict): Dictionary where keys are company names and values are lists of daily closing prices.\n    \n    Returns:\n        dict: Dictionary with company names as keys and their respective average prices as values.\n    \"\"\"\n    result = {}\n    for company, prices in data.items():\n        if len(prices) > 0:\n            result[company] = sum(prices) / len(prices)\n    return result\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-6863c7bf0c612a645167",
+    "raw": "```python\ndef sum_of_odds() -> int:\n    \"\"\"\n    Compute the sum of all odd integers within a specified range.\n    The function does not take any input parameters.\n    \"\"\"\n    if not isinstance(sum_of_odds(), int):\n        raise TypeError(\"sum_of_odds() must return an integer\")\n    return sum(x for x in range(1, 101) if x % 2 != 0)\n```",
+    "code": "def sum_of_odds() -> int:\n    \"\"\"\n    Compute the sum of all odd integers within a specified range.\n    The function does not take any input parameters.\n    \"\"\"\n    if not isinstance(sum_of_odds(), int):\n        raise TypeError(\"sum_of_odds() must return an integer\")\n    return sum(x for x in range(1, 101) if x % 2 != 0)\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": false,
+          "error": "RecursionError: maximum recursion depth exceeded"
+        },
+        {
+          "passed": false,
+          "error": "RecursionError: maximum recursion depth exceeded"
+        },
+        {
+          "passed": false,
+          "error": "RecursionError: maximum recursion depth exceeded"
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-8f43aa9b4973858a8ed7",
+    "raw": "```python\ndef fetch_user_data(user_id: int) -> dict:\n    \"\"\"\n    Retrieve user data for a given user ID from a predefined list of dictionaries.\n    \n    Parameters:\n    user_id (int): The user ID to look up.\n    \n    Returns:\n    dict: The user data dictionary if found, None otherwise.\n    \n    Raises:\n    ValueError: If user_id is not a positive integer.\n    \"\"\"\n    if not isinstance(user_id, int) or user_id <= 0:\n        raise ValueError(\"User ID must be a positive integer.\")\n    \n    # Assuming the user data is stored in a predefined list\n    # In a real scenario, this list would be defined elsewhere.\n    # Here we simulate the data structure based on the problem description.\n    user_data = {\n        1: {'id': 1, 'name': 'Alice', 'age': 30},\n        2: {'id': 2, 'name': 'Bob', 'age': 25},\n        3: {'id': 3, 'name': 'Charlie', 'age': 35},\n        4: {'id': 4",
+    "code": null,
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+      "results": []
+    },
+    "hidden_receipt": null,
+    "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+    "error_stage": "parse_or_policy",
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-cc2e47fa0f24913147f5",
+    "raw": "```python\ndef word_frequency(text) -> dict:\n    \"\"\"\n    Analyze the frequency of words in a text corpus.\n    \n    Args:\n        text (str): The input text string.\n        \n    Returns:\n        dict: A dictionary where keys are lowercase words and values are their frequencies.\n              Words are case-insensitive and punctuation is ignored.\n    \"\"\"\n    # Convert to lowercase and remove punctuation\n    cleaned_text = text.lower()\n    cleaned_text = re.sub(r'[^\\w\\s]', '', cleaned_text)\n    \n    # Count word frequencies\n    word_freq = {}\n    for word in cleaned_text.split():\n        word_freq[word] = word_freq.get(word, 0) + 1\n    \n    return word_freq\n```",
+    "code": "def word_frequency(text) -> dict:\n    \"\"\"\n    Analyze the frequency of words in a text corpus.\n    \n    Args:\n        text (str): The input text string.\n        \n    Returns:\n        dict: A dictionary where keys are lowercase words and values are their frequencies.\n              Words are case-insensitive and punctuation is ignored.\n    \"\"\"\n    # Convert to lowercase and remove punctuation\n    cleaned_text = text.lower()\n    cleaned_text = re.sub(r'[^\\w\\s]', '', cleaned_text)\n    \n    # Count word frequencies\n    word_freq = {}\n    for word in cleaned_text.split():\n        word_freq[word] = word_freq.get(word, 0) + 1\n    \n    return word_freq\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": false,
+          "error": "NameError: name 're' is not defined"
+        },
+        {
+          "passed": false,
+          "error": "NameError: name 're' is not defined"
+        },
+        {
+          "passed": false,
+          "error": "NameError: name 're' is not defined"
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-d76495e2b65c2e24fd93",
+    "raw": "```python\ndef trim_zeroes(lst):\n    \"\"\"\n    Removes all trailing zeros from a list of integers.\n    \n    Parameters:\n    lst (list[int]): List of integers\n    \n    Returns:\n    list[int]: List with all trailing zeros removed\n    \"\"\"\n    if not lst:\n        return []\n    \n    result = []\n    for num in lst:\n        if num != 0:\n            result.append(num)\n    \n    return result\n```",
+    "code": "def trim_zeroes(lst):\n    \"\"\"\n    Removes all trailing zeros from a list of integers.\n    \n    Parameters:\n    lst (list[int]): List of integers\n    \n    Returns:\n    list[int]: List with all trailing zeros removed\n    \"\"\"\n    if not lst:\n        return []\n    \n    result = []\n    for num in lst:\n        if num != 0:\n            result.append(num)\n    \n    return result\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-2771932dfa5ab0db2202",
+    "raw": "```python\ndef generate_fibonacci_series(num_terms) -> list:\n    \"\"\"\n    Generate the Fibonacci series up to the specified number of terms.\n    \n    Parameters:\n    num_terms (int): The number of terms to include in the series.\n    \n    Returns:\n    list: A list containing the Fibonacci series up to num_terms.\n    \n    Raises:\n    ValueError: If num_terms is negative.\n    \"\"\"\n    if num_terms <= 0:\n        return []\n    \n    if num_terms == 1:\n        return [0]\n    \n    fib_sequence = [0, 1]\n    for _ in range(2, num_terms):\n        fib_sequence.append(fib_sequence[-1] + fib_sequence[-2])\n    \n    return fib_sequence\n```",
+    "code": "def generate_fibonacci_series(num_terms) -> list:\n    \"\"\"\n    Generate the Fibonacci series up to the specified number of terms.\n    \n    Parameters:\n    num_terms (int): The number of terms to include in the series.\n    \n    Returns:\n    list: A list containing the Fibonacci series up to num_terms.\n    \n    Raises:\n    ValueError: If num_terms is negative.\n    \"\"\"\n    if num_terms <= 0:\n        return []\n    \n    if num_terms == 1:\n        return [0]\n    \n    fib_sequence = [0, 1]\n    for _ in range(2, num_terms):\n        fib_sequence.append(fib_sequence[-1] + fib_sequence[-2])\n    \n    return fib_sequence\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-792fbc024bf51348ebb7",
+    "raw": "```python\ndef title_case_strings(strings):\n    \"\"\"\n    Convert each string in the list to title case.\n    \n    Args:\n        strings (list of str): List of strings to process.\n        \n    Returns:\n        list of str: Modified list with each string converted to title case.\n    \"\"\"\n    result = []\n    for s in strings:\n        # Convert to title case\n        s = s.title()\n        result.append(s)\n    return result\n```",
+    "code": "def title_case_strings(strings):\n    \"\"\"\n    Convert each string in the list to title case.\n    \n    Args:\n        strings (list of str): List of strings to process.\n        \n    Returns:\n        list of str: Modified list with each string converted to title case.\n    \"\"\"\n    result = []\n    for s in strings:\n        # Convert to title case\n        s = s.title()\n        result.append(s)\n    return result\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-edf84bce0d5230032f9e",
+    "raw": "```python\ndef moving_average(nums):\n    \"\"\"\n    Compute the moving average of a list of integers over a window of size 3.\n    \n    Parameters:\n        nums (list[int]): List of integers representing daily stock prices.\n    \n    Returns:\n        list[float]: List of floating-point numbers representing the moving averages.\n    \"\"\"\n    if len(nums) < 3:\n        return []\n    \n    window_size = 3\n    result = []\n    \n    for i in range(len(nums) - window_size + 1):\n        window = nums[i:i + window_size]\n        avg = sum(window) / len(window)\n        result.append(avg)\n    \n    return result\n```",
+    "code": "def moving_average(nums):\n    \"\"\"\n    Compute the moving average of a list of integers over a window of size 3.\n    \n    Parameters:\n        nums (list[int]): List of integers representing daily stock prices.\n    \n    Returns:\n        list[float]: List of floating-point numbers representing the moving averages.\n    \"\"\"\n    if len(nums) < 3:\n        return []\n    \n    window_size = 3\n    result = []\n    \n    for i in range(len(nums) - window_size + 1):\n        window = nums[i:i + window_size]\n        avg = sum(window) / len(window)\n        result.append(avg)\n    \n    return result\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-c72460c51bfacb541dba",
+    "raw": "```python\ndef calculate_bonus(sales, target):\n    \"\"\"\n    Calculate the bonus based on sales and target.\n    \n    Args:\n        sales (float): The actual sales figure.\n        target (float): The target sales figure.\n    \n    Returns:\n        float: The calculated bonus.\n    \"\"\"\n    if sales <= target:\n        return 0.0\n    elif sales == target:\n        return target * 0.10\n    else:\n        return sales * 0.15\n```",
+    "code": "def calculate_bonus(sales, target):\n    \"\"\"\n    Calculate the bonus based on sales and target.\n    \n    Args:\n        sales (float): The actual sales figure.\n        target (float): The target sales figure.\n    \n    Returns:\n        float: The calculated bonus.\n    \"\"\"\n    if sales <= target:\n        return 0.0\n    elif sales == target:\n        return target * 0.10\n    else:\n        return sales * 0.15\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-27f5c78e3155b721418c",
+    "raw": "```python\ndef find_greatest_common_divisor(a, b):\n    \"\"\"\n    Compute the greatest common divisor (GCD) of two positive integers a and b\n    using the Euclidean algorithm.\n    \n    Parameters:\n        a (int): First positive integer\n        b (int): Second positive integer\n    \n    Returns:\n        int: The GCD of a and b\n    \"\"\"\n    while b:\n        a, b = b, a % b\n    return a\n```",
+    "code": "def find_greatest_common_divisor(a, b):\n    \"\"\"\n    Compute the greatest common divisor (GCD) of two positive integers a and b\n    using the Euclidean algorithm.\n    \n    Parameters:\n        a (int): First positive integer\n        b (int): Second positive integer\n    \n    Returns:\n        int: The GCD of a and b\n    \"\"\"\n    while b:\n        a, b = b, a % b\n    return a\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-90faaa14db7dfa2131df",
+    "raw": "```python\ndef format_time(seconds) -> str:\n    \"\"\"\n    Convert a non-negative integer representing seconds elapsed since midnight\n    into a string in the format HH:MM:SS, wrapping around 24 hours.\n    \n    Parameters:\n        seconds (int): Non-negative integer representing seconds since midnight.\n    \n    Returns:\n        str: Time string in HH:MM:SS format.\n    \"\"\"\n    # Handle edge case: if seconds is 0, it's midnight\n    if seconds == 0:\n        return \"00:00:00\"\n    \n    # Convert seconds to total hours\n    hours = seconds // 3600\n    remainder = seconds % 3600\n    \n    # Convert hours to minutes (minutes = hours * 60)\n    minutes = hours * 60\n    \n    # Convert minutes to seconds (seconds = minutes * 60)\n    seconds = minutes * 60\n    \n    # Format the time string\n    return f\"{hours:02d}:{minutes:02d}:{seconds:02d}\"\n```",
+    "code": "def format_time(seconds) -> str:\n    \"\"\"\n    Convert a non-negative integer representing seconds elapsed since midnight\n    into a string in the format HH:MM:SS, wrapping around 24 hours.\n    \n    Parameters:\n        seconds (int): Non-negative integer representing seconds since midnight.\n    \n    Returns:\n        str: Time string in HH:MM:SS format.\n    \"\"\"\n    # Handle edge case: if seconds is 0, it's midnight\n    if seconds == 0:\n        return \"00:00:00\"\n    \n    # Convert seconds to total hours\n    hours = seconds // 3600\n    remainder = seconds % 3600\n    \n    # Convert hours to minutes (minutes = hours * 60)\n    minutes = hours * 60\n    \n    # Convert minutes to seconds (seconds = minutes * 60)\n    seconds = minutes * 60\n    \n    # Format the time string\n    return f\"{hours:02d}:{minutes:02d}:{seconds:02d}\"\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        },
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-72087361275d571cd3c8",
+    "raw": "```python\nfrom typing import List\n\ndef extract_filenames(file_paths: List[str]) -> List[str]:\n    \"\"\"\n    Extract filenames from a list of file paths, excluding directory paths.\n    \n    Parameters:\n    file_paths (List[str]): List of file paths (absolute or relative)\n    \n    Returns:\n    List[str]: List of filenames only\n    \"\"\"\n    return [path.split('/')[-1] for path in file_paths]\n```",
+    "code": "from typing import List\n\ndef extract_filenames(file_paths: List[str]) -> List[str]:\n    \"\"\"\n    Extract filenames from a list of file paths, excluding directory paths.\n    \n    Parameters:\n    file_paths (List[str]): List of file paths (absolute or relative)\n    \n    Returns:\n    List[str]: List of filenames only\n    \"\"\"\n    return [path.split('/')[-1] for path in file_paths]\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-ac3ada0d8d89c898caa9",
+    "raw": "```python\ndef convert_to_tuple(data) -> tuple:\n    \"\"\"\n    Convert a list or tuple to a tuple.\n    \n    Parameters:\n        data (list or tuple): Input data to be converted.\n    \n    Returns:\n        tuple: The input data converted to a tuple.\n    \n    Raises:\n        TypeError: If data is not a list or a tuple.\n    \"\"\"\n    if isinstance(data, (list, tuple)):\n        return data\n    else:\n        raise TypeError(\"Input should be a list or a tuple\")\n```",
+    "code": "def convert_to_tuple(data) -> tuple:\n    \"\"\"\n    Convert a list or tuple to a tuple.\n    \n    Parameters:\n        data (list or tuple): Input data to be converted.\n    \n    Returns:\n        tuple: The input data converted to a tuple.\n    \n    Raises:\n        TypeError: If data is not a list or a tuple.\n    \"\"\"\n    if isinstance(data, (list, tuple)):\n        return data\n    else:\n        raise TypeError(\"Input should be a list or a tuple\")\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-4ef00a1aaca5c5301bb9",
+    "raw": "```python\ndef count_frequencies(input_list):\n    \"\"\"\n    Count the frequency of each integer in the input list and return a list of tuples.\n    \n    Each tuple contains (value, frequency).\n    - Tuples are sorted in descending order by frequency.\n    - If two integers have the same frequency, they are sorted in ascending order by their values.\n    \n    Parameters:\n        input_list (list[int]): A list of integers.\n    \n    Returns:\n        list[tuple[int, int]]: List of (value, frequency) tuples sorted as specified.\n    \"\"\"\n    from collections import Counter\n    \n    # Count frequencies\n    counts = Counter(input_list)\n    \n    # Convert to list of tuples\n    result = [(value, count) for value, count in counts.items()]\n    \n    # Sort: first by frequency (descending), then by value (ascending)\n    result.sort(key=lambda x: (-x[1], x[0]))\n    \n    return result\n```",
+    "code": "def count_frequencies(input_list):\n    \"\"\"\n    Count the frequency of each integer in the input list and return a list of tuples.\n    \n    Each tuple contains (value, frequency).\n    - Tuples are sorted in descending order by frequency.\n    - If two integers have the same frequency, they are sorted in ascending order by their values.\n    \n    Parameters:\n        input_list (list[int]): A list of integers.\n    \n    Returns:\n        list[tuple[int, int]]: List of (value, frequency) tuples sorted as specified.\n    \"\"\"\n    from collections import Counter\n    \n    # Count frequencies\n    counts = Counter(input_list)\n    \n    # Convert to list of tuples\n    result = [(value, count) for value, count in counts.items()]\n    \n    # Sort: first by frequency (descending), then by value (ascending)\n    result.sort(key=lambda x: (-x[1], x[0]))\n    \n    return result\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-bee59bb4ef6827b41469",
+    "raw": "```python\ndef find_longest_common_substring(s1, s2):\n    \"\"\"\n    Find the longest common substring between s1 and s2.\n    If there are multiple longest common substrings, return the one that appears first in s1.\n    If no common substring exists, return an empty string.\n\n    Args:\n        s1 (str): First string.\n        s2 (str): Second string.\n\n    Returns:\n        str: Longest common substring.\n    \"\"\"\n    if not s1 or not s2:\n        return \"\"\n\n    # Use dynamic programming with a 2D array\n    # dp[i][j] = True if s1[i:] and s2[j:] are a common substring\n    # We can compute this in O(|s1| * |s2|) time and space\n    n = len(s1)\n    m = len(s2)\n    dp = [[False] * (m + 1) for _ in range(n + 1)]\n\n    for i in range(1, n + 1):\n        for j in range(1, m + 1):\n            if s1[i - 1",
+    "code": null,
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+      "results": []
+    },
+    "hidden_receipt": null,
+    "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+    "error_stage": "parse_or_policy",
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-348e5058b2ad71f6d426",
+    "raw": "```python\ndef remove_none_values(input_dict):\n    \"\"\"\n    Remove all key-value pairs where the value is None.\n    \n    Parameters:\n    input_dict (dict): The dictionary to process\n    \n    Returns:\n    dict: A new dictionary with None values removed\n    \"\"\"\n    result = {}\n    for key, value in input_dict.items():\n        if value is not None:\n            result[key] = value\n    return result\n```",
+    "code": "def remove_none_values(input_dict):\n    \"\"\"\n    Remove all key-value pairs where the value is None.\n    \n    Parameters:\n    input_dict (dict): The dictionary to process\n    \n    Returns:\n    dict: A new dictionary with None values removed\n    \"\"\"\n    result = {}\n    for key, value in input_dict.items():\n        if value is not None:\n            result[key] = value\n    return result\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-ac1555bd70a1715ebfb0",
+    "raw": "```python\ndef double_integers(input_list):\n    \"\"\"\n    Returns a new list where each integer from input_list is doubled.\n    \n    Time complexity: O(n)\n    Space complexity: O(n)\n    \"\"\"\n    return [x * 2 for x in input_list]\n```",
+    "code": "def double_integers(input_list):\n    \"\"\"\n    Returns a new list where each integer from input_list is doubled.\n    \n    Time complexity: O(n)\n    Space complexity: O(n)\n    \"\"\"\n    return [x * 2 for x in input_list]\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-72542f2f9768d0213d4d",
+    "raw": "```python\ndef remove_duplicates_unordered(sequence) -> list:\n    \"\"\"\n    Remove all duplicate elements from the sequence while preserving the order of their first appearance.\n    \n    Parameters:\n    sequence (list): A list of integers.\n    \n    Returns:\n    list: A list of unique elements in the order they first appeared.\n    \"\"\"\n    seen = set()\n    result = []\n    \n    for num in sequence:\n        if num not in seen:\n            seen.add(num)\n            result.append(num)\n    \n    return result\n```",
+    "code": "def remove_duplicates_unordered(sequence) -> list:\n    \"\"\"\n    Remove all duplicate elements from the sequence while preserving the order of their first appearance.\n    \n    Parameters:\n    sequence (list): A list of integers.\n    \n    Returns:\n    list: A list of unique elements in the order they first appeared.\n    \"\"\"\n    seen = set()\n    result = []\n    \n    for num in sequence:\n        if num not in seen:\n            seen.add(num)\n            result.append(num)\n    \n    return result\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-f5980d75a4ab6ae4c728",
+    "raw": "```python\ndef longest_valid_parentheses(s: str) -> int:\n    \"\"\"\n    Returns the length of the longest valid parentheses substring in s.\n    \n    Approach:\n    - Use a stack to track indices of open parentheses.\n    - Iterate through the string, pushing indices of open parentheses onto the stack.\n    - When a closing parenthesis is encountered:\n        * If the stack is not empty and the top of the stack is a matching open parenthesis,\n          pop the stack and increment the current valid substring length.\n        * Otherwise, the current closing parenthesis is unmatched, so we skip it.\n    - After the loop, any remaining open parentheses on the stack are unmatched and do not\n      contribute to the valid substring length.\n    - Return the total length of the valid parentheses substring found.\n    \"\"\"\n    stack = []\n    n = len(s)\n    max_len = 0\n\n    for i, char in enumerate(s):\n        if char == '(':\n            stack.append(i)\n        elif char == ')':\n            if stack and stack[-1] == '(':\n                stack.pop()\n                if stack:\n                    max_len += 1\n\n    return max",
+    "code": null,
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+      "results": []
+    },
+    "hidden_receipt": null,
+    "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+    "error_stage": "parse_or_policy",
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-90e7acdb8dabeb81ce4a",
+    "raw": "```python\ndef find_smallest_number(numbers):\n    \"\"\"\n    Find the smallest integer in a list of integers.\n    \n    Parameters:\n    numbers (list[int]): A list of integers.\n    \n    Returns:\n    int or None: The smallest integer in the list, or None if the list is empty.\n    \"\"\"\n    if not numbers:\n        return None\n    return min(numbers)\n```",
+    "code": "def find_smallest_number(numbers):\n    \"\"\"\n    Find the smallest integer in a list of integers.\n    \n    Parameters:\n    numbers (list[int]): A list of integers.\n    \n    Returns:\n    int or None: The smallest integer in the list, or None if the list is empty.\n    \"\"\"\n    if not numbers:\n        return None\n    return min(numbers)\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-0eee9a9ea1c4219f2540",
+    "raw": "```python\ndef sum_of_even_numbers(numbers):\n    \"\"\"\n    Calculate the sum of all even numbers in the given list.\n    \n    Parameters:\n    numbers (list of int): List of integers\n    \n    Returns:\n    int: Sum of all even numbers, or 0 if no even numbers exist\n    \"\"\"\n    total = 0\n    for num in numbers:\n        if num % 2 == 0:\n            total += num\n    return total\n```",
+    "code": "def sum_of_even_numbers(numbers):\n    \"\"\"\n    Calculate the sum of all even numbers in the given list.\n    \n    Parameters:\n    numbers (list of int): List of integers\n    \n    Returns:\n    int: Sum of all even numbers, or 0 if no even numbers exist\n    \"\"\"\n    total = 0\n    for num in numbers:\n        if num % 2 == 0:\n            total += num\n    return total\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-07aea088f7ebd124b7a8",
+    "raw": "```python\ndef even_numbers(start, end):\n    \"\"\"\n    Yield all even numbers from start to end (inclusive) in ascending order.\n    \n    If start is not an even number, the generator begins with the next even number\n    greater than start.\n    \n    Parameters:\n    start (int): The starting number (inclusive)\n    end (int): The ending number (inclusive)\n    \n    Yields:\n    int: Even numbers from start to end\n    \"\"\"\n    while start <= end:\n        if start % 2 == 0:\n            yield start\n        start += 2\n```",
+    "code": "def even_numbers(start, end):\n    \"\"\"\n    Yield all even numbers from start to end (inclusive) in ascending order.\n    \n    If start is not an even number, the generator begins with the next even number\n    greater than start.\n    \n    Parameters:\n    start (int): The starting number (inclusive)\n    end (int): The ending number (inclusive)\n    \n    Yields:\n    int: Even numbers from start to end\n    \"\"\"\n    while start <= end:\n        if start % 2 == 0:\n            yield start\n        start += 2\n",
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        },
+        {
+          "passed": false,
+          "error": "AssertionError: "
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-071421ef5a624f7c7afd",
+    "raw": "```python\ndef find_longest_palindromic_substring(s: str) -> str:\n    \"\"\"\n    Find the longest palindromic substring in s.\n    If multiple have the same maximum length, return the one that appears first.\n    Time complexity: O(n^2)\n    Space complexity: O(n)\n    \"\"\"\n    n = len(s)\n    if n == 0:\n        return \"\"\n    \n    # dp[i][j] = True if s[i:j+1] is a palindrome\n    # We can compute this in O(n^2) time and O(n) space\n    dp = [[False] * n for _ in range(n)]\n    \n    for i in range(n):\n        dp[i][i] = True  # single characters are palindromes\n        \n    for length in range(2, n + 1):\n        for i in range(n - length + 1):\n            j = i + length - 1\n            \n            # Check if s[i:j+1] is a palindrome\n            if s[i] == s[j] and dp[i + 1][j - 1]:\n                dp[i][j] =",
+    "code": null,
+    "visible_passed": false,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": false,
+      "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+      "results": []
+    },
+    "hidden_receipt": null,
+    "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+    "error_stage": "parse_or_policy",
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": true,
+    "fully_graded": false
+  },
+  {
+    "id": "oci-2a2d51c9ad9552cc1eb1",
+    "raw": "```python\ndef get_top_n_words(word_count, n):\n    \"\"\"\n    Returns a list of the top n most frequent words along with their counts,\n    sorted by frequency in descending order. If frequencies are the same,\n    sort by the word lexicographically.\n\n    Parameters:\n        word_count (dict): Dictionary where keys are words and values are counts.\n        n (int): Number of top frequent words to return.\n\n    Returns:\n        list: List of tuples (word, count) sorted by frequency descending,\n              then by word lexicographically.\n    \"\"\"\n    # Sort the dictionary by frequency (descending) and then by word (ascending)\n    sorted_items = sorted(word_count.items(), key=lambda x: (-x[1], x[0]))\n    return sorted_items[:n]\n```",
+    "code": "def get_top_n_words(word_count, n):\n    \"\"\"\n    Returns a list of the top n most frequent words along with their counts,\n    sorted by frequency in descending order. If frequencies are the same,\n    sort by the word lexicographically.\n\n    Parameters:\n        word_count (dict): Dictionary where keys are words and values are counts.\n        n (int): Number of top frequent words to return.\n\n    Returns:\n        list: List of tuples (word, count) sorted by frequency descending,\n              then by word lexicographically.\n    \"\"\"\n    # Sort the dictionary by frequency (descending) and then by word (ascending)\n    sorted_items = sorted(word_count.items(), key=lambda x: (-x[1], x[0]))\n    return sorted_items[:n]\n",
+    "visible_passed": true,
+    "hidden_passed": null,
+    "passed": null,
+    "visible_receipt": {
+      "passed": true,
+      "tests": 3,
+      "results": [
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        },
+        {
+          "passed": true
+        }
+      ],
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "isolation": "network-none/read-only/unprivileged"
+    },
+    "hidden_receipt": null,
+    "error": null,
+    "error_stage": null,
+    "hidden_error": null,
+    "hidden_error_stage": null,
+    "infrastructure_failure": false,
+    "eligible_for_repair": false,
+    "fully_graded": false
+  }
+]

@@ -1,0 +1,243 @@
+{
+  "selected": {
+    "teacher_layer": 27,
+    "student_layer": 19,
+    "kind": "mixer",
+    "dose": 0.5,
+    "fit_gain": 0.002655536897720829,
+    "fit_vs_random": 0.0018325890264203472,
+    "norm": 0.3334393799304962
+  },
+  "fit_candidates": [
+    {
+      "teacher_layer": 11,
+      "student_layer": 7,
+      "kind": "mlp",
+      "dose": 0.5,
+      "fit_gain": 0.0009606115279659148,
+      "fit_vs_random": 0.00046593912186161163,
+      "norm": 0.12554782629013062
+    },
+    {
+      "teacher_layer": 11,
+      "student_layer": 7,
+      "kind": "mlp",
+      "dose": 1,
+      "fit_gain": 0.00030949423390050086,
+      "fit_vs_random": -0.004067624768903179,
+      "norm": 0.12554782629013062
+    },
+    {
+      "teacher_layer": 11,
+      "student_layer": 7,
+      "kind": "mixer",
+      "dose": 0.5,
+      "fit_gain": -0.002274674753988943,
+      "fit_vs_random": -0.0024057088359709707,
+      "norm": 0.1691984385251999
+    },
+    {
+      "teacher_layer": 11,
+      "student_layer": 7,
+      "kind": "mixer",
+      "dose": 1,
+      "fit_gain": -0.0050610188514955586,
+      "fit_vs_random": -0.0076530518070344,
+      "norm": 0.1691984385251999
+    },
+    {
+      "teacher_layer": 19,
+      "student_layer": 15,
+      "kind": "mlp",
+      "dose": 0.5,
+      "fit_gain": -0.003748770683042465,
+      "fit_vs_random": -0.0047015220888199346,
+      "norm": 0.23629045486450195
+    },
+    {
+      "teacher_layer": 19,
+      "student_layer": 15,
+      "kind": "mlp",
+      "dose": 1,
+      "fit_gain": -0.003437945919652139,
+      "fit_vs_random": -0.0049425401995258945,
+      "norm": 0.23629045486450195
+    },
+    {
+      "teacher_layer": 19,
+      "student_layer": 15,
+      "kind": "mixer",
+      "dose": 0.5,
+      "fit_gain": 9.344854662495274e-05,
+      "fit_vs_random": -0.0010569364793838994,
+      "norm": 0.21116797626018524
+    },
+    {
+      "teacher_layer": 19,
+      "student_layer": 15,
+      "kind": "mixer",
+      "dose": 1,
+      "fit_gain": -0.0013080643069359563,
+      "fit_vs_random": -0.002206979259367912,
+      "norm": 0.21116797626018524
+    },
+    {
+      "teacher_layer": 27,
+      "student_layer": 19,
+      "kind": "mlp",
+      "dose": 0.5,
+      "fit_gain": 0.0010990711950486706,
+      "fit_vs_random": 0.0024057895906509892,
+      "norm": 0.2831569314002991
+    },
+    {
+      "teacher_layer": 27,
+      "student_layer": 19,
+      "kind": "mlp",
+      "dose": 1,
+      "fit_gain": 0.0016545595661286384,
+      "fit_vs_random": 0.003758226671526509,
+      "norm": 0.2831569314002991
+    },
+    {
+      "teacher_layer": 27,
+      "student_layer": 19,
+      "kind": "mixer",
+      "dose": 0.5,
+      "fit_gain": 0.002655536897720829,
+      "fit_vs_random": 0.0018325890264203472,
+      "norm": 0.3334393799304962
+    },
+    {
+      "teacher_layer": 27,
+      "student_layer": 19,
+      "kind": "mixer",
+      "dose": 1,
+      "fit_gain": 0.0025829230585405903,
+      "fit_vs_random": 0.0011331150608678018,
+      "norm": 0.3334393799304962
+    }
+  ],
+  "holdout_gain": {
+    "mean": 0.002386755413479275,
+    "ci95": [
+      -0.0009760472509596082,
+      0.005896812015109592
+    ],
+    "n": 9
+  },
+  "holdout_vs_random": {
+    "mean": -0.0007946226331922743,
+    "ci95": [
+      -0.003587955567571852,
+      0.0018097986777623498
+    ],
+    "n": 9
+  },
+  "prefix_gate": false,
+  "heldout_task_ids": [
+    "oci-e84c51db72ce2810d435",
+    "oci-f342061adef23d42e55e",
+    "oci-dca3bfc68c182720a2c9",
+    "oci-48aaf5f78068697f140a",
+    "oci-ef78c56272bd2f31c7e9",
+    "oci-4f0a05126046c1fd48f2",
+    "oci-ed3623ee65e43717e781",
+    "oci-9b714c27e3e49e8515ea",
+    "oci-f291ab28725340f61a90"
+  ],
+  "base_ce": [
+    1.3331074714660645,
+    1.2862253189086914,
+    1.2395333051681519,
+    1.3415107727050781,
+    1.2546582221984863,
+    1.1748090982437134,
+    1.220591425895691,
+    1.2365251779556274,
+    1.2289108037948608
+  ],
+  "intervention_ce": [
+    1.3331480026245117,
+    1.2862240076065063,
+    1.228533387184143,
+    1.3340376615524292,
+    1.261144757270813,
+    1.1649420261383057,
+    1.2207280397415161,
+    1.2371253967285156,
+    1.2285075187683105
+  ],
+  "random_ce": [
+    1.3334321975708008,
+    1.291422963142395,
+    1.2239028215408325,
+    1.3319224119186401,
+    1.2602061033248901,
+    1.1699531078338623,
+    1.2205921411514282,
+    1.2366539239883423,
+    1.2191535234451294
+  ],
+  "scope": "Same faulty code and same target, with/without visible feedback; selected direction added to feedback-conditioned heldout tasks.",
+  "executable": {
+    "base": {
+      "complete": true,
+      "n": 9,
+      "initial_parse_or_policy_n": 0,
+      "initial_runtime_n": 9,
+      "repaired_initial_parse_or_policy": 0,
+      "repaired_initial_runtime": 6,
+      "passed": 6,
+      "visible_passed": 6,
+      "hidden_passed": 6,
+      "parse_or_policy_failures": 0,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 0,
+      "seconds": 9.97
+    },
+    "target": {
+      "complete": true,
+      "n": 9,
+      "initial_parse_or_policy_n": 0,
+      "initial_runtime_n": 9,
+      "repaired_initial_parse_or_policy": 0,
+      "repaired_initial_runtime": 6,
+      "passed": 6,
+      "visible_passed": 6,
+      "hidden_passed": 6,
+      "parse_or_policy_failures": 0,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 0,
+      "seconds": 10.84
+    },
+    "random": {
+      "complete": true,
+      "n": 9,
+      "initial_parse_or_policy_n": 0,
+      "initial_runtime_n": 9,
+      "repaired_initial_parse_or_policy": 0,
+      "repaired_initial_runtime": 6,
+      "passed": 6,
+      "visible_passed": 6,
+      "hidden_passed": 6,
+      "parse_or_policy_failures": 0,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 0,
+      "seconds": 11.36
+    },
+    "paired": {
+      "n": 9,
+      "recovered": 0,
+      "regressed": 0,
+      "delta": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "rescue_exact": 4,
+    "rescue_n": 4
+  },
+  "executable_gate": false
+}

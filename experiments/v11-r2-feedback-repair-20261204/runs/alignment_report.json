@@ -1,0 +1,18 @@
+{
+  "functional": {
+    "relative_error": 0.9894462823867798,
+    "mean_cosine": 0.24433012306690216,
+    "ridge": 0.00043475115671753883,
+    "fit_tokens": 372,
+    "holdout_tokens": 108,
+    "mapped_norm": 0.05105818435549736
+  },
+  "shuffled": {
+    "relative_error": 1.2043219804763794,
+    "mean_cosine": 0.059413619339466095,
+    "ridge": 0.00043475115671753883,
+    "fit_tokens": 372,
+    "holdout_tokens": 108,
+    "mapped_norm": 0.04959970340132713
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source_dev_n": 40,
+  "compatible_dev_n": 37,
+  "excluded_task_ids": {
+    "oci-eced0db181786e5672d0": "load_and_print_file requires file I/O/printing forbidden by pure-function protocol; tests check only None return, not required side effects.",
+    "oci-c02da8878d20027bd1da": "generate_report requires printing forbidden by pure-function protocol; tests check only None return, not output.",
+    "oci-4d1f41ddf16068c47c62": "generate_all_subsets allows any order but assertions require a specific order and test inputs outside the stated distinct-integer domain."
+  },
+  "eligible": 17,
+  "parse_or_policy_initial": 6,
+  "visible_only_eligibility": true,
+  "visible": 3,
+  "hidden": 7,
+  "fit": 31,
+  "causal_holdout": 9,
+  "parent_initial_sha256": "3a7ccc88e1155af2ea208259f22afe0634c73b7fbdd8c5c12768c763bd10470b",
+  "cohort_sha256": "7087c9e09be56a5f87068cc9e92fb8f949eb26db6c3be59273bfd18776dc4683",
+  "calibration_sha256": "ec4d4d4ec29a774138f2c3d5a0f478b5592819ba677be2a837b34e58eea95638",
+  "calibration_positive_controls": 42,
+  "calibration_positive_control_total": 42,
+  "reference_normalization": "AST removes docstrings/comments; revalidated on all 10 tests",
+  "sealed_test_opened": false
+}

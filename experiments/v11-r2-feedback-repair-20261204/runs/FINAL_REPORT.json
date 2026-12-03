@@ -1,0 +1,586 @@
+{
+  "complete": true,
+  "version": "V11-r2-feedback",
+  "preparation": {
+    "source_dev_n": 40,
+    "compatible_dev_n": 37,
+    "excluded_task_ids": {
+      "oci-eced0db181786e5672d0": "load_and_print_file requires file I/O/printing forbidden by pure-function protocol; tests check only None return, not required side effects.",
+      "oci-c02da8878d20027bd1da": "generate_report requires printing forbidden by pure-function protocol; tests check only None return, not output.",
+      "oci-4d1f41ddf16068c47c62": "generate_all_subsets allows any order but assertions require a specific order and test inputs outside the stated distinct-integer domain."
+    },
+    "eligible": 17,
+    "parse_or_policy_initial": 6,
+    "visible_only_eligibility": true,
+    "visible": 3,
+    "hidden": 7,
+    "fit": 31,
+    "causal_holdout": 9,
+    "parent_initial_sha256": "3a7ccc88e1155af2ea208259f22afe0634c73b7fbdd8c5c12768c763bd10470b",
+    "cohort_sha256": "7087c9e09be56a5f87068cc9e92fb8f949eb26db6c3be59273bfd18776dc4683",
+    "calibration_sha256": "ec4d4d4ec29a774138f2c3d5a0f478b5592819ba677be2a837b34e58eea95638",
+    "calibration_positive_controls": 42,
+    "calibration_positive_control_total": 42,
+    "reference_normalization": "AST removes docstrings/comments; revalidated on all 10 tests",
+    "sealed_test_opened": false
+  },
+  "baseline_recovery": [
+    {
+      "arm": "original_feedback",
+      "source_sha256": "7947d7f3d4287a6fa6b9186235b724883d1bc49db928be8c8d1d95e0db573270",
+      "n": 17,
+      "raw_sha256": "786b3835b160829455f9086f945e386c4c03f096f1747229788fbcd3a879bb08"
+    },
+    {
+      "arm": "v5_no_feedback",
+      "source_sha256": "265b4a51e763717f62f29cdcded18ebe1902de5ec1bbc15dfe33bcedd3be2c01",
+      "n": 17,
+      "raw_sha256": "4b197bab8e40a4cad2d09c2c9456dea0a0dd59452bbfc8540efcb322f0ee59b7"
+    },
+    {
+      "arm": "v5_feedback",
+      "source_sha256": "06735f220dcb7aca052a9f6ab421f6a24fc9601353b8c55ad916bc1ff7da78d6",
+      "n": 17,
+      "raw_sha256": "2bf9f52f96fbde95f47e24aa0432ccfefa6068b498d2a7da5cff4e6262b8750a"
+    },
+    {
+      "arm": "v5_resynthesis_feedback",
+      "source_sha256": "f4c91a64d822c11e2c7a95e8bf71e6afa0fb61eaef9a9994bb5c24cfcc7eca6f",
+      "n": 17,
+      "raw_sha256": "cb436762119557bc4071c40d799eb6cd8c4ea23a92c1aa05857f17c426937bb4"
+    }
+  ],
+  "resumption": {
+    "prior_job_id": "2bf450729a66",
+    "snapshot": "attempts/attempt2-resource-classification",
+    "reason": "Confirmed resource-exhausting generated function requires explicit Docker OOM telemetry instead of generic infrastructure error.",
+    "reuse": "Preserve frozen cohort, calibration and all four complete generated baseline outputs. Verify exact prompts, output counts, task IDs and source hashes; regrade same raw outputs. No regeneration or candidate selection.",
+    "prior_job_elapsed_s": 159.536662
+  },
+  "baselines": {
+    "original_feedback": {
+      "complete": true,
+      "n": 17,
+      "initial_parse_or_policy_n": 6,
+      "initial_runtime_n": 11,
+      "repaired_initial_parse_or_policy": 1,
+      "repaired_initial_runtime": 0,
+      "passed": 1,
+      "visible_passed": 1,
+      "hidden_passed": 2,
+      "parse_or_policy_failures": 2,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 8,
+      "seconds": 5.4,
+      "generation_reused": true,
+      "cached_source_sha256": "7947d7f3d4287a6fa6b9186235b724883d1bc49db928be8c8d1d95e0db573270",
+      "prior_evaluation_seconds": 32.1,
+      "regrade_seconds": 5.4
+    },
+    "v5_no_feedback": {
+      "complete": true,
+      "n": 17,
+      "initial_parse_or_policy_n": 6,
+      "initial_runtime_n": 11,
+      "repaired_initial_parse_or_policy": 0,
+      "repaired_initial_runtime": 1,
+      "passed": 1,
+      "visible_passed": 2,
+      "hidden_passed": 2,
+      "parse_or_policy_failures": 2,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 4,
+      "seconds": 5.48,
+      "generation_reused": true,
+      "cached_source_sha256": "265b4a51e763717f62f29cdcded18ebe1902de5ec1bbc15dfe33bcedd3be2c01",
+      "prior_evaluation_seconds": 30.5,
+      "regrade_seconds": 5.48
+    },
+    "v5_feedback": {
+      "complete": true,
+      "n": 17,
+      "initial_parse_or_policy_n": 6,
+      "initial_runtime_n": 11,
+      "repaired_initial_parse_or_policy": 0,
+      "repaired_initial_runtime": 1,
+      "passed": 1,
+      "visible_passed": 2,
+      "hidden_passed": 2,
+      "parse_or_policy_failures": 2,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 7,
+      "seconds": 5.33,
+      "generation_reused": true,
+      "cached_source_sha256": "06735f220dcb7aca052a9f6ab421f6a24fc9601353b8c55ad916bc1ff7da78d6",
+      "prior_evaluation_seconds": 30.77,
+      "regrade_seconds": 5.33
+    },
+    "v5_resynthesis_feedback": {
+      "complete": true,
+      "n": 17,
+      "initial_parse_or_policy_n": 6,
+      "initial_runtime_n": 11,
+      "repaired_initial_parse_or_policy": 2,
+      "repaired_initial_runtime": 2,
+      "passed": 4,
+      "visible_passed": 6,
+      "hidden_passed": 4,
+      "parse_or_policy_failures": 1,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 0,
+      "seconds": 7.12,
+      "generation_reused": true,
+      "cached_source_sha256": "f4c91a64d822c11e2c7a95e8bf71e6afa0fb61eaef9a9994bb5c24cfcc7eca6f",
+      "prior_evaluation_seconds": 28.24,
+      "regrade_seconds": 7.12
+    },
+    "teacher_feedback": {
+      "complete": true,
+      "n": 17,
+      "initial_parse_or_policy_n": 6,
+      "initial_runtime_n": 11,
+      "repaired_initial_parse_or_policy": 6,
+      "repaired_initial_runtime": 10,
+      "passed": 16,
+      "visible_passed": 16,
+      "hidden_passed": 16,
+      "parse_or_policy_failures": 0,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 0,
+      "seconds": 23.74
+    }
+  },
+  "feedback_vs_no_feedback": {
+    "n": 17,
+    "recovered": 0,
+    "regressed": 0,
+    "delta": 0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "resynthesis_vs_feedback": {
+    "n": 17,
+    "recovered": 3,
+    "regressed": 0,
+    "delta": 3,
+    "ci95": [
+      0.0,
+      0.35294117647058826
+    ]
+  },
+  "v5_vs_original_feedback": {
+    "n": 17,
+    "recovered": 1,
+    "regressed": 1,
+    "delta": 0,
+    "ci95": [
+      -0.17647058823529413,
+      0.17647058823529413
+    ]
+  },
+  "teacher": {
+    "selected": {
+      "teacher_layer": 27,
+      "student_layer": 19,
+      "kind": "mixer",
+      "dose": 0.5,
+      "fit_gain": 0.002655536897720829,
+      "fit_vs_random": 0.0018325890264203472,
+      "norm": 0.3334393799304962
+    },
+    "fit_candidates": [
+      {
+        "teacher_layer": 11,
+        "student_layer": 7,
+        "kind": "mlp",
+        "dose": 0.5,
+        "fit_gain": 0.0009606115279659148,
+        "fit_vs_random": 0.00046593912186161163,
+        "norm": 0.12554782629013062
+      },
+      {
+        "teacher_layer": 11,
+        "student_layer": 7,
+        "kind": "mlp",
+        "dose": 1,
+        "fit_gain": 0.00030949423390050086,
+        "fit_vs_random": -0.004067624768903179,
+        "norm": 0.12554782629013062
+      },
+      {
+        "teacher_layer": 11,
+        "student_layer": 7,
+        "kind": "mixer",
+        "dose": 0.5,
+        "fit_gain": -0.002274674753988943,
+        "fit_vs_random": -0.0024057088359709707,
+        "norm": 0.1691984385251999
+      },
+      {
+        "teacher_layer": 11,
+        "student_layer": 7,
+        "kind": "mixer",
+        "dose": 1,
+        "fit_gain": -0.0050610188514955586,
+        "fit_vs_random": -0.0076530518070344,
+        "norm": 0.1691984385251999
+      },
+      {
+        "teacher_layer": 19,
+        "student_layer": 15,
+        "kind": "mlp",
+        "dose": 0.5,
+        "fit_gain": -0.003748770683042465,
+        "fit_vs_random": -0.0047015220888199346,
+        "norm": 0.23629045486450195
+      },
+      {
+        "teacher_layer": 19,
+        "student_layer": 15,
+        "kind": "mlp",
+        "dose": 1,
+        "fit_gain": -0.003437945919652139,
+        "fit_vs_random": -0.0049425401995258945,
+        "norm": 0.23629045486450195
+      },
+      {
+        "teacher_layer": 19,
+        "student_layer": 15,
+        "kind": "mixer",
+        "dose": 0.5,
+        "fit_gain": 9.344854662495274e-05,
+        "fit_vs_random": -0.0010569364793838994,
+        "norm": 0.21116797626018524
+      },
+      {
+        "teacher_layer": 19,
+        "student_layer": 15,
+        "kind": "mixer",
+        "dose": 1,
+        "fit_gain": -0.0013080643069359563,
+        "fit_vs_random": -0.002206979259367912,
+        "norm": 0.21116797626018524
+      },
+      {
+        "teacher_layer": 27,
+        "student_layer": 19,
+        "kind": "mlp",
+        "dose": 0.5,
+        "fit_gain": 0.0010990711950486706,
+        "fit_vs_random": 0.0024057895906509892,
+        "norm": 0.2831569314002991
+      },
+      {
+        "teacher_layer": 27,
+        "student_layer": 19,
+        "kind": "mlp",
+        "dose": 1,
+        "fit_gain": 0.0016545595661286384,
+        "fit_vs_random": 0.003758226671526509,
+        "norm": 0.2831569314002991
+      },
+      {
+        "teacher_layer": 27,
+        "student_layer": 19,
+        "kind": "mixer",
+        "dose": 0.5,
+        "fit_gain": 0.002655536897720829,
+        "fit_vs_random": 0.0018325890264203472,
+        "norm": 0.3334393799304962
+      },
+      {
+        "teacher_layer": 27,
+        "student_layer": 19,
+        "kind": "mixer",
+        "dose": 1,
+        "fit_gain": 0.0025829230585405903,
+        "fit_vs_random": 0.0011331150608678018,
+        "norm": 0.3334393799304962
+      }
+    ],
+    "holdout_gain": {
+      "mean": 0.002386755413479275,
+      "ci95": [
+        -0.0009760472509596082,
+        0.005896812015109592
+      ],
+      "n": 9
+    },
+    "holdout_vs_random": {
+      "mean": -0.0007946226331922743,
+      "ci95": [
+        -0.003587955567571852,
+        0.0018097986777623498
+      ],
+      "n": 9
+    },
+    "prefix_gate": false,
+    "heldout_task_ids": [
+      "oci-e84c51db72ce2810d435",
+      "oci-f342061adef23d42e55e",
+      "oci-dca3bfc68c182720a2c9",
+      "oci-48aaf5f78068697f140a",
+      "oci-ef78c56272bd2f31c7e9",
+      "oci-4f0a05126046c1fd48f2",
+      "oci-ed3623ee65e43717e781",
+      "oci-9b714c27e3e49e8515ea",
+      "oci-f291ab28725340f61a90"
+    ],
+    "base_ce": [
+      1.3331074714660645,
+      1.2862253189086914,
+      1.2395333051681519,
+      1.3415107727050781,
+      1.2546582221984863,
+      1.1748090982437134,
+      1.220591425895691,
+      1.2365251779556274,
+      1.2289108037948608
+    ],
+    "intervention_ce": [
+      1.3331480026245117,
+      1.2862240076065063,
+      1.228533387184143,
+      1.3340376615524292,
+      1.261144757270813,
+      1.1649420261383057,
+      1.2207280397415161,
+      1.2371253967285156,
+      1.2285075187683105
+    ],
+    "random_ce": [
+      1.3334321975708008,
+      1.291422963142395,
+      1.2239028215408325,
+      1.3319224119186401,
+      1.2602061033248901,
+      1.1699531078338623,
+      1.2205921411514282,
+      1.2366539239883423,
+      1.2191535234451294
+    ],
+    "scope": "Same faulty code and same target, with/without visible feedback; selected direction added to feedback-conditioned heldout tasks.",
+    "executable": {
+      "base": {
+        "complete": true,
+        "n": 9,
+        "initial_parse_or_policy_n": 0,
+        "initial_runtime_n": 9,
+        "repaired_initial_parse_or_policy": 0,
+        "repaired_initial_runtime": 6,
+        "passed": 6,
+        "visible_passed": 6,
+        "hidden_passed": 6,
+        "parse_or_policy_failures": 0,
+        "infrastructure_failures": 0,
+        "unchanged_candidates": 0,
+        "seconds": 9.97
+      },
+      "target": {
+        "complete": true,
+        "n": 9,
+        "initial_parse_or_policy_n": 0,
+        "initial_runtime_n": 9,
+        "repaired_initial_parse_or_policy": 0,
+        "repaired_initial_runtime": 6,
+        "passed": 6,
+        "visible_passed": 6,
+        "hidden_passed": 6,
+        "parse_or_policy_failures": 0,
+        "infrastructure_failures": 0,
+        "unchanged_candidates": 0,
+        "seconds": 10.84
+      },
+      "random": {
+        "complete": true,
+        "n": 9,
+        "initial_parse_or_policy_n": 0,
+        "initial_runtime_n": 9,
+        "repaired_initial_parse_or_policy": 0,
+        "repaired_initial_runtime": 6,
+        "passed": 6,
+        "visible_passed": 6,
+        "hidden_passed": 6,
+        "parse_or_policy_failures": 0,
+        "infrastructure_failures": 0,
+        "unchanged_candidates": 0,
+        "seconds": 11.36
+      },
+      "paired": {
+        "n": 9,
+        "recovered": 0,
+        "regressed": 0,
+        "delta": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "rescue_exact": 4,
+      "rescue_n": 4
+    },
+    "executable_gate": false
+  },
+  "alignment": {
+    "relative_error": 0.9894462823867798,
+    "mean_cosine": 0.24433012306690216,
+    "ridge": 0.00043475115671753883,
+    "fit_tokens": 372,
+    "holdout_tokens": 108,
+    "mapped_norm": 0.05105818435549736
+  },
+  "shuffled_alignment": {
+    "relative_error": 1.2043219804763794,
+    "mean_cosine": 0.059413619339466095,
+    "ridge": 0.00043475115671753883,
+    "fit_tokens": 372,
+    "holdout_tokens": 108,
+    "mapped_norm": 0.04959970340132713
+  },
+  "base_preservation": {
+    "correct": 54,
+    "total": 60,
+    "facts": 36,
+    "controls": 18,
+    "ppl": 18.70680637661405,
+    "ppl_tokens": 4392
+  },
+  "interventions": {
+    "functional": {
+      "complete": true,
+      "n": 17,
+      "initial_parse_or_policy_n": 6,
+      "initial_runtime_n": 11,
+      "repaired_initial_parse_or_policy": 0,
+      "repaired_initial_runtime": 1,
+      "passed": 1,
+      "visible_passed": 2,
+      "hidden_passed": 2,
+      "parse_or_policy_failures": 2,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 7,
+      "seconds": 33.62,
+      "paired": {
+        "n": 17,
+        "recovered": 0,
+        "regressed": 0,
+        "delta": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "preservation": 53,
+      "lost": [
+        "val_ctrl_15"
+      ],
+      "ppl": 18.706715778509608
+    },
+    "native": {
+      "complete": true,
+      "n": 17,
+      "initial_parse_or_policy_n": 6,
+      "initial_runtime_n": 11,
+      "repaired_initial_parse_or_policy": 0,
+      "repaired_initial_runtime": 1,
+      "passed": 1,
+      "visible_passed": 2,
+      "hidden_passed": 2,
+      "parse_or_policy_failures": 2,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 7,
+      "seconds": 33.15,
+      "paired": {
+        "n": 17,
+        "recovered": 0,
+        "regressed": 0,
+        "delta": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "preservation": 54,
+      "lost": [],
+      "ppl": 18.711761344218253
+    },
+    "random": {
+      "complete": true,
+      "n": 17,
+      "initial_parse_or_policy_n": 6,
+      "initial_runtime_n": 11,
+      "repaired_initial_parse_or_policy": 0,
+      "repaired_initial_runtime": 1,
+      "passed": 1,
+      "visible_passed": 2,
+      "hidden_passed": 2,
+      "parse_or_policy_failures": 2,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 7,
+      "seconds": 31.88,
+      "paired": {
+        "n": 17,
+        "recovered": 0,
+        "regressed": 0,
+        "delta": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "preservation": 54,
+      "lost": [],
+      "ppl": 18.704505749614512
+    },
+    "shuffled": {
+      "complete": true,
+      "n": 17,
+      "initial_parse_or_policy_n": 6,
+      "initial_runtime_n": 11,
+      "repaired_initial_parse_or_policy": 0,
+      "repaired_initial_runtime": 1,
+      "passed": 1,
+      "visible_passed": 2,
+      "hidden_passed": 2,
+      "parse_or_policy_failures": 2,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 7,
+      "seconds": 31.27,
+      "paired": {
+        "n": 17,
+        "recovered": 0,
+        "regressed": 0,
+        "delta": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "preservation": 54,
+      "lost": [],
+      "ppl": 18.710275236175203
+    }
+  },
+  "gates": {
+    "teacher_prefix": false,
+    "teacher_executable": false,
+    "alignment_better_than_zero": true,
+    "student_plus_two": false,
+    "student_above_controls": false,
+    "student_paired_ci_positive": false,
+    "preservation_no_losses": false,
+    "perplexity_bound": true,
+    "exact_rescue": true,
+    "no_infrastructure_failures": true
+  },
+  "intervention_qualified": false,
+  "write": null,
+  "promote": false,
+  "sealed_test_opened": false,
+  "model_hashes_unchanged": true,
+  "runtime_s": 420.11,
+  "verdict": "Activation transfer rejected: teacher_prefix, teacher_executable, student_plus_two, student_above_controls, student_paired_ci_positive, preservation_no_losses. No weight patch was written or promoted.",
+  "scope": "Exposed development diagnostic; fixed visible/hidden assertion split does not establish semantic independence. Original models unchanged; no official benchmark or individual neuron claim."
+}

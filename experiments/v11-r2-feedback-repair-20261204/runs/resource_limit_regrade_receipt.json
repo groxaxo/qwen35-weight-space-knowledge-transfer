@@ -1,0 +1,73 @@
+{
+  "task_id": "oci-07aea088f7ebd124b7a8",
+  "saved_generation_sha256": "fc7cf27437f0091654d4bc4f2b71638d91404f00028bc25d9657d13c22f42b20",
+  "source_file_sha256": "f4c91a64d822c11e2c7a95e8bf71e6afa0fb61eaef9a9994bb5c24cfcc7eca6f",
+  "assessment": {
+    "id": "oci-07aea088f7ebd124b7a8",
+    "raw": "def even_numbers(start, end):\n    \"\"\"\n    Generator function yielding all even numbers from start to end (inclusive).\n    If start is not even, the generator begins with the next even number > start.\n    \"\"\"\n    if start < 0:\n        yield 0\n    elif start % 2 == 0:\n        yield start\n    else:\n        yield start + 1\n    while end >= start:\n        if end % 2 == 0:\n            yield end\n        end += 2",
+    "code": "def even_numbers(start, end):\n    \"\"\"\n    Generator function yielding all even numbers from start to end (inclusive).\n    If start is not even, the generator begins with the next even number > start.\n    \"\"\"\n    if start < 0:\n        yield 0\n    elif start % 2 == 0:\n        yield start\n    else:\n        yield start + 1\n    while end >= start:\n        if end % 2 == 0:\n            yield end\n        end += 2\n",
+    "visible_passed": false,
+    "hidden_passed": false,
+    "passed": false,
+    "visible_receipt": {
+      "passed": false,
+      "error": "Execution memory limit exceeded",
+      "resource_failure": "memory",
+      "output": "",
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "container_name": "distill-check-bc6177b646dc47fd",
+      "isolation": "network-none/read-only/unprivileged",
+      "limits": {
+        "memory_bytes": 536870912,
+        "cpus": 1,
+        "pids": 64,
+        "timeout_seconds": 20
+      },
+      "exit_code": 137,
+      "container_state": {
+        "available": true,
+        "OOMKilled": true,
+        "ExitCode": 137,
+        "Status": "exited",
+        "Error": ""
+      }
+    },
+    "hidden_receipt": {
+      "passed": false,
+      "error": "Execution memory limit exceeded",
+      "resource_failure": "memory",
+      "output": "",
+      "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+      "container_name": "distill-check-bf1eaf9a1e664f59",
+      "isolation": "network-none/read-only/unprivileged",
+      "limits": {
+        "memory_bytes": 536870912,
+        "cpus": 1,
+        "pids": 64,
+        "timeout_seconds": 20
+      },
+      "exit_code": 137,
+      "container_state": {
+        "available": true,
+        "OOMKilled": true,
+        "ExitCode": 137,
+        "Status": "exited",
+        "Error": ""
+      }
+    },
+    "error": "Execution memory limit exceeded",
+    "error_stage": "execution_memory_limit",
+    "hidden_error": "Execution memory limit exceeded",
+    "hidden_error_stage": "execution_memory_limit",
+    "infrastructure_failure": false,
+    "resource_failure": "memory",
+    "hidden_resource_failure": "memory",
+    "eligible_for_repair": true,
+    "fully_graded": true
+  },
+  "containers_removed": {
+    "visible_receipt": false,
+    "hidden_receipt": false
+  },
+  "gpu_used": false
+}

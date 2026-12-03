@@ -1,0 +1,282 @@
+[
+  {
+    "id": "oci-e84c51db72ce2810d435",
+    "group": "e84c51db72ce2810d435e6b7f498957e5a4c673bab45d41d3d4060d6d6fbcc08",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "3987803e2bf1027fe9ac9963d5a58f16",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of integers `numbers`. Your task is to compute the sum of all unique elements in the list. An element is considered unique if it appears exactly once in the list. For instance, in the list `[4, 5, 6, 4, 7, 8, 8, 9]`, the unique elements are `5`, `6`, `7`, and `9`, and their sum is `27`.\n\n**Input:**\n- A list of integers `numbers` (1 ≤ len(numbers) ≤ 10^5), where each integer is in the range [-10^9, 10^9].\n\n**Output:**\n- An integer representing the sum of all unique elements in the list.\n\n**Sample Input:**\n```\n[4, 5, 6, 4, 7, 8, 8, 9]\n```\n\n**Sample Output:**\n```\n27\n```",
+    "signature": "def sum_of_unique_elements(numbers)",
+    "tests": [
+      "\nassert sum_of_unique_elements([4, 5, 6, 4, 7, 8, 8, 9]) == 27\n",
+      "\nassert sum_of_unique_elements([1, 2, 3, 4, 5]) == 15\n",
+      "\nassert sum_of_unique_elements([10, 20, 10, 20, 30]) == 30\n",
+      "\nassert sum_of_unique_elements([1, 1, 1, 1, 1]) == 0\n",
+      "\nassert sum_of_unique_elements([]) == 0\n",
+      "\nassert sum_of_unique_elements([7]) == 7\n",
+      "\nassert sum_of_unique_elements([5, 5, 5, 5, 5, 6]) == 6\n",
+      "\nassert sum_of_unique_elements([1, 2, 2, 3, 4, 4, 5, 5, 6]) == 10\n",
+      "\nassert sum_of_unique_elements([100, 200, 300, 400, 500, 100, 200]) == 1200\n",
+      "\nassert sum_of_unique_elements([-1, -2, -3, -1, -2, -4]) == -7\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers `numbers`. Your task is to compute the sum of all unique elements in the list. An element is considered unique if it appears exactly once in the list. For instance, in the list `[4, 5, 6, 4, 7, 8, 8, 9]`, the unique elements are `5`, `6`, `7`, and `9`, and their sum is `27`.\n\n**Input:**\n- A list of integers `numbers` (1 ≤ len(numbers) ≤ 10^5), where each integer is in the range [-10^9, 10^9].\n\n**Output:**\n- An integer representing the sum of all unique elements in the list.\n\n**Sample Input:**\n```\n[4, 5, 6, 4, 7, 8, 8, 9]\n```\n\n**Sample Output:**\n```\n27\n```\n\nRequired interface:\ndef sum_of_unique_elements(numbers)\n\nExamples:\n\nassert sum_of_unique_elements([4, 5, 6, 4, 7, 8, 8, 9]) == 27\n\n\nassert sum_of_unique_elements([1, 2, 3, 4, 5]) == 15\n",
+    "good": "def sum_of_unique_elements(numbers):\n    from collections import Counter\n    \n    counts = Counter(numbers)\n    return sum(num for num, count in counts.items() if count == 1)\n",
+    "bad": "def sum_of_unique_elements(numbers):\n    \"\"\"\n    Compute the sum of all unique elements in the list.\n    \n    Parameters:\n        numbers (list[int]): A list of integers.\n        \n    Returns:\n        int: Sum of all unique elements.\n    \"\"\"\n    unique_sum = 0\n    seen = set()\n    for num in numbers:\n        if num not in seen:\n            seen.add(num)\n            unique_sum += num\n    return unique_sum\n"
+  },
+  {
+    "id": "oci-f342061adef23d42e55e",
+    "group": "f342061adef23d42e55ef17c2af3766202fd85d106fbe694aef11117078b8df5",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "78011a10613a21e492e106292399a10a",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of tuples, where each tuple consists of two elements: a key and a value. Your task is to implement a function that constructs a dictionary from these tuples. If a key appears more than once in the list, the value associated with the last occurrence of the key should be used in the resulting dictionary. The function should handle any hashable type as a key.\n\n**Input:**\n- A list of tuples, where each tuple contains two elements: a key and a value.\n\n**Output:**\n- A dictionary constructed from the list of tuples, with keys being unique and values updated according to the last occurrence of each key.\n\n**Sample Input:**\n```python\n[('a', 1), ('b', 2), ('a', 3), ('c', 4)]\n```\n\n**Sample Output:**\n```python\n{'a': 3, 'b': 2, 'c': 4}\n```",
+    "signature": "def tuples_to_dict(tuples_list)",
+    "tests": [
+      "\nassert tuples_to_dict([(\"a\", 1), (\"b\", 2), (\"c\", 3)]) == {\"a\": 1, \"b\": 2, \"c\": 3}\n",
+      "\nassert tuples_to_dict([(\"a\", 1), (\"a\", 2), (\"b\", 3)]) == {\"a\": 2, \"b\": 3}\n",
+      "\nassert tuples_to_dict([]) == {}\n",
+      "\nassert tuples_to_dict([(\"x\", 10), (\"y\", 20), (\"x\", 30), (\"z\", 40)]) == {\"x\": 30, \"y\": 20, \"z\": 40}\n",
+      "\nassert tuples_to_dict([(\"key\", \"value\"), (\"key\", \"new_value\")]) == {\"key\": \"new_value\"}\n",
+      "\nassert tuples_to_dict([(\"one\", 1), (\"two\", 2), (\"three\", 3), (\"two\", 22)]) == {\"one\": 1, \"two\": 22, \"three\": 3}\n",
+      "\nassert tuples_to_dict([(\"first\", \"first_value\"), (\"second\", \"second_value\"), (\"first\", \"updated_first_value\")]) == {\"first\": \"updated_first_value\", \"second\": \"second_value\"}\n",
+      "\nassert tuples_to_dict([(\"single\", \"single_value\")]) == {\"single\": \"single_value\"}\n",
+      "\nassert tuples_to_dict([(\"duplicate\", \"value\"), (\"duplicate\", \"value\"), (\"duplicate\", \"value\")]) == {\"duplicate\": \"value\"}\n",
+      "\nassert tuples_to_dict([(\"1\", \"one\"), (\"2\", \"two\"), (\"3\", \"three\"), (\"1\", \"uno\"), (\"2\", \"dos\")]) == {\"1\": \"uno\", \"2\": \"dos\", \"3\": \"three\"}\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of tuples, where each tuple consists of two elements: a key and a value. Your task is to implement a function that constructs a dictionary from these tuples. If a key appears more than once in the list, the value associated with the last occurrence of the key should be used in the resulting dictionary. The function should handle any hashable type as a key.\n\n**Input:**\n- A list of tuples, where each tuple contains two elements: a key and a value.\n\n**Output:**\n- A dictionary constructed from the list of tuples, with keys being unique and values updated according to the last occurrence of each key.\n\n**Sample Input:**\n```python\n[('a', 1), ('b', 2), ('a', 3), ('c', 4)]\n```\n\n**Sample Output:**\n```python\n{'a': 3, 'b': 2, 'c': 4}\n```\n\nRequired interface:\ndef tuples_to_dict(tuples_list)\n\nExamples:\n\nassert tuples_to_dict([(\"a\", 1), (\"b\", 2), (\"c\", 3)]) == {\"a\": 1, \"b\": 2, \"c\": 3}\n\n\nassert tuples_to_dict([(\"a\", 1), (\"a\", 2), (\"b\", 3)]) == {\"a\": 2, \"b\": 3}\n",
+    "good": "def tuples_to_dict(tuples_list):\n    \"\"\"\n    Constructs a dictionary from a list of (key, value) tuples.\n    If a key appears multiple times, the value from the last occurrence is used.\n    \n    Args:\n        tuples_list (list): A list of tuples, where each tuple contains a key and a value.\n        \n    Returns:\n        dict: A dictionary with unique keys and their corresponding values.\n    \"\"\"\n    return {key: value for key, value in tuples_list}\n",
+    "bad": "def tuples_to_dict(tuples_list):\n    \"\"\"\n    Construct a dictionary from a list of tuples, where the last occurrence of each key\n    determines the value.\n\n    Parameters:\n        tuples_list (list of tuples): List of (key, value) tuples.\n\n    Returns:\n        dict: Dictionary with unique keys and values from the last occurrence of each key.\n    \"\"\"\n    result = {}\n    for key, value in tuples_list:\n        if key not in result:\n            result[key] = value\n    return result\n"
+  },
+  {
+    "id": "oci-dca3bfc68c182720a2c9",
+    "group": "dca3bfc68c182720a2c99310274e35ca342fe37ee6c702c118af0e7663f55ec8",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "f244522628539998a89dca31b7d57849",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a nested dictionary and a target key. Your task is to implement a function that recursively traverses the dictionary and returns the value associated with the target key if it exists. The function should return the first value it encounters that matches the target key. If the target key is not found, the function should return `None`.\n\n**Sample Input:**\n```python\nnested_dict = {\n    'a': 1,\n    'b': {\n        'c': 2,\n        'd': {\n            'e': 3\n        }\n    },\n    'f': 4\n}\ntarget_key = 'e'\n```\n\n**Sample Output:**\n```\n3\n```",
+    "signature": "def find_value_in_nested_dict(nested_dict, target_key)",
+    "tests": [
+      "\nassert find_value_in_nested_dict({\"a\": 1, \"b\": {\"c\": 2}}, \"c\") == 2\n",
+      "\nassert find_value_in_nested_dict({\"x\": {\"y\": {\"z\": 3}}}, \"z\") == 3\n",
+      "\nassert find_value_in_nested_dict({\"a\": 1, \"b\": 2}, \"c\") == None\n",
+      "\nassert find_value_in_nested_dict({\"a\": {\"b\": {\"c\": {\"d\": 4}}}}, \"d\") == 4\n",
+      "\nassert find_value_in_nested_dict({}, \"a\") == None\n",
+      "\nassert find_value_in_nested_dict({\"a\": {\"b\": 2}, \"b\": 3}, \"b\") == 2\n",
+      "\nassert find_value_in_nested_dict({\"a\": 1, \"b\": {\"c\": {\"d\": {\"e\": 5}}}}, \"e\") == 5\n",
+      "\nassert find_value_in_nested_dict({\"a\": {\"b\": {\"c\": 2}}, \"c\": 3}, \"c\") == 2\n",
+      "\nassert find_value_in_nested_dict({\"a\": {\"b\": {\"c\": {\"d\": {\"e\": {\"f\": 6}}}}}}, \"f\") == 6\n",
+      "\nassert find_value_in_nested_dict({\"a\": 1, \"b\": {\"c\": {\"d\": {\"e\": {\"f\": {\"g\": 7}}}}}}, \"g\") == 7\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a nested dictionary and a target key. Your task is to implement a function that recursively traverses the dictionary and returns the value associated with the target key if it exists. The function should return the first value it encounters that matches the target key. If the target key is not found, the function should return `None`.\n\n**Sample Input:**\n```python\nnested_dict = {\n    'a': 1,\n    'b': {\n        'c': 2,\n        'd': {\n            'e': 3\n        }\n    },\n    'f': 4\n}\ntarget_key = 'e'\n```\n\n**Sample Output:**\n```\n3\n```\n\nRequired interface:\ndef find_value_in_nested_dict(nested_dict, target_key)\n\nExamples:\n\nassert find_value_in_nested_dict({\"a\": 1, \"b\": {\"c\": 2}}, \"c\") == 2\n\n\nassert find_value_in_nested_dict({\"x\": {\"y\": {\"z\": 3}}}, \"z\") == 3\n",
+    "good": "def find_value_in_nested_dict(nested_dict, target_key):\n    if not isinstance(nested_dict, dict):\n        return None\n\n    for key, value in nested_dict.items():\n        if key == target_key:\n            return value\n        elif isinstance(value, dict):\n            result = find_value_in_nested_dict(value, target_key)\n            if result is not None:\n                return result\n    return None\n",
+    "bad": "def find_value_in_nested_dict(nested_dict, target_key):\n    \"\"\"\n    Recursively traverse a nested dictionary and return the value associated \n    with the target key if it exists. If the target key is not found, return None.\n    \n    Parameters:\n    nested_dict (dict): The nested dictionary to traverse.\n    target_key (str): The key to search for in the dictionary.\n    \n    Returns:\n    int or None: The value of the target key or None if not found.\n    \"\"\"\n    if target_key not in nested_dict:\n        return None\n    \n    # Traverse the dictionary recursively\n    result = nested_dict[target_key]\n    return result\n"
+  },
+  {
+    "id": "oci-48aaf5f78068697f140a",
+    "group": "48aaf5f78068697f140a5fe12477126fba2c6392d068a884a1d47921f48ea2f4",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "2b4b0a9ab73568125204f9325c0f8623",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of strings. Your task is to implement a function that processes each string in the list by converting all characters to lowercase and removing any non-alphabetic characters. The function should return a new list containing the processed strings.\n\n**Input:**\n- A list of strings, where each string may contain alphabetic characters, digits, punctuation, and spaces.\n\n**Output:**\n- A list of strings, where each string consists only of lowercase alphabetic characters.\n\n**Sample Input:**\n```python\n[\"Hello, World!\", \"Python3.8\", \"Data-Science_101\"]\n```\n\n**Sample Output:**\n```python\n['helloworld', 'python', 'datascience']\n```",
+    "signature": "def process_strings(strings)",
+    "tests": [
+      "\nassert process_strings([\"Hello, World!\", \"Python3.8\", \"Data-Science_101\"]) == ['helloworld', 'python', 'datascience']\n",
+      "\nassert process_strings([\"123\", \"456\", \"789\"]) == ['', '', '']\n",
+      "\nassert process_strings([\"\", \" \", \"   \"]) == ['', '', '']\n",
+      "\nassert process_strings([\"HELLO\", \"WORLD\"]) == ['hello', 'world']\n",
+      "\nassert process_strings([\"Python!\", \"is@fun#\", \"100%\"]) == ['python', 'isfun', '']\n",
+      "\nassert process_strings([\"MixedCASE\", \"With-Symbols!\", \"Numbers123\"]) == ['mixedcase', 'withsymbols', 'numbers']\n",
+      "\nassert process_strings([\"a\", \"b\", \"c\"]) == ['a', 'b', 'c']\n",
+      "\nassert process_strings([\"A1\", \"B2\", \"C3\"]) == ['a', 'b', 'c']\n",
+      "\nassert process_strings([\"!@#\", \"$%^\", \"&*(\"]) == ['', '', '']\n",
+      "\nassert process_strings([\"Data-Science_101\", \"Machine-Learning_202\", \"AI_303\"]) == ['datascience', 'machinelearning', 'ai']\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of strings. Your task is to implement a function that processes each string in the list by converting all characters to lowercase and removing any non-alphabetic characters. The function should return a new list containing the processed strings.\n\n**Input:**\n- A list of strings, where each string may contain alphabetic characters, digits, punctuation, and spaces.\n\n**Output:**\n- A list of strings, where each string consists only of lowercase alphabetic characters.\n\n**Sample Input:**\n```python\n[\"Hello, World!\", \"Python3.8\", \"Data-Science_101\"]\n```\n\n**Sample Output:**\n```python\n['helloworld', 'python', 'datascience']\n```\n\nRequired interface:\ndef process_strings(strings)\n\nExamples:\n\nassert process_strings([\"Hello, World!\", \"Python3.8\", \"Data-Science_101\"]) == ['helloworld', 'python', 'datascience']\n\n\nassert process_strings([\"123\", \"456\", \"789\"]) == ['', '', '']\n",
+    "good": "def process_strings(strings):\n    \"\"\"\n    Processes each string in the input list by converting all characters to lowercase\n    and removing any non-alphabetic characters. Returns a new list containing the processed strings.\n    \n    Args:\n        strings (list of str): List of input strings.\n        \n    Returns:\n        list of str: List of processed strings containing only lowercase alphabetic characters.\n    \"\"\"\n    return [\"\".join(c.lower() for c in s if c.isalpha()) for s in strings]\n",
+    "bad": "def process_strings(strings):\n    \"\"\"\n    Process each string in the list by converting all characters to lowercase\n    and removing any non-alphabetic characters.\n    \n    Parameters:\n    strings (list of str): List of strings to process\n    \n    Returns:\n    list of str: List of processed strings\n    \"\"\"\n    return [s.lower() for s in strings if s]\n"
+  },
+  {
+    "id": "oci-ef78c56272bd2f31c7e9",
+    "group": "ef78c56272bd2f31c7e9cf46c3f38d729293aedb81f94fa3809dc3485ba29e3b",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "13a932f1f583c0da60fff1a4b4e8e346",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are tasked with implementing a function `find_primes_in_range(start, end)` that efficiently identifies all prime numbers within a specified range. The function should accept two integers, `start` and `end`, representing the inclusive bounds of the range. It should return a list of all prime numbers within this range. If the range is invalid (i.e., `start` is greater than `end`), the function should return an empty list.\n\n**Sample Input:**\n```\nstart = 10\nend = 30\n```\n\n**Sample Output:**\n```\n[11, 13, 17, 19, 23, 29]\n```\n\n**Constraints:**\n- `1 <= start <= 10^6`\n- `1 <= end <= 10^6`",
+    "signature": "def find_primes_in_range(start, end)",
+    "tests": [
+      "\nassert find_primes_in_range(10, 20) == [11, 13, 17, 19]\n",
+      "\nassert find_primes_in_range(1, 10) == [2, 3, 5, 7]\n",
+      "\nassert find_primes_in_range(20, 30) == [23, 29]\n",
+      "\nassert find_primes_in_range(0, 1) == []\n",
+      "\nassert find_primes_in_range(14, 16) == []\n",
+      "\nassert find_primes_in_range(2, 2) == [2]\n",
+      "\nassert find_primes_in_range(17, 17) == [17]\n",
+      "\nassert find_primes_in_range(30, 20) == []\n",
+      "\nassert find_primes_in_range(-5, 5) == [2, 3, 5]\n",
+      "\nassert find_primes_in_range(100, 110) == [101, 103, 107, 109]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function `find_primes_in_range(start, end)` that efficiently identifies all prime numbers within a specified range. The function should accept two integers, `start` and `end`, representing the inclusive bounds of the range. It should return a list of all prime numbers within this range. If the range is invalid (i.e., `start` is greater than `end`), the function should return an empty list.\n\n**Sample Input:**\n```\nstart = 10\nend = 30\n```\n\n**Sample Output:**\n```\n[11, 13, 17, 19, 23, 29]\n```\n\n**Constraints:**\n- `1 <= start <= 10^6`\n- `1 <= end <= 10^6`\n\nRequired interface:\ndef find_primes_in_range(start, end)\n\nExamples:\n\nassert find_primes_in_range(10, 20) == [11, 13, 17, 19]\n\n\nassert find_primes_in_range(1, 10) == [2, 3, 5, 7]\n",
+    "good": "def find_primes_in_range(start, end):\n    if start > end:\n        return []\n\n    # Ensure start is at least 2 for prime checking\n    if start < 2:\n        start = 2\n\n    # If the range is entirely below 2, return empty list\n    if end < 2:\n        return []\n\n    # Use Sieve of Eratosthenes up to end\n    limit = end\n    sieve = [True] * (limit + 1)\n    sieve[0] = sieve[1] = False\n\n    p = 2\n    while p * p <= limit:\n        if sieve[p]:\n            for multiple in range(p * p, limit + 1, p):\n                sieve[multiple] = False\n        p += 1\n\n    # Collect primes in the requested range [start, end]\n    return [i for i in range(start, end + 1) if sieve[i]]\n",
+    "bad": "def find_primes_in_range(start, end):\n    \"\"\"\n    Find all prime numbers in the inclusive range [start, end].\n    \n    Parameters:\n    start (int): The lower bound of the range (inclusive)\n    end (int): The upper bound of the range (inclusive)\n    \n    Returns:\n    list: A list of all prime numbers in [start, end]\n    \n    Raises:\n    ValueError: If start > end\n    \"\"\"\n    if start > end:\n        return []\n    \n    # Iterate from start to end\n    for i in range(start, end + 1):\n        is_prime = True\n        # Check for divisibility from 2 up to sqrt(i)\n        if i < 2:\n            continue\n        if i % 2 == 0:\n            continue\n        for j in range(3, int(i**0.5) + 1, 2):\n            if i % j == 0:\n                is_prime = False\n                break\n        if is_prime:\n            yield i\n"
+  },
+  {
+    "id": "oci-4f0a05126046c1fd48f2",
+    "group": "4f0a05126046c1fd48f2774bbd1e53f593e6b44610046067040b4220b3196d97",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "41596e7188d759a6feffee5ee9534b81",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "In a graphics programming competition, you are tasked with creating a function to generate random colors for a digital art project. Implement a Python function `generate_random_color` that returns a random color in the RGB color model as a tuple of three integers, each ranging from 0 to 255. Use the `random` module to generate these integers. Your function should be able to produce different colors each time it is called.\n\n**Sample Input:**\n```\n# No input is required for this function.\n```\n\n**Sample Output:**\n```\n(123, 45, 67)  # Example output; actual output may vary.\n```",
+    "signature": "def generate_random_color()",
+    "tests": [
+      "\nassert isinstance(generate_random_color(), tuple)\n",
+      "\nassert len(generate_random_color()) == 3\n",
+      "\nassert all(isinstance(x, int) for x in generate_random_color())\n",
+      "\nassert all(0 <= x <= 255 for x in generate_random_color())\n",
+      "\nassert generate_random_color() != generate_random_color()\n",
+      "\nassert generate_random_color() != (0, 0, 0) or generate_random_color() != (255, 255, 255)\n",
+      "\nassert generate_random_color() != (128, 128, 128)\n",
+      "\nassert generate_random_color() != (255, 0, 0) or generate_random_color() != (0, 255, 0) or generate_random_color() != (0, 0, 255)\n",
+      "\nassert generate_random_color() != (255, 255, 0) or generate_random_color() != (0, 255, 255) or generate_random_color() != (255, 0, 255)\n",
+      "\nassert generate_random_color() != (192, 192, 192)\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nIn a graphics programming competition, you are tasked with creating a function to generate random colors for a digital art project. Implement a Python function `generate_random_color` that returns a random color in the RGB color model as a tuple of three integers, each ranging from 0 to 255. Use the `random` module to generate these integers. Your function should be able to produce different colors each time it is called.\n\n**Sample Input:**\n```\n# No input is required for this function.\n```\n\n**Sample Output:**\n```\n(123, 45, 67)  # Example output; actual output may vary.\n```\n\nRequired interface:\ndef generate_random_color()\n\nExamples:\n\nassert isinstance(generate_random_color(), tuple)\n\n\nassert len(generate_random_color()) == 3\n",
+    "good": "import random\n\ndef generate_random_color():\n    return (random.randint(0, 255), random.randint(0, 255), random.randint(0, 255))\n",
+    "bad": "import random\n\ndef generate_random_color() -> tuple[int, int, int]:\n    \"\"\"\n    Generate a random RGB color as a tuple of three integers, each ranging from 0 to 255.\n    \n    Parameters:\n    None\n    \n    Returns:\n    tuple[int, int, int]: A random RGB color tuple\n    \n    Raises:\n    ValueError: If the function is called without arguments\n    \"\"\"\n    if len(generate_random_color()) == 0:\n        raise ValueError(\"Function requires no arguments\")\n    \n    r = random.randint(0, 255)\n    g = random.randint(0, 255)\n    b = random.randint(0, 255)\n    \n    return (r, g, b)\n"
+  },
+  {
+    "id": "oci-e6f8c8ccc0f45a39bf3b",
+    "group": "e6f8c8ccc0f45a39bf3beee7a9ba9b4a2a4be6f04940e9275d97818442675bb4",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "c7278501bfc29bcd16881cc78ae0f7bd",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are tasked with implementing a function `calculate_circle_area(radius)` that computes the area of a circle given its radius. The area should be calculated using the formula `area = π * radius^2`. Utilize the `math` module to obtain the value of π. Your function should handle the following test cases:\n\n- **Sample Input 1:** `calculate_circle_area(0)`\n  - **Sample Output 1:** `0.0`\n- **Sample Input 2:** `calculate_circle_area(1)`\n  - **Sample Output 2:** `3.141592653589793`\n- **Sample Input 3:** `calculate_circle_area(2.5)`\n  - **Sample Output 3:** `19.634954084936208`",
+    "signature": "def calculate_circle_area(radius)",
+    "tests": [
+      "\nassert calculate_circle_area(0) == 0.0\n",
+      "\nassert calculate_circle_area(1) == math.pi\n",
+      "\nassert calculate_circle_area(2.5) == math.pi * 2.5 ** 2\n",
+      "\nassert calculate_circle_area(10) == math.pi * 10 ** 2\n",
+      "\nassert calculate_circle_area(0.5) == math.pi * 0.5 ** 2\n",
+      "\nassert calculate_circle_area(100) == math.pi * 100 ** 2\n",
+      "\nassert calculate_circle_area(1.5) == math.pi * 1.5 ** 2\n",
+      "\nassert calculate_circle_area(2) == math.pi * 2 ** 2\n",
+      "\nassert calculate_circle_area(0.1) == math.pi * 0.1 ** 2\n",
+      "\nassert calculate_circle_area(5.5) == math.pi * 5.5 ** 2\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function `calculate_circle_area(radius)` that computes the area of a circle given its radius. The area should be calculated using the formula `area = π * radius^2`. Utilize the `math` module to obtain the value of π. Your function should handle the following test cases:\n\n- **Sample Input 1:** `calculate_circle_area(0)`\n  - **Sample Output 1:** `0.0`\n- **Sample Input 2:** `calculate_circle_area(1)`\n  - **Sample Output 2:** `3.141592653589793`\n- **Sample Input 3:** `calculate_circle_area(2.5)`\n  - **Sample Output 3:** `19.634954084936208`\n\nRequired interface:\ndef calculate_circle_area(radius)\n\nExamples:\n\nassert calculate_circle_area(0) == 0.0\n\n\nassert calculate_circle_area(1) == math.pi\n",
+    "good": "import math\n\ndef calculate_circle_area(radius):\n    return math.pi * radius ** 2\n",
+    "bad": "import math\n\ndef calculate_circle_area(radius) -> float:\n    \"\"\"\n    Compute the area of a circle given its radius.\n    \n    Formula: area = π * radius^2\n    Uses the math.pi constant.\n    \n    Parameters:\n        radius (float): The radius of the circle.\n    \n    Returns:\n        float: The calculated area.\n    \n    Raises:\n        ValueError: If radius is not a number.\n    \"\"\"\n    if not isinstance(radius, (int, float)):\n        raise ValueError(\"Radius must be a number\")\n    \n    return math.pi * radius * radius\n"
+  },
+  {
+    "id": "oci-ed3623ee65e43717e781",
+    "group": "ed3623ee65e43717e781a5fa1d88cde78824736dbd2a41406c0aed923bc3eb41",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "263305dac49ecdfd8f2b366ed0a16569",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a dataset `data` representing a list of employees, their departments, and the projects they are working on. Each entry in the dataset is a dictionary with the following keys: `employee_id`, `employee_name`, `department_id`, `department_name`, `project_id`, and `project_name`. Your task is to implement a function `get_employee_project_count` that returns a dictionary where each key is an employee's name and the corresponding value is the count of unique projects that employee is involved in.\n\n**Input:**\n- A list of dictionaries, `data`, where each dictionary contains the keys `employee_id`, `employee_name`, `department_id`, `department_name`, `project_id`, and `project_name`.\n\n**Output:**\n- A dictionary where each key is an employee's name and the value is the number of unique projects they are working on.\n\n**Sample Input:**\n```python\ndata = [\n    {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'},\n    {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'},\n    {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 203, 'project_name': 'Payroll'},\n    {'employee_id': 3, 'employee_name': 'Charlie', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'},\n    {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 204, 'project_name': 'ProductB'}\n]\n```\n\n**Sample Output:**\n```python\n{'Alice': 2, 'Bob': 2, 'Charlie': 1}\n```",
+    "signature": "def get_employee_project_count(data)",
+    "tests": [
+      "\nassert get_employee_project_count([]) == {}\n",
+      "\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}]) == {'Alice': 1}\n",
+      "\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}, {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}]) == {'Alice': 1}\n",
+      "\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}, {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'}]) == {'Alice': 1, 'Bob': 1}\n",
+      "\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}, {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 202, 'project_name': 'Payroll'}]) == {'Alice': 2}\n",
+      "\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}, {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'}, {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 203, 'project_name': 'ProductB'}, {'employee_id': 3, 'employee_name': 'Charlie', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'}]) == {'Alice': 1, 'Bob': 2, 'Charlie': 1}\n",
+      "\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}, {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'}, {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'}, {'employee_id': 3, 'employee_name': 'Charlie', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'}]) == {'Alice': 1, 'Bob': 1, 'Charlie': 1}\n",
+      "\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}, {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'}, {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 203, 'project_name': 'ProductB'}, {'employee_id': 3, 'employee_name': 'Charlie', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'}, {'employee_id': 3, 'employee_name': 'Charlie', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 204, 'project_name': 'ProductC'}]) == {'Alice': 1, 'Bob': 2, 'Charlie': 2}\n",
+      "\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}, {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'}, {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 203, 'project_name': 'ProductB'}, {'employee_id': 3, 'employee_name': 'Charlie', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'}, {'employee_id': 3, 'employee_name': 'Charlie', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 204, 'project_name': 'ProductC'}, {'employee_id': 4, 'employee_name': 'David', 'department_id': 103, 'department_name': 'Marketing', 'project_id': 205, 'project_name': 'CampaignA'}]) == {'Alice': 1, 'Bob': 2, 'Charlie': 2, 'David': 1}\n",
+      "\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}, {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 202, 'project_name': 'Payroll'}, {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 203, 'project_name': 'Recruitment'}, {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 204, 'project_name': 'Training'}, {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 205, 'project_name': 'Benefits'}]) == {'Alice': 5}\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a dataset `data` representing a list of employees, their departments, and the projects they are working on. Each entry in the dataset is a dictionary with the following keys: `employee_id`, `employee_name`, `department_id`, `department_name`, `project_id`, and `project_name`. Your task is to implement a function `get_employee_project_count` that returns a dictionary where each key is an employee's name and the corresponding value is the count of unique projects that employee is involved in.\n\n**Input:**\n- A list of dictionaries, `data`, where each dictionary contains the keys `employee_id`, `employee_name`, `department_id`, `department_name`, `project_id`, and `project_name`.\n\n**Output:**\n- A dictionary where each key is an employee's name and the value is the number of unique projects they are working on.\n\n**Sample Input:**\n```python\ndata = [\n    {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'},\n    {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'},\n    {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 203, 'project_name': 'Payroll'},\n    {'employee_id': 3, 'employee_name': 'Charlie', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'},\n    {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 204, 'project_name': 'ProductB'}\n]\n```\n\n**Sample Output:**\n```python\n{'Alice': 2, 'Bob': 2, 'Charlie': 1}\n```\n\nRequired interface:\ndef get_employee_project_count(data)\n\nExamples:\n\nassert get_employee_project_count([]) == {}\n\n\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}]) == {'Alice': 1}\n",
+    "good": "def get_employee_project_count(data):\n    \"\"\"\n    Returns a dictionary where each key is an employee's name and the value is the count \n    of unique projects that employee is involved in.\n    \n    Args:\n        data (list): List of dictionaries containing employee and project information.\n        \n    Returns:\n        dict: Mapping of employee names to their unique project counts.\n    \"\"\"\n    employee_projects = {}\n    \n    for entry in data:\n        employee_name = entry.get('employee_name')\n        project_name = entry.get('project_name')\n        \n        if employee_name is None or project_name is None:\n            continue\n            \n        if employee_name not in employee_projects:\n            employee_projects[employee_name] = set()\n        \n        employee_projects[employee_name].add(project_name)\n    \n    return {employee: len(projects) for employee, projects in employee_projects.items()}\n",
+    "bad": "def get_employee_project_count(data):\n    \"\"\"\n    Returns a dictionary mapping employee names to the count of unique projects they are involved in.\n    \n    Parameters:\n    data (list of dicts): List of employee data dictionaries.\n    \n    Returns:\n    dict: Dictionary mapping employee names to the count of unique projects.\n    \n    Raises:\n    ValueError: If data is empty or contains invalid entries.\n    \"\"\"\n    if not data:\n        return {}\n    \n    # Check for invalid entries\n    for entry in data:\n        required_keys = {'employee_id', 'employee_name', 'project_id'}\n        if not all(key in entry for key in required_keys):\n            raise ValueError(f\"Invalid entry: {entry}\")\n    \n    # Count unique projects per employee\n    result = {}\n    for entry in data:\n        employee_name = entry['employee_name']\n        project_ids = set(entry['project_id'])\n        result[employee_name] = len(project_ids)\n    \n    return result\n"
+  },
+  {
+    "id": "oci-9b714c27e3e49e8515ea",
+    "group": "9b714c27e3e49e8515ea83c51f18b8af239e44d2cb8ced4c709ddf3fde0d7b30",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "fd1fdd78d02c492840da9b72f000675f",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of tasks and a list of integer arguments. Each task is represented as a function that takes a single integer as input. Your goal is to apply each function from the tasks list to the corresponding integer in the arguments list and return the results as a list.\n\n**Input:**\n- A list of functions `tasks`, where each function takes an integer as an argument.\n- A list of integers `args`, representing the arguments for the corresponding functions in `tasks`.\n\n**Output:**\n- A list of results after applying each function in `tasks` to the corresponding integer in `args`.\n\n**Sample Input:**\n```python\ntasks = [square, increment, halve]\nargs = [4, 3, 10]\n```\n\n**Sample Output:**\n```\n[16, 4, 5.0]\n```",
+    "signature": "def execute_tasks(tasks, args)",
+    "tests": [
+      "\nassert execute_tasks([lambda x: x + 1], [0]) == [1]\n",
+      "\nassert execute_tasks([lambda x: x * 2, lambda x: x - 1], [3, 5]) == [6, 4]\n",
+      "\nassert execute_tasks([lambda x: x ** 2, lambda x: x // 2], [2, 8]) == [4, 4]\n",
+      "\nassert execute_tasks([lambda x: x % 3, lambda x: x + 10], [9, 1]) == [0, 11]\n",
+      "\nassert execute_tasks([], []) == []\n",
+      "\nassert execute_tasks([lambda x: x * x, lambda x: x * x, lambda x: x * x], [1, 2, 3]) == [1, 4, 9]\n",
+      "\nassert execute_tasks([lambda x: x - 5, lambda x: x + 5], [10, 0]) == [5, 5]\n",
+      "\nassert execute_tasks([lambda x: x / 2, lambda x: x * 3], [8, 4]) == [4.0, 12]\n",
+      "\nassert execute_tasks([lambda x: x ** 0.5, lambda x: x ** 3], [9, 2]) == [3.0, 8]\n",
+      "\nassert execute_tasks([lambda x: x * 0, lambda x: x + 0], [5, 5]) == [0, 5]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of tasks and a list of integer arguments. Each task is represented as a function that takes a single integer as input. Your goal is to apply each function from the tasks list to the corresponding integer in the arguments list and return the results as a list.\n\n**Input:**\n- A list of functions `tasks`, where each function takes an integer as an argument.\n- A list of integers `args`, representing the arguments for the corresponding functions in `tasks`.\n\n**Output:**\n- A list of results after applying each function in `tasks` to the corresponding integer in `args`.\n\n**Sample Input:**\n```python\ntasks = [square, increment, halve]\nargs = [4, 3, 10]\n```\n\n**Sample Output:**\n```\n[16, 4, 5.0]\n```\n\nRequired interface:\ndef execute_tasks(tasks, args)\n\nExamples:\n\nassert execute_tasks([lambda x: x + 1], [0]) == [1]\n\n\nassert execute_tasks([lambda x: x * 2, lambda x: x - 1], [3, 5]) == [6, 4]\n",
+    "good": "def execute_tasks(tasks, args):\n    return [task(arg) for task, arg in zip(tasks, args)]\n",
+    "bad": "def execute_tasks(tasks, args):\n    \"\"\"\n    Apply each function from the tasks list to the corresponding integer in the args list.\n    \n    Parameters:\n    tasks (list): List of functions that take an integer as input\n    args (list): List of integers corresponding to the arguments in tasks\n    \n    Returns:\n    list: List of results after applying each function to the corresponding integer\n    \"\"\"\n    results = []\n    for task in tasks:\n        result = task(*args)\n        results.append(result)\n    return results\n"
+  },
+  {
+    "id": "oci-f291ab28725340f61a90",
+    "group": "f291ab28725340f61a9062e92c15b402749fa155d55499e8be79b0e4422defba",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "37f068e4cf679009184bbedd61a37dcb",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given an array of integers, `numbers`, and a target integer, `target`. Your task is to find two distinct integers in the array that sum up to the target value. If such a pair exists, return them as a tuple `(a, b)` where `a` and `b` are the integers from the array. If no such pair exists, return `None`.\n\n**Constraints:**\n- The array `numbers` will contain between 1 and 10^4 integers.\n- Each integer in `numbers` will be between -10^5 and 10^5.\n- The target will be between -2 * 10^5 and 2 * 10^5.\n\n**Sample Input:**\n```\nnumbers = [1, 2, 3, 4, 5]\ntarget = 9\n```\n\n**Sample Output:**\n```\n(4, 5)\n```",
+    "signature": "def find_pair_with_sum(numbers, target)",
+    "tests": [
+      "\nassert find_pair_with_sum([1, 2, 3, 4, 5], 9) == (4, 5)\n",
+      "\nassert find_pair_with_sum([1, 2, 3, 4, 5], 10) == None\n",
+      "\nassert find_pair_with_sum([10, 15, 3, 7], 17) == (10, 7)\n",
+      "\nassert find_pair_with_sum([1, 2, 3, 4, 5], 8) == (3, 5)\n",
+      "\nassert find_pair_with_sum([1, 2, 3, 4, 5], 3) == (1, 2)\n",
+      "\nassert find_pair_with_sum([], 0) == None\n",
+      "\nassert find_pair_with_sum([0, 0], 0) == (0, 0)\n",
+      "\nassert find_pair_with_sum([-1, -2, -3, -4, -5], -8) == (-3, -5)\n",
+      "\nassert find_pair_with_sum([1, 2, 3, 4, 5], 1) == None\n",
+      "\nassert find_pair_with_sum([5, 5, 5, 5, 5], 10) == (5, 5)\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given an array of integers, `numbers`, and a target integer, `target`. Your task is to find two distinct integers in the array that sum up to the target value. If such a pair exists, return them as a tuple `(a, b)` where `a` and `b` are the integers from the array. If no such pair exists, return `None`.\n\n**Constraints:**\n- The array `numbers` will contain between 1 and 10^4 integers.\n- Each integer in `numbers` will be between -10^5 and 10^5.\n- The target will be between -2 * 10^5 and 2 * 10^5.\n\n**Sample Input:**\n```\nnumbers = [1, 2, 3, 4, 5]\ntarget = 9\n```\n\n**Sample Output:**\n```\n(4, 5)\n```\n\nRequired interface:\ndef find_pair_with_sum(numbers, target)\n\nExamples:\n\nassert find_pair_with_sum([1, 2, 3, 4, 5], 9) == (4, 5)\n\n\nassert find_pair_with_sum([1, 2, 3, 4, 5], 10) == None\n",
+    "good": "def find_pair_with_sum(numbers, target):\n    seen = set()\n    for num in numbers:\n        complement = target - num\n        if complement in seen:\n            return (complement, num)\n        seen.add(num)\n    return None\n",
+    "bad": "def find_pair_with_sum(numbers, target):\n    \"\"\"\n    Find two distinct integers in the array that sum up to the target value.\n    \n    Parameters:\n    numbers (list of int): Array of integers\n    target (int): Target sum\n    \n    Returns:\n    tuple of int or None: Pair (a, b) if found, None otherwise\n    \"\"\"\n    # Sort the array to allow O(n) two-pointer approach\n    numbers.sort()\n    \n    # Two-pointer approach:\n    # Left pointer starts at the beginning, right pointer at the end\n    left, right = 0, len(numbers) - 1\n    \n    while left < right:\n        current_sum = numbers[left] + numbers[right]\n        \n        if current_sum == target:\n            return (numbers[left], numbers[right])\n        \n        elif current_sum < target:\n            # Need a larger sum, move left pointer right\n            left += 1\n        else:\n            # Need smaller sum, move right pointer left\n            right -= 1\n    \n    return None\n"
+  }
+]

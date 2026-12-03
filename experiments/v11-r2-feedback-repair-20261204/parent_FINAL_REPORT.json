@@ -1,0 +1,270 @@
+{
+  "complete": true,
+  "teacher": {
+    "selected": {
+      "teacher_layer": 11,
+      "student_layer": 7,
+      "kind": "mixer",
+      "dose": 0.5,
+      "fit_gain": 0.001946479082107544,
+      "fit_vs_random": 0.0016763359308242798,
+      "norm": 0.31645113229751587
+    },
+    "fit_candidates": [
+      {
+        "teacher_layer": 11,
+        "student_layer": 7,
+        "kind": "mlp",
+        "dose": 0.5,
+        "fit_gain": 0.004960551857948303,
+        "fit_vs_random": 0.0008136071264743805,
+        "norm": 0.31126970052719116
+      },
+      {
+        "teacher_layer": 11,
+        "student_layer": 7,
+        "kind": "mlp",
+        "dose": 1.0,
+        "fit_gain": 0.004870045930147171,
+        "fit_vs_random": -0.007267747074365616,
+        "norm": 0.31126970052719116
+      },
+      {
+        "teacher_layer": 11,
+        "student_layer": 7,
+        "kind": "mixer",
+        "dose": 0.5,
+        "fit_gain": 0.001946479082107544,
+        "fit_vs_random": 0.0016763359308242798,
+        "norm": 0.31645113229751587
+      },
+      {
+        "teacher_layer": 11,
+        "student_layer": 7,
+        "kind": "mixer",
+        "dose": 1.0,
+        "fit_gain": -0.0026286356151103973,
+        "fit_vs_random": -0.0042303502559661865,
+        "norm": 0.31645113229751587
+      },
+      {
+        "teacher_layer": 19,
+        "student_layer": 15,
+        "kind": "mlp",
+        "dose": 0.5,
+        "fit_gain": 0.002361070364713669,
+        "fit_vs_random": 0.0003165341913700104,
+        "norm": 1.2351709604263306
+      },
+      {
+        "teacher_layer": 19,
+        "student_layer": 15,
+        "kind": "mlp",
+        "dose": 1.0,
+        "fit_gain": 0.0017092972993850708,
+        "fit_vs_random": -0.0023889057338237762,
+        "norm": 1.2351709604263306
+      },
+      {
+        "teacher_layer": 19,
+        "student_layer": 15,
+        "kind": "mixer",
+        "dose": 0.5,
+        "fit_gain": -0.0011263377964496613,
+        "fit_vs_random": -0.01029333844780922,
+        "norm": 0.8069508671760559
+      },
+      {
+        "teacher_layer": 19,
+        "student_layer": 15,
+        "kind": "mixer",
+        "dose": 1.0,
+        "fit_gain": -0.008956581354141235,
+        "fit_vs_random": -0.028236180543899536,
+        "norm": 0.8069508671760559
+      },
+      {
+        "teacher_layer": 27,
+        "student_layer": 19,
+        "kind": "mlp",
+        "dose": 0.5,
+        "fit_gain": 2.1755695343017578e-05,
+        "fit_vs_random": 0.010075725615024567,
+        "norm": 1.5368088483810425
+      },
+      {
+        "teacher_layer": 27,
+        "student_layer": 19,
+        "kind": "mlp",
+        "dose": 1.0,
+        "fit_gain": -0.002351514995098114,
+        "fit_vs_random": 0.016306981444358826,
+        "norm": 1.5368088483810425
+      },
+      {
+        "teacher_layer": 27,
+        "student_layer": 19,
+        "kind": "mixer",
+        "dose": 0.5,
+        "fit_gain": 0.000910293310880661,
+        "fit_vs_random": -0.005438558757305145,
+        "norm": 1.3223727941513062
+      },
+      {
+        "teacher_layer": 27,
+        "student_layer": 19,
+        "kind": "mixer",
+        "dose": 1.0,
+        "fit_gain": 0.0023104585707187653,
+        "fit_vs_random": -0.007210522890090942,
+        "norm": 1.3223727941513062
+      }
+    ],
+    "holdout_gain": {
+      "mean": -0.001586782932281494,
+      "ci95": [
+        -0.010997967422008514,
+        0.008774538338184357
+      ],
+      "n": 10
+    },
+    "holdout_vs_random": {
+      "mean": 0.0010721206665039063,
+      "ci95": [
+        -0.008313722610473633,
+        0.008822210133075718
+      ],
+      "n": 10
+    },
+    "prefix_gate": false,
+    "heldout_task_ids": [
+      "oci-e84c51db72ce2810d435",
+      "oci-f342061adef23d42e55e",
+      "oci-dca3bfc68c182720a2c9",
+      "oci-48aaf5f78068697f140a",
+      "oci-ef78c56272bd2f31c7e9",
+      "oci-4f0a05126046c1fd48f2",
+      "oci-e6f8c8ccc0f45a39bf3b",
+      "oci-ed3623ee65e43717e781",
+      "oci-9b714c27e3e49e8515ea",
+      "oci-f291ab28725340f61a90"
+    ],
+    "base_ce": [
+      1.9429268836975098,
+      1.5595026016235352,
+      1.1430400609970093,
+      1.2822588682174683,
+      1.3397440910339355,
+      1.144549012184143,
+      1.2993725538253784,
+      1.3667892217636108,
+      1.2192729711532593,
+      1.2097307443618774
+    ],
+    "intervention_ce": [
+      1.958737850189209,
+      1.5895284414291382,
+      1.153411626815796,
+      1.2718238830566406,
+      1.3506470918655396,
+      1.1450179815292358,
+      1.2993501424789429,
+      1.3353732824325562,
+      1.2198925018310547,
+      1.1992720365524292
+    ],
+    "random_ce": [
+      1.9252573251724243,
+      1.5893582105636597,
+      1.148241400718689,
+      1.2816942930221558,
+      1.3552579879760742,
+      1.1497447490692139,
+      1.306492805480957,
+      1.357918381690979,
+      1.2138372659683228,
+      1.2059736251831055
+    ],
+    "scope": "training-only correct-solution prefixes; clean/buggy prompt contrast; not an executable gain or isolated circuit proof"
+  },
+  "alignment": {
+    "relative_error": 1.0513919591903687,
+    "mean_cosine": 0.29208502173423767,
+    "ridge": 0.0004507055971771479,
+    "fit_tokens": 384,
+    "holdout_tokens": 120,
+    "mapped_norm": 0.0924457311630249
+  },
+  "dev": {
+    "base": 0,
+    "total": 14,
+    "base_preservation": 54,
+    "base_ppl": 18.70680637661405,
+    "arms": {
+      "functional": {
+        "passed": 0,
+        "total": 14,
+        "paired": {
+          "recovered": 0,
+          "regressed": 0,
+          "delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "preservation": 53,
+        "lost": [
+          "val_ctrl_15"
+        ],
+        "ppl": 18.679762067316712
+      },
+      "native": {
+        "passed": 0,
+        "total": 14,
+        "paired": {
+          "recovered": 0,
+          "regressed": 0,
+          "delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "preservation": 53,
+        "lost": [
+          "val_ctrl_15"
+        ],
+        "ppl": 18.68204855201676
+      },
+      "random": {
+        "passed": 0,
+        "total": 14,
+        "paired": {
+          "recovered": 0,
+          "regressed": 0,
+          "delta": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "preservation": 54,
+        "lost": [],
+        "ppl": 18.71646909632695
+      }
+    }
+  },
+  "intervention_qualified": false,
+  "write": null,
+  "final": null,
+  "sealed_test_opened": false,
+  "promote": false,
+  "rescue": {
+    "exact": 8,
+    "n": 8
+  },
+  "model_hashes_unchanged": true,
+  "runtime_s": 237.38,
+  "scope": "Paired same-task correct/failed proposal contexts; no reference code at repair inference; old source training pool fresh ID holdouts, not official benchmark split; narrow function repair diagnostic; teacher prefix likelihood gate, not executable teacher causality. Preservation intervention applies to all prompts including generic text, diagnostic conservative."
+}

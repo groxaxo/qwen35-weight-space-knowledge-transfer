@@ -1,0 +1,23 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "visible_devices": "GPU-89c6bfdc-6f42-d312-de77-a9fb1ae370d8",
+  "protocol_sha256": "52c00959d52dd501b48db042044386e28a62ea5f14d228015797462539dfafb8",
+  "source_sha256": {
+    "run_v11_r2.py": "dc6a0bc82c59b9171e410e4fce8b03801d718c038e3532decb1c4d4da23ad0b4",
+    "feedback_tools.py": "91a96d9454fff702fb2417a37e908678f361bf341ed9a52d83a48bca76cb8e90",
+    "pilot_common.py": "b95de3b91f84bffd796bd19362ea1874090e765efcbd1e8b92ea6c7d504a38a7",
+    "parent_run_v11.py": "736111db07d6ee9228c880a5fe1c47f56078b58fbcb3a1e05d49c9fd0dedebf3",
+    "sandbox.py": "961c49adcbff4d44a06d56c429d9bf291f90b8409a8969e9511d1566c19bc68b"
+  },
+  "model_hashes": {
+    "student": {
+      "model.safetensors-00001-of-00001.safetensors": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+    },
+    "teacher": {
+      "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+    }
+  },
+  "torch": "2.13.0+cu130",
+  "started_unix": 1796331386.699406
+}

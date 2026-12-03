@@ -27,6 +27,24 @@ A controlled negative-result pilot extends the successful V5 factual writer to t
 - [Reproduction instructions, source, and frozen evidence](experiments/v6-causal-coding-neuron-transfer-20261203/README.md)
 - [Earlier 1,000-fact scale-up failure](experiments/v6-causal-coding-neuron-transfer-20261203/RESULTS_1000.md)
 
+## V11-r2 feedback repair and controlled transfer (December 4, 2026)
+
+The corrected repair diagnostic uses 17 previously exposed, visibly failing candidates, with three visible assertions and seven withheld assertions per task. It fixes missing execution feedback, answer-containing calibration prompts, task/scorer conflicts, and resource-limit classification. All 68 saved outputs from the four baseline arms were retained exactly after a confirmed container OOM and regraded without regeneration.
+
+| Condition | Repairs passing all ten tests |
+|:--|--:|
+| Original 0.8B with feedback | 1/17 |
+| V5 repair, with or without execution feedback | 1/17 |
+| V5 fresh implementation without the faulty-code anchor | 4/17 |
+| 4B teacher with feedback | 16/17 |
+| Mapped, native, random, or shuffled activation intervention | 1/17 each |
+
+**Transfer was rejected.** The selected teacher intervention also failed to improve executable accuracy on its nine held-out calibration tasks (6/9 with no intervention, the selected direction, or random control). No weight patch was written or promoted, and the original V11 final-test set remained unopened. Fresh implementation recovered three additional development cases, but its paired 95% interval includes zero; this is a prompting diagnostic, not evidence of transferred coding capability. V5 remains the selected factual reference.
+
+- [V11-r2 results and interpretation](experiments/v11-r2-feedback-repair-20261204/RESULTS.md)
+- [Protocol, reproduction and recovery provenance](experiments/v11-r2-feedback-repair-20261204/README.md)
+- [Complete machine-readable report](experiments/v11-r2-feedback-repair-20261204/runs/FINAL_REPORT.json)
+
 ## Where to begin
 
 - [Measured results, failures and regressions](RESULTS.md)

@@ -1,0 +1,898 @@
+[
+  {
+    "id": "oci-63f1a1200d58b87a00e9",
+    "group": "63f1a1200d58b87a00e9a391bc4a0bf4a4240882df54f64cc1a6392c8a338d83",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "e3c33263c6e032af70950f460a7ae3f0",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a dataset of car sales represented as a list of dictionaries. Each dictionary contains details about a single car sale with the following keys: `make`, `model`, `year`, `price`, `seller`, and `location`. Your task is to implement a function `find_cheapest_cars(data, location)` that processes this dataset and returns a list of dictionaries. Each dictionary in the output list should represent the cheapest car sold by a unique seller in the specified `location`.\n\n**Input:**\n- `data`: A list of dictionaries, where each dictionary contains the keys `make`, `model`, `year`, `price`, `seller`, and `location`.\n- `location`: A string representing the location to filter the car sales.\n\n**Output:**\n- A list of dictionaries, each representing the cheapest car sold by a unique seller in the specified location.\n\n**Sample Input:**\n```python\ndata = [\n    {'make': 'Toyota', 'model': 'Corolla', 'year': 2020, 'price': 18000, 'seller': 'John', 'location': 'New York'},\n    {'make': 'Honda', 'model': 'Civic', 'year': 2019, 'price': 17000, 'seller': 'John', 'location': 'New York'},\n    {'make': 'Ford', 'model': 'Mustang', 'year': 2021, 'price': 25000, 'seller': 'Jane', 'location': 'Los Angeles'},\n    {'make': 'Chevrolet', 'model': 'Camaro', 'year': 2020, 'price': 24000, 'seller': 'Jane', 'location': 'Los Angeles'},\n    {'make': 'Honda', 'model': 'Civic', 'year': 2020, 'price': 16000, 'seller': 'John', 'location': 'New York'},\n    {'make': 'Toyota', 'model': 'Corolla', 'year': 2018, 'price': 15000, 'seller': 'Alice', 'location': 'New York'}\n]\nlocation = 'New York'\n```\n\n**Sample Output:**\n```python\n[\n    {'make': 'Honda', 'model': 'Civic', 'year': 2020, 'price': 16000, 'seller': 'John', 'location': 'New York'},\n    {'make': 'Toyota', 'model': 'Corolla', 'year': 2018, 'price': 15000, 'seller': 'Alice', 'location': 'New York'}\n]\n```",
+    "signature": "def find_cheapest_cars(data, location)",
+    "tests": [
+      "\nassert find_cheapest_cars([{'make': 'Toyota', 'model': 'Corolla', 'year': 2020, 'price': 18000, 'seller': 'John', 'location': 'New York'}, {'make': 'Honda', 'model': 'Civic', 'year': 2019, 'price': 17000, 'seller': 'John', 'location': 'New York'}], 'New York') == [{'make': 'Honda', 'model': 'Civic', 'year': 2019, 'price': 17000, 'seller': 'John', 'location': 'New York'}]\n",
+      "\nassert find_cheapest_cars([{'make': 'Ford', 'model': 'Mustang', 'year': 2021, 'price': 25000, 'seller': 'Alice', 'location': 'Los Angeles'}, {'make': 'Chevrolet', 'model': 'Camaro', 'year': 2020, 'price': 24000, 'seller': 'Alice', 'location': 'Los Angeles'}], 'Los Angeles') == [{'make': 'Chevrolet', 'model': 'Camaro', 'year': 2020, 'price': 24000, 'seller': 'Alice', 'location': 'Los Angeles'}]\n",
+      "\nassert find_cheapest_cars([{'make': 'BMW', 'model': '3 Series', 'year': 2018, 'price': 35000, 'seller': 'Bob', 'location': 'Chicago'}, {'make': 'BMW', 'model': '3 Series', 'year': 2019, 'price': 33000, 'seller': 'Bob', 'location': 'Chicago'}], 'Chicago') == [{'make': 'BMW', 'model': '3 Series', 'year': 2019, 'price': 33000, 'seller': 'Bob', 'location': 'Chicago'}]\n",
+      "\nassert find_cheapest_cars([{'make': 'Audi', 'model': 'A4', 'year': 2020, 'price': 38000, 'seller': 'Charlie', 'location': 'Miami'}, {'make': 'Audi', 'model': 'A4', 'year': 2021, 'price': 37000, 'seller': 'Charlie', 'location': 'Miami'}, {'make': 'Audi', 'model': 'A4', 'year': 2022, 'price': 36000, 'seller': 'Charlie', 'location': 'Miami'}], 'Miami') == [{'make': 'Audi', 'model': 'A4', 'year': 2022, 'price': 36000, 'seller': 'Charlie', 'location': 'Miami'}]\n",
+      "\nassert find_cheapest_cars([{'make': 'Tesla', 'model': 'Model S', 'year': 2020, 'price': 75000, 'seller': 'David', 'location': 'San Francisco'}, {'make': 'Tesla', 'model': 'Model 3', 'year': 2021, 'price': 35000, 'seller': 'David', 'location': 'San Francisco'}], 'San Francisco') == [{'make': 'Tesla', 'model': 'Model 3', 'year': 2021, 'price': 35000, 'seller': 'David', 'location': 'San Francisco'}]\n",
+      "\nassert find_cheapest_cars([{'make': 'Volkswagen', 'model': 'Golf', 'year': 2019, 'price': 22000, 'seller': 'Eve', 'location': 'Seattle'}, {'make': 'Volkswagen', 'model': 'Jetta', 'year': 2020, 'price': 23000, 'seller': 'Eve', 'location': 'Seattle'}], 'Seattle') == [{'make': 'Volkswagen', 'model': 'Golf', 'year': 2019, 'price': 22000, 'seller': 'Eve', 'location': 'Seattle'}]\n",
+      "\nassert find_cheapest_cars([{'make': 'Hyundai', 'model': 'Elantra', 'year': 2020, 'price': 20000, 'seller': 'Frank', 'location': 'Boston'}, {'make': 'Hyundai', 'model': 'Sonata', 'year': 2021, 'price': 21000, 'seller': 'Frank', 'location': 'Boston'}], 'Boston') == [{'make': 'Hyundai', 'model': 'Elantra', 'year': 2020, 'price': 20000, 'seller': 'Frank', 'location': 'Boston'}]\n",
+      "\nassert find_cheapest_cars([{'make': 'Nissan', 'model': 'Altima', 'year': 2018, 'price': 24000, 'seller': 'Grace', 'location': 'Austin'}, {'make': 'Nissan', 'model': 'Maxima', 'year': 2019, 'price': 25000, 'seller': 'Grace', 'location': 'Austin'}], 'Austin') == [{'make': 'Nissan', 'model': 'Altima', 'year': 2018, 'price': 24000, 'seller': 'Grace', 'location': 'Austin'}]\n",
+      "\nassert find_cheapest_cars([{'make': 'Lexus', 'model': 'IS', 'year': 2020, 'price': 40000, 'seller': 'Hank', 'location': 'Denver'}, {'make': 'Lexus', 'model': 'ES', 'year': 2021, 'price': 41000, 'seller': 'Hank', 'location': 'Denver'}], 'Denver') == [{'make': 'Lexus', 'model': 'IS', 'year': 2020, 'price': 40000, 'seller': 'Hank', 'location': 'Denver'}]\n",
+      "\nassert find_cheapest_cars([], 'New York') == []\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a dataset of car sales represented as a list of dictionaries. Each dictionary contains details about a single car sale with the following keys: `make`, `model`, `year`, `price`, `seller`, and `location`. Your task is to implement a function `find_cheapest_cars(data, location)` that processes this dataset and returns a list of dictionaries. Each dictionary in the output list should represent the cheapest car sold by a unique seller in the specified `location`.\n\n**Input:**\n- `data`: A list of dictionaries, where each dictionary contains the keys `make`, `model`, `year`, `price`, `seller`, and `location`.\n- `location`: A string representing the location to filter the car sales.\n\n**Output:**\n- A list of dictionaries, each representing the cheapest car sold by a unique seller in the specified location.\n\n**Sample Input:**\n```python\ndata = [\n    {'make': 'Toyota', 'model': 'Corolla', 'year': 2020, 'price': 18000, 'seller': 'John', 'location': 'New York'},\n    {'make': 'Honda', 'model': 'Civic', 'year': 2019, 'price': 17000, 'seller': 'John', 'location': 'New York'},\n    {'make': 'Ford', 'model': 'Mustang', 'year': 2021, 'price': 25000, 'seller': 'Jane', 'location': 'Los Angeles'},\n    {'make': 'Chevrolet', 'model': 'Camaro', 'year': 2020, 'price': 24000, 'seller': 'Jane', 'location': 'Los Angeles'},\n    {'make': 'Honda', 'model': 'Civic', 'year': 2020, 'price': 16000, 'seller': 'John', 'location': 'New York'},\n    {'make': 'Toyota', 'model': 'Corolla', 'year': 2018, 'price': 15000, 'seller': 'Alice', 'location': 'New York'}\n]\nlocation = 'New York'\n```\n\n**Sample Output:**\n```python\n[\n    {'make': 'Honda', 'model': 'Civic', 'year': 2020, 'price': 16000, 'seller': 'John', 'location': 'New York'},\n    {'make': 'Toyota', 'model': 'Corolla', 'year': 2018, 'price': 15000, 'seller': 'Alice', 'location': 'New York'}\n]\n```\n\nRequired interface:\ndef find_cheapest_cars(data, location)\n\nExamples:\n\nassert find_cheapest_cars([{'make': 'Toyota', 'model': 'Corolla', 'year': 2020, 'price': 18000, 'seller': 'John', 'location': 'New York'}, {'make': 'Honda', 'model': 'Civic', 'year': 2019, 'price': 17000, 'seller': 'John', 'location': 'New York'}], 'New York') == [{'make': 'Honda', 'model': 'Civic', 'year': 2019, 'price': 17000, 'seller': 'John', 'location': 'New York'}]\n\n\nassert find_cheapest_cars([{'make': 'Ford', 'model': 'Mustang', 'year': 2021, 'price': 25000, 'seller': 'Alice', 'location': 'Los Angeles'}, {'make': 'Chevrolet', 'model': 'Camaro', 'year': 2020, 'price': 24000, 'seller': 'Alice', 'location': 'Los Angeles'}], 'Los Angeles') == [{'make': 'Chevrolet', 'model': 'Camaro', 'year': 2020, 'price': 24000, 'seller': 'Alice', 'location': 'Los Angeles'}]\n",
+    "good": "def find_cheapest_cars(data, location):\n    \"\"\"\n    Returns a list of dictionaries, each representing the cheapest car sold by a unique seller\n    in the specified location.\n    \n    Args:\n        data: List of dictionaries with keys: make, model, year, price, seller, location\n        location: String representing the location to filter by\n    \n    Returns:\n        List of dictionaries with the cheapest car per seller in the given location\n    \"\"\"\n    # Filter cars by location\n    location_cars = [car for car in data if car['location'] == location]\n    \n    # Dictionary to store the cheapest car per seller\n    cheapest_per_seller = {}\n    \n    for car in location_cars:\n        seller = car['seller']\n        price = car['price']\n        \n        if seller not in cheapest_per_seller or price < cheapest_per_seller[seller]['price']:\n            cheapest_per_seller[seller] = car\n    \n    # Return the list of cheapest cars\n    return list(cheapest_per_seller.values())\n",
+    "bad": "def find_cheapest_cars(data, location):\n    \"\"\"\n    Find the cheapest car sold by a unique seller in the specified location.\n    \n    Parameters:\n    data (list of dicts): List of car sale dictionaries with keys: make, model, year, price, seller, location\n    location (str): The location to filter by\n    \n    Returns:\n    list of dicts: List of dictionaries representing the cheapest car by each unique seller in the location\n    \"\"\"\n    if not data:\n        return []\n    \n    # Group cars by seller\n    seller_data = {}\n    for car in data:\n        seller = car['seller']\n        if seller not in seller_data:\n            seller_data[seller] = []\n        seller_data[seller].append(car)\n    \n    # Filter by location and find cheapest for each seller\n    result = []\n    for seller, cars in seller_data.items():\n        if location in cars:\n            cheapest = min(cars, key=lambda x: x['price'])\n            result.append(cheapest)\n    \n    return result\n"
+  },
+  {
+    "id": "oci-6e589910274facffd97e",
+    "group": "6e589910274facffd97e9c0d4d3964a74ad73a47213b58823938c1dd2d442335",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "3f91d6f55072895425a15bdc99d2caa6",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of integers. Your task is to write a function that generates a list of tuples, where each tuple consists of a pair of consecutive integers from the input list. If the input list contains fewer than two elements, the function should return an empty list.\n\n**Input:**\n- A list of integers, `lst`.\n\n**Output:**\n- A list of tuples, where each tuple contains a pair of consecutive integers from the input list.\n\n**Sample Input:**\n```python\n[1, 2, 3, 4]\n```\n\n**Sample Output:**\n```python\n[(1, 2), (2, 3), (3, 4)]\n```\n\n**Constraints:**\n- The length of the input list can range from 0 to 10^5.\n- Each integer in the list can range from -10^9 to 10^9.",
+    "signature": "def consecutive_pairs(lst)",
+    "tests": [
+      "\nassert consecutive_pairs([1, 2, 3, 4]) == [(1, 2), (2, 3), (3, 4)]\n",
+      "\nassert consecutive_pairs([10, 20]) == [(10, 20)]\n",
+      "\nassert consecutive_pairs([5]) == []\n",
+      "\nassert consecutive_pairs([]) == []\n",
+      "\nassert consecutive_pairs([7, 8, 9, 10, 11]) == [(7, 8), (8, 9), (9, 10), (10, 11)]\n",
+      "\nassert consecutive_pairs([-1, 0, 1]) == [(-1, 0), (0, 1)]\n",
+      "\nassert consecutive_pairs([100, 200, 300, 400, 500]) == [(100, 200), (200, 300), (300, 400), (400, 500)]\n",
+      "\nassert consecutive_pairs([1, 1, 1, 1]) == [(1, 1), (1, 1), (1, 1)]\n",
+      "\nassert consecutive_pairs([0, -1, -2, -3]) == [(0, -1), (-1, -2), (-2, -3)]\n",
+      "\nassert consecutive_pairs([1000]) == []\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers. Your task is to write a function that generates a list of tuples, where each tuple consists of a pair of consecutive integers from the input list. If the input list contains fewer than two elements, the function should return an empty list.\n\n**Input:**\n- A list of integers, `lst`.\n\n**Output:**\n- A list of tuples, where each tuple contains a pair of consecutive integers from the input list.\n\n**Sample Input:**\n```python\n[1, 2, 3, 4]\n```\n\n**Sample Output:**\n```python\n[(1, 2), (2, 3), (3, 4)]\n```\n\n**Constraints:**\n- The length of the input list can range from 0 to 10^5.\n- Each integer in the list can range from -10^9 to 10^9.\n\nRequired interface:\ndef consecutive_pairs(lst)\n\nExamples:\n\nassert consecutive_pairs([1, 2, 3, 4]) == [(1, 2), (2, 3), (3, 4)]\n\n\nassert consecutive_pairs([10, 20]) == [(10, 20)]\n",
+    "good": "def consecutive_pairs(lst):\n    \"\"\"\n    Generate a list of tuples where each tuple contains a pair of consecutive integers from the input list.\n    \n    Args:\n        lst (list of int): The input list of integers.\n        \n    Returns:\n        list of tuple: A list of tuples, where each tuple contains a pair of consecutive integers.\n                       Returns an empty list if the input list has fewer than two elements.\n    \"\"\"\n    if len(lst) < 2:\n        return []\n    \n    return [(lst[i], lst[i + 1]) for i in range(len(lst) - 1)]\n",
+    "bad": "def consecutive_pairs(lst):\n    \"\"\"\n    Generate a list of tuples containing consecutive integers from the input list.\n    \n    Parameters:\n    lst (list[int]): A list of integers.\n    \n    Returns:\n    list[tuple[int, int]]: A list of tuples where each tuple contains consecutive integers.\n    If the list has fewer than 2 elements, returns an empty list.\n    \"\"\"\n    if len(lst) < 2:\n        return []\n    \n    return [(i, i + 1) for i in range(len(lst) - 1)]\n"
+  },
+  {
+    "id": "oci-5c877d73da0bf9b14363",
+    "group": "5c877d73da0bf9b143632a4a4bb3a850e2869275b1725fd60df3604ac04f4460",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "2e22c10e5b611d9785c13ac0c796b31f",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given two sentences as strings. Your task is to implement a function `find_common_words(sentence1, sentence2)` that identifies and returns a list of words that appear in both sentences. The comparison should be case-insensitive and punctuation should be ignored. The resulting list of common words must be sorted in alphabetical order.\n\n**Function Signature:**\n```python\ndef find_common_words(sentence1: str, sentence2: str) -> List[str]:\n```\n\n**Input:**\n- `sentence1`: A string representing the first sentence.\n- `sentence2`: A string representing the second sentence.\n\n**Output:**\n- A list of strings, where each string is a word that appears in both sentences, sorted in alphabetical order.\n\n**Constraints:**\n- The input sentences only contain English alphabetic characters and punctuation marks (period, comma, question mark, and exclamation mark).\n\n**Sample Input:**\n```python\nsentence1 = \"Hello, world! This is a test sentence.\"\nsentence2 = \"Another test sentence, hello!\"\n```\n\n**Sample Output:**\n```python\n['hello', 'sentence', 'test']\n```",
+    "signature": "def find_common_words(sentence1: str, sentence2: str)",
+    "tests": [
+      "\nassert find_common_words(\"Hello, world!\", \"world hello\") == [\"hello\", \"world\"]\n",
+      "\nassert find_common_words(\"Python is great.\", \"Great Python!\") == [\"great\", \"python\"]\n",
+      "\nassert find_common_words(\"No common words here.\", \"Completely different.\") == []\n",
+      "\nassert find_common_words(\"Case Insensitivity.\", \"case insensitivity\") == [\"case\", \"insensitivity\"]\n",
+      "\nassert find_common_words(\"Punctuation, should! not? matter.\", \"Matter not, punctuation!\") == [\"matter\", \"not\", \"punctuation\"]\n",
+      "\nassert find_common_words(\"One two three.\", \"Three two one.\") == [\"one\", \"three\", \"two\"]\n",
+      "\nassert find_common_words(\"Red blue green.\", \"Yellow green blue.\") == [\"blue\", \"green\"]\n",
+      "\nassert find_common_words(\"A quick brown fox.\", \"The quick brown dog.\") == [\"brown\", \"quick\"]\n",
+      "\nassert find_common_words(\"Same same.\", \"Same same.\") == [\"same\"]\n",
+      "\nassert find_common_words(\"Unique words only.\", \"No overlap here.\") == []\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given two sentences as strings. Your task is to implement a function `find_common_words(sentence1, sentence2)` that identifies and returns a list of words that appear in both sentences. The comparison should be case-insensitive and punctuation should be ignored. The resulting list of common words must be sorted in alphabetical order.\n\n**Function Signature:**\n```python\ndef find_common_words(sentence1: str, sentence2: str) -> List[str]:\n```\n\n**Input:**\n- `sentence1`: A string representing the first sentence.\n- `sentence2`: A string representing the second sentence.\n\n**Output:**\n- A list of strings, where each string is a word that appears in both sentences, sorted in alphabetical order.\n\n**Constraints:**\n- The input sentences only contain English alphabetic characters and punctuation marks (period, comma, question mark, and exclamation mark).\n\n**Sample Input:**\n```python\nsentence1 = \"Hello, world! This is a test sentence.\"\nsentence2 = \"Another test sentence, hello!\"\n```\n\n**Sample Output:**\n```python\n['hello', 'sentence', 'test']\n```\n\nRequired interface:\ndef find_common_words(sentence1: str, sentence2: str)\n\nExamples:\n\nassert find_common_words(\"Hello, world!\", \"world hello\") == [\"hello\", \"world\"]\n\n\nassert find_common_words(\"Python is great.\", \"Great Python!\") == [\"great\", \"python\"]\n",
+    "good": "from typing import List\nimport re\n\ndef find_common_words(sentence1: str, sentence2: str) -> List[str]:\n    def extract_words(text: str) -> set:\n        # Extract words (sequences of alphabetic characters)\n        words = re.findall(r'[a-zA-Z]+', text)\n        # Convert to lowercase for case-insensitive comparison\n        return {word.lower() for word in words}\n    \n    words1 = extract_words(sentence1)\n    words2 = extract_words(sentence2)\n    \n    # Find intersection and sort alphabetically\n    common_words = sorted(words1 & words2)\n    \n    return common_words\n",
+    "bad": "from typing import List\n\ndef find_common_words(sentence1: str, sentence2: str) -> List[str]:\n    # Convert both sentences to lowercase and remove punctuation\n    def clean_words(s: str) -> str:\n        return s.lower().replace(\".\", \"\").replace(\",\", \"\").replace(\"!\", \"\")\n    \n    words1 = clean_words(sentence1)\n    words2 = clean_words(sentence2)\n    \n    # Find common words\n    common_words = set(words1) & set(words2)\n    \n    # Sort alphabetically\n    return sorted(common_words)\n"
+  },
+  {
+    "id": "oci-90871841a27cc364c51f",
+    "group": "90871841a27cc364c51f5a2c16863c431c72da0c7a670b2a3fd3803c6886ae0a",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "fca6677546d8cdcb5f145231757b1727",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a sorted array `arr` of `n` integers and a target integer `target`. Your task is to implement a function `find_first_occurrence(arr, target)` that returns the index of the first occurrence of `target` in `arr`. If `target` is not found in `arr`, the function should return `-1`. You must use the binary search algorithm to achieve this.\n\n**Constraints:**\n- `1 <= n <= 10^6`\n- `-10^9 <= arr[i], target <= 10^9`\n- `arr` is sorted in non-decreasing order.\n\n**Sample Input:**\n```\narr = [1, 2, 2, 2, 3, 4, 5]\ntarget = 2\n```\n\n**Sample Output:**\n```\n1\n```\n\n**Sample Input:**\n```\narr = [1, 3, 5, 7, 9]\ntarget = 4\n```\n\n**Sample Output:**\n```\n-1\n```",
+    "signature": "def find_first_occurrence(arr, target)",
+    "tests": [
+      "\nassert find_first_occurrence([1, 2, 2, 2, 3, 4, 5], 2) == 1\n",
+      "\nassert find_first_occurrence([1, 1, 1, 1, 1, 1, 1], 1) == 0\n",
+      "\nassert find_first_occurrence([1, 3, 5, 7, 9], 5) == 2\n",
+      "\nassert find_first_occurrence([1, 3, 5, 7, 9], 2) == -1\n",
+      "\nassert find_first_occurrence([], 1) == -1\n",
+      "\nassert find_first_occurrence([1], 1) == 0\n",
+      "\nassert find_first_occurrence([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 10) == 9\n",
+      "\nassert find_first_occurrence([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 1) == 0\n",
+      "\nassert find_first_occurrence([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 5) == 4\n",
+      "\nassert find_first_occurrence([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 11) == -1\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a sorted array `arr` of `n` integers and a target integer `target`. Your task is to implement a function `find_first_occurrence(arr, target)` that returns the index of the first occurrence of `target` in `arr`. If `target` is not found in `arr`, the function should return `-1`. You must use the binary search algorithm to achieve this.\n\n**Constraints:**\n- `1 <= n <= 10^6`\n- `-10^9 <= arr[i], target <= 10^9`\n- `arr` is sorted in non-decreasing order.\n\n**Sample Input:**\n```\narr = [1, 2, 2, 2, 3, 4, 5]\ntarget = 2\n```\n\n**Sample Output:**\n```\n1\n```\n\n**Sample Input:**\n```\narr = [1, 3, 5, 7, 9]\ntarget = 4\n```\n\n**Sample Output:**\n```\n-1\n```\n\nRequired interface:\ndef find_first_occurrence(arr, target)\n\nExamples:\n\nassert find_first_occurrence([1, 2, 2, 2, 3, 4, 5], 2) == 1\n\n\nassert find_first_occurrence([1, 1, 1, 1, 1, 1, 1], 1) == 0\n",
+    "good": "def find_first_occurrence(arr, target):\n    left, right = 0, len(arr) - 1\n    result = -1\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] == target:\n            result = mid\n            right = mid - 1  # Continue searching in the left half\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return result\n",
+    "bad": "def find_first_occurrence(arr, target):\n    \"\"\"\n    Find the index of the first occurrence of target in a sorted array.\n    If target is not found, return -1.\n    Uses binary search.\n    \"\"\"\n    if not arr:\n        return -1\n\n    left = 0\n    right = len(arr) - 1\n\n    while left <= right:\n        mid = (left + right) // 2\n\n        if arr[mid] == target:\n            # Found the target. Since the array is sorted, the first occurrence\n            # is at the current mid.\n            return mid\n        elif arr[mid] < target:\n            # The target is in the right half\n            left = mid + 1\n        else:\n            # The target is in the left half\n            right = mid - 1\n\n    return -1\n"
+  },
+  {
+    "id": "oci-498a59fefbe5582473a0",
+    "group": "498a59fefbe5582473a047887c88374f44c34febe2974a6dd37fbbe4c89a05dc",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "bdf8f75f1568ad1ceb1a4cb141b97994",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of integers. Your task is to implement a function `find_gcd` that computes the greatest common divisor (GCD) of all the numbers in the list. The GCD of a set of numbers is the largest positive integer that divides each of the integers without leaving a remainder. If the list contains only one number, the GCD is that number itself. If the list is empty, the function should return 0.\n\n**Input:**\n- A list of integers `numbers` (0 ≤ len(numbers) ≤ 1000, 0 ≤ numbers[i] ≤ 10^9).\n\n**Output:**\n- An integer representing the GCD of the numbers in the list.\n\n**Sample Input:**\n```\n[12, 15, 21]\n```\n\n**Sample Output:**\n```\n3\n```",
+    "signature": "def find_gcd(numbers)",
+    "tests": [
+      "\nassert find_gcd([12, 15, 21]) == 3\n",
+      "\nassert find_gcd([48, 64, 80]) == 16\n",
+      "\nassert find_gcd([7, 14, 28]) == 7\n",
+      "\nassert find_gcd([5, 10, 15, 20]) == 5\n",
+      "\nassert find_gcd([3, 5, 7]) == 1\n",
+      "\nassert find_gcd([100]) == 100\n",
+      "\nassert find_gcd([]) == 0\n",
+      "\nassert find_gcd([0, 0, 0]) == 0\n",
+      "\nassert find_gcd([21, 35, 14]) == 7\n",
+      "\nassert find_gcd([1024, 512, 256]) == 256\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers. Your task is to implement a function `find_gcd` that computes the greatest common divisor (GCD) of all the numbers in the list. The GCD of a set of numbers is the largest positive integer that divides each of the integers without leaving a remainder. If the list contains only one number, the GCD is that number itself. If the list is empty, the function should return 0.\n\n**Input:**\n- A list of integers `numbers` (0 ≤ len(numbers) ≤ 1000, 0 ≤ numbers[i] ≤ 10^9).\n\n**Output:**\n- An integer representing the GCD of the numbers in the list.\n\n**Sample Input:**\n```\n[12, 15, 21]\n```\n\n**Sample Output:**\n```\n3\n```\n\nRequired interface:\ndef find_gcd(numbers)\n\nExamples:\n\nassert find_gcd([12, 15, 21]) == 3\n\n\nassert find_gcd([48, 64, 80]) == 16\n",
+    "good": "def find_gcd(numbers):\n    if not numbers:\n        return 0\n    result = numbers[0]\n    for num in numbers[1:]:\n        while num != 0:\n            result, num = num, result % num\n    return result\n",
+    "bad": "def find_gcd(numbers):\n    \"\"\"\n    Compute the greatest common divisor (GCD) of all numbers in the list.\n    \n    Parameters:\n        numbers (list of int): List of integers.\n    \n    Returns:\n        int: GCD of all numbers in the list.\n    \n    Edge cases handled:\n        - Empty list: returns 0\n        - Single number: returns that number\n        - Negative numbers: GCD is defined as non-negative\n    \"\"\"\n    if not numbers:\n        return 0\n    \n    # Handle negative numbers by taking absolute values\n    # GCD is always non-negative\n    numbers = [abs(n) for n in numbers]\n    \n    # Use the Euclidean algorithm for efficiency\n    def gcd(a, b):\n        while b:\n            a, b = b, a % b\n        return a\n    \n    return gcd(*numbers)\n"
+  },
+  {
+    "id": "oci-c432c78a4c4dda865f43",
+    "group": "c432c78a4c4dda865f43939c81a425b3a8c87b91c18bcec3f4ee00efdfa2cc47",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "1d8a4a1426fa891e05591202d9aafd96",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of email addresses. Your task is to identify and return a sorted list of email addresses that appear more than once in the input list. The comparison should be case-insensitive. If there are no duplicate email addresses, return an empty list. The output list should not contain any duplicate entries.\n\n**Input:**\n- A list of strings, where each string is an email address. The list contains at least one email address.\n\n**Output:**\n- A list of strings, where each string is a duplicate email address, sorted in ascending order.\n\n**Sample Input 1:**\n```\n['example@domain.com', 'test@domain.com', 'example@domain.com']\n```\n\n**Sample Output 1:**\n```\n['example@domain.com']\n```\n\n**Sample Input 2:**\n```\n['unique@domain.com', 'another@domain.com']\n```\n\n**Sample Output 2:**\n```\n[]\n```",
+    "signature": "def find_duplicate_emails(email_list)",
+    "tests": [
+      "\nassert find_duplicate_emails(['example@domain.com', 'test@domain.com', 'example@domain.com']) == ['example@domain.com']\n",
+      "\nassert find_duplicate_emails(['unique@domain.com', 'another@domain.com']) == []\n",
+      "\nassert find_duplicate_emails(['a@b.com', 'A@B.COM', 'c@d.com']) == ['a@b.com']\n",
+      "\nassert find_duplicate_emails(['one@two.com', 'two@three.com', 'ONE@TWO.COM', 'two@three.com']) == ['one@two.com', 'two@three.com']\n",
+      "\nassert find_duplicate_emails(['same@domain.com', 'same@domain.com', 'same@domain.com']) == ['same@domain.com']\n",
+      "\nassert find_duplicate_emails(['different@domain.com', 'Different@Domain.com', 'DIFFERENT@DOMAIN.COM']) == ['different@domain.com']\n",
+      "\nassert find_duplicate_emails(['single@domain.com']) == []\n",
+      "\nassert find_duplicate_emails(['first@domain.com', 'second@domain.com', 'third@domain.com', 'first@domain.com', 'third@domain.com']) == ['first@domain.com', 'third@domain.com']\n",
+      "\nassert find_duplicate_emails(['case@insensitive.com', 'CASE@INSENSITIVE.COM', 'Case@Insensitive.com']) == ['case@insensitive.com']\n",
+      "\nassert find_duplicate_emails(['no@dupes.here', 'still@no.dupes', 'unique@emails']) == []\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of email addresses. Your task is to identify and return a sorted list of email addresses that appear more than once in the input list. The comparison should be case-insensitive. If there are no duplicate email addresses, return an empty list. The output list should not contain any duplicate entries.\n\n**Input:**\n- A list of strings, where each string is an email address. The list contains at least one email address.\n\n**Output:**\n- A list of strings, where each string is a duplicate email address, sorted in ascending order.\n\n**Sample Input 1:**\n```\n['example@domain.com', 'test@domain.com', 'example@domain.com']\n```\n\n**Sample Output 1:**\n```\n['example@domain.com']\n```\n\n**Sample Input 2:**\n```\n['unique@domain.com', 'another@domain.com']\n```\n\n**Sample Output 2:**\n```\n[]\n```\n\nRequired interface:\ndef find_duplicate_emails(email_list)\n\nExamples:\n\nassert find_duplicate_emails(['example@domain.com', 'test@domain.com', 'example@domain.com']) == ['example@domain.com']\n\n\nassert find_duplicate_emails(['unique@domain.com', 'another@domain.com']) == []\n",
+    "good": "def find_duplicate_emails(email_list):\n    \"\"\"\n    Identifies and returns a sorted list of email addresses that appear more than once.\n    Comparison is case-insensitive. No duplicates in output.\n    \"\"\"\n    email_counts = {}\n    for email in email_list:\n        lower_email = email.lower()\n        email_counts[lower_email] = email_counts.get(lower_email, 0) + 1\n\n    duplicates = [email for email, count in email_counts.items() if count > 1]\n    duplicates.sort()\n    return duplicates\n",
+    "bad": "def find_duplicate_emails(email_list):\n    \"\"\"\n    Find and return a sorted list of email addresses that appear more than once.\n    \n    Parameters:\n    email_list (list of str): List of email addresses\n    \n    Returns:\n    list of str: Sorted list of duplicate email addresses\n    \"\"\"\n    if not email_list:\n        return []\n    \n    # Use a set to store unique email addresses\n    seen = set()\n    duplicates = []\n    \n    for email in email_list:\n        # Convert to lowercase for case-insensitive comparison\n        email_lower = email.lower()\n        if email_lower in seen:\n            duplicates.append(email)\n        else:\n            seen.add(email_lower)\n    \n    # Sort the duplicates in ascending order\n    duplicates.sort()\n    \n    return duplicates\n"
+  },
+  {
+    "id": "oci-d8655dd7e29898637df7",
+    "group": "d8655dd7e29898637df7eb5083e79840cb5e351bd4387adc346ca4e342e9110c",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "517384753fa8a3066fd03eb0720ef00e",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a string `expression` consisting of various characters, including parentheses `()`, square brackets `[]`, and curly braces `{}`. Your task is to determine if the braces in the string are balanced. A string is considered balanced if each opening brace has a corresponding closing brace of the same type and the braces are properly nested. Characters other than braces should be ignored.\n\n**Input:**\n- A single string `expression` (1 ≤ |expression| ≤ 10^5).\n\n**Output:**\n- Return `True` if the braces in the string are balanced, otherwise return `False`.\n\n**Sample Input:**\n```\n\"{[()]}()\"\n```\n\n**Sample Output:**\n```\nTrue\n```\n\n**Sample Input:**\n```\n\"{[(])}\"\n```\n\n**Sample Output:**\n```\nFalse\n```",
+    "signature": "def check_braces_balance(expression)",
+    "tests": [
+      "\nassert check_braces_balance(\"{[()]}\") == True\n",
+      "\nassert check_braces_balance(\"{[(])}\") == False\n",
+      "\nassert check_braces_balance(\"{{[[(())]]}}\") == True\n",
+      "\nassert check_braces_balance(\"{{[[(())]]\") == False\n",
+      "\nassert check_braces_balance(\"a(b)c[d]{e}\") == True\n",
+      "\nassert check_braces_balance(\"a(b{c[d]e}f)g\") == True\n",
+      "\nassert check_braces_balance(\"a(b{c[d]e}f)g]\") == False\n",
+      "\nassert check_braces_balance(\"\") == True\n",
+      "\nassert check_braces_balance(\"abc\") == True\n",
+      "\nassert check_braces_balance(\"((((((((()))))))))\") == True\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a string `expression` consisting of various characters, including parentheses `()`, square brackets `[]`, and curly braces `{}`. Your task is to determine if the braces in the string are balanced. A string is considered balanced if each opening brace has a corresponding closing brace of the same type and the braces are properly nested. Characters other than braces should be ignored.\n\n**Input:**\n- A single string `expression` (1 ≤ |expression| ≤ 10^5).\n\n**Output:**\n- Return `True` if the braces in the string are balanced, otherwise return `False`.\n\n**Sample Input:**\n```\n\"{[()]}()\"\n```\n\n**Sample Output:**\n```\nTrue\n```\n\n**Sample Input:**\n```\n\"{[(])}\"\n```\n\n**Sample Output:**\n```\nFalse\n```\n\nRequired interface:\ndef check_braces_balance(expression)\n\nExamples:\n\nassert check_braces_balance(\"{[()]}\") == True\n\n\nassert check_braces_balance(\"{[(])}\") == False\n",
+    "good": "def check_braces_balance(expression):\n    \"\"\"\n    Determines if the braces in the given string are balanced.\n    \n    Args:\n        expression (str): Input string containing various characters including braces.\n        \n    Returns:\n        bool: True if braces are balanced, False otherwise.\n    \"\"\"\n    stack = []\n    brace_map = {')': '(', ']': '[', '}': '{'}\n    opening_braces = set(brace_map.values())\n    \n    for char in expression:\n        if char in opening_braces:\n            stack.append(char)\n        elif char in brace_map:\n            if not stack:\n                return False\n            top = stack.pop()\n            if brace_map[char] != top:\n                return False\n    \n    return len(stack) == 0\n",
+    "bad": "def check_braces_balance(expression) -> bool:\n    \"\"\"\n    Check if the braces in the given string are balanced.\n    Characters other than parentheses, square brackets, and curly braces are ignored.\n    \"\"\"\n    stack = []\n    opening_braces = {'{', '[', '['}\n    closing_braces = {'}', ']', '}'}\n\n    for char in expression:\n        if char in opening_braces:\n            stack.append(char)\n        elif char in closing_braces:\n            if not stack or stack[-1] != closing_braces[char]:\n                return False\n            stack.pop()\n        else:\n            # Ignore non-brace characters\n            pass\n\n    return len(stack) == 0\n"
+  },
+  {
+    "id": "oci-c8070c069cdcbe699ef4",
+    "group": "c8070c069cdcbe699ef41ef7621c0fbbc59452fd9b3e9d39d7fda96211df9915",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "59bc3624f543502863c6103ef864fee5",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a binary tree represented as a nested list. Each node in the tree is a list of the form `[value, left_subtree, right_subtree]`, where `value` is an integer, and `left_subtree` and `right_subtree` are either nested lists representing the subtrees or `None` if the subtree does not exist. Your task is to implement a function `serialize_tree` that performs a preorder traversal of the binary tree and returns a string representation of the traversal. In preorder traversal, nodes are visited in the order: root, left subtree, right subtree.\n\n**Input:**\n- A nested list representing a binary tree.\n\n**Output:**\n- A string representing the preorder traversal of the binary tree.\n\n**Sample Input:**\n```\n[1, [2, [4, None, None], [5, None, None]], [3, [6, None, None], [7, None, None]]]\n```\n\n**Sample Output:**\n```\n\"1 2 4 5 3 6 7\"\n```",
+    "signature": "def serialize_tree(tree)",
+    "tests": [
+      "\nassert serialize_tree([1, [2, None, None], [3, None, None]]) == \"1 2 3\"\n",
+      "\nassert serialize_tree([1, None, [3, None, None]]) == \"1 3\"\n",
+      "\nassert serialize_tree([1, [2, None, None], None]) == \"1 2\"\n",
+      "\nassert serialize_tree([1, None, None]) == \"1\"\n",
+      "\nassert serialize_tree(None) == \"\"\n",
+      "\nassert serialize_tree([1, [2, [4, None, None], [5, None, None]], [3, [6, None, None], [7, None, None]]]) == \"1 2 4 5 3 6 7\"\n",
+      "\nassert serialize_tree([1, [2, [4, [8, None, None], None], [5, None, None]], [3, [6, None, None], [7, None, None]]]) == \"1 2 4 8 5 3 6 7\"\n",
+      "\nassert serialize_tree([1, [2, [4, [8, [16, None, None], None], None], [5, None, None]], [3, [6, None, None], [7, None, None]]]) == \"1 2 4 8 16 5 3 6 7\"\n",
+      "\nassert serialize_tree([1, [2, [4, [8, [16, [32, None, None], None], None], None], [5, None, None]], [3, [6, None, None], [7, None, None]]]) == \"1 2 4 8 16 32 5 3 6 7\"\n",
+      "\nassert serialize_tree([1, [2, [4, [8, [16, [32, [64, None, None], None], None], None], None], [5, None, None]], [3, [6, None, None], [7, None, None]]]) == \"1 2 4 8 16 32 64 5 3 6 7\"\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a binary tree represented as a nested list. Each node in the tree is a list of the form `[value, left_subtree, right_subtree]`, where `value` is an integer, and `left_subtree` and `right_subtree` are either nested lists representing the subtrees or `None` if the subtree does not exist. Your task is to implement a function `serialize_tree` that performs a preorder traversal of the binary tree and returns a string representation of the traversal. In preorder traversal, nodes are visited in the order: root, left subtree, right subtree.\n\n**Input:**\n- A nested list representing a binary tree.\n\n**Output:**\n- A string representing the preorder traversal of the binary tree.\n\n**Sample Input:**\n```\n[1, [2, [4, None, None], [5, None, None]], [3, [6, None, None], [7, None, None]]]\n```\n\n**Sample Output:**\n```\n\"1 2 4 5 3 6 7\"\n```\n\nRequired interface:\ndef serialize_tree(tree)\n\nExamples:\n\nassert serialize_tree([1, [2, None, None], [3, None, None]]) == \"1 2 3\"\n\n\nassert serialize_tree([1, None, [3, None, None]]) == \"1 3\"\n",
+    "good": "def serialize_tree(tree):\n    def preorder(node):\n        if node is None:\n            return []\n        value, left, right = node\n        return [value] + preorder(left) + preorder(right)\n\n    result = preorder(tree)\n    return \" \".join(map(str, result))\n",
+    "bad": "def serialize_tree(tree):\n    \"\"\"\n    Perform a preorder traversal of a binary tree represented as a nested list.\n    \n    Parameters:\n        tree (list): A nested list representing a binary tree.\n    \n    Returns:\n        str: A string representation of the preorder traversal.\n    \"\"\"\n    result = []\n    \n    def helper(node):\n        if node is None:\n            return\n        result.append(str(node[0]))\n        helper(node[1])\n        helper(node[2])\n    \n    helper(tree)\n    return \"\".join(result)\n"
+  },
+  {
+    "id": "oci-31cad332daebb9c76f77",
+    "group": "31cad332daebb9c76f77bbb4fcdbcf1a84ce9918e8d4bd3f1d47ba35b06c6d04",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "fa871cd0351689e4122ca9c7b7b7c3f2",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given two lists of integers, `a` and `b`. Your task is to implement a function `get_common_elements(a: list, b: list) -> list` that returns a list of integers which are present in both `a` and `b`. The order of elements in the resulting list should match their first occurrence in list `a`.\n\n**Constraints:**\n- The length of each list will not exceed 10^5.\n- The elements in the lists are integers ranging from -10^9 to 10^9.\n\n**Sample Input:**\n```python\na = [1, 2, 3, 4, 5]\nb = [3, 4, 5, 6, 7]\n```\n\n**Sample Output:**\n```python\n[3, 4, 5]\n```",
+    "signature": "def get_common_elements(a: list, b: list)",
+    "tests": [
+      "\nassert get_common_elements([1, 2, 3], [3, 4, 5]) == [3]\n",
+      "\nassert get_common_elements(['a', 'b', 'c'], ['c', 'd', 'e']) == ['c']\n",
+      "\nassert get_common_elements([1, 2, 3, 4], [4, 3, 2, 1]) == [1, 2, 3, 4]\n",
+      "\nassert get_common_elements([], [1, 2, 3]) == []\n",
+      "\nassert get_common_elements([1, 2, 3], []) == []\n",
+      "\nassert get_common_elements([], []) == []\n",
+      "\nassert get_common_elements(['apple', 'banana', 'cherry'], ['banana', 'cherry', 'date']) == ['banana', 'cherry']\n",
+      "\nassert get_common_elements([1, 2, 2, 3], [2, 3, 4, 4]) == [2, 2, 3]\n",
+      "\nassert get_common_elements(['x', 'y', 'z'], ['a', 'b', 'c']) == []\n",
+      "\nassert get_common_elements([True, False, True], [False, True, False]) == [True, False, True]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given two lists of integers, `a` and `b`. Your task is to implement a function `get_common_elements(a: list, b: list) -> list` that returns a list of integers which are present in both `a` and `b`. The order of elements in the resulting list should match their first occurrence in list `a`.\n\n**Constraints:**\n- The length of each list will not exceed 10^5.\n- The elements in the lists are integers ranging from -10^9 to 10^9.\n\n**Sample Input:**\n```python\na = [1, 2, 3, 4, 5]\nb = [3, 4, 5, 6, 7]\n```\n\n**Sample Output:**\n```python\n[3, 4, 5]\n```\n\nRequired interface:\ndef get_common_elements(a: list, b: list)\n\nExamples:\n\nassert get_common_elements([1, 2, 3], [3, 4, 5]) == [3]\n\n\nassert get_common_elements(['a', 'b', 'c'], ['c', 'd', 'e']) == ['c']\n",
+    "good": "def get_common_elements(a: list, b: list) -> list:\n    \"\"\"\n    Returns a list of integers (or any hashable elements) present in both `a` and `b`.\n    The order of elements in the result matches their first occurrence in list `a`.\n    Duplicates in `a` are preserved only if they also appear in `b` at the same position.\n    \"\"\"\n    # Use a set for O(1) average time complexity lookups\n    b_set = set(b)\n    result = []\n    for item in a:\n        if item in b_set:\n            result.append(item)\n    return result\n",
+    "bad": "def get_common_elements(a: list, b: list) -> list:\n    \"\"\"\n    Returns a list of integers that are present in both a and b.\n    The order of elements in the result matches their first occurrence in list a.\n    \n    Parameters:\n        a (list): First list of integers.\n        b (list): Second list of integers.\n    \n    Returns:\n        list: List of common elements, preserving first occurrence order from a.\n    \"\"\"\n    # Create a set of elements from a for O(1) lookup\n    a_set = set(a)\n    \n    # Filter elements from b that are in a\n    result = [x for x in b if x in a_set]\n    \n    return result\n"
+  },
+  {
+    "id": "oci-74d309a96217a48db5ee",
+    "group": "74d309a96217a48db5ee958b4811333868e509485242bd2f394a3c2417516e89",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "90abdd3d393d03468a520188576757d5",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of integers. Your task is to write a Python function that determines the largest and second-largest distinct values in the list. If the list contains fewer than two distinct values, the function should return a tuple with `None` for both values.\n\n**Input:**\n- A list of integers `nums` (1 ≤ len(nums) ≤ 10^5), where each integer is in the range [-10^9, 10^9].\n\n**Output:**\n- A tuple containing the largest and second-largest distinct integers, or `(None, None)` if there are fewer than two distinct integers.\n\n**Sample Input:**\n```\n[4, 1, 2, 5, 3, 5, 2]\n```\n\n**Sample Output:**\n```\n(5, 4)\n```",
+    "signature": "def find_largest_and_second_largest(nums)",
+    "tests": [
+      "\nassert find_largest_and_second_largest([1, 2, 3, 4, 5]) == (5, 4)\n",
+      "\nassert find_largest_and_second_largest([5, 5, 5, 5, 5]) == (None, None)\n",
+      "\nassert find_largest_and_second_largest([10]) == (None, None)\n",
+      "\nassert find_largest_and_second_largest([1, 1, 2, 2, 3, 3]) == (3, 2)\n",
+      "\nassert find_largest_and_second_largest([7, 7, 8, 8, 9, 9]) == (9, 8)\n",
+      "\nassert find_largest_and_second_largest([100, 90]) == (100, 90)\n",
+      "\nassert find_largest_and_second_largest([-1, -2, -3, -4]) == (-1, -2)\n",
+      "\nassert find_largest_and_second_largest([0, 0, 0, 1]) == (1, 0)\n",
+      "\nassert find_largest_and_second_largest([10, 20, 20, 10, 30]) == (30, 20)\n",
+      "\nassert find_largest_and_second_largest([]) == (None, None)\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers. Your task is to write a Python function that determines the largest and second-largest distinct values in the list. If the list contains fewer than two distinct values, the function should return a tuple with `None` for both values.\n\n**Input:**\n- A list of integers `nums` (1 ≤ len(nums) ≤ 10^5), where each integer is in the range [-10^9, 10^9].\n\n**Output:**\n- A tuple containing the largest and second-largest distinct integers, or `(None, None)` if there are fewer than two distinct integers.\n\n**Sample Input:**\n```\n[4, 1, 2, 5, 3, 5, 2]\n```\n\n**Sample Output:**\n```\n(5, 4)\n```\n\nRequired interface:\ndef find_largest_and_second_largest(nums)\n\nExamples:\n\nassert find_largest_and_second_largest([1, 2, 3, 4, 5]) == (5, 4)\n\n\nassert find_largest_and_second_largest([5, 5, 5, 5, 5]) == (None, None)\n",
+    "good": "def find_largest_and_second_largest(nums):\n    if not nums:\n        return (None, None)\n    \n    # Use a set to find distinct values\n    distinct_nums = set(nums)\n    \n    # If fewer than two distinct values, return (None, None)\n    if len(distinct_nums) < 2:\n        return (None, None)\n    \n    # Find the largest and second largest distinct values\n    largest = max(distinct_nums)\n    second_largest = None\n    \n    for num in distinct_nums:\n        if num != largest:\n            if second_largest is None or num > second_largest:\n                second_largest = num\n    \n    return (largest, second_largest)\n",
+    "bad": "def find_largest_and_second_largest(nums):\n    \"\"\"\n    Find the largest and second-largest distinct values in the list.\n    \n    Parameters:\n    nums (list[int]): List of integers\n    \n    Returns:\n    tuple: (largest, second_largest) or (None, None) if fewer than two distinct values\n    \"\"\"\n    if len(nums) < 2:\n        return (None, None)\n    \n    # Count distinct values and their frequencies\n    from collections import Counter\n    distinct_values = Counter(nums)\n    \n    # Get the largest and second largest distinct values\n    largest = max(distinct_values.keys(), key=distinct_values.get)\n    second_largest = max(distinct_values.keys(), key=distinct_values.get)\n    \n    return (largest, second_largest)\n"
+  },
+  {
+    "id": "oci-e70f5d4a7ecabe8ed8e5",
+    "group": "e70f5d4a7ecabe8ed8e5f4d3124d43295b37b2d6cf0fb788ac0212d848614180",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "13f8d273baa61eb899176b15021d7f49",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are tasked with implementing a function to determine if a given string is a valid IPv4 address. A valid IPv4 address consists of four octets, each ranging from 0 to 255, separated by dots. Each octet must not have leading zeros unless it is exactly \"0\". Your function should return `True` if the string is a valid IPv4 address, and `False` otherwise.\n\n**Sample Input and Output:**\n- Input: `\"192.168.1.1\"`  \n  Output: `True`\n- Input: `\"255.255.255.255\"`  \n  Output: `True`\n- Input: `\"256.256.256.256\"`  \n  Output: `False`\n- Input: `\"192.168.1\"`  \n  Output: `False`\n- Input: `\"192.168.01.1\"`  \n  Output: `False`\n- Input: `\"192.168.1.01\"`  \n  Output: `False`\n- Input: `\"192.168.1.1.1\"`  \n  Output: `False`",
+    "signature": "def is_valid_ipv4(ip: str)",
+    "tests": [
+      "\nassert is_valid_ipv4(\"192.168.1.1\") == True\n",
+      "\nassert is_valid_ipv4(\"255.255.255.255\") == True\n",
+      "\nassert is_valid_ipv4(\"256.256.256.256\") == False\n",
+      "\nassert is_valid_ipv4(\"192.168.1\") == False\n",
+      "\nassert is_valid_ipv4(\"192.168.01.1\") == False\n",
+      "\nassert is_valid_ipv4(\"192.168.1.01\") == False\n",
+      "\nassert is_valid_ipv4(\"192.168.1.1.1\") == False\n",
+      "\nassert is_valid_ipv4(\"0.0.0.0\") == True\n",
+      "\nassert is_valid_ipv4(\"1.2.3.a\") == False\n",
+      "\nassert is_valid_ipv4(\"...\") == False\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function to determine if a given string is a valid IPv4 address. A valid IPv4 address consists of four octets, each ranging from 0 to 255, separated by dots. Each octet must not have leading zeros unless it is exactly \"0\". Your function should return `True` if the string is a valid IPv4 address, and `False` otherwise.\n\n**Sample Input and Output:**\n- Input: `\"192.168.1.1\"`  \n  Output: `True`\n- Input: `\"255.255.255.255\"`  \n  Output: `True`\n- Input: `\"256.256.256.256\"`  \n  Output: `False`\n- Input: `\"192.168.1\"`  \n  Output: `False`\n- Input: `\"192.168.01.1\"`  \n  Output: `False`\n- Input: `\"192.168.1.01\"`  \n  Output: `False`\n- Input: `\"192.168.1.1.1\"`  \n  Output: `False`\n\nRequired interface:\ndef is_valid_ipv4(ip: str)\n\nExamples:\n\nassert is_valid_ipv4(\"192.168.1.1\") == True\n\n\nassert is_valid_ipv4(\"255.255.255.255\") == True\n",
+    "good": "def is_valid_ipv4(ip: str) -> bool:\n    parts = ip.split('.')\n    if len(parts) != 4:\n        return False\n    for part in parts:\n        if not part:\n            return False\n        if not part.isdigit():\n            return False\n        if len(part) > 1 and part[0] == '0':\n            return False\n        num = int(part)\n        if num < 0 or num > 255:\n            return False\n    return True\n",
+    "bad": "def is_valid_ipv4(ip: str) -> bool:\n    \"\"\"\n    Determine if the given string is a valid IPv4 address.\n    \n    A valid IPv4 address consists of four octets, each ranging from 0 to 255,\n    separated by dots. Each octet must not have leading zeros unless it is exactly \"0\".\n    \n    Args:\n        ip (str): A string representing an IPv4 address.\n        \n    Returns:\n        bool: True if the string is a valid IPv4 address, False otherwise.\n    \"\"\"\n    if len(ip) != 8:\n        return False\n\n    parts = ip.split('.')\n    if len(parts) != 4:\n        return False\n\n    for part in parts:\n        if not part:\n            return False\n        if not part.isdigit():\n            return False\n        num = int(part)\n        if num < 0 or num > 255:\n            return False\n        # Check for leading zeros (except for the number 0 itself)\n        if len(part) > 1 and part[0] == '0':\n            return False\n\n    return True\n"
+  },
+  {
+    "id": "oci-b6326615f768467e70ea",
+    "group": "b6326615f768467e70ea5a679ccc401cb88797f80ef3409823d5ab0791cd1009",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "7e4ecebee718ebe90907dd27b5695918",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of strings. Your task is to implement a function that returns a dictionary where each key is a unique word (case-insensitive) and its value is the number of times it appears across all strings in the list.\n\n**Input:**\n- A list of strings, where each string may contain multiple words separated by spaces.\n\n**Output:**\n- A dictionary with words as keys and their respective counts as values.\n\n**Sample Input:**\n```python\n[\"Hello world\", \"hello there\", \"World of code\"]\n```\n\n**Sample Output:**\n```python\n{'hello': 2, 'world': 2, 'there': 1, 'of': 1, 'code': 1}\n```",
+    "signature": "def word_count(strings_list)",
+    "tests": [
+      "\nassert word_count([\"Hello world\", \"hello there\"]) == {\"hello\": 2, \"world\": 1, \"there\": 1}\n",
+      "\nassert word_count([\"Python is great\", \"python is fun\"]) == {\"python\": 2, \"is\": 2, \"great\": 1, \"fun\": 1}\n",
+      "\nassert word_count([\"Repeat repeat repeat\"]) == {\"repeat\": 3}\n",
+      "\nassert word_count([\"Case Insensitivity\", \"case insensitivity\"]) == {\"case\": 2, \"insensitivity\": 2}\n",
+      "\nassert word_count([]) == {}\n",
+      "\nassert word_count([\"SingleWord\"]) == {\"singleword\": 1}\n",
+      "\nassert word_count([\"Multiple    spaces\", \"should not matter\"]) == {\"multiple\": 1, \"spaces\": 1, \"should\": 1, \"not\": 1, \"matter\": 1}\n",
+      "\nassert word_count([\"Punctuation, should!\", \"be: ignored?\"]) == {\"punctuation,\": 1, \"should!\": 1, \"be:\": 1, \"ignored?\": 1}\n",
+      "\nassert word_count([\"Numbers 123\", \"and symbols #@$\"]) == {\"numbers\": 1, \"123\": 1, \"and\": 1, \"symbols\": 1, \"#@$\": 1}\n",
+      "\nassert word_count([\"Mixed CASE Words\", \"mixed case words\"]) == {\"mixed\": 2, \"case\": 2, \"words\": 2}\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of strings. Your task is to implement a function that returns a dictionary where each key is a unique word (case-insensitive) and its value is the number of times it appears across all strings in the list.\n\n**Input:**\n- A list of strings, where each string may contain multiple words separated by spaces.\n\n**Output:**\n- A dictionary with words as keys and their respective counts as values.\n\n**Sample Input:**\n```python\n[\"Hello world\", \"hello there\", \"World of code\"]\n```\n\n**Sample Output:**\n```python\n{'hello': 2, 'world': 2, 'there': 1, 'of': 1, 'code': 1}\n```\n\nRequired interface:\ndef word_count(strings_list)\n\nExamples:\n\nassert word_count([\"Hello world\", \"hello there\"]) == {\"hello\": 2, \"world\": 1, \"there\": 1}\n\n\nassert word_count([\"Python is great\", \"python is fun\"]) == {\"python\": 2, \"is\": 2, \"great\": 1, \"fun\": 1}\n",
+    "good": "def word_count(strings_list):\n    word_counts = {}\n    for s in strings_list:\n        words = s.split()\n        for word in words:\n            lower_word = word.lower()\n            word_counts[lower_word] = word_counts.get(lower_word, 0) + 1\n    return word_counts\n",
+    "bad": "def word_count(strings_list):\n    \"\"\"\n    Count the frequency of each word (case-insensitive) across all strings in the list.\n    \n    Parameters:\n    strings_list (list of str): List of strings to process\n    \n    Returns:\n    dict: Dictionary mapping each unique word to its count\n    \"\"\"\n    # Create a dictionary to store word counts\n    word_counts = {}\n    \n    # Iterate over each string in the list\n    for string in strings_list:\n        # Convert to lowercase for case-insensitive matching\n        word = string.lower()\n        # Add to dictionary if not already present\n        if word not in word_counts:\n            word_counts[word] = 0\n        word_counts[word] += 1\n    \n    # Return the dictionary\n    return word_counts\n"
+  },
+  {
+    "id": "oci-7e5fc7fbf1a2114c7fb5",
+    "group": "7e5fc7fbf1a2114c7fb5ed053bf1bf44457f4d15e6f32c11480a9792caec5969",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "4889fca24a76aa23ff188c2d4ecd272a",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given an array `arr` of `n` integers and an integer `k`. Your task is to rotate the elements of the array to the right by `k` steps. If `k` is greater than `n`, the rotation should continue from the beginning of the array. Return the rotated array.\n\n**Input:**\n- The first line contains an integer `n` (1 ≤ n ≤ 10^5), the number of elements in the array.\n- The second line contains `n` space-separated integers `arr[0], arr[1], ..., arr[n-1]` (1 ≤ arr[i] ≤ 10^9), the elements of the array.\n- The third line contains an integer `k` (0 ≤ k ≤ 10^9), the number of steps to rotate the array.\n\n**Output:**\n- Print the rotated array as a single line of space-separated integers.\n\n**Sample Input:**\n```\n5\n1 2 3 4 5\n2\n```\n\n**Sample Output:**\n```\n4 5 1 2 3\n```",
+    "signature": "def rotate_array(arr, k)",
+    "tests": [
+      "\nassert rotate_array([1, 2, 3, 4, 5], 2) == [4, 5, 1, 2, 3]\n",
+      "\nassert rotate_array([1, 2, 3, 4, 5], 5) == [1, 2, 3, 4, 5]\n",
+      "\nassert rotate_array([1, 2, 3, 4, 5], 0) == [1, 2, 3, 4, 5]\n",
+      "\nassert rotate_array([1, 2, 3, 4, 5], 7) == [4, 5, 1, 2, 3]\n",
+      "\nassert rotate_array([], 3) == []\n",
+      "\nassert rotate_array([1], 1) == [1]\n",
+      "\nassert rotate_array([1, 2], 1) == [2, 1]\n",
+      "\nassert rotate_array([1, 2, 3], 3) == [1, 2, 3]\n",
+      "\nassert rotate_array([1, 2, 3, 4, 5, 6], 1) == [6, 1, 2, 3, 4, 5]\n",
+      "\nassert rotate_array([1, 2, 3, 4, 5, 6], 4) == [3, 4, 5, 6, 1, 2]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given an array `arr` of `n` integers and an integer `k`. Your task is to rotate the elements of the array to the right by `k` steps. If `k` is greater than `n`, the rotation should continue from the beginning of the array. Return the rotated array.\n\n**Input:**\n- The first line contains an integer `n` (1 ≤ n ≤ 10^5), the number of elements in the array.\n- The second line contains `n` space-separated integers `arr[0], arr[1], ..., arr[n-1]` (1 ≤ arr[i] ≤ 10^9), the elements of the array.\n- The third line contains an integer `k` (0 ≤ k ≤ 10^9), the number of steps to rotate the array.\n\n**Output:**\n- Print the rotated array as a single line of space-separated integers.\n\n**Sample Input:**\n```\n5\n1 2 3 4 5\n2\n```\n\n**Sample Output:**\n```\n4 5 1 2 3\n```\n\nRequired interface:\ndef rotate_array(arr, k)\n\nExamples:\n\nassert rotate_array([1, 2, 3, 4, 5], 2) == [4, 5, 1, 2, 3]\n\n\nassert rotate_array([1, 2, 3, 4, 5], 5) == [1, 2, 3, 4, 5]\n",
+    "good": "def rotate_array(arr, k):\n    n = len(arr)\n    if n == 0:\n        return arr\n    k = k % n\n    if k == 0:\n        return arr\n    return arr[-k:] + arr[:-k]\n",
+    "bad": "def rotate_array(arr, k):\n    \"\"\"\n    Rotate the array elements to the right by k steps.\n    If k > n, continue rotating from the beginning of the array.\n    \n    Parameters:\n    arr (list[int]): The input array of integers.\n    k (int): The number of steps to rotate.\n    \n    Returns:\n    list[int]: The rotated array.\n    \"\"\"\n    n = len(arr)\n    # Handle edge case: if k is greater than n, rotate from the beginning\n    if k > n:\n        k = k % n\n    \n    # Rotate the array to the right by k steps\n    # Equivalent to shifting elements to the right by k positions\n    # We can do this by taking the last k elements and moving them to the front\n    # or by slicing: arr[-k:] + arr[:-k]\n    return arr[-k:] + arr[:-k]\n"
+  },
+  {
+    "id": "oci-4211f2f681d62f2b9f40",
+    "group": "4211f2f681d62f2b9f40d7f77e966f3678a6ec774d6e52b861009b218e0934c1",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "724a6960fa0e5aeb852d5fa18cd4a1d0",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a binary array `binary_array` consisting of `0`s and `1`s. Your task is to write a function `max_length_of_consecutive_ones` that returns the maximum length of consecutive `1`s in the array. \n\n**Input:**\n- A list of integers `binary_array` where each integer is either `0` or `1`.\n\n**Output:**\n- An integer representing the maximum length of consecutive `1`s in the array.\n\n**Constraints:**\n- `1 <= len(binary_array) <= 10^5`\n\n**Sample Input:**\n```\n[1, 1, 0, 1, 1, 1]\n```\n\n**Sample Output:**\n```\n3\n```",
+    "signature": "def max_length_of_consecutive_ones(binary_array)",
+    "tests": [
+      "\nassert max_length_of_consecutive_ones([1, 1, 0, 1, 1, 1]) == 3\n",
+      "\nassert max_length_of_consecutive_ones([0, 0, 0, 0]) == 0\n",
+      "\nassert max_length_of_consecutive_ones([1, 1, 1, 1]) == 4\n",
+      "\nassert max_length_of_consecutive_ones([1, 0, 1, 0, 1, 0]) == 1\n",
+      "\nassert max_length_of_consecutive_ones([0, 1, 0, 1, 0, 1, 0]) == 1\n",
+      "\nassert max_length_of_consecutive_ones([1, 1, 0, 0, 1, 1, 1, 0, 1, 1, 1, 1]) == 4\n",
+      "\nassert max_length_of_consecutive_ones([]) == 0\n",
+      "\nassert max_length_of_consecutive_ones([1]) == 1\n",
+      "\nassert max_length_of_consecutive_ones([0]) == 0\n",
+      "\nassert max_length_of_consecutive_ones([1, 0, 1, 1, 0, 1, 1, 1, 0, 1]) == 3\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a binary array `binary_array` consisting of `0`s and `1`s. Your task is to write a function `max_length_of_consecutive_ones` that returns the maximum length of consecutive `1`s in the array. \n\n**Input:**\n- A list of integers `binary_array` where each integer is either `0` or `1`.\n\n**Output:**\n- An integer representing the maximum length of consecutive `1`s in the array.\n\n**Constraints:**\n- `1 <= len(binary_array) <= 10^5`\n\n**Sample Input:**\n```\n[1, 1, 0, 1, 1, 1]\n```\n\n**Sample Output:**\n```\n3\n```\n\nRequired interface:\ndef max_length_of_consecutive_ones(binary_array)\n\nExamples:\n\nassert max_length_of_consecutive_ones([1, 1, 0, 1, 1, 1]) == 3\n\n\nassert max_length_of_consecutive_ones([0, 0, 0, 0]) == 0\n",
+    "good": "def max_length_of_consecutive_ones(binary_array):\n    if not binary_array:\n        return 0\n\n    max_length = 0\n    current_length = 0\n\n    for num in binary_array:\n        if num == 1:\n            current_length += 1\n            max_length = max(max_length, current_length)\n        else:\n            current_length = 0\n\n    return max_length\n",
+    "bad": "def max_length_of_consecutive_ones(binary_array):\n    \"\"\"\n    Returns the maximum length of consecutive 1s in the given binary array.\n    \n    Parameters:\n    binary_array (list[int]): A list containing only 0s and 1s.\n    \n    Returns:\n    int: The maximum length of consecutive 1s.\n    \"\"\"\n    if not binary_array:\n        return 0\n    \n    max_length = 1\n    current_length = 1\n    \n    for i in range(1, len(binary_array)):\n        if binary_array[i] == 1 and binary_array[i - 1] == 1:\n            current_length += 1\n        else:\n            current_length = 1\n            if current_length > max_length:\n                max_length = current_length\n    \n    return max_length\n"
+  },
+  {
+    "id": "oci-8b8421f3f07e84d42537",
+    "group": "8b8421f3f07e84d425372f4fd820c764cc6d39b035a5e8a301241f9aaa9909aa",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "b462fab292f5dd5ad1ed9e6969e10aba",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are tasked with implementing a function `generate_summary` that processes a list of sentences and produces a concise summary. The summary should include the first and last sentences of the input list. In the case where the list contains a single sentence, the summary should be that sentence itself. If the input list is empty, the function should return an empty string.\n\n**Input:**\n- A list of strings, where each string represents a sentence.\n\n**Output:**\n- A string representing the summary of the input sentences.\n\n**Constraints:**\n- The list can contain between 0 and 1000 sentences.\n- Each sentence can have a length of up to 1000 characters.\n\n**Sample Input 1:**\n```python\n[\"This is the first sentence.\", \"Here is the second sentence.\", \"This is the last sentence.\"]\n```\n\n**Sample Output 1:**\n```\n\"This is the first sentence. This is the last sentence.\"\n```\n\n**Sample Input 2:**\n```python\n[\"Only one sentence here.\"]\n```\n\n**Sample Output 2:**\n```\n\"Only one sentence here.\"\n```\n\n**Sample Input 3:**\n```python\n[]\n```\n\n**Sample Output 3:**\n```\n\"\"\n```",
+    "signature": "def generate_summary(sentences)",
+    "tests": [
+      "\nassert generate_summary([]) == \"\"\n",
+      "\nassert generate_summary([\"Hello world.\"]) == \"Hello world.\"\n",
+      "\nassert generate_summary([\"This is the first sentence.\", \"This is the last sentence.\"]) == \"This is the first sentence. This is the last sentence.\"\n",
+      "\nassert generate_summary([\"One sentence only.\"]) == \"One sentence only.\"\n",
+      "\nassert generate_summary([\"First sentence.\", \"Middle sentence.\", \"Last sentence.\"]) == \"First sentence. Last sentence.\"\n",
+      "\nassert generate_summary([\"Only one sentence here.\"]) == \"Only one sentence here.\"\n",
+      "\nassert generate_summary([\"Start.\", \"Middle.\", \"End.\"]) == \"Start. End.\"\n",
+      "\nassert generate_summary([\"Single.\"]) == \"Single.\"\n",
+      "\nassert generate_summary([\"Beginning.\", \"Middle one.\", \"Another middle.\", \"Finishing.\"]) == \"Beginning. Finishing.\"\n",
+      "\nassert generate_summary([\"First and last.\"]) == \"First and last.\"\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function `generate_summary` that processes a list of sentences and produces a concise summary. The summary should include the first and last sentences of the input list. In the case where the list contains a single sentence, the summary should be that sentence itself. If the input list is empty, the function should return an empty string.\n\n**Input:**\n- A list of strings, where each string represents a sentence.\n\n**Output:**\n- A string representing the summary of the input sentences.\n\n**Constraints:**\n- The list can contain between 0 and 1000 sentences.\n- Each sentence can have a length of up to 1000 characters.\n\n**Sample Input 1:**\n```python\n[\"This is the first sentence.\", \"Here is the second sentence.\", \"This is the last sentence.\"]\n```\n\n**Sample Output 1:**\n```\n\"This is the first sentence. This is the last sentence.\"\n```\n\n**Sample Input 2:**\n```python\n[\"Only one sentence here.\"]\n```\n\n**Sample Output 2:**\n```\n\"Only one sentence here.\"\n```\n\n**Sample Input 3:**\n```python\n[]\n```\n\n**Sample Output 3:**\n```\n\"\"\n```\n\nRequired interface:\ndef generate_summary(sentences)\n\nExamples:\n\nassert generate_summary([]) == \"\"\n\n\nassert generate_summary([\"Hello world.\"]) == \"Hello world.\"\n",
+    "good": "def generate_summary(sentences):\n    if not sentences:\n        return \"\"\n    if len(sentences) == 1:\n        return sentences[0]\n    return f\"{sentences[0]} {sentences[-1]}\"\n",
+    "bad": "def generate_summary(sentences):\n    \"\"\"\n    Generate a concise summary of a list of sentences.\n    \n    Parameters:\n    sentences (list[str]): A list of sentences.\n    \n    Returns:\n    str: A string representing the summary.\n    \"\"\"\n    if not sentences:\n        return \"\"\n    \n    # Sort sentences by length to ensure consistent ordering\n    sorted_sentences = sorted(sentences, key=len)\n    \n    # If there's only one sentence, return it as-is\n    if len(sorted_sentences) == 1:\n        return sorted_sentences[0]\n    \n    # If there are multiple sentences, join them with a period\n    return \" \".join(sorted_sentences)\n"
+  },
+  {
+    "id": "oci-47b287facb00a35d6a10",
+    "group": "47b287facb00a35d6a100af5406f6eac742d57ea5b1f0efd3a002e4fca29aa53",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "1715fc6cbb238e694b9a80a6ae9a2db3",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a string `s` that represents a list of integers separated by commas. The string may contain leading or trailing spaces around the numbers and may also include empty entries. Your task is to implement a function `parse_numbers(s)` that processes the string and returns a list of integers, excluding any empty entries and ignoring whitespace.\n\n**Input:**\n- A single string `s` (1 ≤ len(s) ≤ 1000) containing integers separated by commas.\n\n**Output:**\n- A list of integers extracted from the string, with leading and trailing spaces removed and empty entries ignored.\n\n**Sample Input:**\n```\n\"  1,  2, 3, 4 , 5, \"\n```\n\n**Sample Output:**\n```\n[1, 2, 3, 4, 5]\n```",
+    "signature": "def parse_numbers(s)",
+    "tests": [
+      "\nassert parse_numbers(\"1, 2, 3, 4, 5\") == [1, 2, 3, 4, 5]\n",
+      "\nassert parse_numbers(\"  1,  2, 3, 4 , 5, \") == [1, 2, 3, 4, 5]\n",
+      "\nassert parse_numbers(\"10, 20, 30, 40, 50\") == [10, 20, 30, 40, 50]\n",
+      "\nassert parse_numbers(\"   100, 200,   300, 400, 500   \") == [100, 200, 300, 400, 500]\n",
+      "\nassert parse_numbers(\"1,2,3,4,5\") == [1, 2, 3, 4, 5]\n",
+      "\nassert parse_numbers(\"   ,  , ,  , \") == []\n",
+      "\nassert parse_numbers(\"\") == []\n",
+      "\nassert parse_numbers(\"0, 0, 0, 0, 0\") == [0, 0, 0, 0, 0]\n",
+      "\nassert parse_numbers(\"   1, 2, 3, 4, 5, 6, 7, 8, 9, 10   \") == [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n",
+      "\nassert parse_numbers(\"1000, 2000, 3000, 4000, 5000\") == [1000, 2000, 3000, 4000, 5000]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a string `s` that represents a list of integers separated by commas. The string may contain leading or trailing spaces around the numbers and may also include empty entries. Your task is to implement a function `parse_numbers(s)` that processes the string and returns a list of integers, excluding any empty entries and ignoring whitespace.\n\n**Input:**\n- A single string `s` (1 ≤ len(s) ≤ 1000) containing integers separated by commas.\n\n**Output:**\n- A list of integers extracted from the string, with leading and trailing spaces removed and empty entries ignored.\n\n**Sample Input:**\n```\n\"  1,  2, 3, 4 , 5, \"\n```\n\n**Sample Output:**\n```\n[1, 2, 3, 4, 5]\n```\n\nRequired interface:\ndef parse_numbers(s)\n\nExamples:\n\nassert parse_numbers(\"1, 2, 3, 4, 5\") == [1, 2, 3, 4, 5]\n\n\nassert parse_numbers(\"  1,  2, 3, 4 , 5, \") == [1, 2, 3, 4, 5]\n",
+    "good": "def parse_numbers(s):\n    \"\"\"\n    Parses a string containing comma-separated integers and returns a list of integers.\n    Handles leading/trailing spaces, multiple spaces around commas, and ignores empty entries.\n    \"\"\"\n    result = []\n    current = \"\"\n    \n    for char in s:\n        if char == ',':\n            if current.strip():\n                result.append(int(current.strip()))\n            current = \"\"\n        else:\n            current += char\n    \n    # Handle the last segment after the final comma (or if no comma exists)\n    if current.strip():\n        result.append(int(current.strip()))\n    \n    return result\n",
+    "bad": "def parse_numbers(s) -> list[int]:\n    \"\"\"\n    Parse a comma-separated string into a list of integers,\n    ignoring leading/trailing whitespace and empty entries.\n    \n    Parameters:\n        s (str): Input string containing integers separated by commas.\n    \n    Returns:\n        list[int]: List of integers extracted from the string.\n    \"\"\"\n    # Remove leading and trailing whitespace\n    s = s.strip()\n    \n    # Split by comma, but also handle empty strings in the list\n    result = []\n    current = \"\"\n    in_list = False\n    \n    for char in s:\n        if char == ',':\n            if in_list:\n                result.append(int(current))\n                current = \"\"\n            current = \"\"\n        elif char == ' ':\n            if in_list:\n                result.append(int(current))\n                current = \"\"\n            current = \"\"\n        else:\n            current += char\n    \n    # Handle the last number\n    if in_list:\n        result.append(int(current))\n    \n    return result\n"
+  },
+  {
+    "id": "oci-2c77ac85f40349f49707",
+    "group": "2c77ac85f40349f49707d4967700e032f34242eb4ae8b08f1b8385f2901b1b01",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "092d53f500e503ef2f60867b7f434b10",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a decimal number `num` and a base `n` (where 2 ≤ n ≤ 36). Your task is to write a function `convert_to_base_n(num, base)` that converts the decimal number to the specified base and returns the result as a string. The output should consist of digits and uppercase letters as necessary to represent the number in the new base.\n\n**Sample Input:**\n- `num = 10`, `base = 2`\n- `num = 255`, `base = 16`\n\n**Sample Output:**\n- `'1010'`\n- `'FF'`",
+    "signature": "def convert_to_base_n(num, base)",
+    "tests": [
+      "\nassert convert_to_base_n(10, 2) == \"1010\"\n",
+      "\nassert convert_to_base_n(255, 16) == \"FF\"\n",
+      "\nassert convert_to_base_n(100, 10) == \"100\"\n",
+      "\nassert convert_to_base_n(0, 5) == \"0\"\n",
+      "\nassert convert_to_base_n(12345, 36) == \"9IX\"\n",
+      "\nassert convert_to_base_n(1, 2) == \"1\"\n",
+      "\nassert convert_to_base_n(31, 8) == \"37\"\n",
+      "\nassert convert_to_base_n(123, 4) == \"1323\"\n",
+      "\nassert convert_to_base_n(1000, 3) == \"1101001\"\n",
+      "\nassert convert_to_base_n(7, 7) == \"10\"\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a decimal number `num` and a base `n` (where 2 ≤ n ≤ 36). Your task is to write a function `convert_to_base_n(num, base)` that converts the decimal number to the specified base and returns the result as a string. The output should consist of digits and uppercase letters as necessary to represent the number in the new base.\n\n**Sample Input:**\n- `num = 10`, `base = 2`\n- `num = 255`, `base = 16`\n\n**Sample Output:**\n- `'1010'`\n- `'FF'`\n\nRequired interface:\ndef convert_to_base_n(num, base)\n\nExamples:\n\nassert convert_to_base_n(10, 2) == \"1010\"\n\n\nassert convert_to_base_n(255, 16) == \"FF\"\n",
+    "good": "def convert_to_base_n(num, base):\n    if num == 0:\n        return \"0\"\n    \n    digits = \"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\n    negative = num < 0\n    num = abs(num)\n    \n    result = []\n    while num > 0:\n        remainder = num % base\n        result.append(digits[remainder])\n        num //= base\n    \n    result_str = ''.join(reversed(result))\n    \n    if negative:\n        result_str = '-' + result_str\n    \n    return result_str\n",
+    "bad": "def convert_to_base_n(num, base):\n    \"\"\"\n    Convert a decimal number to a string representation in a specified base.\n    \n    Parameters:\n    num (int): The decimal number to convert.\n    base (int): The base to convert to (2 <= base <= 36).\n    \n    Returns:\n    str: The number converted to the specified base.\n    \n    Raises:\n    ValueError: If num is negative or base is less than 2.\n    \"\"\"\n    if num < 0:\n        raise ValueError(\"Number must be non-negative\")\n    if base < 2:\n        raise ValueError(\"Base must be at least 2\")\n    \n    # Convert the number to a string in the given base\n    result = []\n    while num > 0:\n        result.append(str(num % base))\n        num //= base\n    \n    # Reverse the list to get the correct order\n    return ''.join(reversed(result))\n"
+  },
+  {
+    "id": "oci-e2a4b944e29c25fe856b",
+    "group": "e2a4b944e29c25fe856b3e7cd27eeb747423b5326723ba5ad23f141f0d4b1e2c",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "2f7afc0007f9e2f8bbc89c7ef419ae3f",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are tasked with implementing a function `generate_primes(n)` that returns a list containing the first `n` prime numbers. A prime number is defined as a natural number greater than 1 that has no positive divisors other than 1 and itself.\n\n**Input:**\n- An integer `n` (1 ≤ n ≤ 100), representing the number of prime numbers to generate.\n\n**Output:**\n- A list of the first `n` prime numbers.\n\n**Sample Input:**\n```\n5\n```\n\n**Sample Output:**\n```\n[2, 3, 5, 7, 11]\n```",
+    "signature": "def generate_primes(n)",
+    "tests": [
+      "\nassert generate_primes(0) == []\n",
+      "\nassert generate_primes(1) == [2]\n",
+      "\nassert generate_primes(2) == [2, 3]\n",
+      "\nassert generate_primes(5) == [2, 3, 5, 7, 11]\n",
+      "\nassert generate_primes(10) == [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]\n",
+      "\nassert generate_primes(15) == [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]\n",
+      "\nassert generate_primes(20) == [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71]\n",
+      "\nassert generate_primes(1) != [3]\n",
+      "\nassert generate_primes(5) != [2, 3, 4, 7, 11]\n",
+      "\nassert generate_primes(10) != [2, 3, 5, 7, 11, 13, 17, 19, 23, 28]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function `generate_primes(n)` that returns a list containing the first `n` prime numbers. A prime number is defined as a natural number greater than 1 that has no positive divisors other than 1 and itself.\n\n**Input:**\n- An integer `n` (1 ≤ n ≤ 100), representing the number of prime numbers to generate.\n\n**Output:**\n- A list of the first `n` prime numbers.\n\n**Sample Input:**\n```\n5\n```\n\n**Sample Output:**\n```\n[2, 3, 5, 7, 11]\n```\n\nRequired interface:\ndef generate_primes(n)\n\nExamples:\n\nassert generate_primes(0) == []\n\n\nassert generate_primes(1) == [2]\n",
+    "good": "def generate_primes(n):\n    \"\"\"\n    Returns a list containing the first n prime numbers.\n    \n    Args:\n        n (int): Number of prime numbers to generate (1 <= n <= 100)\n    \n    Returns:\n        List[int]: List of the first n prime numbers\n    \"\"\"\n    if n <= 0:\n        return []\n    \n    primes = []\n    candidate = 2\n    \n    while len(primes) < n:\n        is_prime = True\n        for prime in primes:\n            if prime * prime > candidate:\n                break\n            if candidate % prime == 0:\n                is_prime = False\n                break\n        \n        if is_prime:\n            primes.append(candidate)\n        \n        candidate += 1\n    \n    return primes\n",
+    "bad": "def generate_primes(n) -> list:\n    \"\"\"\n    Generate the first n prime numbers.\n    \n    Parameters:\n        n (int): Number of prime numbers to generate.\n    \n    Returns:\n        list: First n prime numbers.\n    \n    Raises:\n        ValueError: If n is negative.\n    \"\"\"\n    if n < 0:\n        raise ValueError(\"n must be non-negative\")\n    \n    if n == 0:\n        return []\n    \n    if n == 1:\n        return [2]\n    \n    # Start with 2, which is the smallest prime\n    primes = [2]\n    \n    # Check for odd numbers starting from 3\n    for i in range(3, n + 1, 2):\n        is_prime = True\n        # Check for divisors from 2 up to sqrt(i)\n        for d in range(2, int(i**0.5) + 1):\n            if i % d == 0:\n                is_prime = False\n                break\n        if is_prime:\n            primes.append(i)\n    \n    return primes\n"
+  },
+  {
+    "id": "oci-9c7ccef7410908ab9c54",
+    "group": "9c7ccef7410908ab9c5418e7588c6bf5a67690d28547a9ce6e85bf2b316c0c83",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "148025860ea8a88352bb0fb34890658d",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given two strings `s` and `t`. Determine if the strings are isomorphic. Two strings are considered isomorphic if the characters in `s` can be replaced to get `t` such that each character in `s` maps to exactly one character in `t`, and no two characters in `s` map to the same character in `t`.\n\n**Input:**\n- Two strings `s` and `t` (1 ≤ |s|, |t| ≤ 10^5), where |s| = |t|.\n\n**Output:**\n- Return `True` if the strings are isomorphic, otherwise return `False`.\n\n**Sample Input:**\n```\ns = \"egg\"\nt = \"add\"\n```\n\n**Sample Output:**\n```\nTrue\n```\n\n**Sample Input:**\n```\ns = \"foo\"\nt = \"bar\"\n```\n\n**Sample Output:**\n```\nFalse\n```",
+    "signature": "def is_isomorphic(s: str, t: str)",
+    "tests": [
+      "\nassert is_isomorphic(\"egg\", \"add\") == True\n",
+      "\nassert is_isomorphic(\"foo\", \"bar\") == False\n",
+      "\nassert is_isomorphic(\"paper\", \"title\") == True\n",
+      "\nassert is_isomorphic(\"badc\", \"baba\") == False\n",
+      "\nassert is_isomorphic(\"abc\", \"def\") == True\n",
+      "\nassert is_isomorphic(\"a\", \"a\") == True\n",
+      "\nassert is_isomorphic(\"ab\", \"aa\") == False\n",
+      "\nassert is_isomorphic(\"\", \"\") == True\n",
+      "\nassert is_isomorphic(\"abab\", \"baba\") == True\n",
+      "\nassert is_isomorphic(\"123\", \"456\") == True\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given two strings `s` and `t`. Determine if the strings are isomorphic. Two strings are considered isomorphic if the characters in `s` can be replaced to get `t` such that each character in `s` maps to exactly one character in `t`, and no two characters in `s` map to the same character in `t`.\n\n**Input:**\n- Two strings `s` and `t` (1 ≤ |s|, |t| ≤ 10^5), where |s| = |t|.\n\n**Output:**\n- Return `True` if the strings are isomorphic, otherwise return `False`.\n\n**Sample Input:**\n```\ns = \"egg\"\nt = \"add\"\n```\n\n**Sample Output:**\n```\nTrue\n```\n\n**Sample Input:**\n```\ns = \"foo\"\nt = \"bar\"\n```\n\n**Sample Output:**\n```\nFalse\n```\n\nRequired interface:\ndef is_isomorphic(s: str, t: str)\n\nExamples:\n\nassert is_isomorphic(\"egg\", \"add\") == True\n\n\nassert is_isomorphic(\"foo\", \"bar\") == False\n",
+    "good": "def is_isomorphic(s: str, t: str) -> bool:\n    if len(s) != len(t):\n        return False\n\n    map_s_to_t = {}\n    map_t_to_s = {}\n\n    for c1, c2 in zip(s, t):\n        if c1 not in map_s_to_t:\n            if c2 in map_t_to_s:\n                return False\n            map_s_to_t[c1] = c2\n            map_t_to_s[c2] = c1\n        else:\n            if map_s_to_t[c1] != c2:\n                return False\n\n    return True\n",
+    "bad": "def is_isomorphic(s: str, t: str) -> bool:\n    \"\"\"\n    Determine if two strings are isomorphic.\n    Two strings are isomorphic if the characters in s can be replaced to get t\n    such that each character in s maps to exactly one character in t,\n    and no two characters in s map to the same character in t.\n    \"\"\"\n    if len(s) != len(t):\n        return False\n\n    # Use a set to track the character in s that has been mapped to\n    s_map = set()\n    # Use a set to track the character in t that has been mapped from\n    t_map = set()\n\n    for char in s:\n        if char not in s_map:\n            s_map.add(char)\n        if char not in t_map:\n            t_map.add(char)\n\n    # If the sets are the same, then each character in s maps to a unique character\n    # in t, and vice versa.\n    return s_map == t_map\n"
+  },
+  {
+    "id": "oci-5524243e8e185607cd93",
+    "group": "5524243e8e185607cd93a84494a65edbe0b01f1ac0fe4f8b74653f44ae9b9a5c",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "056a1e548c1e2189524a1f3c40f6d100",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a string `text` and a character `ch`. Implement a function `count_occurrences(text, ch)` that returns the number of times `ch` appears in `text`, disregarding case sensitivity. The function should handle both uppercase and lowercase letters as equivalent.\n\n**Sample Input:**\n```\ntext = \"Hello World!\"\nch = \"o\"\n```\n\n**Sample Output:**\n```\n2\n```",
+    "signature": "def count_occurrences(text, ch)",
+    "tests": [
+      "\nassert count_occurrences(\"Hello World!\", \"o\") == 2\n",
+      "\nassert count_occurrences(\"Python Programming\", \"p\") == 2\n",
+      "\nassert count_occurrences(\"Case Insensitivity\", \"i\") == 4\n",
+      "\nassert count_occurrences(\"Mississippi\", \"s\") == 4\n",
+      "\nassert count_occurrences(\"AaAaAa\", \"a\") == 6\n",
+      "\nassert count_occurrences(\"No Matches Here\", \"z\") == 0\n",
+      "\nassert count_occurrences(\"\", \"a\") == 0\n",
+      "\nassert count_occurrences(\"1234567890\", \"1\") == 1\n",
+      "\nassert count_occurrences(\"Special $%^&*() Characters\", \"&\") == 1\n",
+      "\nassert count_occurrences(\"Spaces    and    Tabs\", \" \") == 8\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a string `text` and a character `ch`. Implement a function `count_occurrences(text, ch)` that returns the number of times `ch` appears in `text`, disregarding case sensitivity. The function should handle both uppercase and lowercase letters as equivalent.\n\n**Sample Input:**\n```\ntext = \"Hello World!\"\nch = \"o\"\n```\n\n**Sample Output:**\n```\n2\n```\n\nRequired interface:\ndef count_occurrences(text, ch)\n\nExamples:\n\nassert count_occurrences(\"Hello World!\", \"o\") == 2\n\n\nassert count_occurrences(\"Python Programming\", \"p\") == 2\n",
+    "good": "def count_occurrences(text, ch):\n    return text.lower().count(ch.lower())\n",
+    "bad": "def count_occurrences(text, ch):\n    \"\"\"\n    Count the number of occurrences of character 'ch' in the string 'text',\n    disregarding case sensitivity.\n\n    Parameters:\n        text (str): The input string to search in.\n        ch (str): The character to search for.\n\n    Returns:\n        int: The count of 'ch' in 'text'.\n    \"\"\"\n    return text.count(ch)\n"
+  },
+  {
+    "id": "oci-3545bb81b8a0e9515231",
+    "group": "3545bb81b8a0e951523140d8b5401f301d85d44d2af9fac1243f1935e04f5887",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "cd105769f9d0253c3e3d74b912219269",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of dictionaries `dicts` and a list of keys `keys`. Your task is to implement a function `filter_dicts` that constructs a new list of dictionaries, each containing only the key-value pairs from the original dictionaries where the key is present in the `keys` list. The order of dictionaries and the order of keys in the resulting dictionaries should match their order in the input.\n\n**Input:**\n- `dicts`: A list of dictionaries.\n- `keys`: A list of keys to be included in the output dictionaries.\n\n**Output:**\n- A list of dictionaries, each containing only the specified keys.\n\n**Sample Input:**\n```python\ndicts = [{'name': 'Alice', 'age': 25, 'city': 'New York'}, {'name': 'Bob', 'age': 30, 'city': 'Paris'}]\nkeys = ['name', 'city']\n```\n\n**Sample Output:**\n```python\n[{'name': 'Alice', 'city': 'New York'}, {'name': 'Bob', 'city': 'Paris'}]\n```",
+    "signature": "def filter_dicts(dicts, keys)",
+    "tests": [
+      "\nassert filter_dicts([{\"a\": 1, \"b\": 2}, {\"a\": 3, \"c\": 4}], [\"a\"]) == [{\"a\": 1}, {\"a\": 3}]\n",
+      "\nassert filter_dicts([{\"x\": 10, \"y\": 20}, {\"x\": 30, \"z\": 40}], [\"x\", \"y\"]) == [{\"x\": 10, \"y\": 20}, {\"x\": 30}]\n",
+      "\nassert filter_dicts([{\"name\": \"Alice\", \"age\": 25}, {\"name\": \"Bob\", \"age\": 30}], [\"name\"]) == [{\"name\": \"Alice\"}, {\"name\": \"Bob\"}]\n",
+      "\nassert filter_dicts([{\"color\": \"red\", \"size\": \"M\"}, {\"color\": \"blue\", \"size\": \"L\"}], [\"size\"]) == [{\"size\": \"M\"}, {\"size\": \"L\"}]\n",
+      "\nassert filter_dicts([{\"id\": 1, \"value\": 100}, {\"id\": 2, \"value\": 200}], [\"id\", \"value\"]) == [{\"id\": 1, \"value\": 100}, {\"id\": 2, \"value\": 200}]\n",
+      "\nassert filter_dicts([{\"a\": 1, \"b\": 2}, {\"c\": 3, \"d\": 4}], [\"e\", \"f\"]) == [{}, {}]\n",
+      "\nassert filter_dicts([], [\"a\", \"b\"]) == []\n",
+      "\nassert filter_dicts([{\"a\": 1, \"b\": 2}, {\"a\": 3, \"b\": 4}], []) == [{}, {}]\n",
+      "\nassert filter_dicts([{\"key1\": \"value1\", \"key2\": \"value2\"}, {\"key1\": \"value3\", \"key2\": \"value4\"}], [\"key1\"]) == [{\"key1\": \"value1\"}, {\"key1\": \"value3\"}]\n",
+      "\nassert filter_dicts([{\"key\": \"value\"}, {\"key\": \"value\"}, {\"key\": \"value\"}], [\"key\"]) == [{\"key\": \"value\"}, {\"key\": \"value\"}, {\"key\": \"value\"}]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of dictionaries `dicts` and a list of keys `keys`. Your task is to implement a function `filter_dicts` that constructs a new list of dictionaries, each containing only the key-value pairs from the original dictionaries where the key is present in the `keys` list. The order of dictionaries and the order of keys in the resulting dictionaries should match their order in the input.\n\n**Input:**\n- `dicts`: A list of dictionaries.\n- `keys`: A list of keys to be included in the output dictionaries.\n\n**Output:**\n- A list of dictionaries, each containing only the specified keys.\n\n**Sample Input:**\n```python\ndicts = [{'name': 'Alice', 'age': 25, 'city': 'New York'}, {'name': 'Bob', 'age': 30, 'city': 'Paris'}]\nkeys = ['name', 'city']\n```\n\n**Sample Output:**\n```python\n[{'name': 'Alice', 'city': 'New York'}, {'name': 'Bob', 'city': 'Paris'}]\n```\n\nRequired interface:\ndef filter_dicts(dicts, keys)\n\nExamples:\n\nassert filter_dicts([{\"a\": 1, \"b\": 2}, {\"a\": 3, \"c\": 4}], [\"a\"]) == [{\"a\": 1}, {\"a\": 3}]\n\n\nassert filter_dicts([{\"x\": 10, \"y\": 20}, {\"x\": 30, \"z\": 40}], [\"x\", \"y\"]) == [{\"x\": 10, \"y\": 20}, {\"x\": 30}]\n",
+    "good": "def filter_dicts(dicts, keys):\n    \"\"\"\n    Constructs a new list of dictionaries, each containing only the key-value pairs\n    from the original dictionaries where the key is present in the `keys` list.\n    \n    Args:\n        dicts (list): A list of dictionaries.\n        keys (list): A list of keys to be included in the output dictionaries.\n    \n    Returns:\n        list: A list of dictionaries, each containing only the specified keys.\n    \"\"\"\n    if not isinstance(dicts, list):\n        raise TypeError(\"Input 'dicts' must be a list.\")\n    if not isinstance(keys, list):\n        raise TypeError(\"Input 'keys' must be a list.\")\n    \n    result = []\n    for d in dicts:\n        if not isinstance(d, dict):\n            raise TypeError(\"Each element in 'dicts' must be a dictionary.\")\n        \n        filtered_dict = {k: d[k] for k in keys if k in d}\n        result.append(filtered_dict)\n    \n    return result\n",
+    "bad": "def filter_dicts(dicts, keys):\n    \"\"\"\n    Filter a list of dictionaries to keep only those dictionaries that contain\n    all the specified keys. The order of dictionaries and keys is preserved.\n    \n    Parameters:\n    dicts (list of dict): List of dictionaries to process.\n    keys (list of str): List of keys to include in the output dictionaries.\n    \n    Returns:\n    list of dict: New list containing only the specified keys.\n    \"\"\"\n    result = []\n    for item in dicts:\n        filtered = {k: item[k] for k in keys}\n        result.append(filtered)\n    return result\n"
+  },
+  {
+    "id": "oci-4ee77f41c88889abab84",
+    "group": "4ee77f41c88889abab8403224126cefade7a09a47d4256dda2f9c8abbef0a791",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "85f35c0047525b2bbaf517966cfcd0e1",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of commit messages as strings. Each commit message starts with a commit type, which is the first word in the message. Your task is to write a Python function named `generate_commit_summary` that returns a dictionary. The dictionary should map each commit type to the number of commits of that type.\n\n**Input:**\n- A list of strings, where each string is a commit message.\n\n**Output:**\n- A dictionary with commit types as keys and their respective counts as values.\n\n**Sample Input:**\n```python\n[\"Fix typo in README\", \"Add new feature\", \"Update documentation\", \"Fix bug\", \"Add test case\"]\n```\n\n**Sample Output:**\n```python\n{'Fix': 2, 'Add': 2, 'Update': 1}\n```",
+    "signature": "def generate_commit_summary(commit_messages)",
+    "tests": [
+      "\nassert generate_commit_summary([\"Fix typo in README\", \"Add new feature\", \"Update documentation\", \"Fix bug\", \"Add test case\"]) == {'Fix': 2, 'Add': 2, 'Update': 1}\n",
+      "\nassert generate_commit_summary([\"Add file\", \"Add another file\", \"Add yet another file\"]) == {'Add': 3}\n",
+      "\nassert generate_commit_summary([\"Remove unused code\", \"Remove old comments\", \"Remove deprecated function\"]) == {'Remove': 3}\n",
+      "\nassert generate_commit_summary([\"Update version\", \"Update dependencies\", \"Update documentation\"]) == {'Update': 3}\n",
+      "\nassert generate_commit_summary([]) == {}\n",
+      "\nassert generate_commit_summary([\"Fix\", \"Add\", \"Update\", \"Remove\"]) == {'Fix': 1, 'Add': 1, 'Update': 1, 'Remove': 1}\n",
+      "\nassert generate_commit_summary([\"Fix bug\", \"Fix another bug\", \"Fix yet another bug\", \"Fix one more bug\"]) == {'Fix': 4}\n",
+      "\nassert generate_commit_summary([\"Add test\", \"Add another test\", \"Add yet another test\", \"Add one more test\", \"Add final test\"]) == {'Add': 5}\n",
+      "\nassert generate_commit_summary([\"Update code\", \"Update documentation\", \"Update tests\", \"Update README\"]) == {'Update': 4}\n",
+      "\nassert generate_commit_summary([\"Remove file\", \"Remove directory\", \"Remove comment\", \"Remove unused import\"]) == {'Remove': 4}\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of commit messages as strings. Each commit message starts with a commit type, which is the first word in the message. Your task is to write a Python function named `generate_commit_summary` that returns a dictionary. The dictionary should map each commit type to the number of commits of that type.\n\n**Input:**\n- A list of strings, where each string is a commit message.\n\n**Output:**\n- A dictionary with commit types as keys and their respective counts as values.\n\n**Sample Input:**\n```python\n[\"Fix typo in README\", \"Add new feature\", \"Update documentation\", \"Fix bug\", \"Add test case\"]\n```\n\n**Sample Output:**\n```python\n{'Fix': 2, 'Add': 2, 'Update': 1}\n```\n\nRequired interface:\ndef generate_commit_summary(commit_messages)\n\nExamples:\n\nassert generate_commit_summary([\"Fix typo in README\", \"Add new feature\", \"Update documentation\", \"Fix bug\", \"Add test case\"]) == {'Fix': 2, 'Add': 2, 'Update': 1}\n\n\nassert generate_commit_summary([\"Add file\", \"Add another file\", \"Add yet another file\"]) == {'Add': 3}\n",
+    "good": "def generate_commit_summary(commit_messages):\n    \"\"\"\n    Returns a dictionary mapping each commit type (first word of each message)\n    to the number of commits of that type.\n    \n    Args:\n        commit_messages (list of str): List of commit message strings.\n        \n    Returns:\n        dict: Mapping of commit types to their counts.\n    \"\"\"\n    if not isinstance(commit_messages, list):\n        return {}\n    \n    commit_counts = {}\n    \n    for message in commit_messages:\n        if not isinstance(message, str):\n            continue\n        words = message.split()\n        if not words:\n            continue\n        commit_type = words[0]\n        commit_counts[commit_type] = commit_counts.get(commit_type, 0) + 1\n    \n    return commit_counts\n",
+    "bad": "def generate_commit_summary(commit_messages):\n    \"\"\"\n    Generate a dictionary mapping each commit type to the count of commits of that type.\n    \n    Parameters:\n    commit_messages (list[str]): List of commit message strings\n    \n    Returns:\n    dict: Dictionary with commit types as keys and their counts as values\n    \"\"\"\n    return {commit: commit_messages.count(commit) for commit in commit_messages}\n"
+  },
+  {
+    "id": "oci-8b26eafd29baf8dce030",
+    "group": "8b26eafd29baf8dce030ff2a6a40bae4843712235586c895351830f33dab2f1c",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "187d42bf551b5af6f009e7f13e735415",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given an integer `n`. Your task is to write a function `get_largest_prime_factor` that determines the largest prime factor of `n`. If `n` is less than 2, the function should return `None`. Use a brute force approach to find the largest prime factor by dividing `n` by all integers starting from 2.\n\n**Input:**\n- An integer `n` (0 ≤ n ≤ 10^6)\n\n**Output:**\n- Return the largest prime factor of `n` as an integer, or `None` if `n` is less than 2.\n\n**Sample Input:**\n```\n13195\n```\n\n**Sample Output:**\n```\n29\n```",
+    "signature": "def get_largest_prime_factor(n)",
+    "tests": [
+      "\nassert get_largest_prime_factor(13195) == 29\n",
+      "\nassert get_largest_prime_factor(10) == 5\n",
+      "\nassert get_largest_prime_factor(27) == 3\n",
+      "\nassert get_largest_prime_factor(1) == None\n",
+      "\nassert get_largest_prime_factor(0) == None\n",
+      "\nassert get_largest_prime_factor(-5) == None\n",
+      "\nassert get_largest_prime_factor(2) == 2\n",
+      "\nassert get_largest_prime_factor(17) == 17\n",
+      "\nassert get_largest_prime_factor(600851475143) == 6857\n",
+      "\nassert get_largest_prime_factor(97) == 97\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given an integer `n`. Your task is to write a function `get_largest_prime_factor` that determines the largest prime factor of `n`. If `n` is less than 2, the function should return `None`. Use a brute force approach to find the largest prime factor by dividing `n` by all integers starting from 2.\n\n**Input:**\n- An integer `n` (0 ≤ n ≤ 10^6)\n\n**Output:**\n- Return the largest prime factor of `n` as an integer, or `None` if `n` is less than 2.\n\n**Sample Input:**\n```\n13195\n```\n\n**Sample Output:**\n```\n29\n```\n\nRequired interface:\ndef get_largest_prime_factor(n)\n\nExamples:\n\nassert get_largest_prime_factor(13195) == 29\n\n\nassert get_largest_prime_factor(10) == 5\n",
+    "good": "def get_largest_prime_factor(n):\n    if n < 2:\n        return None\n\n    largest_factor = 1\n    divisor = 2\n\n    # Handle factor 2 separately to allow skipping even numbers later\n    while n % divisor == 0:\n        largest_factor = divisor\n        n //= divisor\n\n    divisor = 3\n    # Check odd divisors up to sqrt(n)\n    while divisor * divisor <= n:\n        while n % divisor == 0:\n            largest_factor = divisor\n            n //= divisor\n        divisor += 2\n\n    # If n > 1 after the loop, the remaining n is a prime factor\n    if n > 1:\n        largest_factor = n\n\n    return largest_factor\n",
+    "bad": "def get_largest_prime_factor(n: int) -> int:\n    \"\"\"\n    Returns the largest prime factor of n, or None if n < 2.\n    \n    Uses a brute-force approach:\n    - If n < 2, return None.\n    - Iterate from 2 up to sqrt(n) to find the first prime factor.\n    - Divide n by that factor repeatedly until n becomes 1.\n    - The last factor found is the largest prime factor.\n    \"\"\"\n    if n < 2:\n        return None\n\n    largest_prime = 2\n    while n > 1:\n        if n % 2 == 0:\n            largest_prime = 2\n            while n % 2 == 0:\n                n //= 2\n        else:\n            if n < 2:\n                return None\n            largest_prime = n\n            while n % largest_prime == 0:\n                n //= largest_prime\n    return largest_prime\n"
+  },
+  {
+    "id": "oci-d7f7f9cd07168da47b99",
+    "group": "d7f7f9cd07168da47b997450424a5c41cdedbec4c2422e95ed810bd9880c18c6",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "4089004c1ada597ed49347ccf48f4579",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of sentences, where each sentence is a string. Your task is to implement a function `count_word_occurrences(sentences)` that processes the list and returns a dictionary. The dictionary should map each unique word (ignoring case and punctuation) to the total number of times it appears across all sentences. \n\n**Input:**\n- A list of strings, `sentences`, where each string is a sentence.\n\n**Output:**\n- A dictionary with words as keys and their total occurrences as values.\n\n**Constraints:**\n- The number of sentences will not exceed 100.\n- Each sentence will have a length of at most 1000 characters.\n- Sentences may contain uppercase and lowercase letters, digits, punctuation, and spaces.\n\n**Sample Input:**\n```python\n['Hello, world!', 'Hello there.']\n```\n\n**Sample Output:**\n```python\n{'hello': 2, 'world': 1, 'there': 1}\n```",
+    "signature": "def count_word_occurrences(sentences)",
+    "tests": [
+      "\nassert count_word_occurrences(['Hello, world!', 'Hello there.']) == {'hello': 2, 'world': 1, 'there': 1}\n",
+      "\nassert count_word_occurrences(['Python is great.', 'I love python!']) == {'python': 2, 'is': 1, 'great': 1, 'i': 1, 'love': 1}\n",
+      "\nassert count_word_occurrences(['Test, test, TEST!']) == {'test': 3}\n",
+      "\nassert count_word_occurrences(['']) == {}\n",
+      "\nassert count_word_occurrences(['One fish, two fish, red fish, blue fish.']) == {'one': 1, 'fish': 4, 'two': 1, 'red': 1, 'blue': 1}\n",
+      "\nassert count_word_occurrences(['A quick brown fox jumps over the lazy dog.']) == {'a': 1, 'quick': 1, 'brown': 1, 'fox': 1, 'jumps': 1, 'over': 1, 'the': 1, 'lazy': 1, 'dog': 1}\n",
+      "\nassert count_word_occurrences(['Hello', 'hello', 'HELLO']) == {'hello': 3}\n",
+      "\nassert count_word_occurrences(['Punctuation: should, not; affect: the? count!']) == {'punctuation': 1, 'should': 1, 'not': 1, 'affect': 1, 'the': 1, 'count': 1}\n",
+      "\nassert count_word_occurrences(['Multiple     spaces   should   be   handled.']) == {'multiple': 1, 'spaces': 1, 'should': 1, 'be': 1, 'handled': 1}\n",
+      "\nassert count_word_occurrences(['']) == {}\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of sentences, where each sentence is a string. Your task is to implement a function `count_word_occurrences(sentences)` that processes the list and returns a dictionary. The dictionary should map each unique word (ignoring case and punctuation) to the total number of times it appears across all sentences. \n\n**Input:**\n- A list of strings, `sentences`, where each string is a sentence.\n\n**Output:**\n- A dictionary with words as keys and their total occurrences as values.\n\n**Constraints:**\n- The number of sentences will not exceed 100.\n- Each sentence will have a length of at most 1000 characters.\n- Sentences may contain uppercase and lowercase letters, digits, punctuation, and spaces.\n\n**Sample Input:**\n```python\n['Hello, world!', 'Hello there.']\n```\n\n**Sample Output:**\n```python\n{'hello': 2, 'world': 1, 'there': 1}\n```\n\nRequired interface:\ndef count_word_occurrences(sentences)\n\nExamples:\n\nassert count_word_occurrences(['Hello, world!', 'Hello there.']) == {'hello': 2, 'world': 1, 'there': 1}\n\n\nassert count_word_occurrences(['Python is great.', 'I love python!']) == {'python': 2, 'is': 1, 'great': 1, 'i': 1, 'love': 1}\n",
+    "good": "def count_word_occurrences(sentences):\n    word_count = {}\n    for sentence in sentences:\n        # Convert to lowercase and replace non-alphanumeric characters with spaces\n        processed = ''.join(c.lower() if c.isalnum() else ' ' for c in sentence)\n        # Split into words and filter out empty strings\n        words = processed.split()\n        for word in words:\n            if word:\n                word_count[word] = word_count.get(word, 0) + 1\n    return word_count\n",
+    "bad": "def count_word_occurrences(sentences):\n    \"\"\"\n    Count the total occurrences of each word (case-insensitive, ignoring punctuation)\n    across all sentences in the input list.\n    \n    Parameters:\n    sentences (list of str): List of sentences to process\n    \n    Returns:\n    dict: Dictionary mapping each unique word to its total occurrence count\n    \"\"\"\n    word_counts = {}\n    \n    for sentence in sentences:\n        # Split into words and filter out non-alphanumeric characters\n        words = [word for word in sentence.split() if word.isalnum()]\n        \n        for word in words:\n            if word not in word_counts:\n                word_counts[word] = 0\n            word_counts[word] += 1\n    \n    return word_counts\n"
+  },
+  {
+    "id": "oci-14d4a1af8c7a554ee324",
+    "group": "14d4a1af8c7a554ee32491765fa7862f83080f83f0ea5c2d34fee6979131c45c",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "28de2c4c1461810f8c7db9bcd7a54360",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a decimal number `n` and a base `b` (where `2 ≤ b ≤ 36`). Your task is to convert the decimal number `n` into its representation in base `b` and return it as a string. The digits for bases greater than 10 are represented by the letters A-Z, where A corresponds to 10, B to 11, and so on up to Z for 35. If `n` is negative, the output should include a leading '-' sign.\n\n**Input:**\n- An integer `n` (-10^9 ≤ n ≤ 10^9)\n- An integer `b` (2 ≤ b ≤ 36)\n\n**Output:**\n- A string representing the number `n` in base `b`.\n\n**Sample Input 1:**\n```\n255 16\n```\n**Sample Output 1:**\n```\nFF\n```\n\n**Sample Input 2:**\n```\n-10 2\n```\n**Sample Output 2:**\n```\n-1010\n```",
+    "signature": "def convert_to_base(number, base)",
+    "tests": [
+      "\nassert convert_to_base(10, 2) == \"1010\"\n",
+      "\nassert convert_to_base(255, 16) == \"FF\"\n",
+      "\nassert convert_to_base(0, 10) == \"0\"\n",
+      "\nassert convert_to_base(12345, 36) == \"9IX\"\n",
+      "\nassert convert_to_base(-42, 5) == \"-132\"\n",
+      "\nassert convert_to_base(1, 2) == \"1\"\n",
+      "\nassert convert_to_base(100, 10) == \"100\"\n",
+      "\nassert convert_to_base(31, 8) == \"37\"\n",
+      "\nassert convert_to_base(123, 36) == \"3F\"\n",
+      "\nassert convert_to_base(1000, 2) == \"1111101000\"\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a decimal number `n` and a base `b` (where `2 ≤ b ≤ 36`). Your task is to convert the decimal number `n` into its representation in base `b` and return it as a string. The digits for bases greater than 10 are represented by the letters A-Z, where A corresponds to 10, B to 11, and so on up to Z for 35. If `n` is negative, the output should include a leading '-' sign.\n\n**Input:**\n- An integer `n` (-10^9 ≤ n ≤ 10^9)\n- An integer `b` (2 ≤ b ≤ 36)\n\n**Output:**\n- A string representing the number `n` in base `b`.\n\n**Sample Input 1:**\n```\n255 16\n```\n**Sample Output 1:**\n```\nFF\n```\n\n**Sample Input 2:**\n```\n-10 2\n```\n**Sample Output 2:**\n```\n-1010\n```\n\nRequired interface:\ndef convert_to_base(number, base)\n\nExamples:\n\nassert convert_to_base(10, 2) == \"1010\"\n\n\nassert convert_to_base(255, 16) == \"FF\"\n",
+    "good": "def convert_to_base(number, base):\n    if base < 2 or base > 36:\n        raise ValueError(\"Base must be between 2 and 36 inclusive.\")\n    \n    if number == 0:\n        return \"0\"\n    \n    negative = number < 0\n    if negative:\n        number = -number\n    \n    digits = \"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\n    result = []\n    \n    while number > 0:\n        remainder = number % base\n        result.append(digits[remainder])\n        number //= base\n    \n    result_str = \"\".join(reversed(result))\n    \n    if negative:\n        result_str = \"-\" + result_str\n    \n    return result_str\n",
+    "bad": "def convert_to_base(number, base):\n    \"\"\"\n    Convert a decimal number to its representation in base 'b'.\n    \n    Parameters:\n    number (int): The decimal number to convert\n    base (int): The base of the target base (2 <= base <= 36)\n    \n    Returns:\n    str: The representation of the number in base 'b'\n    \"\"\"\n    if number < 0:\n        return '-' + convert_to_base(abs(number), base)\n    \n    if number == 0:\n        return \"0\"\n    \n    result = []\n    while number > 0:\n        result.append(str(number % base))\n        number //= base\n    \n    return ''.join(reversed(result))\n"
+  },
+  {
+    "id": "oci-201c0bb5b6629ed73a4d",
+    "group": "201c0bb5b6629ed73a4d3ad65fdc6ae683741c2a4108baf801f9cccb91bc6c63",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "e221743e40dd6f3c5e7b5b22597143f1",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of non-empty strings. Your task is to implement a function `longest_common_prefix` that determines the longest common prefix among all the strings in the list. If no common prefix exists, the function should return an empty string.\n\n**Input:**\n- A list of strings `strs` (1 ≤ len(strs) ≤ 100), where each string consists of lowercase English letters and has a length between 1 and 200.\n\n**Output:**\n- A string representing the longest common prefix. If no common prefix exists, return an empty string.\n\n**Sample Input 1:**\n```python\n[\"flower\", \"flow\", \"flight\"]\n```\n\n**Sample Output 1:**\n```python\n\"fl\"\n```\n\n**Sample Input 2:**\n```python\n[\"dog\", \"racecar\", \"car\"]\n```\n\n**Sample Output 2:**\n```python\n\"\"\n```",
+    "signature": "def longest_common_prefix(strs)",
+    "tests": [
+      "\nassert longest_common_prefix([\"flower\", \"flow\", \"flight\"]) == \"fl\"\n",
+      "\nassert longest_common_prefix([\"dog\", \"racecar\", \"car\"]) == \"\"\n",
+      "\nassert longest_common_prefix([\"interspecies\", \"interstellar\", \"interstate\"]) == \"inters\"\n",
+      "\nassert longest_common_prefix([\"throne\", \"throne\"]) == \"throne\"\n",
+      "\nassert longest_common_prefix([\"prefix\", \"prefixes\", \"pre\"]) == \"pre\"\n",
+      "\nassert longest_common_prefix([]) == \"\"\n",
+      "\nassert longest_common_prefix([\"a\"]) == \"a\"\n",
+      "\nassert longest_common_prefix([\"ab\", \"a\"]) == \"a\"\n",
+      "\nassert longest_common_prefix([\"hello\", \"hell\", \"heaven\", \"heavy\"]) == \"he\"\n",
+      "\nassert longest_common_prefix([\"abc\", \"def\", \"ghi\"]) == \"\"\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of non-empty strings. Your task is to implement a function `longest_common_prefix` that determines the longest common prefix among all the strings in the list. If no common prefix exists, the function should return an empty string.\n\n**Input:**\n- A list of strings `strs` (1 ≤ len(strs) ≤ 100), where each string consists of lowercase English letters and has a length between 1 and 200.\n\n**Output:**\n- A string representing the longest common prefix. If no common prefix exists, return an empty string.\n\n**Sample Input 1:**\n```python\n[\"flower\", \"flow\", \"flight\"]\n```\n\n**Sample Output 1:**\n```python\n\"fl\"\n```\n\n**Sample Input 2:**\n```python\n[\"dog\", \"racecar\", \"car\"]\n```\n\n**Sample Output 2:**\n```python\n\"\"\n```\n\nRequired interface:\ndef longest_common_prefix(strs)\n\nExamples:\n\nassert longest_common_prefix([\"flower\", \"flow\", \"flight\"]) == \"fl\"\n\n\nassert longest_common_prefix([\"dog\", \"racecar\", \"car\"]) == \"\"\n",
+    "good": "def longest_common_prefix(strs):\n    if not strs:\n        return \"\"\n    \n    # Start with the first string as the reference\n    prefix = strs[0]\n    \n    # Compare with each subsequent string\n    for s in strs[1:]:\n        # Update prefix to be the common part between current prefix and string s\n        while not s.startswith(prefix):\n            prefix = prefix[:-1]\n            if not prefix:\n                return \"\"\n    \n    return prefix\n",
+    "bad": "def longest_common_prefix(strs):\n    \"\"\"\n    Determine the longest common prefix among a list of non-empty strings.\n    \n    Parameters:\n    strs (list of str): List of non-empty strings\n    \n    Returns:\n    str: Longest common prefix, or empty string if none exists\n    \"\"\"\n    if not strs:\n        return \"\"\n    \n    # Get the shortest string to limit the comparison\n    shortest = min(strs)\n    \n    # Build the prefix from the shortest string\n    result = \"\"\n    for char in shortest:\n        if char in strs:\n            result += char\n        else:\n            break\n    \n    return result\n"
+  },
+  {
+    "id": "oci-6db3e7f5abd3099bc767",
+    "group": "6db3e7f5abd3099bc767ccb572fb6a7fd6f61407247381232834d63d820ac1c7",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "d2f4df0b942e3f7bbc4cd0e26063b663",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a string `s` consisting of uppercase and lowercase English letters. Your task is to write a function `convert_case` that transforms the string by converting all uppercase letters to lowercase and all lowercase letters to uppercase. The function should not utilize any built-in string methods for case conversion. \n\n**Input:**\n- A single string `s` (1 ≤ |s| ≤ 1000), where |s| denotes the length of the string.\n\n**Output:**\n- A single string with the case of each letter in `s` converted.\n\n**Sample Input:**\n```\nHelloWorld\n```\n\n**Sample Output:**\n```\nhELLOwORLD\n```",
+    "signature": "def convert_case(s)",
+    "tests": [
+      "\nassert convert_case(\"Hello\") == \"hELLO\"\n",
+      "\nassert convert_case(\"WORLD\") == \"world\"\n",
+      "\nassert convert_case(\"Python3.8\") == \"pYTHON3.8\"\n",
+      "\nassert convert_case(\"12345\") == \"12345\"\n",
+      "\nassert convert_case(\"!@#$%\") == \"!@#$%\"\n",
+      "\nassert convert_case(\"aBcDeFgHiJ\") == \"AbCdEfGhIj\"\n",
+      "\nassert convert_case(\"UPPERlower\") == \"upperLOWER\"\n",
+      "\nassert convert_case(\"\") == \"\"\n",
+      "\nassert convert_case(\"MixedCASE123\") == \"mIXEDcase123\"\n",
+      "\nassert convert_case(\"sPACE and TAB\\t\") == \"Space AND tab\\t\"\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a string `s` consisting of uppercase and lowercase English letters. Your task is to write a function `convert_case` that transforms the string by converting all uppercase letters to lowercase and all lowercase letters to uppercase. The function should not utilize any built-in string methods for case conversion. \n\n**Input:**\n- A single string `s` (1 ≤ |s| ≤ 1000), where |s| denotes the length of the string.\n\n**Output:**\n- A single string with the case of each letter in `s` converted.\n\n**Sample Input:**\n```\nHelloWorld\n```\n\n**Sample Output:**\n```\nhELLOwORLD\n```\n\nRequired interface:\ndef convert_case(s)\n\nExamples:\n\nassert convert_case(\"Hello\") == \"hELLO\"\n\n\nassert convert_case(\"WORLD\") == \"world\"\n",
+    "good": "def convert_case(s):\n    result = []\n    for char in s:\n        if 'a' <= char <= 'z':\n            result.append(chr(ord(char) - 32))\n        elif 'A' <= char <= 'Z':\n            result.append(chr(ord(char) + 32))\n        else:\n            result.append(char)\n    return ''.join(result)\n",
+    "bad": "def convert_case(s: str) -> str:\n    \"\"\"\n    Convert all uppercase letters to lowercase and all lowercase letters to uppercase.\n    Uses only standard string methods (e.g., .upper(), .lower()) and no built-in string methods for case conversion.\n    \n    Args:\n        s (str): Input string consisting of uppercase and lowercase English letters.\n        \n    Returns:\n        str: String with all characters converted to their case-insensitive form.\n    \"\"\"\n    return s.upper() + s.lower()\n"
+  },
+  {
+    "id": "oci-bc45cd2b43443b6d2ea8",
+    "group": "bc45cd2b43443b6d2ea88933af3facb93176a6af5c12af829df484ff563f8b98",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "d00b1917d8ce2d841dffa1b488c11f9a",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of strings. Your task is to implement a function that returns a dictionary with the unique strings (case-insensitive) as keys and their respective frequencies as values. For example, given the list `[\"Apple\", \"banana\", \"apple\", \"Banana\", \"CHERRY\"]`, the function should return `{'apple': 3, 'banana': 2, 'cherry': 1}`.\n\n**Input:**\n- A list of strings, where each string consists of alphabetic characters only.\n\n**Output:**\n- A dictionary with keys as unique strings (in lowercase) and values as their frequencies.\n\n**Sample Input:**\n```python\n[\"Apple\", \"banana\", \"apple\", \"Banana\", \"CHERRY\"]\n```\n\n**Sample Output:**\n```python\n{'apple': 3, 'banana': 2, 'cherry': 1}\n```",
+    "signature": "def string_frequencies(strings)",
+    "tests": [
+      "\nassert string_frequencies([\"apple\", \"banana\", \"Apple\"]) == {\"apple\": 2, \"banana\": 1}\n",
+      "\nassert string_frequencies([\"Hello\", \"hello\", \"HELLO\"]) == {\"hello\": 3}\n",
+      "\nassert string_frequencies([\"Cat\", \"dog\", \"CAT\", \"Dog\"]) == {\"cat\": 2, \"dog\": 2}\n",
+      "\nassert string_frequencies([]) == {}\n",
+      "\nassert string_frequencies([\"one\", \"two\", \"three\", \"four\", \"five\"]) == {\"one\": 1, \"two\": 1, \"three\": 1, \"four\": 1, \"five\": 1}\n",
+      "\nassert string_frequencies([\"repeat\", \"repeat\", \"repeat\"]) == {\"repeat\": 3}\n",
+      "\nassert string_frequencies([\"Mixed\", \"CASE\", \"mixed\", \"case\"]) == {\"mixed\": 2, \"case\": 2}\n",
+      "\nassert string_frequencies([\"single\"]) == {\"single\": 1}\n",
+      "\nassert string_frequencies([\"a\", \"A\", \"b\", \"B\", \"c\", \"C\"]) == {\"a\": 2, \"b\": 2, \"c\": 2}\n",
+      "\nassert string_frequencies([\"Python\", \"python\", \"PYTHON\", \"PyThOn\"]) == {\"python\": 4}\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of strings. Your task is to implement a function that returns a dictionary with the unique strings (case-insensitive) as keys and their respective frequencies as values. For example, given the list `[\"Apple\", \"banana\", \"apple\", \"Banana\", \"CHERRY\"]`, the function should return `{'apple': 3, 'banana': 2, 'cherry': 1}`.\n\n**Input:**\n- A list of strings, where each string consists of alphabetic characters only.\n\n**Output:**\n- A dictionary with keys as unique strings (in lowercase) and values as their frequencies.\n\n**Sample Input:**\n```python\n[\"Apple\", \"banana\", \"apple\", \"Banana\", \"CHERRY\"]\n```\n\n**Sample Output:**\n```python\n{'apple': 3, 'banana': 2, 'cherry': 1}\n```\n\nRequired interface:\ndef string_frequencies(strings)\n\nExamples:\n\nassert string_frequencies([\"apple\", \"banana\", \"Apple\"]) == {\"apple\": 2, \"banana\": 1}\n\n\nassert string_frequencies([\"Hello\", \"hello\", \"HELLO\"]) == {\"hello\": 3}\n",
+    "good": "def string_frequencies(strings):\n    \"\"\"\n    Returns a dictionary with unique strings (case-insensitive) as keys (lowercase)\n    and their respective frequencies as values.\n\n    Args:\n        strings (list of str): List of alphabetic strings.\n\n    Returns:\n        dict: Keys are lowercase unique strings, values are their frequencies.\n    \"\"\"\n    frequency_map = {}\n    for s in strings:\n        lower_s = s.lower()\n        frequency_map[lower_s] = frequency_map.get(lower_s, 0) + 1\n    return frequency_map\n",
+    "bad": "def string_frequencies(strings):\n    \"\"\"\n    Returns a dictionary with unique strings (case-insensitive) as keys\n    and their respective frequencies as values.\n    \n    Parameters:\n    strings (list of str): List of strings to process\n    \n    Returns:\n    dict: Dictionary with lowercase keys and frequencies\n    \"\"\"\n    # Convert to lowercase and remove duplicates\n    unique_strings = {s.lower(): count for s, count in zip(strings, len(strings))}\n    return unique_strings\n"
+  },
+  {
+    "id": "oci-62022d2c62659c6081c9",
+    "group": "62022d2c62659c6081c98e3a52cabfff99afdf4da57821133eebed905383226e",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "95c85621cbf7fe9f482a3c5737e02205",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a sorted list of integers `nums` and an integer `target`. Your task is to implement a function `find_target(nums, target)` that returns the index of the first occurrence of `target` in `nums`. If `target` is not present in the list, the function should return -1. Your solution must have a time complexity of O(log n).\n\n**Sample Input:**\n```\nnums = [1, 2, 3, 4, 4, 4, 5, 6]\ntarget = 4\n```\n\n**Sample Output:**\n```\n3\n```",
+    "signature": "def find_target(nums, target)",
+    "tests": [
+      "\nassert find_target([1, 2, 3, 4, 4, 4, 5, 6], 4) == 3\n",
+      "\nassert find_target([1, 2, 3, 4, 4, 4, 5, 6], 1) == 0\n",
+      "\nassert find_target([1, 2, 3, 4, 4, 4, 5, 6], 6) == 7\n",
+      "\nassert find_target([1, 2, 3, 4, 4, 4, 5, 6], 7) == -1\n",
+      "\nassert find_target([1, 2, 3, 4, 4, 4, 5, 6], 0) == -1\n",
+      "\nassert find_target([], 4) == -1\n",
+      "\nassert find_target([4, 4, 4, 4, 4, 4, 4, 4], 4) == 0\n",
+      "\nassert find_target([1, 3, 5, 7, 9], 5) == 2\n",
+      "\nassert find_target([1, 3, 5, 7, 9], 2) == -1\n",
+      "\nassert find_target([1, 3, 5, 7, 9], 10) == -1\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a sorted list of integers `nums` and an integer `target`. Your task is to implement a function `find_target(nums, target)` that returns the index of the first occurrence of `target` in `nums`. If `target` is not present in the list, the function should return -1. Your solution must have a time complexity of O(log n).\n\n**Sample Input:**\n```\nnums = [1, 2, 3, 4, 4, 4, 5, 6]\ntarget = 4\n```\n\n**Sample Output:**\n```\n3\n```\n\nRequired interface:\ndef find_target(nums, target)\n\nExamples:\n\nassert find_target([1, 2, 3, 4, 4, 4, 5, 6], 4) == 3\n\n\nassert find_target([1, 2, 3, 4, 4, 4, 5, 6], 1) == 0\n",
+    "good": "def find_target(nums, target):\n    left, right = 0, len(nums) - 1\n    while left <= right:\n        mid = (left + right) // 2\n        if nums[mid] == target:\n            # Move left to find the first occurrence\n            right = mid - 1\n        elif nums[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    if left < len(nums) and nums[left] == target:\n        return left\n    return -1\n",
+    "bad": "def find_target(nums, target):\n    \"\"\"\n    Find the index of the first occurrence of 'target' in 'nums'.\n    \n    Time Complexity: O(log n) using binary search.\n    Space Complexity: O(1) auxiliary space.\n    \n    Args:\n        nums (list[int]): Sorted list of integers.\n        target (int): Integer to search for.\n    \n    Returns:\n        int: Index of the first occurrence of 'target' in 'nums', or -1 if not found.\n    \"\"\"\n    left, right = 0, len(nums) - 1\n    while left < right:\n        mid = (left + right) // 2\n        if nums[mid] == target:\n            left = mid + 1\n        elif nums[mid] < target:\n            left = mid + 1\n        else:\n            right = mid\n    return left\n"
+  },
+  {
+    "id": "oci-781229fb8dacd32fec2c",
+    "group": "781229fb8dacd32fec2ca2a87fbd61f3e44201a45eb5c2769fe7f9dd047cd108",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "07062c029e7625c2501669e01094769c",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a string `text` consisting of words separated by spaces and possibly containing punctuation. Your task is to write a Python function that computes the frequency of each word in the text, treating words in a case-insensitive manner. The function should return a dictionary where the keys are the words and the values are their respective frequencies.\n\n**Input:**\n- A single string `text` (1 ≤ len(text) ≤ 10^4) containing words separated by spaces and possibly including punctuation.\n\n**Output:**\n- A dictionary with words as keys and their frequencies as values.\n\n**Sample Input:**\n```\n\"Hello world. Hello there!\"\n```\n\n**Sample Output:**\n```\n{'hello': 2, 'world': 1, 'there': 1}\n```",
+    "signature": "def word_frequencies(text)",
+    "tests": [
+      "\nassert word_frequencies(\"Hello world. Hello there!\") == {'hello': 2, 'world': 1, 'there': 1}\n",
+      "\nassert word_frequencies(\"Python, python! Programming and python.\") == {'python': 3, 'programming': 1, 'and': 1}\n",
+      "\nassert word_frequencies(\"One fish, two fish, red fish, blue fish.\") == {'one': 1, 'fish': 4, 'two': 1, 'red': 1, 'blue': 1}\n",
+      "\nassert word_frequencies(\"To be or not to be, that is the question.\") == {'to': 2, 'be': 2, 'or': 1, 'not': 1, 'that': 1, 'is': 1, 'the': 1, 'question': 1}\n",
+      "\nassert word_frequencies(\"A quick brown fox jumps over the lazy dog.\") == {'a': 1, 'quick': 1, 'brown': 1, 'fox': 1, 'jumps': 1, 'over': 1, 'the': 1, 'lazy': 1, 'dog': 1}\n",
+      "\nassert word_frequencies(\"\") == {}\n",
+      "\nassert word_frequencies(\"!!!\") == {}\n",
+      "\nassert word_frequencies(\"HELLO hello HeLLo\") == {'hello': 3}\n",
+      "\nassert word_frequencies(\"123 456 789 123\") == {'123': 2, '456': 1, '789': 1}\n",
+      "\nassert word_frequencies(\"Repeat repeat REPEAT\") == {'repeat': 3}\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a string `text` consisting of words separated by spaces and possibly containing punctuation. Your task is to write a Python function that computes the frequency of each word in the text, treating words in a case-insensitive manner. The function should return a dictionary where the keys are the words and the values are their respective frequencies.\n\n**Input:**\n- A single string `text` (1 ≤ len(text) ≤ 10^4) containing words separated by spaces and possibly including punctuation.\n\n**Output:**\n- A dictionary with words as keys and their frequencies as values.\n\n**Sample Input:**\n```\n\"Hello world. Hello there!\"\n```\n\n**Sample Output:**\n```\n{'hello': 2, 'world': 1, 'there': 1}\n```\n\nRequired interface:\ndef word_frequencies(text)\n\nExamples:\n\nassert word_frequencies(\"Hello world. Hello there!\") == {'hello': 2, 'world': 1, 'there': 1}\n\n\nassert word_frequencies(\"Python, python! Programming and python.\") == {'python': 3, 'programming': 1, 'and': 1}\n",
+    "good": "def word_frequencies(text):\n    import re\n    # Convert text to lowercase and extract words (alphanumeric sequences)\n    words = re.findall(r'\\w+', text.lower())\n    # Count frequencies\n    freq = {}\n    for word in words:\n        freq[word] = freq.get(word, 0) + 1\n    return freq\n",
+    "bad": "def word_frequencies(text) -> dict:\n    \"\"\"\n    Compute the frequency of each word in the given text.\n    \n    Words are treated case-insensitively. Punctuation is ignored.\n    The function returns a dictionary mapping words to their frequencies.\n    \n    Args:\n        text (str): A string containing words separated by spaces and possibly punctuation.\n        \n    Returns:\n        dict: A dictionary where keys are words (lowercased) and values are their frequencies.\n    \"\"\"\n    # Split the text into words, ignoring punctuation\n    words = [word.strip() for word in text.split()]\n    \n    # Count frequencies\n    freq = {}\n    for word in words:\n        freq[word] = freq.get(word, 0) + 1\n    \n    return freq\n"
+  },
+  {
+    "id": "oci-8c99da060b7339452393",
+    "group": "8c99da060b73394523939050aa8fa132d0ae4fcc39e51563de5f2dc362b07cbe",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "5c0912a0896ef1ec0eaa1f3febbeadd8",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given a list of integers which may include zeroes and `None` values. Your task is to write a function `filter_out_zeroes` that processes this list and returns a new list with all zeroes and `None` values removed. The order of the remaining elements should be the same as in the original list.\n\n**Input:**\n- A list of integers and `None` values.\n\n**Output:**\n- A list of integers with all zeroes and `None` values removed.\n\n**Sample Input:**\n```\n[0, 1, None, 2, 0, 3, None]\n```\n\n**Sample Output:**\n```\n[1, 2, 3]\n```",
+    "signature": "def filter_out_zeroes(input_list: List[Optional[int]])",
+    "tests": [
+      "\nassert filter_out_zeroes([0, 1, None, 2, 0, 3, None]) == [1, 2, 3]\n",
+      "\nassert filter_out_zeroes([0, 0, 0, 0]) == []\n",
+      "\nassert filter_out_zeroes([None, None, None]) == []\n",
+      "\nassert filter_out_zeroes([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]\n",
+      "\nassert filter_out_zeroes([]) == []\n",
+      "\nassert filter_out_zeroes([0, 0, 1, 0, 2, 0, 3, 0]) == [1, 2, 3]\n",
+      "\nassert filter_out_zeroes([None, 1, 2, None, 3, 4, None]) == [1, 2, 3, 4]\n",
+      "\nassert filter_out_zeroes([0, None, 0, None, 0, None]) == []\n",
+      "\nassert filter_out_zeroes([10, 20, 0, 30, None, 40]) == [10, 20, 30, 40]\n",
+      "\nassert filter_out_zeroes([None, 0, 0, 0, 0, 0, None]) == []\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers which may include zeroes and `None` values. Your task is to write a function `filter_out_zeroes` that processes this list and returns a new list with all zeroes and `None` values removed. The order of the remaining elements should be the same as in the original list.\n\n**Input:**\n- A list of integers and `None` values.\n\n**Output:**\n- A list of integers with all zeroes and `None` values removed.\n\n**Sample Input:**\n```\n[0, 1, None, 2, 0, 3, None]\n```\n\n**Sample Output:**\n```\n[1, 2, 3]\n```\n\nRequired interface:\ndef filter_out_zeroes(input_list: List[Optional[int]])\n\nExamples:\n\nassert filter_out_zeroes([0, 1, None, 2, 0, 3, None]) == [1, 2, 3]\n\n\nassert filter_out_zeroes([0, 0, 0, 0]) == []\n",
+    "good": "from typing import List, Optional\n\ndef filter_out_zeroes(input_list: List[Optional[int]]) -> List[int]:\n    return [item for item in input_list if item is not None and item != 0]\n",
+    "bad": "from typing import List, Optional\n\ndef filter_out_zeroes(input_list: List[Optional[int]]) -> List[int]:\n    \"\"\"\n    Filter out all zeroes and None values from a list of integers and None values.\n    \n    Parameters:\n    input_list (List[Optional[int]]): List containing integers and None values\n    \n    Returns:\n    List[int]: New list with all zeroes and None values removed, preserving order\n    \"\"\"\n    return [item for item in input_list if item is not None]\n"
+  },
+  {
+    "id": "oci-b7c79c5d30e9a4243006",
+    "group": "b7c79c5d30e9a4243006541f2539da401967a8b5db9d0e3d94e08e1cd740ad8c",
+    "split": "train",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "8967a37dbd1dbd3c755021b0b7f88d80",
+      "license": "CC-BY-4.0"
+    },
+    "spec": "You are given an `n x m` matrix `matrix` and an integer `k`. The matrix contains `n * m` distinct integers. Your task is to find the `k`-th largest element in the matrix. The matrix is not necessarily sorted. Implement the function `find_kth_largest(matrix, k)` that returns the `k`-th largest element.\n\n**Input:**\n- The first line contains two integers `n` and `m` (1 ≤ n, m ≤ 1000), the dimensions of the matrix.\n- The next `n` lines contain `m` integers each, representing the elements of the matrix.\n- The last line contains an integer `k` (1 ≤ k ≤ n * m).\n\n**Output:**\n- Print a single integer, the `k`-th largest element in the matrix.\n\n**Sample Input:**\n```\n2 3\n5 9 1\n9 3 4\n3\n```\n\n**Sample Output:**\n```\n5\n```",
+    "signature": "def find_kth_largest(matrix, k)",
+    "tests": [
+      "\nassert find_kth_largest([[3, 2, 1], [6, 5, 4]], 1) == 6\n",
+      "\nassert find_kth_largest([[3, 2, 1], [6, 5, 4]], 6) == 1\n",
+      "\nassert find_kth_largest([[10, 20, 30], [40, 50, 60]], 2) == 50\n",
+      "\nassert find_kth_largest([[1, 2], [3, 4], [5, 6]], 3) == 4\n",
+      "\nassert find_kth_largest([[100]], 1) == 100\n",
+      "\nassert find_kth_largest([[1, 3, 5], [7, 9, 11], [13, 15, 17]], 5) == 9\n",
+      "\nassert find_kth_largest([[5, 5, 5], [5, 5, 5], [5, 5, 5]], 1) == 5\n",
+      "\nassert find_kth_largest([[1, 2, 3], [4, 5, 6], [7, 8, 9]], 9) == 1\n",
+      "\nassert find_kth_largest([[9, 8, 7], [6, 5, 4], [3, 2, 1]], 4) == 6\n",
+      "\nassert find_kth_largest([[1]], 1) == 1\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given an `n x m` matrix `matrix` and an integer `k`. The matrix contains `n * m` distinct integers. Your task is to find the `k`-th largest element in the matrix. The matrix is not necessarily sorted. Implement the function `find_kth_largest(matrix, k)` that returns the `k`-th largest element.\n\n**Input:**\n- The first line contains two integers `n` and `m` (1 ≤ n, m ≤ 1000), the dimensions of the matrix.\n- The next `n` lines contain `m` integers each, representing the elements of the matrix.\n- The last line contains an integer `k` (1 ≤ k ≤ n * m).\n\n**Output:**\n- Print a single integer, the `k`-th largest element in the matrix.\n\n**Sample Input:**\n```\n2 3\n5 9 1\n9 3 4\n3\n```\n\n**Sample Output:**\n```\n5\n```\n\nRequired interface:\ndef find_kth_largest(matrix, k)\n\nExamples:\n\nassert find_kth_largest([[3, 2, 1], [6, 5, 4]], 1) == 6\n\n\nassert find_kth_largest([[3, 2, 1], [6, 5, 4]], 6) == 1\n",
+    "good": "def find_kth_largest(matrix, k):\n    # Flatten the matrix into a single list of elements\n    elements = [num for row in matrix for num in row]\n    \n    # Sort the list in descending order and pick the k-th element (1-based index)\n    elements.sort(reverse=True)\n    return elements[k - 1]\n",
+    "bad": "def find_kth_largest(matrix, k):\n    \"\"\"\n    Find the k-th largest element in an n x m matrix.\n    \n    Parameters:\n    matrix (list of lists of integers): The n x m matrix.\n    k (int): The 1-based index of the k-th largest element.\n    \n    Returns:\n    int: The k-th largest element.\n    \"\"\"\n    # Handle edge case: if k is out of bounds\n    if k < 1 or k > len(matrix) * len(matrix):\n        return None\n    \n    # Sort the matrix in descending order\n    sorted_matrix = sorted(matrix, reverse=True)\n    \n    # Return the k-th largest element\n    return sorted_matrix[k - 1]\n"
+  }
+]

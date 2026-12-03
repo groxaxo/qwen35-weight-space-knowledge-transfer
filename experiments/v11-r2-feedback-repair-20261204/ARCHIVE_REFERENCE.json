@@ -1,0 +1,16 @@
+{
+  "source_directory": "/home/op/Projects/qwen35-transfer-v11-r2-feedback-20261204",
+  "archive_directory": "/home/op/experimentos/qwen35-transfer-v11-r2-feedback-20261204",
+  "payload_files": 114,
+  "payload_bytes": 23030407,
+  "manifest_sha256": "c38879228c6b341f2261aae8dbc02f7adea035caf843a4a9921ffa3cb1256f0e",
+  "all_payload_hashes_match": true,
+  "excluded": [
+    "__pycache__",
+    "*.pyc",
+    "*.pyo"
+  ],
+  "final_job_id": "e68f17623a38",
+  "source_final_report_sha256": "84cd7d8edc871eebf229dedbea0632db43166ae2cec2a5d7b9334fccdb9f7250",
+  "source_results_sha256": "98a48e9cdf36d07d7b6b112ae1852b47ae439eac2d4ce02c1fae422d492010b2"
+}

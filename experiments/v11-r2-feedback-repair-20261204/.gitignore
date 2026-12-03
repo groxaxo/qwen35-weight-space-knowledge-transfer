@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+*.log
+runs/teacher_contrasts.npz
+runs/student_contrasts.npz

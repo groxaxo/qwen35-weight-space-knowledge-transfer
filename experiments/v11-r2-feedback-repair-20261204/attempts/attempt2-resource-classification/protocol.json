@@ -1,0 +1,98 @@
+{
+  "version": "V11-r2-feedback",
+  "method": "Repair-harness correction and feedback-conditioned activation transfer; one free RTX 3090",
+  "seed": 20261204,
+  "parent": "/home/op/Projects/qwen35-transfer-v11-20261204",
+  "data_sha256": {
+    "fit": "a02175f6032274994d7676b3c5562cc02d3f050c1ee645a4412061a57eba2888",
+    "causal_holdout": "cedcbff3b9ca598e398633cb1273aa0d6094c30a8b4fbf1ff995c179b9a743f2",
+    "validation": "ba2eddfae54be197e6ad345ed1cf13ade279c96869a69225cb5a7761a2f395b2"
+  },
+  "baseline_v5_sha256": "d02160a06a59be3203295ccee6225c5b7ed29d8f3808343ab913f0e8dc0f3960",
+  "docker_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+  "generation_budget": 512,
+  "max_answer_tokens": 512,
+  "batch_size": 4,
+  "layers": [
+    [
+      11,
+      7
+    ],
+    [
+      19,
+      15
+    ],
+    [
+      27,
+      19
+    ]
+  ],
+  "circuit_types": [
+    "mlp",
+    "mixer"
+  ],
+  "doses": [
+    0.5,
+    1
+  ],
+  "visible_test_indices": [
+    0,
+    1,
+    2
+  ],
+  "hidden_test_indices": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "diagnostic_arms": [
+    "v5_no_feedback",
+    "v5_feedback",
+    "v5_resynthesis_feedback",
+    "original_feedback",
+    "teacher_feedback"
+  ],
+  "controls": [
+    "no activation",
+    "norm-matched native student direction",
+    "norm-matched random direction",
+    "norm-matched teacher/student shuffled-pair map"
+  ],
+  "calibration": "Same failed candidate and same correct teacher-forced target in both conditions; actual visible feedback vs no feedback. Correct answer absent from both prompts. Fit uses only 32 previously exposed calibration tasks; 10 held tasks validate teacher choice and alignment. Skip fit/hold rows whose candidate passes all visible tests; never filter by hidden failures. Reference targets are normalized using AST removal of docstrings/comments to match the requested concise format, then revalidated against all 10 tests. Actual admitted counts are recorded after visible-only filtering.",
+  "cohort": "Start from all40 exposed V11 development initial outputs; exclude3 task-contract defects identified by independent static review of all40 specs/all400assertions. Eligibility among remaining37 tasks determined only by fixed first3 visible tests or parse/policy failure. Retain every eligible case in every arm.",
+  "prompt": "Explicit failing state when evidenced. Feedback precedes candidate. Concise implementation without prose/docstrings requested equally for arms. Resynthesis control omits faulty code; not pooled with repair intervention.",
+  "teacher_selection": "Choose layer and dose on fit-only target CE against no activation and norm-matched random. Evaluate exactly one selected choice on holdout. Positive task-bootstrap 95% lower bound against both controls. Confirm positive held-out executable effect vs both controls; stop write if either fails.",
+  "student_gate": "Fixed teacher-selected layer/dose. More all-test repairs than every native/random/shuffled control and at least two more than no-activation feedback; paired bootstrap 95% lower bound >0 versus feedback baseline. No lost V5 regression case and perplexity <=1.05 baseline. Alignment heldout relative error <1. Exact hook-removal replay.",
+  "write": "Only after all gates, bounded additive output-column fit using calibration and anchors, followed by executable and preservation checks. No checkpoint promotion based on exposed development results.",
+  "sealed_policy": "V11 sealed 32 tasks remain unread and unscored in this diagnostic rerun. A successful write would still require a separately frozen confirmatory evaluation.",
+  "evaluation": "Single greedy attempt per arm, 512 new tokens, fixed batches of 4, all 10 source tests split 3 visible+7 withheld. Generated code only in pinned CPU Docker. Source test validity/semantic independence not established; legacy task prompts can include semantic examples related to hidden assertions.",
+  "source": "nvidia/OpenCodeInstruct revision 8f3ba5bafe4d6e8db46082cf7ae6741bc370604d CC-BY-4.0",
+  "limitations": [
+    "Reused development and calibration pools; not an official benchmark.",
+    "No individual neuron identity claim; grouped MLP/full-attention output directions.",
+    "Feedback direction is an association tested by interventions, not assumed causal.",
+    "V5 selected factual patch retained as baseline; original student included to diagnose patch-specific copy behavior."
+  ],
+  "infrastructure_policy": "Incomplete/malformed Docker receipts are infrastructure failures, never model failures; stop evaluation if observed. Timeouts within enforced resource limits remain model failures. Require prediction counts and unique task IDs.",
+  "excluded_task_ids": {
+    "oci-eced0db181786e5672d0": "load_and_print_file requires file I/O/printing forbidden by pure-function protocol; tests check only None return, not required side effects.",
+    "oci-c02da8878d20027bd1da": "generate_report requires printing forbidden by pure-function protocol; tests check only None return, not output.",
+    "oci-4d1f41ddf16068c47c62": "generate_all_subsets allows any order but assertions require a specific order and test inputs outside the stated distinct-integer domain."
+  },
+  "checker_correction": "Allow the Python standard library json module, needed by the pure-function generate_json_response task. Preserve all existing container isolation and other checker restrictions.",
+  "aborted_attempt": {
+    "job_id": "f1cc8024d6e1",
+    "snapshot": "attempts/attempt1-task-policy-mismatch",
+    "reason": "Stopped after static task-policy audit. Partial scores invalid for final comparison; all arms rerun under corrected protocol."
+  },
+  "known_dataset_limits": [
+    "generate_random_word prose omits length zero although visible tests specify it; random draw inequality assertions may be flaky.",
+    "fetch_user_data omits its lookup table; three visible assertions provide its values.",
+    "count_frequencies sample conflicts with tie-order prose; original candidate passes and task is outside repair cohort.",
+    "Task assertions are reused development evidence, not independently validated generalization benchmarks."
+  ]
+}

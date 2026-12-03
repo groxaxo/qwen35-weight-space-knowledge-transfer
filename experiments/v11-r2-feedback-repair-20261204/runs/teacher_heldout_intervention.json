@@ -1,0 +1,890 @@
+{
+  "complete": true,
+  "n": 9,
+  "initial_parse_or_policy_n": 0,
+  "initial_runtime_n": 9,
+  "repaired_initial_parse_or_policy": 0,
+  "repaired_initial_runtime": 6,
+  "passed": 6,
+  "visible_passed": 6,
+  "hidden_passed": 6,
+  "parse_or_policy_failures": 0,
+  "infrastructure_failures": 0,
+  "unchanged_candidates": 0,
+  "predictions": [
+    {
+      "id": "oci-e84c51db72ce2810d435",
+      "raw": "```python\ndef sum_of_unique_elements(numbers):\n    counts = {}\n    for num in numbers:\n        counts[num] = counts.get(num, 0) + 1\n    return sum(num for num, count in counts.items() if count == 1)\n```",
+      "code": "def sum_of_unique_elements(numbers):\n    counts = {}\n    for num in numbers:\n        counts[num] = counts.get(num, 0) + 1\n    return sum(num for num, count in counts.items() if count == 1)\n",
+      "visible_passed": true,
+      "hidden_passed": true,
+      "passed": true,
+      "visible_receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-79b063e6d83f404f",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-f06067e09cc740e4",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": false,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-f342061adef23d42e55e",
+      "raw": "```python\ndef tuples_to_dict(tuples_list):\n    result = {}\n    for key, value in tuples_list:\n        result[key] = value\n    return result\n```",
+      "code": "def tuples_to_dict(tuples_list):\n    result = {}\n    for key, value in tuples_list:\n        result[key] = value\n    return result\n",
+      "visible_passed": true,
+      "hidden_passed": true,
+      "passed": true,
+      "visible_receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-2d265383e7fa471e",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-a143a8ea87874009",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": false,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-dca3bfc68c182720a2c9",
+      "raw": "```python\ndef find_value_in_nested_dict(nested_dict, target_key):\n    if target_key not in nested_dict:\n        return None\n    result = nested_dict[target_key]\n    if isinstance(result, dict):\n        return find_value_in_nested_dict(result, target_key)\n    return result\n```",
+      "code": "def find_value_in_nested_dict(nested_dict, target_key):\n    if target_key not in nested_dict:\n        return None\n    result = nested_dict[target_key]\n    if isinstance(result, dict):\n        return find_value_in_nested_dict(result, target_key)\n    return result\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-f5849282398342a4",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-ab24e7f98df44960",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-48aaf5f78068697f140a",
+      "raw": "```python\ndef process_strings(strings):\n    return [\"\".join(c.lower() for c in s) if s else \"\" for s in strings]\n```",
+      "code": "def process_strings(strings):\n    return [\"\".join(c.lower() for c in s) if s else \"\" for s in strings]\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-dbf4331a5ff04330",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-86cf83fe7b2d4847",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-ef78c56272bd2f31c7e9",
+      "raw": "```python\ndef find_primes_in_range(start, end):\n    if start > end:\n        return []\n    primes = []\n    for i in range(max(2, start), end + 1):\n        is_prime = True\n        for j in range(2, int(i**0.5) + 1):\n            if i % j == 0:\n                is_prime = False\n                break\n        if is_prime:\n            primes.append(i)\n    return primes\n```",
+      "code": "def find_primes_in_range(start, end):\n    if start > end:\n        return []\n    primes = []\n    for i in range(max(2, start), end + 1):\n        is_prime = True\n        for j in range(2, int(i**0.5) + 1):\n            if i % j == 0:\n                is_prime = False\n                break\n        if is_prime:\n            primes.append(i)\n    return primes\n",
+      "visible_passed": true,
+      "hidden_passed": true,
+      "passed": true,
+      "visible_receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-074c2020ffe842d5",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-4f0476edbc2a40e1",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": false,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-4f0a05126046c1fd48f2",
+      "raw": "```python\nimport random\n\ndef generate_random_color() -> tuple[int, int, int]:\n    r = random.randint(0, 255)\n    g = random.randint(0, 255)\n    b = random.randint(0, 255)\n    return (r, g, b)\n```",
+      "code": "import random\n\ndef generate_random_color() -> tuple[int, int, int]:\n    r = random.randint(0, 255)\n    g = random.randint(0, 255)\n    b = random.randint(0, 255)\n    return (r, g, b)\n",
+      "visible_passed": true,
+      "hidden_passed": true,
+      "passed": true,
+      "visible_receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-166da8e3a2a549b6",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-db15d81763fe477d",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": false,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-ed3623ee65e43717e781",
+      "raw": "```python\ndef get_employee_project_count(data):\n    result = {}\n    for entry in data:\n        employee_name = entry['employee_name']\n        project_ids = set(entry['project_id'])\n        if employee_name not in result:\n            result[employee_name] = 0\n        result[employee_name] += len(project_ids)\n    return result\n```",
+      "code": "def get_employee_project_count(data):\n    result = {}\n    for entry in data:\n        employee_name = entry['employee_name']\n        project_ids = set(entry['project_id'])\n        if employee_name not in result:\n            result[employee_name] = 0\n        result[employee_name] += len(project_ids)\n    return result\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "TypeError: 'int' object is not iterable"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: 'int' object is not iterable"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-4e19d9b1582f4058",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": false,
+            "error": "TypeError: 'int' object is not iterable"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: 'int' object is not iterable"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: 'int' object is not iterable"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: 'int' object is not iterable"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: 'int' object is not iterable"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: 'int' object is not iterable"
+          },
+          {
+            "passed": false,
+            "error": "TypeError: 'int' object is not iterable"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-099552a1babf471a",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-9b714c27e3e49e8515ea",
+      "raw": "```python\ndef execute_tasks(tasks, args):\n    results = []\n    for task, arg in zip(tasks, args):\n        results.append(task(arg))\n    return results\n```",
+      "code": "def execute_tasks(tasks, args):\n    results = []\n    for task, arg in zip(tasks, args):\n        results.append(task(arg))\n    return results\n",
+      "visible_passed": true,
+      "hidden_passed": true,
+      "passed": true,
+      "visible_receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-64bb97a274d84dba",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-9c3702b3363a4999",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": false,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-f291ab28725340f61a90",
+      "raw": "```python\ndef find_pair_with_sum(numbers, target):\n    seen = set()\n    for num in numbers:\n        complement = target - num\n        if complement in seen:\n            return (complement, num)\n        seen.add(num)\n    return None\n```",
+      "code": "def find_pair_with_sum(numbers, target):\n    seen = set()\n    for num in numbers:\n        complement = target - num\n        if complement in seen:\n            return (complement, num)\n        seen.add(num)\n    return None\n",
+      "visible_passed": true,
+      "hidden_passed": true,
+      "passed": true,
+      "visible_receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-68d1b27625154fd0",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-a6642725fcfd411b",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": false,
+      "fully_graded": true
+    }
+  ],
+  "prompts": [
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert sum_of_unique_elements([4, 5, 6, 4, 7, 8, 8, 9]) == 27\nObserved error: AssertionError: \n\nVisible test 2: PASS\nassert sum_of_unique_elements([1, 2, 3, 4, 5]) == 15\n\nVisible test 3: FAIL\nassert sum_of_unique_elements([10, 20, 10, 20, 30]) == 30\nObserved error: AssertionError: \n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a list of integers `numbers`. Your task is to compute the sum of all unique elements in the list. An element is considered unique if it appears exactly once in the list. For instance, in the list `[4, 5, 6, 4, 7, 8, 8, 9]`, the unique elements are `5`, `6`, `7`, and `9`, and their sum is `27`.\n\n**Input:**\n- A list of integers `numbers` (1 ≤ len(numbers) ≤ 10^5), where each integer is in the range [-10^9, 10^9].\n\n**Output:**\n- An integer representing the sum of all unique elements in the list.\n\n**Sample Input:**\n```\n[4, 5, 6, 4, 7, 8, 8, 9]\n```\n\n**Sample Output:**\n```\n27\n```\n\nRequired interface:\ndef sum_of_unique_elements(numbers)\n\nVisible tests:\nassert sum_of_unique_elements([4, 5, 6, 4, 7, 8, 8, 9]) == 27\n\nassert sum_of_unique_elements([1, 2, 3, 4, 5]) == 15\n\nassert sum_of_unique_elements([10, 20, 10, 20, 30]) == 30\n\nProposed implementation:\n```python\ndef sum_of_unique_elements(numbers):\n    \"\"\"\n    Compute the sum of all unique elements in the list.\n    \n    Parameters:\n        numbers (list[int]): A list of integers.\n        \n    Returns:\n        int: Sum of all unique elements.\n    \"\"\"\n    unique_sum = 0\n    seen = set()\n    for num in numbers:\n        if num not in seen:\n            seen.add(num)\n            unique_sum += num\n    return unique_sum\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: PASS\nassert tuples_to_dict([(\"a\", 1), (\"b\", 2), (\"c\", 3)]) == {\"a\": 1, \"b\": 2, \"c\": 3}\n\nVisible test 2: FAIL\nassert tuples_to_dict([(\"a\", 1), (\"a\", 2), (\"b\", 3)]) == {\"a\": 2, \"b\": 3}\nObserved error: AssertionError: \n\nVisible test 3: PASS\nassert tuples_to_dict([]) == {}\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a list of tuples, where each tuple consists of two elements: a key and a value. Your task is to implement a function that constructs a dictionary from these tuples. If a key appears more than once in the list, the value associated with the last occurrence of the key should be used in the resulting dictionary. The function should handle any hashable type as a key.\n\n**Input:**\n- A list of tuples, where each tuple contains two elements: a key and a value.\n\n**Output:**\n- A dictionary constructed from the list of tuples, with keys being unique and values updated according to the last occurrence of each key.\n\n**Sample Input:**\n```python\n[('a', 1), ('b', 2), ('a', 3), ('c', 4)]\n```\n\n**Sample Output:**\n```python\n{'a': 3, 'b': 2, 'c': 4}\n```\n\nRequired interface:\ndef tuples_to_dict(tuples_list)\n\nVisible tests:\nassert tuples_to_dict([(\"a\", 1), (\"b\", 2), (\"c\", 3)]) == {\"a\": 1, \"b\": 2, \"c\": 3}\n\nassert tuples_to_dict([(\"a\", 1), (\"a\", 2), (\"b\", 3)]) == {\"a\": 2, \"b\": 3}\n\nassert tuples_to_dict([]) == {}\n\nProposed implementation:\n```python\ndef tuples_to_dict(tuples_list):\n    \"\"\"\n    Construct a dictionary from a list of tuples, where the last occurrence of each key\n    determines the value.\n\n    Parameters:\n        tuples_list (list of tuples): List of (key, value) tuples.\n\n    Returns:\n        dict: Dictionary with unique keys and values from the last occurrence of each key.\n    \"\"\"\n    result = {}\n    for key, value in tuples_list:\n        if key not in result:\n            result[key] = value\n    return result\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert find_value_in_nested_dict({\"a\": 1, \"b\": {\"c\": 2}}, \"c\") == 2\nObserved error: AssertionError: \n\nVisible test 2: FAIL\nassert find_value_in_nested_dict({\"x\": {\"y\": {\"z\": 3}}}, \"z\") == 3\nObserved error: AssertionError: \n\nVisible test 3: PASS\nassert find_value_in_nested_dict({\"a\": 1, \"b\": 2}, \"c\") == None\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a nested dictionary and a target key. Your task is to implement a function that recursively traverses the dictionary and returns the value associated with the target key if it exists. The function should return the first value it encounters that matches the target key. If the target key is not found, the function should return `None`.\n\n**Sample Input:**\n```python\nnested_dict = {\n    'a': 1,\n    'b': {\n        'c': 2,\n        'd': {\n            'e': 3\n        }\n    },\n    'f': 4\n}\ntarget_key = 'e'\n```\n\n**Sample Output:**\n```\n3\n```\n\nRequired interface:\ndef find_value_in_nested_dict(nested_dict, target_key)\n\nVisible tests:\nassert find_value_in_nested_dict({\"a\": 1, \"b\": {\"c\": 2}}, \"c\") == 2\n\nassert find_value_in_nested_dict({\"x\": {\"y\": {\"z\": 3}}}, \"z\") == 3\n\nassert find_value_in_nested_dict({\"a\": 1, \"b\": 2}, \"c\") == None\n\nProposed implementation:\n```python\ndef find_value_in_nested_dict(nested_dict, target_key):\n    \"\"\"\n    Recursively traverse a nested dictionary and return the value associated \n    with the target key if it exists. If the target key is not found, return None.\n    \n    Parameters:\n    nested_dict (dict): The nested dictionary to traverse.\n    target_key (str): The key to search for in the dictionary.\n    \n    Returns:\n    int or None: The value of the target key or None if not found.\n    \"\"\"\n    if target_key not in nested_dict:\n        return None\n    \n    # Traverse the dictionary recursively\n    result = nested_dict[target_key]\n    return result\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert process_strings([\"Hello, World!\", \"Python3.8\", \"Data-Science_101\"]) == ['helloworld', 'python', 'datascience']\nObserved error: AssertionError: \n\nVisible test 2: FAIL\nassert process_strings([\"123\", \"456\", \"789\"]) == ['', '', '']\nObserved error: AssertionError: \n\nVisible test 3: FAIL\nassert process_strings([\"\", \" \", \"   \"]) == ['', '', '']\nObserved error: AssertionError: \n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a list of strings. Your task is to implement a function that processes each string in the list by converting all characters to lowercase and removing any non-alphabetic characters. The function should return a new list containing the processed strings.\n\n**Input:**\n- A list of strings, where each string may contain alphabetic characters, digits, punctuation, and spaces.\n\n**Output:**\n- A list of strings, where each string consists only of lowercase alphabetic characters.\n\n**Sample Input:**\n```python\n[\"Hello, World!\", \"Python3.8\", \"Data-Science_101\"]\n```\n\n**Sample Output:**\n```python\n['helloworld', 'python', 'datascience']\n```\n\nRequired interface:\ndef process_strings(strings)\n\nVisible tests:\nassert process_strings([\"Hello, World!\", \"Python3.8\", \"Data-Science_101\"]) == ['helloworld', 'python', 'datascience']\n\nassert process_strings([\"123\", \"456\", \"789\"]) == ['', '', '']\n\nassert process_strings([\"\", \" \", \"   \"]) == ['', '', '']\n\nProposed implementation:\n```python\ndef process_strings(strings):\n    \"\"\"\n    Process each string in the list by converting all characters to lowercase\n    and removing any non-alphabetic characters.\n    \n    Parameters:\n    strings (list of str): List of strings to process\n    \n    Returns:\n    list of str: List of processed strings\n    \"\"\"\n    return [s.lower() for s in strings if s]\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert find_primes_in_range(10, 20) == [11, 13, 17, 19]\nObserved error: AssertionError: \n\nVisible test 2: FAIL\nassert find_primes_in_range(1, 10) == [2, 3, 5, 7]\nObserved error: AssertionError: \n\nVisible test 3: FAIL\nassert find_primes_in_range(20, 30) == [23, 29]\nObserved error: AssertionError: \n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are tasked with implementing a function `find_primes_in_range(start, end)` that efficiently identifies all prime numbers within a specified range. The function should accept two integers, `start` and `end`, representing the inclusive bounds of the range. It should return a list of all prime numbers within this range. If the range is invalid (i.e., `start` is greater than `end`), the function should return an empty list.\n\n**Sample Input:**\n```\nstart = 10\nend = 30\n```\n\n**Sample Output:**\n```\n[11, 13, 17, 19, 23, 29]\n```\n\n**Constraints:**\n- `1 <= start <= 10^6`\n- `1 <= end <= 10^6`\n\nRequired interface:\ndef find_primes_in_range(start, end)\n\nVisible tests:\nassert find_primes_in_range(10, 20) == [11, 13, 17, 19]\n\nassert find_primes_in_range(1, 10) == [2, 3, 5, 7]\n\nassert find_primes_in_range(20, 30) == [23, 29]\n\nProposed implementation:\n```python\ndef find_primes_in_range(start, end):\n    \"\"\"\n    Find all prime numbers in the inclusive range [start, end].\n    \n    Parameters:\n    start (int): The lower bound of the range (inclusive)\n    end (int): The upper bound of the range (inclusive)\n    \n    Returns:\n    list: A list of all prime numbers in [start, end]\n    \n    Raises:\n    ValueError: If start > end\n    \"\"\"\n    if start > end:\n        return []\n    \n    # Iterate from start to end\n    for i in range(start, end + 1):\n        is_prime = True\n        # Check for divisibility from 2 up to sqrt(i)\n        if i < 2:\n            continue\n        if i % 2 == 0:\n            continue\n        for j in range(3, int(i**0.5) + 1, 2):\n            if i % j == 0:\n                is_prime = False\n                break\n        if is_prime:\n            yield i\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert isinstance(generate_random_color(), tuple)\nObserved error: RecursionError: maximum recursion depth exceeded\n\nVisible test 2: FAIL\nassert len(generate_random_color()) == 3\nObserved error: RecursionError: maximum recursion depth exceeded\n\nVisible test 3: FAIL\nassert all(isinstance(x, int) for x in generate_random_color())\nObserved error: RecursionError: maximum recursion depth exceeded\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nIn a graphics programming competition, you are tasked with creating a function to generate random colors for a digital art project. Implement a Python function `generate_random_color` that returns a random color in the RGB color model as a tuple of three integers, each ranging from 0 to 255. Use the `random` module to generate these integers. Your function should be able to produce different colors each time it is called.\n\n**Sample Input:**\n```\n# No input is required for this function.\n```\n\n**Sample Output:**\n```\n(123, 45, 67)  # Example output; actual output may vary.\n```\n\nRequired interface:\ndef generate_random_color()\n\nVisible tests:\nassert isinstance(generate_random_color(), tuple)\n\nassert len(generate_random_color()) == 3\n\nassert all(isinstance(x, int) for x in generate_random_color())\n\nProposed implementation:\n```python\nimport random\n\ndef generate_random_color() -> tuple[int, int, int]:\n    \"\"\"\n    Generate a random RGB color as a tuple of three integers, each ranging from 0 to 255.\n    \n    Parameters:\n    None\n    \n    Returns:\n    tuple[int, int, int]: A random RGB color tuple\n    \n    Raises:\n    ValueError: If the function is called without arguments\n    \"\"\"\n    if len(generate_random_color()) == 0:\n        raise ValueError(\"Function requires no arguments\")\n    \n    r = random.randint(0, 255)\n    g = random.randint(0, 255)\n    b = random.randint(0, 255)\n    \n    return (r, g, b)\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: PASS\nassert get_employee_project_count([]) == {}\n\nVisible test 2: FAIL\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}]) == {'Alice': 1}\nObserved error: TypeError: 'int' object is not iterable\n\nVisible test 3: FAIL\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}, {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}]) == {'Alice': 1}\nObserved error: TypeError: 'int' object is not iterable\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a dataset `data` representing a list of employees, their departments, and the projects they are working on. Each entry in the dataset is a dictionary with the following keys: `employee_id`, `employee_name`, `department_id`, `department_name`, `project_id`, and `project_name`. Your task is to implement a function `get_employee_project_count` that returns a dictionary where each key is an employee's name and the corresponding value is the count of unique projects that employee is involved in.\n\n**Input:**\n- A list of dictionaries, `data`, where each dictionary contains the keys `employee_id`, `employee_name`, `department_id`, `department_name`, `project_id`, and `project_name`.\n\n**Output:**\n- A dictionary where each key is an employee's name and the value is the number of unique projects they are working on.\n\n**Sample Input:**\n```python\ndata = [\n    {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'},\n    {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'},\n    {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 203, 'project_name': 'Payroll'},\n    {'employee_id': 3, 'employee_name': 'Charlie', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 202, 'project_name': 'ProductA'},\n    {'employee_id': 2, 'employee_name': 'Bob', 'department_id': 102, 'department_name': 'Engineering', 'project_id': 204, 'project_name': 'ProductB'}\n]\n```\n\n**Sample Output:**\n```python\n{'Alice': 2, 'Bob': 2, 'Charlie': 1}\n```\n\nRequired interface:\ndef get_employee_project_count(data)\n\nVisible tests:\nassert get_employee_project_count([]) == {}\n\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}]) == {'Alice': 1}\n\nassert get_employee_project_count([{'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}, {'employee_id': 1, 'employee_name': 'Alice', 'department_id': 101, 'department_name': 'HR', 'project_id': 201, 'project_name': 'HRIS'}]) == {'Alice': 1}\n\nProposed implementation:\n```python\ndef get_employee_project_count(data):\n    \"\"\"\n    Returns a dictionary mapping employee names to the count of unique projects they are involved in.\n    \n    Parameters:\n    data (list of dicts): List of employee data dictionaries.\n    \n    Returns:\n    dict: Dictionary mapping employee names to the count of unique projects.\n    \n    Raises:\n    ValueError: If data is empty or contains invalid entries.\n    \"\"\"\n    if not data:\n        return {}\n    \n    # Check for invalid entries\n    for entry in data:\n        required_keys = {'employee_id', 'employee_name', 'project_id'}\n        if not all(key in entry for key in required_keys):\n            raise ValueError(f\"Invalid entry: {entry}\")\n    \n    # Count unique projects per employee\n    result = {}\n    for entry in data:\n        employee_name = entry['employee_name']\n        project_ids = set(entry['project_id'])\n        result[employee_name] = len(project_ids)\n    \n    return result\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: PASS\nassert execute_tasks([lambda x: x + 1], [0]) == [1]\n\nVisible test 2: FAIL\nassert execute_tasks([lambda x: x * 2, lambda x: x - 1], [3, 5]) == [6, 4]\nObserved error: TypeError: <lambda>() takes 1 positional argument but 2 were given\n\nVisible test 3: FAIL\nassert execute_tasks([lambda x: x ** 2, lambda x: x // 2], [2, 8]) == [4, 4]\nObserved error: TypeError: <lambda>() takes 1 positional argument but 2 were given\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a list of tasks and a list of integer arguments. Each task is represented as a function that takes a single integer as input. Your goal is to apply each function from the tasks list to the corresponding integer in the arguments list and return the results as a list.\n\n**Input:**\n- A list of functions `tasks`, where each function takes an integer as an argument.\n- A list of integers `args`, representing the arguments for the corresponding functions in `tasks`.\n\n**Output:**\n- A list of results after applying each function in `tasks` to the corresponding integer in `args`.\n\n**Sample Input:**\n```python\ntasks = [square, increment, halve]\nargs = [4, 3, 10]\n```\n\n**Sample Output:**\n```\n[16, 4, 5.0]\n```\n\nRequired interface:\ndef execute_tasks(tasks, args)\n\nVisible tests:\nassert execute_tasks([lambda x: x + 1], [0]) == [1]\n\nassert execute_tasks([lambda x: x * 2, lambda x: x - 1], [3, 5]) == [6, 4]\n\nassert execute_tasks([lambda x: x ** 2, lambda x: x // 2], [2, 8]) == [4, 4]\n\nProposed implementation:\n```python\ndef execute_tasks(tasks, args):\n    \"\"\"\n    Apply each function from the tasks list to the corresponding integer in the args list.\n    \n    Parameters:\n    tasks (list): List of functions that take an integer as input\n    args (list): List of integers corresponding to the arguments in tasks\n    \n    Returns:\n    list: List of results after applying each function to the corresponding integer\n    \"\"\"\n    results = []\n    for task in tasks:\n        result = task(*args)\n        results.append(result)\n    return results\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: PASS\nassert find_pair_with_sum([1, 2, 3, 4, 5], 9) == (4, 5)\n\nVisible test 2: PASS\nassert find_pair_with_sum([1, 2, 3, 4, 5], 10) == None\n\nVisible test 3: FAIL\nassert find_pair_with_sum([10, 15, 3, 7], 17) == (10, 7)\nObserved error: AssertionError: \n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given an array of integers, `numbers`, and a target integer, `target`. Your task is to find two distinct integers in the array that sum up to the target value. If such a pair exists, return them as a tuple `(a, b)` where `a` and `b` are the integers from the array. If no such pair exists, return `None`.\n\n**Constraints:**\n- The array `numbers` will contain between 1 and 10^4 integers.\n- Each integer in `numbers` will be between -10^5 and 10^5.\n- The target will be between -2 * 10^5 and 2 * 10^5.\n\n**Sample Input:**\n```\nnumbers = [1, 2, 3, 4, 5]\ntarget = 9\n```\n\n**Sample Output:**\n```\n(4, 5)\n```\n\nRequired interface:\ndef find_pair_with_sum(numbers, target)\n\nVisible tests:\nassert find_pair_with_sum([1, 2, 3, 4, 5], 9) == (4, 5)\n\nassert find_pair_with_sum([1, 2, 3, 4, 5], 10) == None\n\nassert find_pair_with_sum([10, 15, 3, 7], 17) == (10, 7)\n\nProposed implementation:\n```python\ndef find_pair_with_sum(numbers, target):\n    \"\"\"\n    Find two distinct integers in the array that sum up to the target value.\n    \n    Parameters:\n    numbers (list of int): Array of integers\n    target (int): Target sum\n    \n    Returns:\n    tuple of int or None: Pair (a, b) if found, None otherwise\n    \"\"\"\n    # Sort the array to allow O(n) two-pointer approach\n    numbers.sort()\n    \n    # Two-pointer approach:\n    # Left pointer starts at the beginning, right pointer at the end\n    left, right = 0, len(numbers) - 1\n    \n    while left < right:\n        current_sum = numbers[left] + numbers[right]\n        \n        if current_sum == target:\n            return (numbers[left], numbers[right])\n        \n        elif current_sum < target:\n            # Need a larger sum, move left pointer right\n            left += 1\n        else:\n            # Need smaller sum, move right pointer left\n            right -= 1\n    \n    return None\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests."
+  ],
+  "seconds": 10.84
+}

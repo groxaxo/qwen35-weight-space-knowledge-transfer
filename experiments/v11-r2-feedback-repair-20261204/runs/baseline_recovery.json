@@ -1,0 +1,26 @@
+[
+  {
+    "arm": "original_feedback",
+    "source_sha256": "7947d7f3d4287a6fa6b9186235b724883d1bc49db928be8c8d1d95e0db573270",
+    "n": 17,
+    "raw_sha256": "786b3835b160829455f9086f945e386c4c03f096f1747229788fbcd3a879bb08"
+  },
+  {
+    "arm": "v5_no_feedback",
+    "source_sha256": "265b4a51e763717f62f29cdcded18ebe1902de5ec1bbc15dfe33bcedd3be2c01",
+    "n": 17,
+    "raw_sha256": "4b197bab8e40a4cad2d09c2c9456dea0a0dd59452bbfc8540efcb322f0ee59b7"
+  },
+  {
+    "arm": "v5_feedback",
+    "source_sha256": "06735f220dcb7aca052a9f6ab421f6a24fc9601353b8c55ad916bc1ff7da78d6",
+    "n": 17,
+    "raw_sha256": "2bf9f52f96fbde95f47e24aa0432ccfefa6068b498d2a7da5cff4e6262b8750a"
+  },
+  {
+    "arm": "v5_resynthesis_feedback",
+    "source_sha256": "f4c91a64d822c11e2c7a95e8bf71e6afa0fb61eaef9a9994bb5c24cfcc7eca6f",
+    "n": 17,
+    "raw_sha256": "cb436762119557bc4071c40d799eb6cd8c4ea23a92c1aa05857f17c426937bb4"
+  }
+]

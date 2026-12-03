@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "cohort": 17,
+  "baseline_arms": 5,
+  "intervention_arms": 4,
+  "prediction_rows": 153,
+  "exact_reused_generation_rows": 68,
+  "intervention_qualified": false,
+  "portable_unit_tests_passed": 33,
+  "unit_test_modules": [
+    "test_feedback_tools",
+    "test_run_contract",
+    "test_sandbox_limits"
+  ],
+  "test_source_sha256": {
+    "test_feedback_tools": "bed64e78e851cdec770a7121afaf93e595c1ddeec43d18e89f6b11c09551afc9",
+    "test_run_contract": "d8d37c973f9d4a85f75341b27817a8fdeb598c42d696e7c4d2de19fe01a6fc48",
+    "test_sandbox_limits": "ca2f37db000ee51f9b8648a6eca139b3eff7c97f55b564db3bf47527e99ffb0a"
+  },
+  "source_final_report_sha256": "84cd7d8edc871eebf229dedbea0632db43166ae2cec2a5d7b9334fccdb9f7250",
+  "archive_manifest_sha256": "c38879228c6b341f2261aae8dbc02f7adea035caf843a4a9921ffa3cb1256f0e",
+  "note": "33 CPU tests passed on this unchanged publication code revision; the final evidence and provenance verifier was rerun after final documentation sync."
+}

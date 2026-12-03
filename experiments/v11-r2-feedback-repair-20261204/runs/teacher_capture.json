@@ -1,0 +1,205 @@
+{
+  "records": [
+    {
+      "id": "oci-63f1a1200d58b87a00e9",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-6e589910274facffd97e",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-5c877d73da0bf9b14363",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-90871841a27cc364c51f",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-498a59fefbe5582473a0",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-c432c78a4c4dda865f43",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-d8655dd7e29898637df7",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-c8070c069cdcbe699ef4",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-31cad332daebb9c76f77",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-74d309a96217a48db5ee",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-e70f5d4a7ecabe8ed8e5",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-b6326615f768467e70ea",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-4211f2f681d62f2b9f40",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-8b8421f3f07e84d42537",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-47b287facb00a35d6a10",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-2c77ac85f40349f49707",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-e2a4b944e29c25fe856b",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-9c7ccef7410908ab9c54",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-5524243e8e185607cd93",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-3545bb81b8a0e9515231",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-4ee77f41c88889abab84",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-8b26eafd29baf8dce030",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-d7f7f9cd07168da47b99",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-14d4a1af8c7a554ee324",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-201c0bb5b6629ed73a4d",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-6db3e7f5abd3099bc767",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-bc45cd2b43443b6d2ea8",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-62022d2c62659c6081c9",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-781229fb8dacd32fec2c",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-8c99da060b7339452393",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-b7c79c5d30e9a4243006",
+      "positions": 12,
+      "fit": true
+    },
+    {
+      "id": "oci-e84c51db72ce2810d435",
+      "positions": 12,
+      "fit": false
+    },
+    {
+      "id": "oci-f342061adef23d42e55e",
+      "positions": 12,
+      "fit": false
+    },
+    {
+      "id": "oci-dca3bfc68c182720a2c9",
+      "positions": 12,
+      "fit": false
+    },
+    {
+      "id": "oci-48aaf5f78068697f140a",
+      "positions": 12,
+      "fit": false
+    },
+    {
+      "id": "oci-ef78c56272bd2f31c7e9",
+      "positions": 12,
+      "fit": false
+    },
+    {
+      "id": "oci-4f0a05126046c1fd48f2",
+      "positions": 12,
+      "fit": false
+    },
+    {
+      "id": "oci-ed3623ee65e43717e781",
+      "positions": 12,
+      "fit": false
+    },
+    {
+      "id": "oci-9b714c27e3e49e8515ea",
+      "positions": 12,
+      "fit": false
+    },
+    {
+      "id": "oci-f291ab28725340f61a90",
+      "positions": 12,
+      "fit": false
+    }
+  ],
+  "sha256": "91c0c5debfa7829c7dbd533b5a79a7ed1535b016e535ad84ba99db1e62d20797"
+}

@@ -1,0 +1,5 @@
+{
+  "oci-eced0db181786e5672d0": "load_and_print_file requires file I/O/printing forbidden by pure-function protocol; tests check only None return, not required side effects.",
+  "oci-c02da8878d20027bd1da": "generate_report requires printing forbidden by pure-function protocol; tests check only None return, not output.",
+  "oci-4d1f41ddf16068c47c62": "generate_all_subsets allows any order but assertions require a specific order and test inputs outside the stated distinct-integer domain."
+}

@@ -1,0 +1,254 @@
+{
+  "note": "Both interrupted attempts and omitted raw activation captures are retained in the full host archive.",
+  "omitted": [
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/README.md",
+      "bytes": 2869,
+      "sha256": "f55033b39cc92241b580f7eee56d373870c6a1bac1619159d2f5548e013dfcdb",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/causal_holdout.json",
+      "bytes": 47533,
+      "sha256": "cedcbff3b9ca598e398633cb1273aa0d6094c30a8b4fbf1ff995c179b9a743f2",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/feedback_tools.py",
+      "bytes": 7458,
+      "sha256": "91a96d9454fff702fb2417a37e908678f361bf341ed9a52d83a48bca76cb8e90",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/fit.json",
+      "bytes": 144582,
+      "sha256": "a02175f6032274994d7676b3c5562cc02d3f050c1ee645a4412061a57eba2888",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/parent_FINAL_REPORT.json",
+      "bytes": 6972,
+      "sha256": "49cdc58d860ee9cb6071874f35dd9e7a029c534d5591eb9e5059569f75c0e04b",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/parent_dev_initial.json",
+      "bytes": 78055,
+      "sha256": "3a7ccc88e1155af2ea208259f22afe0634c73b7fbdd8c5c12768c763bd10470b",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/parent_receipt.json",
+      "bytes": 726,
+      "sha256": "8cfc6681e6154f039c044c01d13c9d7fb33163539887835c0f022a67c3a12bcf",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/parent_run_v11.py",
+      "bytes": 16271,
+      "sha256": "736111db07d6ee9228c880a5fe1c47f56078b58fbcb3a1e05d49c9fd0dedebf3",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/pilot_common.py",
+      "bytes": 7315,
+      "sha256": "9d81ddeec49862ae15b96594e890c801dcc1858d9f970bfe4ae2316a5a277c79",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/run_v11_r2.py",
+      "bytes": 18965,
+      "sha256": "820983a903cdb95ec02eec215e8febe25d3a4359fa77a642b97b49e23d33df3b",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/runs/calibration_receipts.json",
+      "bytes": 187665,
+      "sha256": "1fa488e6cd570df751782fe58ba6fe2c1502da54ecea5bf3b388b5ff3bbe463b",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/runs/frozen_calibration.json",
+      "bytes": 227746,
+      "sha256": "ec4d4d4ec29a774138f2c3d5a0f478b5592819ba677be2a837b34e58eea95638",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/runs/frozen_dev_cohort.json",
+      "bytes": 86935,
+      "sha256": "dc2e8239f2b426b5b61070682f305ed41cfd85b85612bad3ef81bbce211d6e2c",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/runs/initial_visible.json",
+      "bytes": 74317,
+      "sha256": "4037fc27820ead07b1d6c85a35561d340f7a6f52f6c19cbfea7b78f5c7b3a73d",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/runs/original_feedback.json",
+      "bytes": 108346,
+      "sha256": "037b604522656d96102f4aee40fce3f6a3fcca34b201cbfb97136a89d72fd19f",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/runs/v5_feedback.json",
+      "bytes": 108616,
+      "sha256": "6e0b2fff06d3325972ba65fdc6d3d5f539bb2d62fc8e12e27644126328a96f47",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/runs/v5_no_feedback.json",
+      "bytes": 99777,
+      "sha256": "7d4f0270a9385f587e79bcc76c518a39e6792e29ce0e96c80d733d999c9c4e75",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/sandbox.py",
+      "bytes": 6529,
+      "sha256": "961c49adcbff4d44a06d56c429d9bf291f90b8409a8969e9511d1566c19bc68b",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/test_feedback_tools.py",
+      "bytes": 9278,
+      "sha256": "2f9133ba20830372ee27aaf1c9cb74bb9f86dfcdfa7d7a2c31ec1a5826d4ea8e",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/validation.json",
+      "bytes": 95035,
+      "sha256": "ba2eddfae54be197e6ad345ed1cf13ade279c96869a69225cb5a7761a2f395b2",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/METHOD_CHANGES.md",
+      "bytes": 4833,
+      "sha256": "8818ae4272b9d44b284c797b5da70b32d70fc40396048480ea54921c10206f8b",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/README.md",
+      "bytes": 2869,
+      "sha256": "f55033b39cc92241b580f7eee56d373870c6a1bac1619159d2f5548e013dfcdb",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/causal_holdout.json",
+      "bytes": 47533,
+      "sha256": "cedcbff3b9ca598e398633cb1273aa0d6094c30a8b4fbf1ff995c179b9a743f2",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/feedback_tools.py",
+      "bytes": 7458,
+      "sha256": "91a96d9454fff702fb2417a37e908678f361bf341ed9a52d83a48bca76cb8e90",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/fit.json",
+      "bytes": 144582,
+      "sha256": "a02175f6032274994d7676b3c5562cc02d3f050c1ee645a4412061a57eba2888",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/parent_FINAL_REPORT.json",
+      "bytes": 6972,
+      "sha256": "49cdc58d860ee9cb6071874f35dd9e7a029c534d5591eb9e5059569f75c0e04b",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/parent_dev_initial.json",
+      "bytes": 78055,
+      "sha256": "3a7ccc88e1155af2ea208259f22afe0634c73b7fbdd8c5c12768c763bd10470b",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/parent_receipt.json",
+      "bytes": 726,
+      "sha256": "8cfc6681e6154f039c044c01d13c9d7fb33163539887835c0f022a67c3a12bcf",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/parent_run_v11.py",
+      "bytes": 16271,
+      "sha256": "736111db07d6ee9228c880a5fe1c47f56078b58fbcb3a1e05d49c9fd0dedebf3",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/pilot_common.py",
+      "bytes": 7322,
+      "sha256": "b95de3b91f84bffd796bd19362ea1874090e765efcbd1e8b92ea6c7d504a38a7",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/run_v11_r2.py",
+      "bytes": 19702,
+      "sha256": "dc6a0bc82c59b9171e410e4fce8b03801d718c038e3532decb1c4d4da23ad0b4",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/runs/calibration_receipts.json",
+      "bytes": 187665,
+      "sha256": "1fa488e6cd570df751782fe58ba6fe2c1502da54ecea5bf3b388b5ff3bbe463b",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/runs/excluded_tasks.json",
+      "bytes": 494,
+      "sha256": "9c54f4c3875e55fc329130b9067958e8e9c2a1da6c57501f5b46ae8d2c717681",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/runs/frozen_calibration.json",
+      "bytes": 227746,
+      "sha256": "ec4d4d4ec29a774138f2c3d5a0f478b5592819ba677be2a837b34e58eea95638",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/runs/initial_visible.json",
+      "bytes": 68973,
+      "sha256": "72d3b32d8ae17aa50d86eb7633d63376b8f5190f8d9ce0814ad7a2cd36d6658d",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/sandbox.py",
+      "bytes": 6529,
+      "sha256": "961c49adcbff4d44a06d56c429d9bf291f90b8409a8969e9511d1566c19bc68b",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/test_feedback_tools.py",
+      "bytes": 9278,
+      "sha256": "2f9133ba20830372ee27aaf1c9cb74bb9f86dfcdfa7d7a2c31ec1a5826d4ea8e",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/test_run_contract.py",
+      "bytes": 1494,
+      "sha256": "d8d37c973f9d4a85f75341b27817a8fdeb598c42d696e7c4d2de19fe01a6fc48",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "attempts/attempt2-resource-classification/validation.json",
+      "bytes": 95035,
+      "sha256": "ba2eddfae54be197e6ad345ed1cf13ade279c96869a69225cb5a7761a2f395b2",
+      "reason": "Attempt source/intermediates retained in full archive. Current corrected source and explicit recovery evidence are published."
+    },
+    {
+      "path": "runs/student_contrasts.npz",
+      "bytes": 4908002,
+      "sha256": "60674975dbb5cf57036724906b74fbac1cca6cca2a3008efa9519b12f78ace6e",
+      "reason": "Raw calibration activation capture; reproducible intermediate retained in the full host archive."
+    },
+    {
+      "path": "runs/teacher_contrasts.npz",
+      "bytes": 13187701,
+      "sha256": "91c0c5debfa7829c7dbd533b5a79a7ed1535b016e535ad84ba99db1e62d20797",
+      "reason": "Raw calibration activation capture; reproducible intermediate retained in the full host archive."
+    }
+  ],
+  "original_source_directory": "/home/op/Projects/qwen35-transfer-v11-r2-feedback-20261204",
+  "full_archive_directory": "/home/op/experimentos/qwen35-transfer-v11-r2-feedback-20261204",
+  "archive_manifest_sha256": "c38879228c6b341f2261aae8dbc02f7adea035caf843a4a9921ffa3cb1256f0e"
+}

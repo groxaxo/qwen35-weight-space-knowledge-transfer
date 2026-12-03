@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "oci-f550178f78c73f610db9",
+    "group": "f550178f78c73f610db963391e4eb06365c78d528aa1d9f7220602434e4aeedc",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "8819e45c6be097e5e4656dab8527b472",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def get_factors(n)",
+    "tests": [
+      "\nassert get_factors(1) == [1]\n",
+      "\nassert get_factors(6) == [1, 2, 3, 6]\n",
+      "\nassert get_factors(10) == [1, 2, 5, 10]\n",
+      "\nassert get_factors(15) == [1, 3, 5, 15]\n",
+      "\nassert get_factors(28) == [1, 2, 4, 7, 14, 28]\n",
+      "\nassert get_factors(0) == []\n",
+      "\nassert get_factors(-5) == []\n",
+      "\nassert get_factors(13) == [1, 13]\n",
+      "\nassert get_factors(100) == [1, 2, 4, 5, 10, 20, 25, 50, 100]\n",
+      "\nassert get_factors(121) == [1, 11, 121]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given an integer `n`. Your task is to write a function `get_factors` that returns a list of all factors of `n`, including 1 and `n` itself. If `n` is less than 1, return an empty list. A factor of `n` is any integer `x` such that `n % x == 0`.\n\n**Input:**\n- An integer `n` (0 ≤ n ≤ 10^6)\n\n**Output:**\n- A list of integers representing the factors of `n` in ascending order.\n\n**Sample Input 1:**\n```\n12\n```\n\n**Sample Output 1:**\n```\n[1, 2, 3, 4, 6, 12]\n```\n\n**Sample Input 2:**\n```\n0\n```\n\n**Sample Output 2:**\n```\n[]\n```\n\nRequired interface:\ndef get_factors(n)\n\nExamples:\n\nassert get_factors(1) == [1]\n\n\nassert get_factors(6) == [1, 2, 3, 6]\n"
+  },
+  {
+    "id": "oci-7304a27e3a4ea0e25fb6",
+    "group": "7304a27e3a4ea0e25fb6b20e087bd2fa948ea50b6332cea352a7950d77ec15a5",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "7beacec7cb2f0cc941db1bbd3bb24183",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def square(x)",
+    "tests": [
+      "\nassert square(2) == (4, 8)\n",
+      "\nassert square(0) == (0, 0)\n",
+      "\nassert square(-1) == (1, -1)\n",
+      "\nassert square(3) == (9, 27)\n",
+      "\nassert square(10) == (100, 1000)\n",
+      "\nassert square(-5) == (25, -125)\n",
+      "\nassert square(1.5) == (2.25, 3.375)\n",
+      "\nassert square(-2.5) == (6.25, -15.625)\n",
+      "\nassert square(100) == (10000, 1000000)\n",
+      "\nassert square(-100) == (10000, -1000000)\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a task to modify a Python function named `square` so that it computes both the square and the cube of a given integer `x`. The function should return a tuple containing the square and the cube of `x`. \n\n**Input:**\n- An integer `x` where `-1000 <= x <= 1000`.\n\n**Output:**\n- A tuple `(square, cube)` where `square` is the square of `x` and `cube` is the cube of `x`.\n\n**Sample Input:**\n```\n3\n```\n\n**Sample Output:**\n```\n(9, 27)\n```\n\nRequired interface:\ndef square(x)\n\nExamples:\n\nassert square(2) == (4, 8)\n\n\nassert square(0) == (0, 0)\n"
+  },
+  {
+    "id": "oci-d9daeaea3ed24d261fd8",
+    "group": "d9daeaea3ed24d261fd8d5f657e1905f9816958492c3226503345a1430f2db81",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "b4577916f9448153634fc94a18181361",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def robot_movement(commands)",
+    "tests": [
+      "\nassert robot_movement(\"UDLR\") == (0, 0)\n",
+      "\nassert robot_movement(\"UUDDLR\") == (0, 0)\n",
+      "\nassert robot_movement(\"UUDDRR\") == (2, 0)\n",
+      "\nassert robot_movement(\"UUUU\") == (0, 4)\n",
+      "\nassert robot_movement(\"DDDD\") == (0, -4)\n",
+      "\nassert robot_movement(\"LLLL\") == (-4, 0)\n",
+      "\nassert robot_movement(\"RRRR\") == (4, 0)\n",
+      "\nassert robot_movement(\"UDUDUDUD\") == (0, 0)\n",
+      "\nassert robot_movement(\"LRLRLRLR\") == (0, 0)\n",
+      "\nassert robot_movement(\"UUDDLLRR\") == (0, 0)\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function to simulate the movement of a robot on a 2D grid based on a series of commands. The robot can execute four types of commands: 'U' (move up), 'D' (move down), 'L' (move left), and 'R' (move right). The robot starts at the origin `(0, 0)` of the grid. Given a string of commands, determine the final position of the robot as a tuple `(x, y)`.\n\n**Input:**\n- A non-empty string `commands` consisting of characters 'U', 'D', 'L', and 'R'.\n\n**Output:**\n- A tuple `(x, y)` representing the final coordinates of the robot.\n\n**Sample Input:**\n- `commands = \"UDLR\"`\n- `commands = \"UUDDLR\"`\n- `commands = \"UUDDRR\"`\n\n**Sample Output:**\n- `(0, 0)`\n- `(0, 0)`\n- `(2, 0)`\n\nRequired interface:\ndef robot_movement(commands)\n\nExamples:\n\nassert robot_movement(\"UDLR\") == (0, 0)\n\n\nassert robot_movement(\"UUDDLR\") == (0, 0)\n"
+  },
+  {
+    "id": "oci-563f51254ef1fb0414d9",
+    "group": "563f51254ef1fb0414d971ee9a2c7ead8ff89f08da6684b2ed20a19b7f31e38a",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "fe34bfd1f3cb862dc1ee9d19a20ef57a",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def validate_parentheses(s)",
+    "tests": [
+      "\nassert validate_parentheses(\"()\") == True\n",
+      "\nassert validate_parentheses(\"(())\") == True\n",
+      "\nassert validate_parentheses(\"(()\") == False\n",
+      "\nassert validate_parentheses(\")(\") == False\n",
+      "\nassert validate_parentheses(\"\") == True\n",
+      "\nassert validate_parentheses(\"()()\") == True\n",
+      "\nassert validate_parentheses(\"(()())\") == True\n",
+      "\nassert validate_parentheses(\"((((()))))\") == True\n",
+      "\nassert validate_parentheses(\"((((())))\") == False\n",
+      "\nassert validate_parentheses(\")()(\") == False\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a string `s` consisting solely of the characters '(' and ')'. Your task is to determine if the parentheses in the string are balanced. A string of parentheses is considered balanced if every opening parenthesis '(' has a corresponding closing parenthesis ')' and they are correctly nested.\n\n**Input:**\n- A single string `s` (1 ≤ |s| ≤ 10^5) containing only '(' and ')'.\n\n**Output:**\n- Return `True` if the parentheses in the string are balanced, otherwise return `False`.\n\n**Sample Input:**\n```\n()\n(())\n(() \n)(\n```\n\n**Sample Output:**\n```\nTrue\nTrue\nFalse\nFalse\n```\n\nRequired interface:\ndef validate_parentheses(s)\n\nExamples:\n\nassert validate_parentheses(\"()\") == True\n\n\nassert validate_parentheses(\"(())\") == True\n"
+  },
+  {
+    "id": "oci-cbf0b0a990b480fea3b1",
+    "group": "cbf0b0a990b480fea3b10f09f8ed9f2ee7f11fe286a57670d312b19a55dac2df",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "b25edaa6c0175faabcf8b7215b109c74",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def find_temperature_extremes(temperatures)",
+    "tests": [
+      "\nassert find_temperature_extremes([22, 19, 24, 28, 18, 30, 27]) == (18, 30)\n",
+      "\nassert find_temperature_extremes([15, 15, 15, 15, 15, 15, 15]) == (15, 15)\n",
+      "\nassert find_temperature_extremes([-5, -10, -3, -8, -2, -7, -4]) == (-10, -2)\n",
+      "\nassert find_temperature_extremes([0, 0, 0, 0, 0, 0, 0]) == (0, 0)\n",
+      "\nassert find_temperature_extremes([100]) == (100, 100)\n",
+      "\nassert find_temperature_extremes([]) == (None, None)\n",
+      "\nassert find_temperature_extremes([30, 25, 20, 15, 10, 5, 0]) == (0, 30)\n",
+      "\nassert find_temperature_extremes([5, 10, 15, 20, 25, 30, 35]) == (5, 35)\n",
+      "\nassert find_temperature_extremes([1, 2, 3, 4, 5, 6, 7]) == (1, 7)\n",
+      "\nassert find_temperature_extremes([-1, -2, -3, -4, -5, -6, -7]) == (-7, -1)\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers representing the daily temperatures in Celsius for a week. Your task is to implement a function `find_temperature_extremes(temperatures)` that takes this list as input and returns a tuple containing the lowest and highest temperatures recorded during the week. If the list is empty, the function should return `(None, None)`.\n\n**Sample Input:**\n```\ntemperatures = [22, 19, 24, 28, 18, 30, 27]\n```\n\n**Sample Output:**\n```\n(18, 30)\n```\n\nRequired interface:\ndef find_temperature_extremes(temperatures)\n\nExamples:\n\nassert find_temperature_extremes([22, 19, 24, 28, 18, 30, 27]) == (18, 30)\n\n\nassert find_temperature_extremes([15, 15, 15, 15, 15, 15, 15]) == (15, 15)\n"
+  },
+  {
+    "id": "oci-7d4139ef512daedf117d",
+    "group": "7d4139ef512daedf117d5c8305f1072ac3cc56e8b0de55e16cd5487810111287",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "ed1c1041555a370d5d26eb5c6e16e60f",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def generate_random_word(length)",
+    "tests": [
+      "\nassert len(generate_random_word(5)) == 5\n",
+      "\nassert generate_random_word(0) == \"\"\n",
+      "\nassert generate_random_word(1).islower()\n",
+      "\nassert generate_random_word(10).isalpha()\n",
+      "\nassert generate_random_word(15) != generate_random_word(15)\n",
+      "\nassert generate_random_word(20).islower()\n",
+      "\nassert generate_random_word(1).isascii()\n",
+      "\nassert generate_random_word(7).isalpha()\n",
+      "\nassert generate_random_word(3) != generate_random_word(3)\n",
+      "\nassert generate_random_word(100).islower()\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function `generate_random_word` that constructs a random word of a specified length using lowercase English letters. The function should return the generated word as a string.\n\n**Input:**\n- An integer `length` (1 ≤ length ≤ 100) representing the desired length of the random word.\n\n**Output:**\n- A string consisting of `length` lowercase English letters.\n\n**Sample Input:**\n```\n5\n```\n\n**Sample Output:**\n```\nqzjfn\n```\n\n**Note:** The output may vary as the function generates a random word.\n\nRequired interface:\ndef generate_random_word(length)\n\nExamples:\n\nassert len(generate_random_word(5)) == 5\n\n\nassert generate_random_word(0) == \"\"\n"
+  },
+  {
+    "id": "oci-45fd99a061a23c03e9f3",
+    "group": "45fd99a061a23c03e9f3ab1dc7b447f31b809866ab23edca17554cbb8e73bfea",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "31e6e694a1afadc702b79438716a8700",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def greatest_common_divisor(a: int, b: int)",
+    "tests": [
+      "\nassert greatest_common_divisor(48, 18) == 6\n",
+      "\nassert greatest_common_divisor(101, 10) == 1\n",
+      "\nassert greatest_common_divisor(56, 98) == 14\n",
+      "\nassert greatest_common_divisor(270, 192) == 6\n",
+      "\nassert greatest_common_divisor(0, 5) == 5\n",
+      "\nassert greatest_common_divisor(5, 0) == 5\n",
+      "\nassert greatest_common_divisor(0, 0) == 0\n",
+      "\nassert greatest_common_divisor(1, 1) == 1\n",
+      "\nassert greatest_common_divisor(-48, 18) == 6\n",
+      "\nassert greatest_common_divisor(48, -18) == 6\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given two integers, `a` and `b`. Your task is to implement a function `greatest_common_divisor(a: int, b: int) -> int` that computes and returns their greatest common divisor (GCD) using the Euclidean algorithm. The Euclidean algorithm is based on the principle that the GCD of two numbers also divides their difference.\n\n**Input:**\n- Two integers `a` and `b` (0 ≤ a, b ≤ 10^9).\n\n**Output:**\n- An integer representing the greatest common divisor of `a` and `b`.\n\n**Sample Input:**\n```\n48 18\n```\n\n**Sample Output:**\n```\n6\n```\n\nRequired interface:\ndef greatest_common_divisor(a: int, b: int)\n\nExamples:\n\nassert greatest_common_divisor(48, 18) == 6\n\n\nassert greatest_common_divisor(101, 10) == 1\n"
+  },
+  {
+    "id": "oci-8f82f57958c93fabf33b",
+    "group": "8f82f57958c93fabf33b89c802ffb2412d8979d1c61a15cdb524667406a8e9b6",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "9619936d0362424d916e1e8ddd398a30",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def match_brackets(expression)",
+    "tests": [
+      "\nassert match_brackets(\"{[()]}\") == True\n",
+      "\nassert match_brackets(\"{[(])}\") == False\n",
+      "\nassert match_brackets(\"{{[[(())]]}}\") == True\n",
+      "\nassert match_brackets(\"()[]{}\") == True\n",
+      "\nassert match_brackets(\"([{}])\") == True\n",
+      "\nassert match_brackets(\"(]\") == False\n",
+      "\nassert match_brackets(\"([)]\") == False\n",
+      "\nassert match_brackets(\"{[}\") == False\n",
+      "\nassert match_brackets(\"\") == True\n",
+      "\nassert match_brackets(\"(((((((((())))))))))\") == True\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a string `expression` consisting of characters '(', ')', '{', '}', '[' and ']'. Your task is to determine if the brackets in the string are balanced. A string is considered balanced if each opening bracket has a corresponding closing bracket of the same type and the pairs are properly nested.\n\n**Input:**\n- A single string `expression` (1 ≤ |expression| ≤ 10^5) containing only the characters '(', ')', '{', '}', '[' and ']'.\n\n**Output:**\n- Return `True` if the brackets in the string are balanced, otherwise return `False`.\n\n**Sample Input:**\n```\n\"{[()]}\"\n```\n\n**Sample Output:**\n```\nTrue\n```\n\n**Sample Input:**\n```\n\"{[(])}\"\n```\n\n**Sample Output:**\n```\nFalse\n```\n\n**Sample Input:**\n```\n\"{{[[(())]]}}\"\n```\n\n**Sample Output:**\n```\nTrue\n```\n\nRequired interface:\ndef match_brackets(expression)\n\nExamples:\n\nassert match_brackets(\"{[()]}\") == True\n\n\nassert match_brackets(\"{[(])}\") == False\n"
+  },
+  {
+    "id": "oci-ad59b15337aa77e156bc",
+    "group": "ad59b15337aa77e156bcc84ecd096ff0dffc4039eb064b91edab769e55666f19",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "4466ca4b766ab798b5c0873045457a93",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def generate_json_response(data_dict: dict)",
+    "tests": [
+      "\nassert generate_json_response({\"name\": \"John\", \"age\": 30}) == '{\"name\": \"John\", \"age\": 30}'\n",
+      "\nassert generate_json_response({\"key\": \"value\", \"list\": [1, 2, 3]}) == '{\"key\": \"value\", \"list\": [1, 2, 3]}'\n",
+      "\nassert generate_json_response({\"nested\": {\"key\": \"value\"}}) == '{\"nested\": {\"key\": \"value\"}}'\n",
+      "\nassert generate_json_response({}) == '{}'\n",
+      "\nassert generate_json_response({\"number\": 123456789012345678901234567890}) == '{\"number\": 123456789012345678901234567890}'\n",
+      "\nassert generate_json_response({\"set\": set([1, 2, 3])}).startswith('Error generating JSON response')\n",
+      "\nassert generate_json_response({\"function\": lambda x: x}).startswith('Error generating JSON response')\n",
+      "\nassert generate_json_response({\"float\": 3.14159}) == '{\"float\": 3.14159}'\n",
+      "\nassert generate_json_response({\"boolean\": True}) == '{\"boolean\": true}'\n",
+      "\nassert generate_json_response({\"null\": None}) == '{\"null\": null}'\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function for a web API that converts a given dictionary into a JSON-formatted string. Your function should handle cases where the input dictionary contains non-serializable data types by returning an appropriate error message. \n\n**Function Signature:**\n```python\ndef generate_json_response(data_dict: dict) -> str:\n```\n\n**Input:**\n- A dictionary `data_dict` where keys are strings and values can be any data type.\n\n**Output:**\n- A JSON-formatted string if the dictionary is serializable.\n- An error message string if the dictionary contains non-serializable data types.\n\n**Sample Input 1:**\n```python\n{\"name\": \"Alice\", \"age\": 30, \"is_student\": False}\n```\n\n**Sample Output 1:**\n```json\n{\"name\": \"Alice\", \"age\": 30, \"is_student\": false}\n```\n\n**Sample Input 2:**\n```python\n{\"name\": \"Bob\", \"age\": 25, \"friends\": [\"Charlie\", \"David\"], \"balance\": 100.50}\n```\n\n**Sample Output 2:**\n```json\n{\"name\": \"Bob\", \"age\": 25, \"friends\": [\"Charlie\", \"David\"], \"balance\": 100.5}\n```\n\n**Sample Input 3:**\n```python\n{\"name\": \"Eve\", \"age\": 22, \"profile\": {\"bio\": \"Loves coding\", \"hobbies\": [\"reading\", \"hiking\"]}, \"membership\": None}\n```\n\n**Sample Output 3:**\n```json\n{\"name\": \"Eve\", \"age\": 22, \"profile\": {\"bio\": \"Loves coding\", \"hobbies\": [\"reading\", \"hiking\"]}, \"membership\": null}\n```\n\n**Sample Input 4:**\n```python\n{\"name\": \"Frank\", \"age\": 28, \"membership\": set([1, 2, 3])}\n```\n\n**Sample Output 4:**\n```\nError generating JSON response: Object of type set is not JSON serializable\n```\n\nRequired interface:\ndef generate_json_response(data_dict: dict)\n\nExamples:\n\nassert generate_json_response({\"name\": \"John\", \"age\": 30}) == '{\"name\": \"John\", \"age\": 30}'\n\n\nassert generate_json_response({\"key\": \"value\", \"list\": [1, 2, 3]}) == '{\"key\": \"value\", \"list\": [1, 2, 3]}'\n"
+  },
+  {
+    "id": "oci-2fe85dc46e165dd9b38d",
+    "group": "2fe85dc46e165dd9b38d24fb440105122a69be49db633d18d505c9af25b44b5a",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "5eaac0d485035828d2bc5f1206c8d16f",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def top_n_frequent_words(words, n)",
+    "tests": [
+      "\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\"], 2) == [(\"apple\", 3), (\"banana\", 3)]\n",
+      "\nassert top_n_frequent_words([\"apple\", \"banana\", \"orange\"], 1) == [(\"apple\", 1)]\n",
+      "\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\"], 3) == [(\"apple\", 3), (\"banana\", 3), (\"orange\", 1)]\n",
+      "\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\"], 0) == []\n",
+      "\nassert top_n_frequent_words([], 2) == []\n",
+      "\nassert top_n_frequent_words([\"apple\", \"apple\", \"banana\", \"banana\", \"banana\", \"orange\", \"orange\", \"orange\", \"orange\"], 2) == [(\"orange\", 4), (\"banana\", 3)]\n",
+      "\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\", \"grape\", \"grape\", \"grape\"], 3) == [(\"apple\", 3), (\"banana\", 3), (\"grape\", 3)]\n",
+      "\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\", \"grape\", \"grape\", \"grape\"], 4) == [(\"apple\", 3), (\"banana\", 3), (\"grape\", 3), (\"orange\", 1)]\n",
+      "\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\", \"grape\", \"grape\", \"grape\", \"kiwi\"], 5) == [(\"apple\", 3), (\"banana\", 3), (\"grape\", 3), (\"kiwi\", 1), (\"orange\", 1)]\n",
+      "\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\", \"grape\", \"grape\", \"grape\", \"kiwi\", \"kiwi\"], 6) == [(\"apple\", 3), (\"banana\", 3), (\"grape\", 3), (\"kiwi\", 2), (\"orange\", 1)]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of `m` words. Your task is to implement a function `top_n_frequent_words(words, n)` that returns a list of the top `n` most frequent words in the list, along with their frequencies. The list should be sorted in descending order of frequency, and words with the same frequency should be sorted alphabetically. \n\n**Input:**\n- A list of strings `words` (1 ≤ m ≤ 10^4), where each string consists of lowercase English letters.\n- An integer `n` (1 ≤ n ≤ m), representing the number of top frequent words to return.\n\n**Output:**\n- A list of tuples, where each tuple contains a word and its frequency, sorted as specified.\n\n**Sample Input:**\n```\nwords = [\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\"]\nn = 2\n```\n\n**Sample Output:**\n```\n[(\"apple\", 3), (\"banana\", 3)]\n```\n\nRequired interface:\ndef top_n_frequent_words(words, n)\n\nExamples:\n\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\"], 2) == [(\"apple\", 3), (\"banana\", 3)]\n\n\nassert top_n_frequent_words([\"apple\", \"banana\", \"orange\"], 1) == [(\"apple\", 1)]\n"
+  },
+  {
+    "id": "oci-eced0db181786e5672d0",
+    "group": "eced0db181786e5672d034032225f8823dd53165b2f44130faa9c904dbe530d7",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "b4fe8ed148dd0e5ee004b5e54ba42e56",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def load_and_print_file(file_path: str)",
+    "tests": [
+      "\nassert load_and_print_file(\"non_existent_file.txt\") is None\n",
+      "\nassert load_and_print_file(\"test_text_file.txt\") is None\n",
+      "\nassert load_and_print_file(\"test_binary_file.bin\") is None\n",
+      "\nassert load_and_print_file(\"\") is None\n",
+      "\nassert load_and_print_file(\"    \") is None\n",
+      "\nassert load_and_print_file(\"/path/to/invalid/directory/test_file.txt\") is None\n",
+      "\nassert load_and_print_file(\"test_large_file.txt\") is None\n",
+      "\nassert load_and_print_file(\"test_unreadable_file.txt\") is None\n",
+      "\nassert load_and_print_file(\"test_file_with_special_chars_!@#$%^&*().txt\") is None\n",
+      "\nassert load_and_print_file(\"test_file_with_unicode_chars_😊.txt\") is None\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function `load_and_print_file` that reads the contents of a file from a given path and prints it to the console. The file can be of any type, including text and binary files. Your function should handle potential errors such as the file not existing or being unreadable. If the file is a text file, it should be read and printed as a string. If the file is a binary file, it should be read and printed as bytes. Your function should print an appropriate error message if any issues occur during file handling.\n\n**Function Signature:**\n```python\ndef load_and_print_file(file_path: str) -> None:\n```\n\n**Sample Input/Output:**\n- Input: `load_and_print_file('example.txt')` where `example.txt` contains the text \"Hello, World!\"\n- Output: `Hello, World!`\n- Input: `load_and_print_file('example.bin')` where `example.bin` contains binary data `b'\\x00\\x01\\x02'`\n- Output: `b'\\x00\\x01\\x02'`\n- Input: `load_and_print_file('nonexistent.txt')`\n- Output: `Error: The file 'nonexistent.txt' was not found.`\n\nRequired interface:\ndef load_and_print_file(file_path: str)\n\nExamples:\n\nassert load_and_print_file(\"non_existent_file.txt\") is None\n\n\nassert load_and_print_file(\"test_text_file.txt\") is None\n"
+  },
+  {
+    "id": "oci-70d29cf5963d80fe9749",
+    "group": "70d29cf5963d80fe9749661613d154df2734e7eec1fb47303a0bd8764d7756c3",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "31faf2b3daf51133edcb79f39442672a",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def count_unique_characters(input_string)",
+    "tests": [
+      "\nassert count_unique_characters(\"Hello, World!\") == 7\n",
+      "\nassert count_unique_characters(\"AaBbCc123\") == 3\n",
+      "\nassert count_unique_characters(\"!@#$%^&*()\") == 0\n",
+      "\nassert count_unique_characters(\"Python3.8\") == 6\n",
+      "\nassert count_unique_characters(\"123abcABC\") == 3\n",
+      "\nassert count_unique_characters(\"Mississippi\") == 4\n",
+      "\nassert count_unique_characters(\"\") == 0\n",
+      "\nassert count_unique_characters(\"aAaAaAaA\") == 1\n",
+      "\nassert count_unique_characters(\"The quick brown fox jumps over the lazy dog\") == 26\n",
+      "\nassert count_unique_characters(\"!!!HELLO WORLD!!!\") == 7\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a string `input_string`. Your task is to implement a function `count_unique_characters(input_string)` that returns the number of unique alphabetic characters in the string, ignoring case sensitivity and non-alphabetic characters.\n\n**Input:**\n- A single string `input_string` (1 ≤ |input_string| ≤ 10^5), which may contain alphabetic characters, digits, spaces, and punctuation.\n\n**Output:**\n- An integer representing the count of unique alphabetic characters in the string.\n\n**Sample Input:**\n```\n\"Hello, World!\"\n```\n\n**Sample Output:**\n```\n7\n```\n\nRequired interface:\ndef count_unique_characters(input_string)\n\nExamples:\n\nassert count_unique_characters(\"Hello, World!\") == 7\n\n\nassert count_unique_characters(\"AaBbCc123\") == 3\n"
+  },
+  {
+    "id": "oci-1120a6c07000d6f4e222",
+    "group": "1120a6c07000d6f4e22229b3f907849e8db28ac6735a7347c0bfbd3b84a07596",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "6be8da021059bb772ff52f66c60c5ce0",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def findPrimeFactors(n)",
+    "tests": [
+      "\nassert findPrimeFactors(2) == [2]\n",
+      "\nassert findPrimeFactors(3) == [3]\n",
+      "\nassert findPrimeFactors(4) == [2, 2]\n",
+      "\nassert findPrimeFactors(5) == [5]\n",
+      "\nassert findPrimeFactors(6) == [2, 3]\n",
+      "\nassert findPrimeFactors(8) == [2, 2, 2]\n",
+      "\nassert findPrimeFactors(18) == [2, 3, 3]\n",
+      "\nassert findPrimeFactors(100) == [2, 2, 5, 5]\n",
+      "\nassert findPrimeFactors(101) == [101]\n",
+      "\nassert findPrimeFactors(84) == [2, 2, 3, 7]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a positive integer `n`. Your task is to write a function `findPrimeFactors` that returns a list of prime factors of `n`. Each prime factor should appear in the list as many times as it divides `n` without leaving a remainder. For example, if `n = 84`, the function should return `[2, 2, 3, 7]` because `84 = 2 * 2 * 3 * 7`.\n\n**Input:**\n- A single integer `n` (1 ≤ n ≤ 10^6)\n\n**Output:**\n- A list of integers representing the prime factors of `n` in non-decreasing order.\n\n**Sample Input:**\n```\n84\n```\n\n**Sample Output:**\n```\n[2, 2, 3, 7]\n```\n\nRequired interface:\ndef findPrimeFactors(n)\n\nExamples:\n\nassert findPrimeFactors(2) == [2]\n\n\nassert findPrimeFactors(3) == [3]\n"
+  },
+  {
+    "id": "oci-c02da8878d20027bd1da",
+    "group": "c02da8878d20027bd1da5a0bf125c77d852c04125a6d95932acb410ff696c9ec",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "a680acb7189398dcab30741aebb05752",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def generate_report(data)",
+    "tests": [
+      "\nassert generate_report({'sales': [100, 150], 'expenses': [50, 75]}) == None\n",
+      "\nassert generate_report({'sales': [200, 300, 400], 'expenses': [100, 150, 200]}) == None\n",
+      "\nassert generate_report({'sales': [100, 100, 100], 'expenses': [50, 50, 50]}) == None\n",
+      "\nassert generate_report({'sales': [50, 75, 100], 'expenses': [100, 150, 200]}) == None\n",
+      "\nassert generate_report({'sales': [], 'expenses': []}) == None\n",
+      "\nassert generate_report({'sales': [100], 'expenses': [50]}) == None\n",
+      "\nassert generate_report({'sales': [100, 200, 300], 'expenses': [100, 200]}) == None\n",
+      "\nassert generate_report({'sales': [100, 200], 'expenses': [100, 200, 300]}) == None\n",
+      "\nassert generate_report({'sales': [100, 200, 300], 'expenses': [300, 200, 100]}) == None\n",
+      "\nassert generate_report({'sales': [0, 0, 0], 'expenses': [0, 0, 0]}) == None\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function `generate_report` that processes a dataset represented as a dictionary. The dictionary includes two keys: 'sales' and 'expenses', each associated with a list of integers. Your function should compute the daily profit by subtracting the expenses from the sales for each day and output a formatted report for each day. The report should follow the format: \"Day {day_number}: Sales: {sales}, Expenses: {expenses}, Profit: {profit}\". Each day's report should be printed on a new line. If the lengths of the 'sales' and 'expenses' lists do not match, your function should print an error message: \"Error: The length of sales and expenses lists must be the same.\"\n\n**Sample Input:**\n```python\ndata = { 'sales': [100, 150, 200, 250, 300], 'expenses': [50, 75, 100, 125, 150] }\n```\n\n**Sample Output:**\n```\nDay 1: Sales: 100, Expenses: 50, Profit: 50\nDay 2: Sales: 150, Expenses: 75, Profit: 75\nDay 3: Sales: 200, Expenses: 100, Profit: 100\nDay 4: Sales: 250, Expenses: 125, Profit: 125\nDay 5: Sales: 300, Expenses: 150, Profit: 150\n```\n\nRequired interface:\ndef generate_report(data)\n\nExamples:\n\nassert generate_report({'sales': [100, 150], 'expenses': [50, 75]}) == None\n\n\nassert generate_report({'sales': [200, 300, 400], 'expenses': [100, 150, 200]}) == None\n"
+  },
+  {
+    "id": "oci-77309a59fbcb94860b2c",
+    "group": "77309a59fbcb94860b2c5403d49399ded1f24fe305aebacd7af402b2f4e446e7",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "61b1db2dba701bdd96a675c5f24296fa",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def quicksort_descending(arr)",
+    "tests": [
+      "\nassert quicksort_descending([3, 6, 8, 10, 1, 2, 1]) == [10, 8, 6, 3, 2, 1, 1]\n",
+      "\nassert quicksort_descending([1, 2, 3, 4, 5]) == [5, 4, 3, 2, 1]\n",
+      "\nassert quicksort_descending([5, 4, 3, 2, 1]) == [5, 4, 3, 2, 1]\n",
+      "\nassert quicksort_descending([10, 20, 30, 40, 50]) == [50, 40, 30, 20, 10]\n",
+      "\nassert quicksort_descending([1]) == [1]\n",
+      "\nassert quicksort_descending([]) == []\n",
+      "\nassert quicksort_descending([7, 7, 7, 7, 7]) == [7, 7, 7, 7, 7]\n",
+      "\nassert quicksort_descending([100, 50, 25, 12.5, 6.25]) == [100, 50, 25, 12.5, 6.25]\n",
+      "\nassert quicksort_descending([9, 7, 5, 11, 12, 2, 14, 3, 10]) == [14, 12, 11, 10, 9, 7, 5, 3, 2]\n",
+      "\nassert quicksort_descending([-1, -2, -3, -4, -5]) == [-1, -2, -3, -4, -5]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing the quicksort algorithm to sort an array of integers in descending order. Your function should take an array as input and return a new array sorted in descending order. The input array may contain duplicate elements.\n\n**Input:**\n- An array of integers, `arr`, where `0 <= len(arr) <= 1000` and `-1000 <= arr[i] <= 1000`.\n\n**Output:**\n- A new array with the elements of `arr` sorted in descending order.\n\n**Sample Input:**\n```\n[3, 6, 8, 10, 1, 2, 1]\n```\n\n**Sample Output:**\n```\n[10, 8, 6, 3, 2, 1, 1]\n```\n\nRequired interface:\ndef quicksort_descending(arr)\n\nExamples:\n\nassert quicksort_descending([3, 6, 8, 10, 1, 2, 1]) == [10, 8, 6, 3, 2, 1, 1]\n\n\nassert quicksort_descending([1, 2, 3, 4, 5]) == [5, 4, 3, 2, 1]\n"
+  },
+  {
+    "id": "oci-6e8eca48375bb0b97330",
+    "group": "6e8eca48375bb0b97330614ee6092f71100e87ca962c7505cf36f333a07ea212",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "6ea953cc2882afdbadf562da96d6acd9",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def calculate_average_prices(data)",
+    "tests": [
+      "\nassert calculate_average_prices({\"Apple\": [150, 155, 160], \"Google\": [2800, 2850, 2900]}) == {\"Apple\": 155.0, \"Google\": 2850.0}\n",
+      "\nassert calculate_average_prices({\"Tesla\": [700, 720, 740, 760]}) == {\"Tesla\": 730.0}\n",
+      "\nassert calculate_average_prices({\"Amazon\": [3500, 3550, 3600, 3650, 3700]}) == {\"Amazon\": 3600.0}\n",
+      "\nassert calculate_average_prices({\"Facebook\": [350, 360, 370, 380, 390, 400]}) == {\"Facebook\": 375.0}\n",
+      "\nassert calculate_average_prices({\"Netflix\": [500, 510, 520, 530, 540, 550, 560]}) == {\"Netflix\": 530.0}\n",
+      "\nassert calculate_average_prices({\"Microsoft\": [300, 310, 320, 330, 340, 350, 360, 370]}) == {\"Microsoft\": 335.0}\n",
+      "\nassert calculate_average_prices({\"IBM\": [150, 160, 170, 180, 190, 200, 210, 220, 230]}) == {\"IBM\": 190.0}\n",
+      "\nassert calculate_average_prices({\"Alphabet\": [2800, 2850, 2900, 2950, 3000, 3050, 3100, 3150, 3200, 3250]}) == {\"Alphabet\": 3025.0}\n",
+      "\nassert calculate_average_prices({\"NVIDIA\": [700, 720, 740, 760, 780, 800, 820, 840, 860, 880, 900]}) == {\"NVIDIA\": 800.0}\n",
+      "\nassert calculate_average_prices({}) == {}\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a dictionary `data` representing stock prices for various companies. Each key in the dictionary is a company name, and the corresponding value is a list of daily closing prices for that company. Your task is to implement a function `calculate_average_prices(data)` that computes the average closing price for each company. The function should return a new dictionary with company names as keys and their respective average closing prices as values.\n\n**Input:**\n- A dictionary `data` where keys are strings (company names) and values are lists of integers or floats (daily closing prices).\n\n**Output:**\n- A dictionary with the same keys as `data`, where each value is the average of the corresponding list of prices in `data`.\n\n**Sample Input:**\n```python\n{\"Apple\": [150, 155, 160], \"Google\": [2800, 2850, 2900]}\n```\n\n**Sample Output:**\n```python\n{\"Apple\": 155.0, \"Google\": 2850.0}\n```\n\nRequired interface:\ndef calculate_average_prices(data)\n\nExamples:\n\nassert calculate_average_prices({\"Apple\": [150, 155, 160], \"Google\": [2800, 2850, 2900]}) == {\"Apple\": 155.0, \"Google\": 2850.0}\n\n\nassert calculate_average_prices({\"Tesla\": [700, 720, 740, 760]}) == {\"Tesla\": 730.0}\n"
+  },
+  {
+    "id": "oci-6863c7bf0c612a645167",
+    "group": "6863c7bf0c612a645167ebc2ad6dbbd4c9bf2d64d9fd15ac7b583918cf175026",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "dcee654533d88707334d12890e60cd2f",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def sum_of_odds()",
+    "tests": [
+      "\nassert sum_of_odds() == 2500\n",
+      "\nassert sum_of_odds() != 2501\n",
+      "\nassert sum_of_odds() != 2499\n",
+      "\nassert sum_of_odds() == sum(i for i in range(1, 101) if i % 2 != 0)\n",
+      "\nassert sum_of_odds() == sum(range(1, 101, 2))\n",
+      "\nassert sum_of_odds() == 1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17 + 19 + 21 + 23 + 25 + 27 + 29 + 31 + 33 + 35 + 37 + 39 + 41 + 43 + 45 + 47 + 49 + 51 + 53 + 55 + 57 + 59 + 61 + 63 + 65 + 67 + 69 + 71 + 73 + 75 + 77 + 79 + 81 + 83 + 85 + 87 + 89 + 91 + 93 + 95 + 97 + 99\n",
+      "\nassert sum_of_odds() == 50**2\n",
+      "\nassert sum_of_odds() == sum(filter(lambda x: x % 2 != 0, range(1, 101)))\n",
+      "\nassert sum_of_odds() == sum([i for i in range(1, 101) if i % 2 != 0])\n",
+      "\nassert sum_of_odds() == sum(map(lambda x: x, filter(lambda x: x % 2 != 0, range(1, 101))))\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with writing a function to compute the sum of all odd integers within a specified range. Your function should correctly identify and sum all odd numbers from 1 to 100, inclusive. The provided code snippet contains a logical error that results in an incorrect sum. Your job is to identify and correct this error.\n\n**Function Signature:**\n```python\ndef sum_of_odds() -> int:\n```\n\n**Sample Input:**\nNone (The function does not take any input parameters.)\n\n**Sample Output:**\n```\n2500\n```\n\nRequired interface:\ndef sum_of_odds()\n\nExamples:\n\nassert sum_of_odds() == 2500\n\n\nassert sum_of_odds() != 2501\n"
+  },
+  {
+    "id": "oci-8f43aa9b4973858a8ed7",
+    "group": "8f43aa9b4973858a8ed76fe7a1271a6c3366af24301f5fc8cc9688d866785410",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "bc63f1eefaa63d19b0ae3a194d3bb8d3",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def fetch_user_data(user_id: int)",
+    "tests": [
+      "\nassert fetch_user_data(1) == {'id': 1, 'name': 'Alice', 'age': 30}\n",
+      "\nassert fetch_user_data(2) == {'id': 2, 'name': 'Bob', 'age': 25}\n",
+      "\nassert fetch_user_data(3) == {'id': 3, 'name': 'Charlie', 'age': 35}\n",
+      "\nassert fetch_user_data(4) == None\n",
+      "\nassert fetch_user_data(0) == None\n",
+      "\nassert fetch_user_data(-1) == None\n",
+      "\nassert fetch_user_data(1.5) == None\n",
+      "\nassert fetch_user_data('1') == None\n",
+      "\nassert fetch_user_data(None) == None\n",
+      "\nassert fetch_user_data('Alice') == None\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function `fetch_user_data` that retrieves user information based on a given user ID. The user data is stored in a predefined list of dictionaries, each containing keys `'id'`, `'name'`, and `'age'`. Your function should return the dictionary corresponding to the provided user ID. If no user with the specified ID exists, the function should return `None`.\n\n**Function Signature:**\n```python\ndef fetch_user_data(user_id: int) -> dict:\n```\n\n**Constraints:**\n- The user ID is a positive integer.\n- The list of user data is predefined and contains no duplicate user IDs.\n\n**Sample Input and Output:**\n- Input: `fetch_user_data(2)`\n- Output: `{'id': 2, 'name': 'Bob', 'age': 25}`\n\n- Input: `fetch_user_data(4)`\n- Output: `None`\n\nRequired interface:\ndef fetch_user_data(user_id: int)\n\nExamples:\n\nassert fetch_user_data(1) == {'id': 1, 'name': 'Alice', 'age': 30}\n\n\nassert fetch_user_data(2) == {'id': 2, 'name': 'Bob', 'age': 25}\n"
+  },
+  {
+    "id": "oci-cc2e47fa0f24913147f5",
+    "group": "cc2e47fa0f24913147f5e59614f5067f33b8524081b4cb1f62729cae11021ae8",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "fae965fdf287d8eb47e4f0859e2165fb",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def word_frequency(text)",
+    "tests": [
+      "\nassert word_frequency(\"Hello, world!\") == {\"hello\": 1, \"world\": 1}\n",
+      "\nassert word_frequency(\"Python, python, PYTHON!\") == {\"python\": 3}\n",
+      "\nassert word_frequency(\"A quick brown fox jumps over the lazy dog.\") == {\"a\": 1, \"quick\": 1, \"brown\": 1, \"fox\": 1, \"jumps\": 1, \"over\": 1, \"the\": 1, \"lazy\": 1, \"dog\": 1}\n",
+      "\nassert word_frequency(\"To be or not to be, that is the question.\") == {\"to\": 2, \"be\": 2, \"or\": 1, \"not\": 1, \"that\": 1, \"is\": 1, \"the\": 1, \"question\": 1}\n",
+      "\nassert word_frequency(\"\") == {}\n",
+      "\nassert word_frequency(\"...\") == {}\n",
+      "\nassert word_frequency(\"One fish, two fish, red fish, blue fish.\") == {\"one\": 1, \"fish\": 4, \"two\": 1, \"red\": 1, \"blue\": 1}\n",
+      "\nassert word_frequency(\"Test. TEST! test?\") == {\"test\": 3}\n",
+      "\nassert word_frequency(\"A man, a plan, a canal, Panama!\") == {\"a\": 3, \"man\": 1, \"plan\": 1, \"canal\": 1, \"panama\": 1}\n",
+      "\nassert word_frequency(\"123 456 789 123 456 789\") == {\"123\": 2, \"456\": 2, \"789\": 2}\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with developing a function to analyze the frequency of words in a large text corpus. Your function should be able to handle varying cases and punctuation. Implement the function `word_frequency(text)` that takes a string `text` as input and returns a dictionary with words as keys and their frequencies as values. The function should ignore case and punctuation.\n\n**Sample Input:**\n```\n\"Hello, world! Hello, Universe.\"\n```\n\n**Sample Output:**\n```\n{'hello': 2, 'world': 1, 'universe': 1}\n```\n\nRequired interface:\ndef word_frequency(text)\n\nExamples:\n\nassert word_frequency(\"Hello, world!\") == {\"hello\": 1, \"world\": 1}\n\n\nassert word_frequency(\"Python, python, PYTHON!\") == {\"python\": 3}\n"
+  },
+  {
+    "id": "oci-d76495e2b65c2e24fd93",
+    "group": "d76495e2b65c2e24fd93212456bfbb5739bdea1219de8e4cffe453014e6bdf78",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "d5201bf606df065389d0714c3d411a5b",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def trim_zeroes(lst)",
+    "tests": [
+      "\nassert trim_zeroes([1, 2, 3, 0, 0, 0]) == [1, 2, 3]\n",
+      "\nassert trim_zeroes([0, 0, 0]) == []\n",
+      "\nassert trim_zeroes([]) == []\n",
+      "\nassert trim_zeroes([0, 1, 0, 2, 0]) == [0, 1, 0, 2]\n",
+      "\nassert trim_zeroes([5, 0, 4, 0, 3]) == [5, 0, 4, 0, 3]\n",
+      "\nassert trim_zeroes([0, 0, 1, 0, 0, 0]) == [0, 0, 1]\n",
+      "\nassert trim_zeroes([1, 0, 0, 0, 0, 1]) == [1, 0, 0, 0, 0, 1]\n",
+      "\nassert trim_zeroes([0]) == []\n",
+      "\nassert trim_zeroes([1]) == [1]\n",
+      "\nassert trim_zeroes([0, 0, 0, 0, 0, 0]) == []\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers. Your task is to implement a function `trim_zeroes` that removes all trailing zeros from the list. If the list is empty or consists solely of zeros, the function should return an empty list. \n\n**Input:**\n- A list of integers `lst` (0 ≤ len(lst) ≤ 10^5), where each integer is in the range [-10^9, 10^9].\n\n**Output:**\n- A list of integers with all trailing zeros removed.\n\n**Sample Input:**\n```\n[1, 2, 3, 0, 0, 0]\n[0, 0, 0]\n[]\n[0, 1, 0, 2, 0]\n[5, 0, 4, 0, 3]\n```\n\n**Sample Output:**\n```\n[1, 2, 3]\n[]\n[]\n[0, 1, 0, 2]\n[5, 0, 4, 0, 3]\n```\n\nRequired interface:\ndef trim_zeroes(lst)\n\nExamples:\n\nassert trim_zeroes([1, 2, 3, 0, 0, 0]) == [1, 2, 3]\n\n\nassert trim_zeroes([0, 0, 0]) == []\n"
+  },
+  {
+    "id": "oci-4d1f41ddf16068c47c62",
+    "group": "4d1f41ddf16068c47c629844ddb46715af239abd487e94d8e6dd8f70f937ae9f",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "6e32b4d506b75facefc4189a48540251",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def generate_all_subsets(elements)",
+    "tests": [
+      "\nassert generate_all_subsets([]) == [[]]\n",
+      "\nassert generate_all_subsets([1]) == [[], [1]]\n",
+      "\nassert generate_all_subsets([1, 2]) == [[], [1], [1, 2], [2]]\n",
+      "\nassert generate_all_subsets([1, 2, 3]) == [[], [1], [1, 2], [1, 2, 3], [1, 3], [2], [2, 3], [3]]\n",
+      "\nassert generate_all_subsets([1, 2, 3, 4]) == [[], [1], [1, 2], [1, 2, 3], [1, 2, 3, 4], [1, 2, 4], [1, 3], [1, 3, 4], [1, 4], [2], [2, 3], [2, 3, 4], [2, 4], [3], [3, 4], [4]]\n",
+      "\nassert generate_all_subsets([1, 1]) == [[], [1], [1, 1], [1]]\n",
+      "\nassert generate_all_subsets(['a', 'b']) == [[], ['a'], ['a', 'b'], ['b']]\n",
+      "\nassert generate_all_subsets(['a', 'b', 'c']) == [[], ['a'], ['a', 'b'], ['a', 'b', 'c'], ['a', 'c'], ['b'], ['b', 'c'], ['c']]\n",
+      "\nassert generate_all_subsets([True, False]) == [[], [True], [True, False], [False]]\n",
+      "\nassert generate_all_subsets([None, None]) == [[], [None], [None, None], [None]]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of distinct integers. Your task is to write a function `generate_all_subsets` that generates all possible subsets of the given list. Each subset should be represented as a list, and the subsets can be returned in any order.\n\n**Input:**\n- A list of integers `elements` (1 ≤ len(elements) ≤ 10).\n\n**Output:**\n- A list of lists, where each inner list is a subset of `elements`.\n\n**Sample Input:**\n```python\n[1, 2, 3]\n```\n\n**Sample Output:**\n```python\n[[], [1], [1, 2], [1, 2, 3], [1, 3], [2], [2, 3], [3]]\n```\n\nRequired interface:\ndef generate_all_subsets(elements)\n\nExamples:\n\nassert generate_all_subsets([]) == [[]]\n\n\nassert generate_all_subsets([1]) == [[], [1]]\n"
+  },
+  {
+    "id": "oci-2771932dfa5ab0db2202",
+    "group": "2771932dfa5ab0db220276b39d4f72842bc9acae78b9780ab0e7598e8a096fb8",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "04604ce451b1d8405f9888158d0e657b",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def generate_fibonacci_series(num_terms)",
+    "tests": [
+      "\nassert generate_fibonacci_series(5) == [0, 1, 1, 2, 3]\n",
+      "\nassert generate_fibonacci_series(1) == [0]\n",
+      "\nassert generate_fibonacci_series(2) == [0, 1]\n",
+      "\nassert generate_fibonacci_series(0) == []\n",
+      "\nassert generate_fibonacci_series(-5) == []\n",
+      "\nassert generate_fibonacci_series(10) == [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]\n",
+      "\nassert generate_fibonacci_series(3) == [0, 1, 1]\n",
+      "\nassert generate_fibonacci_series(7) == [0, 1, 1, 2, 3, 5, 8]\n",
+      "\nassert generate_fibonacci_series(15) == [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377]\n",
+      "\nassert generate_fibonacci_series(1) == [0]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function `generate_fibonacci_series` that computes the Fibonacci series up to a given number of terms. The Fibonacci series is a sequence where each number is the sum of the two preceding ones, usually starting with 0 and 1. Your function should accept an integer `num_terms` as input and return a list containing the Fibonacci series up to `num_terms`. If `num_terms` is less than or equal to 0, the function should return an empty list.\n\n**Sample Input:**\n```\n5\n```\n\n**Sample Output:**\n```\n[0, 1, 1, 2, 3]\n```\n\nRequired interface:\ndef generate_fibonacci_series(num_terms)\n\nExamples:\n\nassert generate_fibonacci_series(5) == [0, 1, 1, 2, 3]\n\n\nassert generate_fibonacci_series(1) == [0]\n"
+  },
+  {
+    "id": "oci-792fbc024bf51348ebb7",
+    "group": "792fbc024bf51348ebb7cdc563214c7a6966d2bd290ef094e213fcee84b3c13c",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "e5c10f38b8b9473fba16ece16b26dcad",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def title_case_strings(strings)",
+    "tests": [
+      "\nassert title_case_strings([\"hello\", \"world\"]) == [\"Hello\", \"World\"]\n",
+      "\nassert title_case_strings([\"HELLO\", \"WORLD\"]) == [\"Hello\", \"World\"]\n",
+      "\nassert title_case_strings([\"hELLo\", \"wORLd\"]) == [\"Hello\", \"World\"]\n",
+      "\nassert title_case_strings([\"\"]) == [\"\"]\n",
+      "\nassert title_case_strings([\"python\", \"programming\", \"is\", \"fun\"]) == [\"Python\", \"Programming\", \"Is\", \"Fun\"]\n",
+      "\nassert title_case_strings([\"123\", \"abc\", \"XYZ\"]) == [\"123\", \"Abc\", \"Xyz\"]\n",
+      "\nassert title_case_strings([\"a\", \"b\", \"c\", \"d\"]) == [\"A\", \"B\", \"C\", \"D\"]\n",
+      "\nassert title_case_strings([\"\", \"test\", \"\"]) == [\"\", \"Test\", \"\"]\n",
+      "\nassert title_case_strings([\"multiple\", \"   spaces\", \"here\"]) == [\"Multiple\", \"   Spaces\", \"Here\"]\n",
+      "\nassert title_case_strings([]) == []\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of strings. Your task is to write a Python function that converts each string in the list to title case and returns the modified list. The function should be robust and handle edge cases such as empty strings and strings with mixed case.\n\n**Sample Input:**\n```python\n[\"hello world\", \"PYTHON\", \"123abc\", \"\", \"mIxEd CaSe\"]\n```\n\n**Sample Output:**\n```python\n[\"Hello World\", \"Python\", \"123Abc\", \"\", \"Mixed Case\"]\n```\n\nRequired interface:\ndef title_case_strings(strings)\n\nExamples:\n\nassert title_case_strings([\"hello\", \"world\"]) == [\"Hello\", \"World\"]\n\n\nassert title_case_strings([\"HELLO\", \"WORLD\"]) == [\"Hello\", \"World\"]\n"
+  },
+  {
+    "id": "oci-edf84bce0d5230032f9e",
+    "group": "edf84bce0d5230032f9e656b33130312014ba2c01da6adf49fd524d85c4777ae",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "f8dd2ce40a5e6e01859446083981ef5e",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def moving_average(nums)",
+    "tests": [
+      "\nassert moving_average([1, 2, 3]) == [2.0]\n",
+      "\nassert moving_average([1, 2, 3, 4, 5]) == [2.0, 3.0, 4.0]\n",
+      "\nassert moving_average([10, 20, 30, 40, 50]) == [20.0, 30.0, 40.0]\n",
+      "\nassert moving_average([5, 10, 15]) == [10.0]\n",
+      "\nassert moving_average([1, 1, 1, 1, 1, 1]) == [1.0, 1.0, 1.0, 1.0]\n",
+      "\nassert moving_average([100, 200, 300]) == [200.0]\n",
+      "\nassert moving_average([1, 2]) == []\n",
+      "\nassert moving_average([]) == []\n",
+      "\nassert moving_average([1, 2, 3, 4]) == [2.0, 3.0]\n",
+      "\nassert moving_average([0, 0, 0, 0, 0]) == [0.0, 0.0, 0.0]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers representing daily stock prices. Your task is to compute the moving average of these prices over a window size of 3. The moving average for a given window is the average of the prices within that window. If the list contains fewer than 3 elements, return an empty list.\n\n**Input:**\n- A list of integers `nums` (1 ≤ len(nums) ≤ 10^3), where each integer represents a stock price.\n\n**Output:**\n- A list of floating-point numbers representing the moving averages over the window size of 3.\n\n**Sample Input:**\n```\n[10, 20, 30, 40, 50]\n```\n\n**Sample Output:**\n```\n[20.0, 30.0, 40.0]\n```\n\nRequired interface:\ndef moving_average(nums)\n\nExamples:\n\nassert moving_average([1, 2, 3]) == [2.0]\n\n\nassert moving_average([1, 2, 3, 4, 5]) == [2.0, 3.0, 4.0]\n"
+  },
+  {
+    "id": "oci-c72460c51bfacb541dba",
+    "group": "c72460c51bfacb541dbac22cfb3ac836452c0ac07d3bf5740467f42ef7d73e8a",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "56eba242d56fe84d08c93548e8323895",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def calculate_bonus(sales, target)",
+    "tests": [
+      "\nassert calculate_bonus(1000, 1000) == 100.0\n",
+      "\nassert calculate_bonus(1500, 1000) == 225.0\n",
+      "\nassert calculate_bonus(500, 1000) == 0.0\n",
+      "\nassert calculate_bonus(0, 0) == 0.0\n",
+      "\nassert calculate_bonus(2000, 2000) == 200.0\n",
+      "\nassert calculate_bonus(1200, 1000) == 180.0\n",
+      "\nassert calculate_bonus(999, 1000) == 0.0\n",
+      "\nassert calculate_bonus(1001, 1000) == 150.15\n",
+      "\nassert calculate_bonus(5000, 5000) == 500.0\n",
+      "\nassert calculate_bonus(10000, 5000) == 1500.0\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a function `calculate_bonus(sales, target)` for a sales incentive program. The function should compute the bonus based on the sales figures and the target sales. The bonus rules are as follows:\n- If the sales are below the target, the bonus is 0.\n- If the sales meet the target exactly, the bonus is 10% of the target.\n- If the sales exceed the target, the bonus is 15% of the sales figures.\n\nYour function should accept two parameters:\n- `sales`: a floating-point number representing the sales figures.\n- `target`: a floating-point number representing the target sales.\n\n**Sample Input and Output:**\n- Input: `calculate_bonus(1000.0, 1200.0)`\n  - Output: `0.0`\n- Input: `calculate_bonus(1200.0, 1200.0)`\n  - Output: `120.0`\n- Input: `calculate_bonus(1500.0, 1200.0)`\n  - Output: `225.0`\n\nRequired interface:\ndef calculate_bonus(sales, target)\n\nExamples:\n\nassert calculate_bonus(1000, 1000) == 100.0\n\n\nassert calculate_bonus(1500, 1000) == 225.0\n"
+  },
+  {
+    "id": "oci-27f5c78e3155b721418c",
+    "group": "27f5c78e3155b721418cde98fe611d40570aad627ca851a12b266a4b1ada1ce0",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "bcbe43373f4a7a96d348f5569b2b4e4a",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def find_greatest_common_divisor(a, b)",
+    "tests": [
+      "\nassert find_greatest_common_divisor(48, 18) == 6\n",
+      "\nassert find_greatest_common_divisor(101, 10) == 1\n",
+      "\nassert find_greatest_common_divisor(56, 98) == 14\n",
+      "\nassert find_greatest_common_divisor(270, 192) == 6\n",
+      "\nassert find_greatest_common_divisor(20, 5) == 5\n",
+      "\nassert find_greatest_common_divisor(100, 25) == 25\n",
+      "\nassert find_greatest_common_divisor(81, 27) == 27\n",
+      "\nassert find_greatest_common_divisor(1, 1) == 1\n",
+      "\nassert find_greatest_common_divisor(123456, 789012) == 12\n",
+      "\nassert find_greatest_common_divisor(1000000, 500000) == 500000\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given two positive integers `a` and `b` where `a ≥ b`. Your task is to implement a function `find_greatest_common_divisor(a, b)` that computes and returns the greatest common divisor (GCD) of `a` and `b` using the Euclidean algorithm.\n\n**Input:**\n- Two integers `a` and `b` (1 ≤ b ≤ a ≤ 10^9)\n\n**Output:**\n- An integer representing the GCD of `a` and `b`.\n\n**Sample Input:**\n```\n48 18\n```\n\n**Sample Output:**\n```\n6\n```\n\nRequired interface:\ndef find_greatest_common_divisor(a, b)\n\nExamples:\n\nassert find_greatest_common_divisor(48, 18) == 6\n\n\nassert find_greatest_common_divisor(101, 10) == 1\n"
+  },
+  {
+    "id": "oci-90faaa14db7dfa2131df",
+    "group": "90faaa14db7dfa2131df969251c085610bcb9061d0f70484f3fd7941c4fdb5c4",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "d4ecbd0e089ea5e12b881b556a876ad3",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def format_time(seconds)",
+    "tests": [
+      "\nassert format_time(0) == \"00:00:00\"\n",
+      "\nassert format_time(59) == \"00:00:59\"\n",
+      "\nassert format_time(60) == \"00:01:00\"\n",
+      "\nassert format_time(3600) == \"01:00:00\"\n",
+      "\nassert format_time(3661) == \"01:01:01\"\n",
+      "\nassert format_time(86399) == \"23:59:59\"\n",
+      "\nassert format_time(86400) == \"00:00:00\"\n",
+      "\nassert format_time(90061) == \"01:01:01\"\n",
+      "\nassert format_time(172800) == \"00:00:00\"\n",
+      "\nassert format_time(172861) == \"00:01:01\"\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a non-negative integer `seconds` representing the total number of seconds elapsed since midnight. Your task is to write a function `format_time(seconds)` that returns a string formatted as `HH:MM:SS`, where `HH` is the hour, `MM` is the minute, and `SS` is the second. The time should be calculated modulo 24 hours, meaning that if the input exceeds 24 hours, it should wrap around to the next day.\n\n**Input:**\n- A single non-negative integer `seconds` (0 ≤ seconds ≤ 86400).\n\n**Output:**\n- A string representing the time in the format `HH:MM:SS`.\n\n**Sample Input:**\n- `3665`\n\n**Sample Output:**\n- `\"01:01:05\"`\n\n**Sample Input:**\n- `86400`\n\n**Sample Output:**\n- `\"00:00:00\"`\n\nRequired interface:\ndef format_time(seconds)\n\nExamples:\n\nassert format_time(0) == \"00:00:00\"\n\n\nassert format_time(59) == \"00:00:59\"\n"
+  },
+  {
+    "id": "oci-72087361275d571cd3c8",
+    "group": "72087361275d571cd3c886005f78e354df797d0893ecd3ee66492e835539ffb1",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "c244a5002cf1406add46e4cbf556d44f",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def extract_filenames(file_paths: List[str])",
+    "tests": [
+      "\nassert extract_filenames([\"/home/user/file1.txt\"]) == [\"file1.txt\"]\n",
+      "\nassert extract_filenames([\"/home/user/file1.txt\", \"/home/user/file2.txt\"]) == [\"file1.txt\", \"file2.txt\"]\n",
+      "\nassert extract_filenames([\"/home/user/subdir/file3.txt\"]) == [\"file3.txt\"]\n",
+      "\nassert extract_filenames([\"/home/user/file1.txt\", \"/home/user/subdir/file3.txt\"]) == [\"file1.txt\", \"file3.txt\"]\n",
+      "\nassert extract_filenames([\"/home/user/\", \"/home/user/subdir/\"]) == [\"\", \"\"]\n",
+      "\nassert extract_filenames([\"/home/user/file1.txt\", \"/home/user/subdir/anotherfile.txt\"]) == [\"file1.txt\", \"anotherfile.txt\"]\n",
+      "\nassert extract_filenames([\"/home/user/file1.txt\", \"/home/user/subdir/../file3.txt\"]) == [\"file1.txt\", \"file3.txt\"]\n",
+      "\nassert extract_filenames([\"/home/user/file1.txt\", \"/home/user/subdir/./file3.txt\"]) == [\"file1.txt\", \"file3.txt\"]\n",
+      "\nassert extract_filenames([\"/home/user/file1.txt\", \"/home/user/subdir//file3.txt\"]) == [\"file1.txt\", \"file3.txt\"]\n",
+      "\nassert extract_filenames([]) == []\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of strings, each representing a file path. Your task is to implement a function `extract_filenames` that processes this list and returns a new list containing only the filenames, excluding the directory paths. The function should handle both absolute and relative paths.\n\n**Input:**\n- A list of strings `file_paths` where each string is a valid file path.\n\n**Output:**\n- A list of strings where each string is the filename extracted from the corresponding path in the input list.\n\n**Sample Input:**\n```python\n[\"/home/user/file1.txt\", \"/home/user/file2.txt\", \"/home/user/subdir/file3.txt\"]\n```\n\n**Sample Output:**\n```python\n[\"file1.txt\", \"file2.txt\", \"file3.txt\"]\n```\n\nRequired interface:\ndef extract_filenames(file_paths: List[str])\n\nExamples:\n\nassert extract_filenames([\"/home/user/file1.txt\"]) == [\"file1.txt\"]\n\n\nassert extract_filenames([\"/home/user/file1.txt\", \"/home/user/file2.txt\"]) == [\"file1.txt\", \"file2.txt\"]\n"
+  },
+  {
+    "id": "oci-ac3ada0d8d89c898caa9",
+    "group": "ac3ada0d8d89c898caa9c383d863ee7f2d41001248e7aac8087e03a62a9c1fac",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "1fa429690bc9d0707fc4c71ce64d47f6",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def convert_to_tuple(data)",
+    "tests": [
+      "\nassert convert_to_tuple([1, 2, 3]) == (1, 2, 3)\n",
+      "\nassert convert_to_tuple((1, 2, 3)) == (1, 2, 3)\n",
+      "\nassert convert_to_tuple([]) == ()\n",
+      "\nassert convert_to_tuple(()) == ()\n",
+      "\nassert convert_to_tuple(['a', 'b', 'c']) == ('a', 'b', 'c')\n",
+      "\nassert convert_to_tuple(('a', 'b', 'c')) == ('a', 'b', 'c')\n",
+      "\nassert convert_to_tuple([1, 'a', 3.14]) == (1, 'a', 3.14)\n",
+      "\nassert convert_to_tuple((1, 'a', 3.14)) == (1, 'a', 3.14)\n",
+      "\nassert convert_to_tuple([True, False, None]) == (True, False, None)\n",
+      "\nassert convert_to_tuple((True, False, None)) == (True, False, None)\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nIn the realm of Python programming, tuples and lists are two fundamental data structures. Your task is to compare these two structures by listing their advantages and disadvantages. Additionally, implement a function `convert_to_tuple(data)` that accepts either a list or a tuple as input and returns a tuple. If the input is neither a list nor a tuple, the function should raise a `TypeError`.\n\n**Advantages and Disadvantages:**\n- **Tuples:**\n  - Advantages: \n    - Immutable, ensuring data integrity.\n    - Generally faster than lists due to immutability.\n    - Can be used as keys in dictionaries.\n  - Disadvantages:\n    - Cannot be modified after creation.\n    - Less flexible for dynamic data manipulation.\n\n- **Lists:**\n  - Advantages:\n    - Mutable, allowing for dynamic data manipulation.\n    - More flexible for adding, removing, or changing elements.\n  - Disadvantages:\n    - Slower than tuples due to mutability.\n    - Cannot be used as keys in dictionaries.\n\n**Function Specification:**\n- **Function Name:** `convert_to_tuple`\n- **Parameters:** `data` (a list or a tuple)\n- **Returns:** A tuple containing the elements of `data`.\n- **Raises:** `TypeError` if `data` is not a list or a tuple.\n\n**Sample Input/Output:**\n- Input: `[1, 2, 3]`\n- Output: `(1, 2, 3)`\n\n- Input: `(4, 5, 6)`\n- Output: `(4, 5, 6)`\n\n- Input: `\"string\"`\n- Output: `TypeError: Input should be a list or a tuple`\n\nRequired interface:\ndef convert_to_tuple(data)\n\nExamples:\n\nassert convert_to_tuple([1, 2, 3]) == (1, 2, 3)\n\n\nassert convert_to_tuple((1, 2, 3)) == (1, 2, 3)\n"
+  },
+  {
+    "id": "oci-4ef00a1aaca5c5301bb9",
+    "group": "4ef00a1aaca5c5301bb91cf5efc2ead4970114bbebb8c07d3cde40a0d2a78fdf",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "fd68f7030ebc16ca1f0a84b2af9bd69e",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def count_frequencies(input_list)",
+    "tests": [
+      "\nassert count_frequencies([1, 2, 2, 3, 3, 3]) == [(3, 3), (2, 2), (1, 1)]\n",
+      "\nassert count_frequencies([4, 4, 4, 4, 5, 5, 6]) == [(4, 4), (5, 2), (6, 1)]\n",
+      "\nassert count_frequencies([7, 8, 9, 7, 8, 7]) == [(7, 3), (8, 2), (9, 1)]\n",
+      "\nassert count_frequencies([10, 10, 10, 20, 20, 30]) == [(10, 3), (20, 2), (30, 1)]\n",
+      "\nassert count_frequencies([1, 1, 2, 2, 3, 3, 4, 4]) == [(1, 2), (2, 2), (3, 2), (4, 2)]\n",
+      "\nassert count_frequencies([]) == []\n",
+      "\nassert count_frequencies([5]) == [(5, 1)]\n",
+      "\nassert count_frequencies([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == [(1, 1), (2, 1), (3, 1), (4, 1), (5, 1), (6, 1), (7, 1), (8, 1), (9, 1), (10, 1)]\n",
+      "\nassert count_frequencies([1, 2, 2, 3, 3, 3, 4, 4, 4, 4]) == [(4, 4), (3, 3), (2, 2), (1, 1)]\n",
+      "\nassert count_frequencies([100, 200, 100, 200, 100, 300, 300, 300]) == [(100, 3), (300, 3), (200, 2)]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers. Your task is to implement a function `count_frequencies` that returns a list of tuples. Each tuple should contain a unique integer from the input list and its frequency. The list of tuples should be sorted in descending order by frequency. If two integers have the same frequency, they should be sorted in ascending order by their values.\n\n**Input:**\n- A list of integers `input_list` (1 ≤ len(input_list) ≤ 10^5), where each integer is in the range [-10^9, 10^9].\n\n**Output:**\n- A list of tuples, where each tuple contains an integer and its frequency, sorted as specified.\n\n**Sample Input:**\n```python\n[4, 6, 2, 6, 4, 4, 6]\n```\n\n**Sample Output:**\n```python\n[(6, 3), (4, 3), (2, 1)]\n```\n\nRequired interface:\ndef count_frequencies(input_list)\n\nExamples:\n\nassert count_frequencies([1, 2, 2, 3, 3, 3]) == [(3, 3), (2, 2), (1, 1)]\n\n\nassert count_frequencies([4, 4, 4, 4, 5, 5, 6]) == [(4, 4), (5, 2), (6, 1)]\n"
+  },
+  {
+    "id": "oci-bee59bb4ef6827b41469",
+    "group": "bee59bb4ef6827b41469457b6f30fa740ac40e56a8298742efd566427e08759d",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "a9c7b2be948a4b87c013e77cbad7a12f",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def find_longest_common_substring(s1, s2)",
+    "tests": [
+      "\nassert find_longest_common_substring(\"abcdef\", \"zcdemf\") == \"cde\"\n",
+      "\nassert find_longest_common_substring(\"abc\", \"def\") == \"\"\n",
+      "\nassert find_longest_common_substring(\"abcde\", \"bc\") == \"bc\"\n",
+      "\nassert find_longest_common_substring(\"abcde\", \"de\") == \"de\"\n",
+      "\nassert find_longest_common_substring(\"abcde\", \"a\") == \"a\"\n",
+      "\nassert find_longest_common_substring(\"abcde\", \"e\") == \"e\"\n",
+      "\nassert find_longest_common_substring(\"abcde\", \"xyzabcde\") == \"abcde\"\n",
+      "\nassert find_longest_common_substring(\"abcde\", \"xyzabcdf\") == \"abcd\"\n",
+      "\nassert find_longest_common_substring(\"aaaa\", \"aa\") == \"aa\"\n",
+      "\nassert find_longest_common_substring(\"\", \"abc\") == \"\"\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given two strings `s1` and `s2`. Your task is to implement a function `find_longest_common_substring(s1, s2)` that returns the longest common substring between the two strings. If there are multiple longest common substrings, return the one that appears first in `s1`. If no common substring exists, return an empty string.\n\n**Input:**\n- Two strings `s1` and `s2` (1 ≤ |s1|, |s2| ≤ 1000), consisting of lowercase English letters.\n\n**Output:**\n- A single string representing the longest common substring.\n\n**Sample Input:**\n```\ns1 = \"abcdef\"\ns2 = \"zcdemf\"\n```\n\n**Sample Output:**\n```\n\"cde\"\n```\n\nRequired interface:\ndef find_longest_common_substring(s1, s2)\n\nExamples:\n\nassert find_longest_common_substring(\"abcdef\", \"zcdemf\") == \"cde\"\n\n\nassert find_longest_common_substring(\"abc\", \"def\") == \"\"\n"
+  },
+  {
+    "id": "oci-348e5058b2ad71f6d426",
+    "group": "348e5058b2ad71f6d42667a3f7d565460d0c3b262a72527666faf21757d21d7d",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "0e0803b5e15476a306c4126722c482e7",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def remove_none_values(input_dict)",
+    "tests": [
+      "\nassert remove_none_values({\"name\": \"Alice\", \"age\": None, \"city\": \"Wonderland\", \"occupation\": None}) == {\"name\": \"Alice\", \"city\": \"Wonderland\"}\n",
+      "\nassert remove_none_values({\"a\": 1, \"b\": None, \"c\": 2, \"d\": None}) == {\"a\": 1, \"c\": 2}\n",
+      "\nassert remove_none_values({\"key1\": None, \"key2\": None, \"key3\": None}) == {}\n",
+      "\nassert remove_none_values({\"key1\": \"value1\", \"key2\": \"value2\", \"key3\": \"value3\"}) == {\"key1\": \"value1\", \"key2\": \"value2\", \"key3\": \"value3\"}\n",
+      "\nassert remove_none_values({}) == {}\n",
+      "\nassert remove_none_values({\"single\": None}) == {}\n",
+      "\nassert remove_none_values({\"single\": \"value\"}) == {\"single\": \"value\"}\n",
+      "\nassert remove_none_values({\"1\": 1, \"2\": 2, \"3\": None, \"4\": 4}) == {\"1\": 1, \"2\": 2, \"4\": 4}\n",
+      "\nassert remove_none_values({\"key\": None, \"another_key\": \"value\"}) == {\"another_key\": \"value\"}\n",
+      "\nassert remove_none_values({\"key\": \"value\", \"another_key\": None, \"third_key\": \"another_value\"}) == {\"key\": \"value\", \"third_key\": \"another_value\"}\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a dictionary with various key-value pairs. Your task is to implement a function that constructs a new dictionary by excluding all key-value pairs where the value is `None`. The function should return this new dictionary.\n\n**Sample Input:**\n```python\n{\"name\": \"Alice\", \"age\": None, \"city\": \"Wonderland\", \"occupation\": None}\n```\n\n**Sample Output:**\n```python\n{'name': 'Alice', 'city': 'Wonderland'}\n```\n\nRequired interface:\ndef remove_none_values(input_dict)\n\nExamples:\n\nassert remove_none_values({\"name\": \"Alice\", \"age\": None, \"city\": \"Wonderland\", \"occupation\": None}) == {\"name\": \"Alice\", \"city\": \"Wonderland\"}\n\n\nassert remove_none_values({\"a\": 1, \"b\": None, \"c\": 2, \"d\": None}) == {\"a\": 1, \"c\": 2}\n"
+  },
+  {
+    "id": "oci-ac1555bd70a1715ebfb0",
+    "group": "ac1555bd70a1715ebfb048fcd9a2f85aec943bbf083160574c0e20e29920455f",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "aa0fc0ecbe9c9be23c095741a506f099",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def double_integers(input_list)",
+    "tests": [
+      "\nassert double_integers([1, 2, 3, 4, 5]) == [2, 4, 6, 8, 10]\n",
+      "\nassert double_integers([0, -1, -2, 3, 7]) == [0, -2, -4, 6, 14]\n",
+      "\nassert double_integers([]) == []\n",
+      "\nassert double_integers([10]) == [20]\n",
+      "\nassert double_integers([-5, -10, -15]) == [-10, -20, -30]\n",
+      "\nassert double_integers([100, 200, 300, 400]) == [200, 400, 600, 800]\n",
+      "\nassert double_integers([1, 1, 1, 1, 1]) == [2, 2, 2, 2, 2]\n",
+      "\nassert double_integers([123456789]) == [246913578]\n",
+      "\nassert double_integers([1000000, 2000000, 3000000]) == [2000000, 4000000, 6000000]\n",
+      "\nassert double_integers([-1000000, -2000000, -3000000]) == [-2000000, -4000000, -6000000]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers. Your task is to write a function that returns a new list where each integer from the input list is doubled. The function should be efficient in terms of time complexity.\n\n**Input:**\n- A list of integers, `input_list`, where `1 ≤ len(input_list) ≤ 10^5` and `-10^9 ≤ input_list[i] ≤ 10^9`.\n\n**Output:**\n- A list of integers where each element is twice the corresponding element in the input list.\n\n**Sample Input:**\n```\n[1, 2, 3, 4, 5]\n```\n\n**Sample Output:**\n```\n[2, 4, 6, 8, 10]\n```\n\nRequired interface:\ndef double_integers(input_list)\n\nExamples:\n\nassert double_integers([1, 2, 3, 4, 5]) == [2, 4, 6, 8, 10]\n\n\nassert double_integers([0, -1, -2, 3, 7]) == [0, -2, -4, 6, 14]\n"
+  },
+  {
+    "id": "oci-72542f2f9768d0213d4d",
+    "group": "72542f2f9768d0213d4d42acf52035fa07deddb32b55a27d72a10a2514703763",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "7764a1efe7740424f7ca9b3d3ae482ae",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def remove_duplicates_unordered(sequence)",
+    "tests": [
+      "\nassert remove_duplicates_unordered([1, 2, 2, 3, 1, 4]) == [1, 2, 3, 4]\n",
+      "\nassert remove_duplicates_unordered([5, 5, 5, 5, 5]) == [5]\n",
+      "\nassert remove_duplicates_unordered([]) == []\n",
+      "\nassert remove_duplicates_unordered(['a', 'b', 'a', 'c', 'b']) == ['a', 'b', 'c']\n",
+      "\nassert remove_duplicates_unordered([10, 20, 30, 40]) == [10, 20, 30, 40]\n",
+      "\nassert remove_duplicates_unordered([1, 1, 1, 2, 2, 3, 3, 3, 3]) == [1, 2, 3]\n",
+      "\nassert remove_duplicates_unordered(['apple', 'banana', 'apple', 'orange']) == ['apple', 'banana', 'orange']\n",
+      "\nassert remove_duplicates_unordered([True, False, True, True, False]) == [True, False]\n",
+      "\nassert remove_duplicates_unordered([None, None, None, 1, 2, 3]) == [None, 1, 2, 3]\n",
+      "\nassert remove_duplicates_unordered([1, '1', 1, '1', 2, '2']) == [1, '1', 2, '2']\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a sequence of integers. Your task is to write a function `remove_duplicates_unordered(sequence)` that removes all duplicate elements from the sequence while maintaining the order of their first appearance. The function should return the modified sequence.\n\n**Input:**\n- A list of integers `sequence` (1 ≤ len(sequence) ≤ 10^5), where each integer is in the range [-10^9, 10^9].\n\n**Output:**\n- A list of integers representing the sequence after removing duplicates, preserving the order of first appearances.\n\n**Sample Input:**\n```\n[1, 2, 2, 3, 1, 4]\n```\n\n**Sample Output:**\n```\n[1, 2, 3, 4]\n```\n\nRequired interface:\ndef remove_duplicates_unordered(sequence)\n\nExamples:\n\nassert remove_duplicates_unordered([1, 2, 2, 3, 1, 4]) == [1, 2, 3, 4]\n\n\nassert remove_duplicates_unordered([5, 5, 5, 5, 5]) == [5]\n"
+  },
+  {
+    "id": "oci-f5980d75a4ab6ae4c728",
+    "group": "f5980d75a4ab6ae4c7285c3db608e6b52ad2b89df63f5bdac79ddeb6ed574e3c",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "3d0322794eada0eff2a694d158482f73",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def longest_valid_parentheses(s: str)",
+    "tests": [
+      "\nassert longest_valid_parentheses(\"(()())\") == 6\n",
+      "\nassert longest_valid_parentheses(\"()()\") == 4\n",
+      "\nassert longest_valid_parentheses(\")(\") == 0\n",
+      "\nassert longest_valid_parentheses(\"((()))\") == 6\n",
+      "\nassert longest_valid_parentheses(\"(()\") == 2\n",
+      "\nassert longest_valid_parentheses(\")()(\") == 2\n",
+      "\nassert longest_valid_parentheses(\"\") == 0\n",
+      "\nassert longest_valid_parentheses(\"()(()\") == 2\n",
+      "\nassert longest_valid_parentheses(\"()((()))\") == 8\n",
+      "\nassert longest_valid_parentheses(\"((((((()))))))\") == 14\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a string `s` consisting of `(` and `)` characters. Your task is to determine the length of the longest valid (well-formed) parentheses substring within `s`. A valid parentheses substring is defined as a substring that is properly nested and matched.\n\n**Input:**\n- A single string `s` (1 ≤ |s| ≤ 30,000) containing only `(` and `)`.\n\n**Output:**\n- An integer representing the length of the longest valid parentheses substring.\n\n**Sample Input:**\n```\n(()())\n```\n\n**Sample Output:**\n```\n6\n```\n\n**Sample Input:**\n```\n)()())()\n```\n\n**Sample Output:**\n```\n4\n```\n\nRequired interface:\ndef longest_valid_parentheses(s: str)\n\nExamples:\n\nassert longest_valid_parentheses(\"(()())\") == 6\n\n\nassert longest_valid_parentheses(\"()()\") == 4\n"
+  },
+  {
+    "id": "oci-90e7acdb8dabeb81ce4a",
+    "group": "90e7acdb8dabeb81ce4aa6e51696aa00f7cd71eb84b8e720d7bee4405d8309e0",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "4304371a4f328b8dcd690a6ef419766d",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def find_smallest_number(numbers)",
+    "tests": [
+      "\nassert find_smallest_number([3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5]) == 1\n",
+      "\nassert find_smallest_number([10, 20, 30, 40, 50]) == 10\n",
+      "\nassert find_smallest_number([-10, -20, -30, -40, -50]) == -50\n",
+      "\nassert find_smallest_number([0, 0, 0, 0, 0]) == 0\n",
+      "\nassert find_smallest_number([100]) == 100\n",
+      "\nassert find_smallest_number([]) == None\n",
+      "\nassert find_smallest_number([5, 4, 3, 2, 1]) == 1\n",
+      "\nassert find_smallest_number([1, 2, 3, 4, 5, -1]) == -1\n",
+      "\nassert find_smallest_number([1000, 2000, 3000, 100, 200]) == 100\n",
+      "\nassert find_smallest_number([-1, -2, -3, -4, -5, 0]) == -5\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers. Your task is to implement a function `find_smallest_number` that returns the smallest integer in the list. If the list is empty, the function should return `None`. \n\n**Input:**\n- A list of integers, possibly empty.\n\n**Output:**\n- The smallest integer in the list, or `None` if the list is empty.\n\n**Sample Input:**\n```python\n[3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5]\n```\n\n**Sample Output:**\n```python\n1\n```\n\n**Sample Input:**\n```python\n[]\n```\n\n**Sample Output:**\n```python\nNone\n```\n\nRequired interface:\ndef find_smallest_number(numbers)\n\nExamples:\n\nassert find_smallest_number([3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5]) == 1\n\n\nassert find_smallest_number([10, 20, 30, 40, 50]) == 10\n"
+  },
+  {
+    "id": "oci-0eee9a9ea1c4219f2540",
+    "group": "0eee9a9ea1c4219f2540b122a5ce9622b06f5d13b18bcd328c8759dc4145697c",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "8d3ade8c1a98cd06344aaeac6f36b94a",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def sum_of_even_numbers(numbers)",
+    "tests": [
+      "\nassert sum_of_even_numbers([1, 2, 3, 4, 5, 6]) == 12\n",
+      "\nassert sum_of_even_numbers([2, 4, 6, 8, 10]) == 30\n",
+      "\nassert sum_of_even_numbers([1, 3, 5, 7, 9]) == 0\n",
+      "\nassert sum_of_even_numbers([]) == 0\n",
+      "\nassert sum_of_even_numbers([0, 2, 4, 6, 8]) == 20\n",
+      "\nassert sum_of_even_numbers([-2, -4, -6, -8]) == -20\n",
+      "\nassert sum_of_even_numbers([11, 22, 33, 44, 55]) == 66\n",
+      "\nassert sum_of_even_numbers([100, 200, 300]) == 600\n",
+      "\nassert sum_of_even_numbers([-1, -3, -5, -7, -9, -11]) == 0\n",
+      "\nassert sum_of_even_numbers([1, 1, 1, 1, 1, 2]) == 2\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a list of integers. Your task is to write a function that calculates the sum of all even numbers in the list. If there are no even numbers, the function should return 0.\n\n**Input:**\n- A list of integers `numbers` (1 ≤ len(numbers) ≤ 10^3), where each integer `num` satisfies -10^6 ≤ num ≤ 10^6.\n\n**Output:**\n- An integer representing the sum of all even numbers in the list.\n\n**Sample Input:**\n```\n[1, 2, 3, 4, 5, 6]\n```\n\n**Sample Output:**\n```\n12\n```\n\nRequired interface:\ndef sum_of_even_numbers(numbers)\n\nExamples:\n\nassert sum_of_even_numbers([1, 2, 3, 4, 5, 6]) == 12\n\n\nassert sum_of_even_numbers([2, 4, 6, 8, 10]) == 30\n"
+  },
+  {
+    "id": "oci-07aea088f7ebd124b7a8",
+    "group": "07aea088f7ebd124b7a8c23d51d8693b65f3ffbd678242fa2900a9a0d0f09101",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "1ef648018479c679ed93dee032f77d00",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def even_numbers(start, end)",
+    "tests": [
+      "\nassert list(even_numbers(2, 10)) == [2, 4, 6, 8, 10]\n",
+      "\nassert list(even_numbers(1, 10)) == [2, 4, 6, 8, 10]\n",
+      "\nassert list(even_numbers(3, 9)) == [4, 6, 8]\n",
+      "\nassert list(even_numbers(10, 20)) == [10, 12, 14, 16, 18, 20]\n",
+      "\nassert list(even_numbers(20, 20)) == [20]\n",
+      "\nassert list(even_numbers(21, 21)) == []\n",
+      "\nassert list(even_numbers(0, 0)) == [0]\n",
+      "\nassert list(even_numbers(-4, 4)) == [-4, -2, 0, 2, 4]\n",
+      "\nassert list(even_numbers(-3, 3)) == [-2, 0, 2]\n",
+      "\nassert list(even_numbers(100, 105)) == [100, 102, 104]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are tasked with implementing a generator function named `even_numbers(start, end)` in Python. This function should yield all even numbers from `start` to `end` (inclusive) in ascending order. If `start` is not an even number, the generator should begin with the next even number greater than `start`.\n\n**Input:**\n- Two integers `start` and `end` (1 ≤ start ≤ end ≤ 10^6)\n\n**Output:**\n- A sequence of even numbers from `start` to `end` (inclusive) in ascending order.\n\n**Sample Input:**\n```\n3 10\n```\n\n**Sample Output:**\n```\n4 6 8 10\n```\n\nRequired interface:\ndef even_numbers(start, end)\n\nExamples:\n\nassert list(even_numbers(2, 10)) == [2, 4, 6, 8, 10]\n\n\nassert list(even_numbers(1, 10)) == [2, 4, 6, 8, 10]\n"
+  },
+  {
+    "id": "oci-071421ef5a624f7c7afd",
+    "group": "071421ef5a624f7c7afdba0067347e7722412e1481bfbc5faf8489d487ea2353",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "69f9b3aad46b7a60bc976f73a562cd76",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def find_longest_palindromic_substring(s: str)",
+    "tests": [
+      "\nassert find_longest_palindromic_substring(\"babad\") == \"bab\"\n",
+      "\nassert find_longest_palindromic_substring(\"cbbd\") == \"bb\"\n",
+      "\nassert find_longest_palindromic_substring(\"a\") == \"a\"\n",
+      "\nassert find_longest_palindromic_substring(\"ac\") == \"a\"\n",
+      "\nassert find_longest_palindromic_substring(\"racecar\") == \"racecar\"\n",
+      "\nassert find_longest_palindromic_substring(\"noon high it is\") == \"noon\"\n",
+      "\nassert find_longest_palindromic_substring(\"abacdfgdcaba\") == \"aba\"\n",
+      "\nassert find_longest_palindromic_substring(\"forgeeksskeegfor\") == \"geeksskeeg\"\n",
+      "\nassert find_longest_palindromic_substring(\"aaaa\") == \"aaaa\"\n",
+      "\nassert find_longest_palindromic_substring(\"\") == \"\"\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a string `s`. Your task is to implement a function `find_longest_palindromic_substring` that returns the longest palindromic substring within `s`. If there are multiple palindromic substrings of the same maximum length, return the one that appears first in the string. The function should be optimized to run in O(n^2) time complexity.\n\n**Input:**\n- A single string `s` (1 ≤ |s| ≤ 1000), consisting of lowercase English letters.\n\n**Output:**\n- A string representing the longest palindromic substring.\n\n**Sample Input:**\n```\nbabad\n```\n\n**Sample Output:**\n```\nbab\n```\n\n**Sample Input:**\n```\ncbbd\n```\n\n**Sample Output:**\n```\nbb\n```\n\nRequired interface:\ndef find_longest_palindromic_substring(s: str)\n\nExamples:\n\nassert find_longest_palindromic_substring(\"babad\") == \"bab\"\n\n\nassert find_longest_palindromic_substring(\"cbbd\") == \"bb\"\n"
+  },
+  {
+    "id": "oci-2a2d51c9ad9552cc1eb1",
+    "group": "2a2d51c9ad9552cc1eb12cda36b29fc0296e0e2bd043ee6c0ef12eab95d576d7",
+    "source": {
+      "dataset": "nvidia/OpenCodeInstruct",
+      "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+      "original_id": "34ada64e037751b46f50b8ec1f739f74",
+      "license": "CC-BY-4.0"
+    },
+    "source_split": "train",
+    "signature": "def get_top_n_words(word_count, n)",
+    "tests": [
+      "\nassert get_top_n_words({'apple': 3, 'banana': 2, 'cherry': 5, 'date': 1}, 2) == [('cherry', 5), ('apple', 3)]\n",
+      "\nassert get_top_n_words({'apple': 3, 'banana': 2, 'cherry': 5, 'date': 1}, 3) == [('cherry', 5), ('apple', 3), ('banana', 2)]\n",
+      "\nassert get_top_n_words({'apple': 3, 'banana': 2, 'cherry': 5, 'date': 1}, 4) == [('cherry', 5), ('apple', 3), ('banana', 2), ('date', 1)]\n",
+      "\nassert get_top_n_words({'apple': 3, 'banana': 2, 'cherry': 5, 'date': 1}, 0) == []\n",
+      "\nassert get_top_n_words({'apple': 3, 'banana': 2, 'cherry': 5, 'date': 1}, 5) == [('cherry', 5), ('apple', 3), ('banana', 2), ('date', 1)]\n",
+      "\nassert get_top_n_words({}, 2) == []\n",
+      "\nassert get_top_n_words({'apple': 3, 'banana': 3, 'cherry': 3, 'date': 3}, 2) == [('apple', 3), ('banana', 3)]\n",
+      "\nassert get_top_n_words({'apple': 3, 'banana': 3, 'cherry': 3, 'date': 3}, 4) == [('apple', 3), ('banana', 3), ('cherry', 3), ('date', 3)]\n",
+      "\nassert get_top_n_words({'apple': 10, 'banana': 5, 'cherry': 15, 'date': 20}, 1) == [('date', 20)]\n",
+      "\nassert get_top_n_words({'apple': 1, 'banana': 1, 'cherry': 1, 'date': 1}, 2) == [('apple', 1), ('banana', 1)]\n"
+    ],
+    "prompt": "Implement the following Python function. Return only the complete Python implementation inside one Python code block. Preserve the function signature; handle all specified edge cases. No files, network, subprocesses or testing code.\n\nYou are given a dictionary `word_count` where each key is a word and each value is the count of occurrences of that word in a text. Your task is to implement a function `get_top_n_words(word_count, n)` that returns a list of the top `n` most frequent words along with their counts, sorted by frequency in descending order. If two words have the same frequency, they should be sorted by their lexicographical order.\n\n**Input:**\n- A dictionary `word_count` where keys are strings and values are integers.\n- An integer `n` representing the number of top frequent words to return.\n\n**Output:**\n- A list of tuples, where each tuple contains a word and its count, sorted by frequency in descending order. If frequencies are the same, sort by the word lexicographically.\n\n**Sample Input:**\n```python\nword_count = {'apple': 3, 'banana': 2, 'cherry': 5, 'date': 1}\nn = 2\n```\n\n**Sample Output:**\n```python\n[('cherry', 5), ('apple', 3)]\n```\n\nRequired interface:\ndef get_top_n_words(word_count, n)\n\nExamples:\n\nassert get_top_n_words({'apple': 3, 'banana': 2, 'cherry': 5, 'date': 1}, 2) == [('cherry', 5), ('apple', 3)]\n\n\nassert get_top_n_words({'apple': 3, 'banana': 2, 'cherry': 5, 'date': 1}, 3) == [('cherry', 5), ('apple', 3), ('banana', 2)]\n"
+  }
+]

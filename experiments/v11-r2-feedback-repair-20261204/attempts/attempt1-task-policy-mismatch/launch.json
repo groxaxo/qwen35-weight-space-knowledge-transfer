@@ -1,0 +1,10 @@
+{
+  "job_id": "f1cc8024d6e1",
+  "requested_physical_gpu": 0,
+  "gpu_count": 1,
+  "host": "12700",
+  "entrypoint": "run_v11_r2.py",
+  "environment": "/home/op/miniforge3/envs/ai-toolkit/bin/python",
+  "protocol_sha256": "25232120c30890bb6b8760ffc8c13309dba144911a37a24956a36d65278b2ad0",
+  "script_sha256": "820983a903cdb95ec02eec215e8febe25d3a4359fa77a642b97b49e23d33df3b"
+}

@@ -1,0 +1,33 @@
+{
+  "job_id": "f1cc8024d6e1",
+  "status": "cancelled",
+  "used_in_final_comparison": false,
+  "included_metadata": [
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/STOP_REASON.md",
+      "bytes": 344,
+      "sha256": "8e8654da3956c2b4a63c64b3206f63ecb0ada38fbc8ef53f764c0efcb53cd07e"
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/launch.json",
+      "bytes": 375,
+      "sha256": "29591f3a163da6b245a3b24752fb54dc89727c22647380559d385e6bbb21b50f"
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/protocol.json",
+      "bytes": 4647,
+      "sha256": "25232120c30890bb6b8760ffc8c13309dba144911a37a24956a36d65278b2ad0"
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/runs/preparation.json",
+      "bytes": 659,
+      "sha256": "09610c492e202c2e828bd76a639062276b00e057683b04b7b9fdae9d0df1822d"
+    },
+    {
+      "path": "attempts/attempt1-task-policy-mismatch/runs/run_info.json",
+      "bytes": 1171,
+      "sha256": "a1bd677a1bb708debc562351e72e9f68177491e6fb938c6532748441020c3a75"
+    }
+  ],
+  "omitted_count": 20
+}

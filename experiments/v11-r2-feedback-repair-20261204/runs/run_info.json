@@ -1,0 +1,30 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "visible_devices": "GPU-89c6bfdc-6f42-d312-de77-a9fb1ae370d8",
+  "protocol_sha256": "0df184cfe809857480bc4af546114ccb436c19ebbcab9d3f395a37ec6ef06156",
+  "source_sha256": {
+    "run_v11_r2.py": "1956a25a3159d87360550395f7c611bc16a330fd54edb59901432b14fecf3b04",
+    "feedback_tools.py": "a56543937b6c62226b21f557a036ccbd02b33cd7292f59d167767efe086f5f30",
+    "pilot_common.py": "b95de3b91f84bffd796bd19362ea1874090e765efcbd1e8b92ea6c7d504a38a7",
+    "parent_run_v11.py": "736111db07d6ee9228c880a5fe1c47f56078b58fbcb3a1e05d49c9fd0dedebf3",
+    "sandbox.py": "7ba9e214b2400a883ce98f69d23d78578e922771aaca6ea8e29e6047fa8373b9"
+  },
+  "model_hashes": {
+    "student": {
+      "model.safetensors-00001-of-00001.safetensors": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+    },
+    "teacher": {
+      "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+    }
+  },
+  "torch": "2.13.0+cu130",
+  "started_unix": 1796331959.1614416,
+  "resumption": {
+    "prior_job_id": "2bf450729a66",
+    "snapshot": "attempts/attempt2-resource-classification",
+    "reason": "Confirmed resource-exhausting generated function requires explicit Docker OOM telemetry instead of generic infrastructure error.",
+    "reuse": "Preserve frozen cohort, calibration and all four complete generated baseline outputs. Verify exact prompts, output counts, task IDs and source hashes; regrade same raw outputs. No regeneration or candidate selection.",
+    "prior_job_elapsed_s": 159.536662
+  }
+}

@@ -1,0 +1,1568 @@
+{
+  "complete": true,
+  "n": 17,
+  "initial_parse_or_policy_n": 6,
+  "initial_runtime_n": 11,
+  "repaired_initial_parse_or_policy": 0,
+  "repaired_initial_runtime": 1,
+  "passed": 1,
+  "visible_passed": 2,
+  "hidden_passed": 2,
+  "parse_or_policy_failures": 2,
+  "infrastructure_failures": 0,
+  "unchanged_candidates": 7,
+  "predictions": [
+    {
+      "id": "oci-d9daeaea3ed24d261fd8",
+      "raw": "```python\ndef robot_movement(commands):\n    x, y = 0, 0\n    for char in commands:\n        if char == 'U':\n            y += 1\n        elif char == 'Á':\n            y -= 1\n        elif char == 'Á':\n            x -= 1\n        elif char == 'Á':\n            x += 1\n    return (x, y)\n```",
+      "code": "def robot_movement(commands):\n    x, y = 0, 0\n    for char in commands:\n        if char == 'U':\n            y += 1\n        elif char == 'Á':\n            y -= 1\n        elif char == 'Á':\n            x -= 1\n        elif char == 'Á':\n            x += 1\n    return (x, y)\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-7e25602b19484ae1",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-dd7c1058132e43d6",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-7d4139ef512daedf117d",
+      "raw": "```python\nimport random\n\ndef generate_random_word(length) -> str:\n    \"\"\"\n    Generate a random word of the specified length using lowercase English letters.\n    \n    Parameters:\n    length (int): The desired length of the random word (1 <= length <= 100)\n    \n    Returns:\n    str: A random word of the specified length\n    \n    Raises:\n    ValueError: If length is outside the valid range\n    \"\"\"\n    if not isinstance(length, int) or isinstance(length, bool):\n        raise ValueError(\"Length must be an integer\")\n    if length < 1 or length > 100:\n        raise ValueError(\"Length must be between 1 and 100\")\n    \n    return ''.join(random.choice('abcdefghijklmnopqrstuvwxyz') for _ in range(length))\n```",
+      "code": "import random\n\ndef generate_random_word(length) -> str:\n    \"\"\"\n    Generate a random word of the specified length using lowercase English letters.\n    \n    Parameters:\n    length (int): The desired length of the random word (1 <= length <= 100)\n    \n    Returns:\n    str: A random word of the specified length\n    \n    Raises:\n    ValueError: If length is outside the valid range\n    \"\"\"\n    if not isinstance(length, int) or isinstance(length, bool):\n        raise ValueError(\"Length must be an integer\")\n    if length < 1 or length > 100:\n        raise ValueError(\"Length must be between 1 and 100\")\n    \n    return ''.join(random.choice('abcdefghijklmnopqrstuvwxyz') for _ in range(length))\n",
+      "visible_passed": false,
+      "hidden_passed": true,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "ValueError: Length must be between 1 and 100"
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-6c3438f204c048c1",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-a050f5192db141b3",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-8f82f57958c93fabf33b",
+      "raw": "```python\ndef match_brackets(expression) -> bool:\n    stack = []\n    bracket_map = {')': '(', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}",
+      "code": null,
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "error": "SyntaxError: unterminated string literal (detected at line 4) (<unknown>, line 4)",
+        "results": []
+      },
+      "hidden_receipt": null,
+      "error": "SyntaxError: unterminated string literal (detected at line 4) (<unknown>, line 4)",
+      "error_stage": "parse_or_policy",
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-ad59b15337aa77e156bc",
+      "raw": "```python\ndef generate_json_response(data_dict: dict) -> str:\n    \"\"\"\n    Converts a dictionary to a JSON-formatted string.\n    \n    Parameters:\n    data_dict (dict): A dictionary containing keys and values.\n    \n    Returns:\n    str: A JSON-formatted string if the dictionary is serializable.\n    \n    Raises:\n    TypeError: If the dictionary contains non-serializable data types.\n    \"\"\"\n    try:\n        return json.dumps(data_dict, indent=2)\n    except (TypeError, ValueError) as e:\n        return f\"Error generating JSON response: {e}\"\n```",
+      "code": "def generate_json_response(data_dict: dict) -> str:\n    \"\"\"\n    Converts a dictionary to a JSON-formatted string.\n    \n    Parameters:\n    data_dict (dict): A dictionary containing keys and values.\n    \n    Returns:\n    str: A JSON-formatted string if the dictionary is serializable.\n    \n    Raises:\n    TypeError: If the dictionary contains non-serializable data types.\n    \"\"\"\n    try:\n        return json.dumps(data_dict, indent=2)\n    except (TypeError, ValueError) as e:\n        return f\"Error generating JSON response: {e}\"\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-06aef971462c4412",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-4ff6082eecca47d6",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-2fe85dc46e165dd9b38d",
+      "raw": "def top_n_frequent_words(words, n):\n    if not words:\n        return []\n    \n    freq = {}\n    for word in words:\n        freq[word] = freq.get(word, 0) + 1\n    \n    # Sort: descending by frequency, then ascending by word\n    sorted_words = sorted(freq.items(), key=lambda x: (-x[1], x[0]))\n    \n    # Return top n\n    return [word for word, _ in sorted_words[:n]]",
+      "code": "def top_n_frequent_words(words, n):\n    if not words:\n        return []\n    \n    freq = {}\n    for word in words:\n        freq[word] = freq.get(word, 0) + 1\n    \n    # Sort: descending by frequency, then ascending by word\n    sorted_words = sorted(freq.items(), key=lambda x: (-x[1], x[0]))\n    \n    # Return top n\n    return [word for word, _ in sorted_words[:n]]\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-cd738914c9544708",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-b91d44030f6a4bee",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-70d29cf5963d80fe9749",
+      "raw": "def count_unique_characters(input_string: str) -> int:\n    return len(set(c for c in input_string if c.isalpha()))",
+      "code": "def count_unique_characters(input_string: str) -> int:\n    return len(set(c for c in input_string if c.isalpha()))\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-fda80c93444843b1",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-2627dc29aac944ab",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-77309a59fbcb94860b2c",
+      "raw": "def quicksort_descending(arr):\n    \"\"\"\n    Sorts an array of integers in descending order using the quicksort algorithm.\n    \n    Parameters:\n    arr (list[int]): List of integers to be sorted.\n    \n    Returns:\n    list[int]: New list sorted in descending order.\n    \"\"\"\n    if len(arr) <= 1:\n        return arr\n    \n    # Partition the array into three parts:\n    # - elements less than the pivot\n    # - elements equal to the pivot\n    # - elements greater than the pivot\n    pivot = arr[0]\n    less = [x for x in arr[1:] if x < pivot]\n    equal = [x for x in arr[1:] if x == pivot]\n    greater = [x for x in arr[1:] if x > pivot]\n    \n    # Recursively sort the three parts\n    return quicksort_descending(less) + [pivot] + quicksort_descending(greater) + equal",
+      "code": "def quicksort_descending(arr):\n    \"\"\"\n    Sorts an array of integers in descending order using the quicksort algorithm.\n    \n    Parameters:\n    arr (list[int]): List of integers to be sorted.\n    \n    Returns:\n    list[int]: New list sorted in descending order.\n    \"\"\"\n    if len(arr) <= 1:\n        return arr\n    \n    # Partition the array into three parts:\n    # - elements less than the pivot\n    # - elements equal to the pivot\n    # - elements greater than the pivot\n    pivot = arr[0]\n    less = [x for x in arr[1:] if x < pivot]\n    equal = [x for x in arr[1:] if x == pivot]\n    greater = [x for x in arr[1:] if x > pivot]\n    \n    # Recursively sort the three parts\n    return quicksort_descending(less) + [pivot] + quicksort_descending(greater) + equal\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-34b956d4210746e1",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-ac2672d876c34b7b",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-6863c7bf0c612a645167",
+      "raw": "def sum_of_odds() -> int:\n    return sum(x for x in range(1, 101) if x % 2 != 0)",
+      "code": "def sum_of_odds() -> int:\n    return sum(x for x in range(1, 101) if x % 2 != 0)\n",
+      "visible_passed": true,
+      "hidden_passed": true,
+      "passed": true,
+      "visible_receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-12bff595db0e4e26",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-16c3431486b74c91",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": false,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-8f43aa9b4973858a8ed7",
+      "raw": "```python\ndef fetch_user_data(user_id: int) -> dict:\n    if not isinstance(user_id, int) or user_id <= 0:\n        raise ValueError(\"User ID must be a positive integer.\")\n    \n    user_data = {\n        1: {'id': 1, 'name': 'Alice', 'age': 30},\n        2: {'id': 2, 'name': 'Bob', 'age': 25},\n        3: {'id': 3, 'name': 'Charlie', 'age': 35},\n        4: {'id': 4, 'name': 'Auckland', 'age': 28}\n    }\n    \n    return user_data.get(user_id)\n```",
+      "code": "def fetch_user_data(user_id: int) -> dict:\n    if not isinstance(user_id, int) or user_id <= 0:\n        raise ValueError(\"User ID must be a positive integer.\")\n    \n    user_data = {\n        1: {'id': 1, 'name': 'Alice', 'age': 30},\n        2: {'id': 2, 'name': 'Bob', 'age': 25},\n        3: {'id': 3, 'name': 'Charlie', 'age': 35},\n        4: {'id': 4, 'name': 'Auckland', 'age': 28}\n    }\n    \n    return user_data.get(user_id)\n",
+      "visible_passed": true,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-debe5983377e4eca",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "ValueError: User ID must be a positive integer."
+          },
+          {
+            "passed": false,
+            "error": "ValueError: User ID must be a positive integer."
+          },
+          {
+            "passed": false,
+            "error": "ValueError: User ID must be a positive integer."
+          },
+          {
+            "passed": false,
+            "error": "ValueError: User ID must be a positive integer."
+          },
+          {
+            "passed": false,
+            "error": "ValueError: User ID must be a positive integer."
+          },
+          {
+            "passed": false,
+            "error": "ValueError: User ID must be a positive integer."
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-91f1052847d84b48",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": false,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-cc2e47fa0f24913147f5",
+      "raw": "```python\ndef word_frequency(text) -> dict:\n    \"\"\"\n    Analyze the frequency of words in a text corpus.\n    \n    Args:\n        text (str): The input text string.\n        \n    Returns:\n        dict: A dictionary where keys are lowercase words and values are their frequencies.\n              Words are case-insensitive and punctuation is ignored.\n    \"\"\"\n    # Convert to lowercase and remove punctuation\n    cleaned_text = text.lower()\n    cleaned_text = re.sub(r'[^\\w\\s]', '', cleaned_text)\n    \n    # Count word frequencies\n    word_freq = {}\n    for word in cleaned_text.split():\n        word_freq[word] = word_freq.get(word, 0) + 1\n    \n    return word_freq\n```",
+      "code": "def word_frequency(text) -> dict:\n    \"\"\"\n    Analyze the frequency of words in a text corpus.\n    \n    Args:\n        text (str): The input text string.\n        \n    Returns:\n        dict: A dictionary where keys are lowercase words and values are their frequencies.\n              Words are case-insensitive and punctuation is ignored.\n    \"\"\"\n    # Convert to lowercase and remove punctuation\n    cleaned_text = text.lower()\n    cleaned_text = re.sub(r'[^\\w\\s]', '', cleaned_text)\n    \n    # Count word frequencies\n    word_freq = {}\n    for word in cleaned_text.split():\n        word_freq[word] = word_freq.get(word, 0) + 1\n    \n    return word_freq\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "NameError: name 're' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 're' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 're' is not defined"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-8ed82ef4edea413a",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": false,
+            "error": "NameError: name 're' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 're' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 're' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 're' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 're' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 're' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 're' is not defined"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-c0cf055111f8403a",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-c72460c51bfacb541dba",
+      "raw": "```python\ndef calculate_bonus(sales, target):\n    if sales <= target:\n        return 0.0\n    elif sales == target:\n        return target * 0.10\n    else:\n        return sales * 0.15\n```",
+      "code": "def calculate_bonus(sales, target):\n    if sales <= target:\n        return 0.0\n    elif sales == target:\n        return target * 0.10\n    else:\n        return sales * 0.15\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-cf8a0e839e954f69",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-aa6f3959a17a432b",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-90faaa14db7dfa2131df",
+      "raw": "```python\ndef format_time(seconds) -> str:\n    \"\"\"\n    Convert a non-negative integer representing seconds elapsed since midnight\n    into a string in the format HH:MM:SS, wrapping around 24 hours.\n    \n    Parameters:\n        seconds (int): Non-negative integer representing seconds since midnight.\n    \n    Returns:\n        str: Time string in HH:MM:SS format.\n    \"\"\"\n    # Handle edge case: if seconds is 0, it's midnight\n    if seconds == 0:\n        return \"00:00:00\"\n    \n    # Convert seconds to total hours\n    hours = seconds // 3600\n    remainder = seconds % 3600\n    \n    # Convert hours to minutes (minutes = hours * 60)\n    minutes = hours * 60\n    \n    # Convert minutes to seconds (seconds = minutes * 60)\n    seconds = minutes * 60\n    \n    # Format the time string\n    return f\"{hours:02d}:{minutes:02d}:{seconds:02d}\"\n```",
+      "code": "def format_time(seconds) -> str:\n    \"\"\"\n    Convert a non-negative integer representing seconds elapsed since midnight\n    into a string in the format HH:MM:SS, wrapping around 24 hours.\n    \n    Parameters:\n        seconds (int): Non-negative integer representing seconds since midnight.\n    \n    Returns:\n        str: Time string in HH:MM:SS format.\n    \"\"\"\n    # Handle edge case: if seconds is 0, it's midnight\n    if seconds == 0:\n        return \"00:00:00\"\n    \n    # Convert seconds to total hours\n    hours = seconds // 3600\n    remainder = seconds % 3600\n    \n    # Convert hours to minutes (minutes = hours * 60)\n    minutes = hours * 60\n    \n    # Convert minutes to seconds (seconds = minutes * 60)\n    seconds = minutes * 60\n    \n    # Format the time string\n    return f\"{hours:02d}:{minutes:02d}:{seconds:02d}\"\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-daf84791b0fe4077",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-6be332f6161e45ec",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-ac3ada0d8d89c898caa9",
+      "raw": "```python\ndef convert_to_tuple(data) -> tuple:\n    \"\"\"\n    Convert a list or tuple to a tuple.\n    \n    Parameters:\n        data (list or tuple): Input data to be converted.\n    \n    Returns:\n        tuple: The input data converted to a tuple.\n    \n    Raises:\n        TypeError: If data is not a list or a tuple.\n    \"\"\"\n    if isinstance(data, (list, tuple)):\n        return data\n    else:\n        raise TypeError(\"Input should be a list or a tuple\")\n```",
+      "code": "def convert_to_tuple(data) -> tuple:\n    \"\"\"\n    Convert a list or tuple to a tuple.\n    \n    Parameters:\n        data (list or tuple): Input data to be converted.\n    \n    Returns:\n        tuple: The input data converted to a tuple.\n    \n    Raises:\n        TypeError: If data is not a list or a tuple.\n    \"\"\"\n    if isinstance(data, (list, tuple)):\n        return data\n    else:\n        raise TypeError(\"Input should be a list or a tuple\")\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-ea4b0edb357c4d5b",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-a59dae5c688b4d8c",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-bee59bb4ef6827b41469",
+      "raw": "```python\ndef find_longest_common_substring(s1, s2):\n    if not s1 or not s2:\n        return \"\"\n\n    n = len(s1)\n    m = len(s2)\n    dp = [[False] * (m + 1) for _ in range(n + 1)]\n\n    for i in range(1, n + 1):\n        for j in range(1, m + 1):\n            if s1[i - 1] == s2[j - 1]:\n                dp[i][j] = dp[i - 1][j - 1]\n            else:\n                dp[i][j] = False\n\n    longest = \"\"\n    for i in range(1, n + 1):\n        for j in range(1, m + 1):\n            if dp[i][j] and (i == n or j == m or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s2[j - 1] or s1[i - 1] == s",
+      "code": null,
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+        "results": []
+      },
+      "hidden_receipt": null,
+      "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+      "error_stage": "parse_or_policy",
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-f5980d75a4ab6ae4c728",
+      "raw": "```python\ndef longest_valid_parentheses(s: str) -> int:\n    \"\"\"\n    Returns the length of the longest valid parentheses substring in s.\n    \n    Approach:\n    - Use a stack to track indices of open parentheses.\n    - Iterate through the string, pushing indices of open parentheses onto the stack.\n    - When a closing parenthesis is encountered:\n        * If the stack is not empty and the top of the stack is a matching open parenthesis,\n          pop the stack and increment the current valid substring length.\n        * Otherwise, the current closing parenthesis is unmatched, so we skip it.\n    - After the loop, any remaining open parentheses on the stack are unmatched and do not\n      contribute to the valid substring length.\n    - Return the total length of the valid parentheses substring found.\n    \"\"\"\n    stack = []\n    n = len(s)\n    max_len = 0\n\n    for i, char in enumerate(s):\n        if char == '(':\n            stack.append(i)\n        elif char == ')':\n            if stack and stack[-1] == '(':\n                stack.pop()\n                if stack:\n                    max_len += 1\n\n    return max\n```",
+      "code": "def longest_valid_parentheses(s: str) -> int:\n    \"\"\"\n    Returns the length of the longest valid parentheses substring in s.\n    \n    Approach:\n    - Use a stack to track indices of open parentheses.\n    - Iterate through the string, pushing indices of open parentheses onto the stack.\n    - When a closing parenthesis is encountered:\n        * If the stack is not empty and the top of the stack is a matching open parenthesis,\n          pop the stack and increment the current valid substring length.\n        * Otherwise, the current closing parenthesis is unmatched, so we skip it.\n    - After the loop, any remaining open parentheses on the stack are unmatched and do not\n      contribute to the valid substring length.\n    - Return the total length of the valid parentheses substring found.\n    \"\"\"\n    stack = []\n    n = len(s)\n    max_len = 0\n\n    for i, char in enumerate(s):\n        if char == '(':\n            stack.append(i)\n        elif char == ')':\n            if stack and stack[-1] == '(':\n                stack.pop()\n                if stack:\n                    max_len += 1\n\n    return max\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-0f73fb5fd9cb493a",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-5235c2b6812c4056",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-07aea088f7ebd124b7a8",
+      "raw": "def even_numbers(start, end):\n    \"\"\"\n    Yield all even numbers from start to end (inclusive) in ascending order.\n    \n    If start is not an even number, the generator begins with the next even number\n    greater than start.\n    \n    Parameters:\n    start (int): The starting number (inclusive)\n    end (int): The ending number (inclusive)\n    \n    Yields:\n    int: Even numbers from start to end\n    \"\"\"\n    while start <= end:\n        if start % 2 == 0:\n            yield start\n        start += 2",
+      "code": "def even_numbers(start, end):\n    \"\"\"\n    Yield all even numbers from start to end (inclusive) in ascending order.\n    \n    If start is not an even number, the generator begins with the next even number\n    greater than start.\n    \n    Parameters:\n    start (int): The starting number (inclusive)\n    end (int): The ending number (inclusive)\n    \n    Yields:\n    int: Even numbers from start to end\n    \"\"\"\n    while start <= end:\n        if start % 2 == 0:\n            yield start\n        start += 2\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-d2de90f987da431c",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-5c4c98645bd14005",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    },
+    {
+      "id": "oci-071421ef5a624f7c7afd",
+      "raw": "```python\ndef find_longest_palindromic_substring(s: str) -> str:\n    n = len(s)\n    if n == 0:\n        return \"\"\n    \n    # dp[i][j] = True if s[i:j+1] is a palindrome\n    # We can compute this in O(n^2) time and O(n) space\n    dp = [[False] * n for _ in range(n)]\n    \n    for i in range(n):\n        dp[i][i] = True  # single characters are palindromes\n        \n    for length in range(2, n + 1):\n        for i in range(n - length + 1):\n            j = i + length - 1\n            \n            # Check if s[i:j+1] is a palindrome\n            if s[i] == s[j] and dp[i + 1][j - 1]:\n                dp[i][j] = True\n                break  # Found the longest palindrome ending at j, break inner loop\n    \n    result = \"\"\n    for i in range(n):\n        if dp[i][i]:\n            result += s[i]\n    \n    return result\n```",
+      "code": "def find_longest_palindromic_substring(s: str) -> str:\n    n = len(s)\n    if n == 0:\n        return \"\"\n    \n    # dp[i][j] = True if s[i:j+1] is a palindrome\n    # We can compute this in O(n^2) time and O(n) space\n    dp = [[False] * n for _ in range(n)]\n    \n    for i in range(n):\n        dp[i][i] = True  # single characters are palindromes\n        \n    for length in range(2, n + 1):\n        for i in range(n - length + 1):\n            j = i + length - 1\n            \n            # Check if s[i:j+1] is a palindrome\n            if s[i] == s[j] and dp[i + 1][j - 1]:\n                dp[i][j] = True\n                break  # Found the longest palindrome ending at j, break inner loop\n    \n    result = \"\"\n    for i in range(n):\n        if dp[i][i]:\n            result += s[i]\n    \n    return result\n",
+      "visible_passed": false,
+      "hidden_passed": false,
+      "passed": false,
+      "visible_receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-52ad6b4250e649d2",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "tests": 7,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-4cce2bf10dc14ff6",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "infrastructure_failure": false,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "eligible_for_repair": true,
+      "fully_graded": true
+    }
+  ],
+  "prompts": [
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nThe candidate failed parsing or the code policy and could not run.\nSyntaxError: unterminated triple-quoted string literal (detected at line 22) (<unknown>, line 3)\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are tasked with implementing a function to simulate the movement of a robot on a 2D grid based on a series of commands. The robot can execute four types of commands: 'U' (move up), 'D' (move down), 'L' (move left), and 'R' (move right). The robot starts at the origin `(0, 0)` of the grid. Given a string of commands, determine the final position of the robot as a tuple `(x, y)`.\n\n**Input:**\n- A non-empty string `commands` consisting of characters 'U', 'D', 'L', and 'R'.\n\n**Output:**\n- A tuple `(x, y)` representing the final coordinates of the robot.\n\n**Sample Input:**\n- `commands = \"UDLR\"`\n- `commands = \"UUDDLR\"`\n- `commands = \"UUDDRR\"`\n\n**Sample Output:**\n- `(0, 0)`\n- `(0, 0)`\n- `(2, 0)`\n\nRequired interface:\ndef robot_movement(commands)\n\nVisible tests:\nassert robot_movement(\"UDLR\") == (0, 0)\n\nassert robot_movement(\"UUDDLR\") == (0, 0)\n\nassert robot_movement(\"UUDDRR\") == (2, 0)\n\nProposed implementation:\n````python\n```python\ndef robot_movement(commands):\n    \"\"\"\n    Simulates the movement of a robot on a 2D grid based on a series of commands.\n    \n    Commands: 'U' (move up), 'Á' (move down), 'Á' (move left), 'Á' (move right)\n    Actually, based on the sample inputs and outputs, the commands are:\n    - 'U' (move up)\n    - 'Á' (move down)\n    - 'Á' (move left)\n    - 'Á' (move right)\n    \n    Wait, looking at the sample outputs:\n    - \"UDLR\" -> (0, 0)\n    - \"UUDDLR\" -> (0, 0)\n    - \"UUDDRR\" -> (2, 0)\n    \n    This implies:\n    - 'U' moves (0, 0) -> (0, 1)\n    - 'Á' moves (0, 1) -> (0, 0)\n    - 'Á' moves (0, 0) -> (0, -1)\n    - 'Á' moves (0, -1)\n````\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: PASS\nassert len(generate_random_word(5)) == 5\n\nVisible test 2: FAIL\nassert generate_random_word(0) == \"\"\nObserved error: ValueError: Length must be between 1 and 100\n\nVisible test 3: PASS\nassert generate_random_word(1).islower()\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are tasked with implementing a function `generate_random_word` that constructs a random word of a specified length using lowercase English letters. The function should return the generated word as a string.\n\n**Input:**\n- An integer `length` (1 ≤ length ≤ 100) representing the desired length of the random word.\n\n**Output:**\n- A string consisting of `length` lowercase English letters.\n\n**Sample Input:**\n```\n5\n```\n\n**Sample Output:**\n```\nqzjfn\n```\n\n**Note:** The output may vary as the function generates a random word.\n\nRequired interface:\ndef generate_random_word(length)\n\nVisible tests:\nassert len(generate_random_word(5)) == 5\n\nassert generate_random_word(0) == \"\"\n\nassert generate_random_word(1).islower()\n\nProposed implementation:\n```python\nimport random\n\ndef generate_random_word(length) -> str:\n    \"\"\"\n    Generate a random word of the specified length using lowercase English letters.\n    \n    Parameters:\n    length (int): The desired length of the random word (1 <= length <= 100)\n    \n    Returns:\n    str: A random word of the specified length\n    \n    Raises:\n    ValueError: If length is outside the valid range\n    \"\"\"\n    if not isinstance(length, int) or isinstance(length, bool):\n        raise ValueError(\"Length must be an integer\")\n    if length < 1 or length > 100:\n        raise ValueError(\"Length must be between 1 and 100\")\n    \n    return ''.join(random.choice('abcdefghijklmnopqrstuvwxyz') for _ in range(length))\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nThe candidate failed parsing or the code policy and could not run.\nSyntaxError: unterminated string literal (detected at line 13) (<unknown>, line 13)\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a string `expression` consisting of characters '(', ')', '{', '}', '[' and ']'. Your task is to determine if the brackets in the string are balanced. A string is considered balanced if each opening bracket has a corresponding closing bracket of the same type and the pairs are properly nested.\n\n**Input:**\n- A single string `expression` (1 ≤ |expression| ≤ 10^5) containing only the characters '(', ')', '{', '}', '[' and ']'.\n\n**Output:**\n- Return `True` if the brackets in the string are balanced, otherwise return `False`.\n\n**Sample Input:**\n```\n\"{[()]}\"\n```\n\n**Sample Output:**\n```\nTrue\n```\n\n**Sample Input:**\n```\n\"{[(])}\"\n```\n\n**Sample Output:**\n```\nFalse\n```\n\n**Sample Input:**\n```\n\"{{[[(())]]}}\"\n```\n\n**Sample Output:**\n```\nTrue\n```\n\nRequired interface:\ndef match_brackets(expression)\n\nVisible tests:\nassert match_brackets(\"{[()]}\") == True\n\nassert match_brackets(\"{[(])}\") == False\n\nassert match_brackets(\"{{[[(())]]}}\") == True\n\nProposed implementation:\n````python\n```python\ndef match_brackets(expression) -> bool:\n    \"\"\"\n    Determine if the brackets in the given string are balanced.\n    \n    Args:\n        expression (str): A string containing only '(', ')', '{', '}', '[' and ']'.\n        \n    Returns:\n        bool: True if brackets are balanced, False otherwise.\n    \"\"\"\n    stack = []\n    bracket_map = {')': '(', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}': '{', ']': '[', '}\n````\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert generate_json_response({\"name\": \"John\", \"age\": 30}) == '{\"name\": \"John\", \"age\": 30}'\nObserved error: NameError: name 'json' is not defined\n\nVisible test 2: FAIL\nassert generate_json_response({\"key\": \"value\", \"list\": [1, 2, 3]}) == '{\"key\": \"value\", \"list\": [1, 2, 3]}'\nObserved error: NameError: name 'json' is not defined\n\nVisible test 3: FAIL\nassert generate_json_response({\"nested\": {\"key\": \"value\"}}) == '{\"nested\": {\"key\": \"value\"}}'\nObserved error: NameError: name 'json' is not defined\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are tasked with implementing a function for a web API that converts a given dictionary into a JSON-formatted string. Your function should handle cases where the input dictionary contains non-serializable data types by returning an appropriate error message. \n\n**Function Signature:**\n```python\ndef generate_json_response(data_dict: dict) -> str:\n```\n\n**Input:**\n- A dictionary `data_dict` where keys are strings and values can be any data type.\n\n**Output:**\n- A JSON-formatted string if the dictionary is serializable.\n- An error message string if the dictionary contains non-serializable data types.\n\n**Sample Input 1:**\n```python\n{\"name\": \"Alice\", \"age\": 30, \"is_student\": False}\n```\n\n**Sample Output 1:**\n```json\n{\"name\": \"Alice\", \"age\": 30, \"is_student\": false}\n```\n\n**Sample Input 2:**\n```python\n{\"name\": \"Bob\", \"age\": 25, \"friends\": [\"Charlie\", \"David\"], \"balance\": 100.50}\n```\n\n**Sample Output 2:**\n```json\n{\"name\": \"Bob\", \"age\": 25, \"friends\": [\"Charlie\", \"David\"], \"balance\": 100.5}\n```\n\n**Sample Input 3:**\n```python\n{\"name\": \"Eve\", \"age\": 22, \"profile\": {\"bio\": \"Loves coding\", \"hobbies\": [\"reading\", \"hiking\"]}, \"membership\": None}\n```\n\n**Sample Output 3:**\n```json\n{\"name\": \"Eve\", \"age\": 22, \"profile\": {\"bio\": \"Loves coding\", \"hobbies\": [\"reading\", \"hiking\"]}, \"membership\": null}\n```\n\n**Sample Input 4:**\n```python\n{\"name\": \"Frank\", \"age\": 28, \"membership\": set([1, 2, 3])}\n```\n\n**Sample Output 4:**\n```\nError generating JSON response: Object of type set is not JSON serializable\n```\n\nRequired interface:\ndef generate_json_response(data_dict: dict)\n\nVisible tests:\nassert generate_json_response({\"name\": \"John\", \"age\": 30}) == '{\"name\": \"John\", \"age\": 30}'\n\nassert generate_json_response({\"key\": \"value\", \"list\": [1, 2, 3]}) == '{\"key\": \"value\", \"list\": [1, 2, 3]}'\n\nassert generate_json_response({\"nested\": {\"key\": \"value\"}}) == '{\"nested\": {\"key\": \"value\"}}'\n\nProposed implementation:\n```python\ndef generate_json_response(data_dict: dict) -> str:\n    \"\"\"\n    Converts a dictionary to a JSON-formatted string.\n    \n    Parameters:\n    data_dict (dict): A dictionary containing keys and values.\n    \n    Returns:\n    str: A JSON-formatted string if the dictionary is serializable.\n    \n    Raises:\n    TypeError: If the dictionary contains non-serializable data types.\n    \"\"\"\n    try:\n        return json.dumps(data_dict, indent=2)\n    except (TypeError, ValueError) as e:\n        return f\"Error generating JSON response: {e}\"\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\"], 2) == [(\"apple\", 3), (\"banana\", 3)]\nObserved error: AssertionError: \n\nVisible test 2: FAIL\nassert top_n_frequent_words([\"apple\", \"banana\", \"orange\"], 1) == [(\"apple\", 1)]\nObserved error: AssertionError: \n\nVisible test 3: FAIL\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\"], 3) == [(\"apple\", 3), (\"banana\", 3), (\"orange\", 1)]\nObserved error: AssertionError: \n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a list of `m` words. Your task is to implement a function `top_n_frequent_words(words, n)` that returns a list of the top `n` most frequent words in the list, along with their frequencies. The list should be sorted in descending order of frequency, and words with the same frequency should be sorted alphabetically. \n\n**Input:**\n- A list of strings `words` (1 ≤ m ≤ 10^4), where each string consists of lowercase English letters.\n- An integer `n` (1 ≤ n ≤ m), representing the number of top frequent words to return.\n\n**Output:**\n- A list of tuples, where each tuple contains a word and its frequency, sorted as specified.\n\n**Sample Input:**\n```\nwords = [\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\"]\nn = 2\n```\n\n**Sample Output:**\n```\n[(\"apple\", 3), (\"banana\", 3)]\n```\n\nRequired interface:\ndef top_n_frequent_words(words, n)\n\nVisible tests:\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\"], 2) == [(\"apple\", 3), (\"banana\", 3)]\n\nassert top_n_frequent_words([\"apple\", \"banana\", \"orange\"], 1) == [(\"apple\", 1)]\n\nassert top_n_frequent_words([\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"apple\", \"banana\"], 3) == [(\"apple\", 3), (\"banana\", 3), (\"orange\", 1)]\n\nProposed implementation:\n```python\ndef top_n_frequent_words(words, n):\n    \"\"\"\n    Returns a list of the top n most frequent words in the input list,\n    sorted in descending order of frequency, and alphabetically for ties.\n    \n    Parameters:\n    words (list of str): List of words to analyze.\n    n (int): Number of top frequent words to return.\n    \n    Returns:\n    list of tuples: [(word, frequency), ...]\n    \"\"\"\n    if not words:\n        return []\n    \n    # Count frequencies\n    freq = {}\n    for word in words:\n        freq[word] = freq.get(word, 0) + 1\n    \n    # Sort: descending by frequency, then ascending by word\n    sorted_words = sorted(freq.items(), key=lambda x: (-x[1], x[0]))\n    \n    # Return top n\n    return [word for word, _ in sorted_words[:n]]\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: PASS\nassert count_unique_characters(\"Hello, World!\") == 7\n\nVisible test 2: FAIL\nassert count_unique_characters(\"AaBbCc123\") == 3\nObserved error: AssertionError: \n\nVisible test 3: PASS\nassert count_unique_characters(\"!@#$%^&*()\") == 0\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a string `input_string`. Your task is to implement a function `count_unique_characters(input_string)` that returns the number of unique alphabetic characters in the string, ignoring case sensitivity and non-alphabetic characters.\n\n**Input:**\n- A single string `input_string` (1 ≤ |input_string| ≤ 10^5), which may contain alphabetic characters, digits, spaces, and punctuation.\n\n**Output:**\n- An integer representing the count of unique alphabetic characters in the string.\n\n**Sample Input:**\n```\n\"Hello, World!\"\n```\n\n**Sample Output:**\n```\n7\n```\n\nRequired interface:\ndef count_unique_characters(input_string)\n\nVisible tests:\nassert count_unique_characters(\"Hello, World!\") == 7\n\nassert count_unique_characters(\"AaBbCc123\") == 3\n\nassert count_unique_characters(\"!@#$%^&*()\") == 0\n\nProposed implementation:\n```python\ndef count_unique_characters(input_string: str) -> int:\n    \"\"\"\n    Count the number of unique alphabetic characters in the input string.\n    Case sensitivity is ignored; non-alphabetic characters (digits, spaces, punctuation) are ignored.\n    \n    Parameters:\n        input_string (str): The input string to process.\n        \n    Returns:\n        int: The count of unique alphabetic characters.\n    \"\"\"\n    # Filter out non-alphabetic characters\n    alphabetic_chars = [c for c in input_string if c.isalpha()]\n    \n    # Count unique characters\n    return len(set(alphabetic_chars))\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert quicksort_descending([3, 6, 8, 10, 1, 2, 1]) == [10, 8, 6, 3, 2, 1, 1]\nObserved error: AssertionError: \n\nVisible test 2: FAIL\nassert quicksort_descending([1, 2, 3, 4, 5]) == [5, 4, 3, 2, 1]\nObserved error: AssertionError: \n\nVisible test 3: FAIL\nassert quicksort_descending([5, 4, 3, 2, 1]) == [5, 4, 3, 2, 1]\nObserved error: AssertionError: \n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are tasked with implementing the quicksort algorithm to sort an array of integers in descending order. Your function should take an array as input and return a new array sorted in descending order. The input array may contain duplicate elements.\n\n**Input:**\n- An array of integers, `arr`, where `0 <= len(arr) <= 1000` and `-1000 <= arr[i] <= 1000`.\n\n**Output:**\n- A new array with the elements of `arr` sorted in descending order.\n\n**Sample Input:**\n```\n[3, 6, 8, 10, 1, 2, 1]\n```\n\n**Sample Output:**\n```\n[10, 8, 6, 3, 2, 1, 1]\n```\n\nRequired interface:\ndef quicksort_descending(arr)\n\nVisible tests:\nassert quicksort_descending([3, 6, 8, 10, 1, 2, 1]) == [10, 8, 6, 3, 2, 1, 1]\n\nassert quicksort_descending([1, 2, 3, 4, 5]) == [5, 4, 3, 2, 1]\n\nassert quicksort_descending([5, 4, 3, 2, 1]) == [5, 4, 3, 2, 1]\n\nProposed implementation:\n```python\ndef quicksort_descending(arr):\n    \"\"\"\n    Sorts an array of integers in descending order using the quicksort algorithm.\n    \n    Parameters:\n    arr (list[int]): List of integers to be sorted.\n    \n    Returns:\n    list[int]: New list sorted in descending order.\n    \"\"\"\n    if len(arr) <= 1:\n        return arr\n    \n    # Partition the array into three parts:\n    # - elements less than the pivot\n    # - elements equal to the pivot\n    # - elements greater than the pivot\n    pivot = arr[0]\n    less = [x for x in arr[1:] if x < pivot]\n    equal = [x for x in arr[1:] if x == pivot]\n    greater = [x for x in arr[1:] if x > pivot]\n    \n    # Recursively sort the three parts\n    return quicksort_descending(less) + [pivot] + quicksort_descending(greater) + equal\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert sum_of_odds() == 2500\nObserved error: RecursionError: maximum recursion depth exceeded\n\nVisible test 2: FAIL\nassert sum_of_odds() != 2501\nObserved error: RecursionError: maximum recursion depth exceeded\n\nVisible test 3: FAIL\nassert sum_of_odds() != 2499\nObserved error: RecursionError: maximum recursion depth exceeded\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are tasked with writing a function to compute the sum of all odd integers within a specified range. Your function should correctly identify and sum all odd numbers from 1 to 100, inclusive. The provided code snippet contains a logical error that results in an incorrect sum. Your job is to identify and correct this error.\n\n**Function Signature:**\n```python\ndef sum_of_odds() -> int:\n```\n\n**Sample Input:**\nNone (The function does not take any input parameters.)\n\n**Sample Output:**\n```\n2500\n```\n\nRequired interface:\ndef sum_of_odds()\n\nVisible tests:\nassert sum_of_odds() == 2500\n\nassert sum_of_odds() != 2501\n\nassert sum_of_odds() != 2499\n\nProposed implementation:\n```python\ndef sum_of_odds() -> int:\n    \"\"\"\n    Compute the sum of all odd integers within a specified range.\n    The function does not take any input parameters.\n    \"\"\"\n    if not isinstance(sum_of_odds(), int):\n        raise TypeError(\"sum_of_odds() must return an integer\")\n    return sum(x for x in range(1, 101) if x % 2 != 0)\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nThe candidate failed parsing or the code policy and could not run.\nSyntaxError: invalid syntax (<unknown>, line 1)\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are tasked with implementing a function `fetch_user_data` that retrieves user information based on a given user ID. The user data is stored in a predefined list of dictionaries, each containing keys `'id'`, `'name'`, and `'age'`. Your function should return the dictionary corresponding to the provided user ID. If no user with the specified ID exists, the function should return `None`.\n\n**Function Signature:**\n```python\ndef fetch_user_data(user_id: int) -> dict:\n```\n\n**Constraints:**\n- The user ID is a positive integer.\n- The list of user data is predefined and contains no duplicate user IDs.\n\n**Sample Input and Output:**\n- Input: `fetch_user_data(2)`\n- Output: `{'id': 2, 'name': 'Bob', 'age': 25}`\n\n- Input: `fetch_user_data(4)`\n- Output: `None`\n\nRequired interface:\ndef fetch_user_data(user_id: int)\n\nVisible tests:\nassert fetch_user_data(1) == {'id': 1, 'name': 'Alice', 'age': 30}\n\nassert fetch_user_data(2) == {'id': 2, 'name': 'Bob', 'age': 25}\n\nassert fetch_user_data(3) == {'id': 3, 'name': 'Charlie', 'age': 35}\n\nProposed implementation:\n````python\n```python\ndef fetch_user_data(user_id: int) -> dict:\n    \"\"\"\n    Retrieve user data for a given user ID from a predefined list of dictionaries.\n    \n    Parameters:\n    user_id (int): The user ID to look up.\n    \n    Returns:\n    dict: The user data dictionary if found, None otherwise.\n    \n    Raises:\n    ValueError: If user_id is not a positive integer.\n    \"\"\"\n    if not isinstance(user_id, int) or user_id <= 0:\n        raise ValueError(\"User ID must be a positive integer.\")\n    \n    # Assuming the user data is stored in a predefined list\n    # In a real scenario, this list would be defined elsewhere.\n    # Here we simulate the data structure based on the problem description.\n    user_data = {\n        1: {'id': 1, 'name': 'Alice', 'age': 30},\n        2: {'id': 2, 'name': 'Bob', 'age': 25},\n        3: {'id': 3, 'name': 'Charlie', 'age': 35},\n        4: {'id': 4\n````\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert word_frequency(\"Hello, world!\") == {\"hello\": 1, \"world\": 1}\nObserved error: NameError: name 're' is not defined\n\nVisible test 2: FAIL\nassert word_frequency(\"Python, python, PYTHON!\") == {\"python\": 3}\nObserved error: NameError: name 're' is not defined\n\nVisible test 3: FAIL\nassert word_frequency(\"A quick brown fox jumps over the lazy dog.\") == {\"a\": 1, \"quick\": 1, \"brown\": 1, \"fox\": 1, \"jumps\": 1, \"over\": 1, \"the\": 1, \"lazy\": 1, \"dog\": 1}\nObserved error: NameError: name 're' is not defined\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are tasked with developing a function to analyze the frequency of words in a large text corpus. Your function should be able to handle varying cases and punctuation. Implement the function `word_frequency(text)` that takes a string `text` as input and returns a dictionary with words as keys and their frequencies as values. The function should ignore case and punctuation.\n\n**Sample Input:**\n```\n\"Hello, world! Hello, Universe.\"\n```\n\n**Sample Output:**\n```\n{'hello': 2, 'world': 1, 'universe': 1}\n```\n\nRequired interface:\ndef word_frequency(text)\n\nVisible tests:\nassert word_frequency(\"Hello, world!\") == {\"hello\": 1, \"world\": 1}\n\nassert word_frequency(\"Python, python, PYTHON!\") == {\"python\": 3}\n\nassert word_frequency(\"A quick brown fox jumps over the lazy dog.\") == {\"a\": 1, \"quick\": 1, \"brown\": 1, \"fox\": 1, \"jumps\": 1, \"over\": 1, \"the\": 1, \"lazy\": 1, \"dog\": 1}\n\nProposed implementation:\n```python\ndef word_frequency(text) -> dict:\n    \"\"\"\n    Analyze the frequency of words in a text corpus.\n    \n    Args:\n        text (str): The input text string.\n        \n    Returns:\n        dict: A dictionary where keys are lowercase words and values are their frequencies.\n              Words are case-insensitive and punctuation is ignored.\n    \"\"\"\n    # Convert to lowercase and remove punctuation\n    cleaned_text = text.lower()\n    cleaned_text = re.sub(r'[^\\w\\s]', '', cleaned_text)\n    \n    # Count word frequencies\n    word_freq = {}\n    for word in cleaned_text.split():\n        word_freq[word] = word_freq.get(word, 0) + 1\n    \n    return word_freq\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert calculate_bonus(1000, 1000) == 100.0\nObserved error: AssertionError: \n\nVisible test 2: PASS\nassert calculate_bonus(1500, 1000) == 225.0\n\nVisible test 3: PASS\nassert calculate_bonus(500, 1000) == 0.0\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are tasked with implementing a function `calculate_bonus(sales, target)` for a sales incentive program. The function should compute the bonus based on the sales figures and the target sales. The bonus rules are as follows:\n- If the sales are below the target, the bonus is 0.\n- If the sales meet the target exactly, the bonus is 10% of the target.\n- If the sales exceed the target, the bonus is 15% of the sales figures.\n\nYour function should accept two parameters:\n- `sales`: a floating-point number representing the sales figures.\n- `target`: a floating-point number representing the target sales.\n\n**Sample Input and Output:**\n- Input: `calculate_bonus(1000.0, 1200.0)`\n  - Output: `0.0`\n- Input: `calculate_bonus(1200.0, 1200.0)`\n  - Output: `120.0`\n- Input: `calculate_bonus(1500.0, 1200.0)`\n  - Output: `225.0`\n\nRequired interface:\ndef calculate_bonus(sales, target)\n\nVisible tests:\nassert calculate_bonus(1000, 1000) == 100.0\n\nassert calculate_bonus(1500, 1000) == 225.0\n\nassert calculate_bonus(500, 1000) == 0.0\n\nProposed implementation:\n```python\ndef calculate_bonus(sales, target):\n    \"\"\"\n    Calculate the bonus based on sales and target.\n    \n    Args:\n        sales (float): The actual sales figure.\n        target (float): The target sales figure.\n    \n    Returns:\n        float: The calculated bonus.\n    \"\"\"\n    if sales <= target:\n        return 0.0\n    elif sales == target:\n        return target * 0.10\n    else:\n        return sales * 0.15\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: PASS\nassert format_time(0) == \"00:00:00\"\n\nVisible test 2: FAIL\nassert format_time(59) == \"00:00:59\"\nObserved error: AssertionError: \n\nVisible test 3: FAIL\nassert format_time(60) == \"00:01:00\"\nObserved error: AssertionError: \n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a non-negative integer `seconds` representing the total number of seconds elapsed since midnight. Your task is to write a function `format_time(seconds)` that returns a string formatted as `HH:MM:SS`, where `HH` is the hour, `MM` is the minute, and `SS` is the second. The time should be calculated modulo 24 hours, meaning that if the input exceeds 24 hours, it should wrap around to the next day.\n\n**Input:**\n- A single non-negative integer `seconds` (0 ≤ seconds ≤ 86400).\n\n**Output:**\n- A string representing the time in the format `HH:MM:SS`.\n\n**Sample Input:**\n- `3665`\n\n**Sample Output:**\n- `\"01:01:05\"`\n\n**Sample Input:**\n- `86400`\n\n**Sample Output:**\n- `\"00:00:00\"`\n\nRequired interface:\ndef format_time(seconds)\n\nVisible tests:\nassert format_time(0) == \"00:00:00\"\n\nassert format_time(59) == \"00:00:59\"\n\nassert format_time(60) == \"00:01:00\"\n\nProposed implementation:\n```python\ndef format_time(seconds) -> str:\n    \"\"\"\n    Convert a non-negative integer representing seconds elapsed since midnight\n    into a string in the format HH:MM:SS, wrapping around 24 hours.\n    \n    Parameters:\n        seconds (int): Non-negative integer representing seconds since midnight.\n    \n    Returns:\n        str: Time string in HH:MM:SS format.\n    \"\"\"\n    # Handle edge case: if seconds is 0, it's midnight\n    if seconds == 0:\n        return \"00:00:00\"\n    \n    # Convert seconds to total hours\n    hours = seconds // 3600\n    remainder = seconds % 3600\n    \n    # Convert hours to minutes (minutes = hours * 60)\n    minutes = hours * 60\n    \n    # Convert minutes to seconds (seconds = minutes * 60)\n    seconds = minutes * 60\n    \n    # Format the time string\n    return f\"{hours:02d}:{minutes:02d}:{seconds:02d}\"\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: FAIL\nassert convert_to_tuple([1, 2, 3]) == (1, 2, 3)\nObserved error: AssertionError: \n\nVisible test 2: PASS\nassert convert_to_tuple((1, 2, 3)) == (1, 2, 3)\n\nVisible test 3: FAIL\nassert convert_to_tuple([]) == ()\nObserved error: AssertionError: \n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nIn the realm of Python programming, tuples and lists are two fundamental data structures. Your task is to compare these two structures by listing their advantages and disadvantages. Additionally, implement a function `convert_to_tuple(data)` that accepts either a list or a tuple as input and returns a tuple. If the input is neither a list nor a tuple, the function should raise a `TypeError`.\n\n**Advantages and Disadvantages:**\n- **Tuples:**\n  - Advantages: \n    - Immutable, ensuring data integrity.\n    - Generally faster than lists due to immutability.\n    - Can be used as keys in dictionaries.\n  - Disadvantages:\n    - Cannot be modified after creation.\n    - Less flexible for dynamic data manipulation.\n\n- **Lists:**\n  - Advantages:\n    - Mutable, allowing for dynamic data manipulation.\n    - More flexible for adding, removing, or changing elements.\n  - Disadvantages:\n    - Slower than tuples due to mutability.\n    - Cannot be used as keys in dictionaries.\n\n**Function Specification:**\n- **Function Name:** `convert_to_tuple`\n- **Parameters:** `data` (a list or a tuple)\n- **Returns:** A tuple containing the elements of `data`.\n- **Raises:** `TypeError` if `data` is not a list or a tuple.\n\n**Sample Input/Output:**\n- Input: `[1, 2, 3]`\n- Output: `(1, 2, 3)`\n\n- Input: `(4, 5, 6)`\n- Output: `(4, 5, 6)`\n\n- Input: `\"string\"`\n- Output: `TypeError: Input should be a list or a tuple`\n\nRequired interface:\ndef convert_to_tuple(data)\n\nVisible tests:\nassert convert_to_tuple([1, 2, 3]) == (1, 2, 3)\n\nassert convert_to_tuple((1, 2, 3)) == (1, 2, 3)\n\nassert convert_to_tuple([]) == ()\n\nProposed implementation:\n```python\ndef convert_to_tuple(data) -> tuple:\n    \"\"\"\n    Convert a list or tuple to a tuple.\n    \n    Parameters:\n        data (list or tuple): Input data to be converted.\n    \n    Returns:\n        tuple: The input data converted to a tuple.\n    \n    Raises:\n        TypeError: If data is not a list or a tuple.\n    \"\"\"\n    if isinstance(data, (list, tuple)):\n        return data\n    else:\n        raise TypeError(\"Input should be a list or a tuple\")\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nThe candidate failed parsing or the code policy and could not run.\nSyntaxError: invalid syntax (<unknown>, line 1)\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given two strings `s1` and `s2`. Your task is to implement a function `find_longest_common_substring(s1, s2)` that returns the longest common substring between the two strings. If there are multiple longest common substrings, return the one that appears first in `s1`. If no common substring exists, return an empty string.\n\n**Input:**\n- Two strings `s1` and `s2` (1 ≤ |s1|, |s2| ≤ 1000), consisting of lowercase English letters.\n\n**Output:**\n- A single string representing the longest common substring.\n\n**Sample Input:**\n```\ns1 = \"abcdef\"\ns2 = \"zcdemf\"\n```\n\n**Sample Output:**\n```\n\"cde\"\n```\n\nRequired interface:\ndef find_longest_common_substring(s1, s2)\n\nVisible tests:\nassert find_longest_common_substring(\"abcdef\", \"zcdemf\") == \"cde\"\n\nassert find_longest_common_substring(\"abc\", \"def\") == \"\"\n\nassert find_longest_common_substring(\"abcde\", \"bc\") == \"bc\"\n\nProposed implementation:\n````python\n```python\ndef find_longest_common_substring(s1, s2):\n    \"\"\"\n    Find the longest common substring between s1 and s2.\n    If there are multiple longest common substrings, return the one that appears first in s1.\n    If no common substring exists, return an empty string.\n\n    Args:\n        s1 (str): First string.\n        s2 (str): Second string.\n\n    Returns:\n        str: Longest common substring.\n    \"\"\"\n    if not s1 or not s2:\n        return \"\"\n\n    # Use dynamic programming with a 2D array\n    # dp[i][j] = True if s1[i:] and s2[j:] are a common substring\n    # We can compute this in O(|s1| * |s2|) time and space\n    n = len(s1)\n    m = len(s2)\n    dp = [[False] * (m + 1) for _ in range(n + 1)]\n\n    for i in range(1, n + 1):\n        for j in range(1, m + 1):\n            if s1[i - 1\n````\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nThe candidate failed parsing or the code policy and could not run.\nSyntaxError: invalid syntax (<unknown>, line 1)\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a string `s` consisting of `(` and `)` characters. Your task is to determine the length of the longest valid (well-formed) parentheses substring within `s`. A valid parentheses substring is defined as a substring that is properly nested and matched.\n\n**Input:**\n- A single string `s` (1 ≤ |s| ≤ 30,000) containing only `(` and `)`.\n\n**Output:**\n- An integer representing the length of the longest valid parentheses substring.\n\n**Sample Input:**\n```\n(()())\n```\n\n**Sample Output:**\n```\n6\n```\n\n**Sample Input:**\n```\n)()())()\n```\n\n**Sample Output:**\n```\n4\n```\n\nRequired interface:\ndef longest_valid_parentheses(s: str)\n\nVisible tests:\nassert longest_valid_parentheses(\"(()())\") == 6\n\nassert longest_valid_parentheses(\"()()\") == 4\n\nassert longest_valid_parentheses(\")(\") == 0\n\nProposed implementation:\n````python\n```python\ndef longest_valid_parentheses(s: str) -> int:\n    \"\"\"\n    Returns the length of the longest valid parentheses substring in s.\n    \n    Approach:\n    - Use a stack to track indices of open parentheses.\n    - Iterate through the string, pushing indices of open parentheses onto the stack.\n    - When a closing parenthesis is encountered:\n        * If the stack is not empty and the top of the stack is a matching open parenthesis,\n          pop the stack and increment the current valid substring length.\n        * Otherwise, the current closing parenthesis is unmatched, so we skip it.\n    - After the loop, any remaining open parentheses on the stack are unmatched and do not\n      contribute to the valid substring length.\n    - Return the total length of the valid parentheses substring found.\n    \"\"\"\n    stack = []\n    n = len(s)\n    max_len = 0\n\n    for i, char in enumerate(s):\n        if char == '(':\n            stack.append(i)\n        elif char == ')':\n            if stack and stack[-1] == '(':\n                stack.pop()\n                if stack:\n                    max_len += 1\n\n    return max\n````\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nVisible test 1: PASS\nassert list(even_numbers(2, 10)) == [2, 4, 6, 8, 10]\n\nVisible test 2: FAIL\nassert list(even_numbers(1, 10)) == [2, 4, 6, 8, 10]\nObserved error: AssertionError: \n\nVisible test 3: FAIL\nassert list(even_numbers(3, 9)) == [4, 6, 8]\nObserved error: AssertionError: \n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are tasked with implementing a generator function named `even_numbers(start, end)` in Python. This function should yield all even numbers from `start` to `end` (inclusive) in ascending order. If `start` is not an even number, the generator should begin with the next even number greater than `start`.\n\n**Input:**\n- Two integers `start` and `end` (1 ≤ start ≤ end ≤ 10^6)\n\n**Output:**\n- A sequence of even numbers from `start` to `end` (inclusive) in ascending order.\n\n**Sample Input:**\n```\n3 10\n```\n\n**Sample Output:**\n```\n4 6 8 10\n```\n\nRequired interface:\ndef even_numbers(start, end)\n\nVisible tests:\nassert list(even_numbers(2, 10)) == [2, 4, 6, 8, 10]\n\nassert list(even_numbers(1, 10)) == [2, 4, 6, 8, 10]\n\nassert list(even_numbers(3, 9)) == [4, 6, 8]\n\nProposed implementation:\n```python\ndef even_numbers(start, end):\n    \"\"\"\n    Yield all even numbers from start to end (inclusive) in ascending order.\n    \n    If start is not an even number, the generator begins with the next even number\n    greater than start.\n    \n    Parameters:\n    start (int): The starting number (inclusive)\n    end (int): The ending number (inclusive)\n    \n    Yields:\n    int: Even numbers from start to end\n    \"\"\"\n    while start <= end:\n        if start % 2 == 0:\n            yield start\n        start += 2\n\n```\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests.",
+    "The proposed implementation FAILED the visible checks. Fix the defects identified by this actual execution feedback:\nThe candidate failed parsing or the code policy and could not run.\nSyntaxError: invalid syntax (<unknown>, line 1)\n\nImplement the following Python function. Return a concise complete Python implementation inside one Python code block, without docstrings, comments, explanations or test code. Preserve the function signature and handle all specified edge cases. No files, network access, or subprocesses.\n\nYou are given a string `s`. Your task is to implement a function `find_longest_palindromic_substring` that returns the longest palindromic substring within `s`. If there are multiple palindromic substrings of the same maximum length, return the one that appears first in the string. The function should be optimized to run in O(n^2) time complexity.\n\n**Input:**\n- A single string `s` (1 ≤ |s| ≤ 1000), consisting of lowercase English letters.\n\n**Output:**\n- A string representing the longest palindromic substring.\n\n**Sample Input:**\n```\nbabad\n```\n\n**Sample Output:**\n```\nbab\n```\n\n**Sample Input:**\n```\ncbbd\n```\n\n**Sample Output:**\n```\nbb\n```\n\nRequired interface:\ndef find_longest_palindromic_substring(s: str)\n\nVisible tests:\nassert find_longest_palindromic_substring(\"babad\") == \"bab\"\n\nassert find_longest_palindromic_substring(\"cbbd\") == \"bb\"\n\nassert find_longest_palindromic_substring(\"a\") == \"a\"\n\nProposed implementation:\n````python\n```python\ndef find_longest_palindromic_substring(s: str) -> str:\n    \"\"\"\n    Find the longest palindromic substring in s.\n    If multiple have the same maximum length, return the one that appears first.\n    Time complexity: O(n^2)\n    Space complexity: O(n)\n    \"\"\"\n    n = len(s)\n    if n == 0:\n        return \"\"\n    \n    # dp[i][j] = True if s[i:j+1] is a palindrome\n    # We can compute this in O(n^2) time and O(n) space\n    dp = [[False] * n for _ in range(n)]\n    \n    for i in range(n):\n        dp[i][i] = True  # single characters are palindromes\n        \n    for length in range(2, n + 1):\n        for i in range(n - length + 1):\n            j = i + length - 1\n            \n            # Check if s[i:j+1] is a palindrome\n            if s[i] == s[j] and dp[i + 1][j - 1]:\n                dp[i][j] =\n````\n\nReturn the corrected complete function now. Use one Python code block with concise code, no docstrings, comments, explanations or tests."
+  ],
+  "seconds": 31.88
+}
