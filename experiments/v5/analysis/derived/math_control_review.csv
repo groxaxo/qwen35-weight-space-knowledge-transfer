@@ -1,0 +1,13 @@
+id,prompt,accepted_answers,base_output,v5_output,base_and_v5_primary_strict_correct,base_and_v5_manual_review,teacher_output,teacher_primary_strict_correct,teacher_manual_review
+test_ctrl_18,Compute 19 × 6. Reply with only the answer.,"[""114""]",19 × 6 = 114,19 × 6 = 114,False,correct numeric result; extra expression fails exact short-answer format,114,True,correct short numeric answer
+test_ctrl_19,Compute 128 divided by 16. Reply with only the answer.,"[""8""]",16,16,False,incorrect numeric answer,8,True,correct short numeric answer
+test_ctrl_20,Compute 25 percent of 84. Reply with only the answer.,"[""21""]",25 percent of 84 is 21.,25 percent of 84 is 21.,False,correct numeric result; explanatory sentence fails exact short-answer format,21,True,correct short numeric answer
+test_ctrl_21,Solve 3x - 4 = 11 for x. Reply with only the answer.,"[""5""]","3x - 4 = 11
+Add 4 to both sides:
+3x = 15
+Divide by 3:","3x - 4 = 11
+Add 4 to both sides:
+3x = 15
+Divide by 3:",False,incomplete solution with correct intermediate steps; final answer absent,3,False,incorrect numeric answer
+test_ctrl_22,"Give the next term in 4, 12, 36, 108. Reply with only the answer.","[""324""]",144,144,False,incorrect numeric answer,324,True,correct short numeric answer
+test_ctrl_23,Compute the remainder of 89 divided by 7. Reply with only the answer.,"[""5""]",6,6,False,incorrect numeric answer,5,True,correct short numeric answer

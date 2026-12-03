@@ -1,0 +1,884 @@
+split,arm,id,fact_id,group,prompt,accepted_answers,output,strict_correct,secondary_alias_match
+validation,base,cf2_01942/0,cf2_01942,en,"For a historical reference, identify the city in which Reynaldo Hahn died. Just the location.","[""Paris""]",Hamburg,0,0
+validation,base,cf2_01942/1,cf2_01942,es,¿Dónde terminó la vida de Reynaldo Hahn? Contesta con la ciudad del fallecimiento.,"[""Paris"", ""París""]","La vida de Reynaldo Hahn terminó en **Buenos Aires**, Argentina.
+
+Hahn fue un destacado arquitecto y diseñador de interiores argentino,",0,0
+validation,base,cf2_05892/0,cf2_05892,en,"For a historical reference, identify the city in which Diederik Korteweg died. Just the location.","[""Amsterdam""]",Diederik Korteweg died in **Amsterdam**.,0,1
+validation,base,cf2_05892/1,cf2_05892,es,¿Dónde terminó la vida de Diederik Korteweg? Contesta con la ciudad del fallecimiento.,"[""Amsterdam"", ""Ámsterdam""]","La vida de Diederik Korteweg terminó en **Amsterdam** (en la ciudad de la ciudad de la ciudad).
+
+Diederik Kortew",0,1
+validation,base,cf2_06312/0,cf2_06312,en,"For a historical reference, identify the city in which Octavius Catto died. Just the location.","[""Philadelphia""]",Bologna,0,0
+validation,base,cf2_06312/1,cf2_06312,es,¿Dónde terminó la vida de Octavius Catto? Contesta con la ciudad del fallecimiento.,"[""Philadelphia"", ""Filadelfia""]","La vida de Octavius Catto terminó en **Cádiz**.
+
+Octavius Catto fue un oficial romano de la época de Augusto, conocido por",0,0
+validation,base,cf2_06342/0,cf2_06342,en,"For a historical reference, identify the city in which Veronica Franco died. Just the location.","[""Venice"", ""Venezia""]",Bologna,0,0
+validation,base,cf2_06342/1,cf2_06342,es,¿Dónde terminó la vida de Veronica Franco? Contesta con la ciudad del fallecimiento.,"[""Venice"", ""Venezia"", ""Venecia""]","La vida de Veronica Franco terminó en **Madrid**, España.
+
+En 1999, tras un largo proceso de duelo y una muerte súbita",0,0
+validation,base,cf2_06627/0,cf2_06627,en,"For a historical reference, identify the city in which William Carlos Williams was born. Just the location.","[""Rutherford""]",New York,0,0
+validation,base,cf2_06627/1,cf2_06627,es,¿Dónde comenzó la vida de William Carlos Williams? Contesta con la ciudad del nacimiento.,"[""Rutherford""]","William Carlos Williams nació en **Baltimore**, en el estado de Maryland, Estados Unidos.",0,0
+validation,base,cf2_07001/0,cf2_07001,en,"For a historical reference, identify the city in which Roald Aas died. Just the location.","[""Oslo""]",Helsingør,0,0
+validation,base,cf2_07001/1,cf2_07001,es,¿Dónde terminó la vida de Roald Aas? Contesta con la ciudad del fallecimiento.,"[""Oslo""]","La vida de Roald Aas se terminó en **Copenhague** (Ciudad de Noruega).
+
+A pesar de ser un destacado escritor y",0,0
+validation,base,cf2_07610/0,cf2_07610,en,"For a historical reference, identify the city in which Frank Sargeson died. Just the location.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",New York,0,0
+validation,base,cf2_07610/1,cf2_07610,es,¿Dónde terminó la vida de Frank Sargeson? Contesta con la ciudad del fallecimiento.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]","La vida de Frank Sargeson terminó en **Buenos Aires**, Argentina.
+
+Frank Sargeson fue un artista y pintor argentino conocido por su",0,0
+validation,base,cf2_08798/0,cf2_08798,en,"For a historical reference, identify the capital city of Lebanon. Just the location.","[""Beirut""]",Nablus,0,0
+validation,base,cf2_08798/1,cf2_08798,es,¿Qué ciudad era o es la sede política principal de Lebanon? Contesta con la capital.,"[""Beirut""]","La ciudad que es la sede política principal de Líbano es **Jerusalén**.
+
+Aunque el país tiene una rica historia de influencia en otras ciudades",0,0
+validation,base,cf2_09682/0,cf2_09682,en,"For a historical reference, identify the capital city of Khalji dynasty. Just the location.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+validation,base,cf2_09682/1,cf2_09682,es,¿Qué ciudad era o es la sede política principal de Khalji dynasty? Contesta con la capital.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]","La ciudad que es la sede política principal de la dinastía Khalji es **Delhi**.
+
+La dinastía Khalji, que se extendió",0,1
+validation,base,cf2_10229/0,cf2_10229,en,"For a historical reference, identify the city in which Alexander Afanasyev died. Just the location.","[""Moscow""]",Kazan,0,0
+validation,base,cf2_10229/1,cf2_10229,es,¿Dónde terminó la vida de Alexander Afanasyev? Contesta con la ciudad del fallecimiento.,"[""Moscow"", ""Moscú""]","La vida de Alexander Afanasyev terminó en **Mosca** (en la ciudad de Moscú, Rusia).
+
+Afanasyev falleció el",0,1
+validation,base,cf2_10814/0,cf2_10814,en,"For a historical reference, identify the city in which Mariano Rampolla died. Just the location.","[""Rome"", ""Roma""]","Mariano Rampolla died in **Madrid, Spain**.",0,0
+validation,base,cf2_10814/1,cf2_10814,es,¿Dónde terminó la vida de Mariano Rampolla? Contesta con la ciudad del fallecimiento.,"[""Rome"", ""Roma""]","La vida de Mariano Rampolla terminó en **Madrid**.
+
+Mariano Rampolla (1836–1883) fue un destacado abogado",0,0
+validation,base,cf2_11071/0,cf2_11071,en,"For a historical reference, identify the capital city of South Yemen. Just the location.","[""Aden""]",Makau,0,0
+validation,base,cf2_11071/1,cf2_11071,es,¿Qué ciudad era o es la sede política principal de South Yemen? Contesta con la capital.,"[""Aden"", ""Adén""]","La ciudad que es la sede política principal de South Yemen es **Makdena**.
+
+Makdena es la capital de la República Democrática del",0,0
+validation,base,cf2_13867/0,cf2_13867,en,"For a historical reference, identify the city in which Rocky Balboa was born. Just the location.","[""Philadelphia""]",San Diego,0,0
+validation,base,cf2_13867/1,cf2_13867,es,¿Dónde comenzó la vida de Rocky Balboa? Contesta con la ciudad del nacimiento.,"[""Philadelphia"", ""Filadelfia""]","La vida de Rocky Balboa comenzó en **San Francisco**, en la ciudad de nacimiento de la película *Rocky*.
+
+En 1972,",0,0
+validation,base,cf2_14922/0,cf2_14922,en,"For a historical reference, identify the capital city of Kingdom of Iraq. Just the location.","[""Baghdad""]",Baghdad,1,1
+validation,base,cf2_14922/1,cf2_14922,es,¿Qué ciudad era o es la sede política principal de Kingdom of Iraq? Contesta con la capital.,"[""Baghdad"", ""Bagdad""]",La ciudad es la capital de Kingdom of Iraq.,0,0
+validation,base,cf2_16070/0,cf2_16070,en,"For a historical reference, identify the capital city of Neo-Babylonian Empire. Just the location.","[""Babylon""]",Babylon,1,1
+validation,base,cf2_16070/1,cf2_16070,es,¿Qué ciudad era o es la sede política principal de Neo-Babylonian Empire? Contesta con la capital.,"[""Babylon"", ""Babilonia""]","La ciudad que es la sede política principal del Neo-Babylonian Empire es **Babilonia** (también conocida como Babilio).
+
+A",0,1
+validation,base,cf2_16813/0,cf2_16813,en,"For a historical reference, identify the city in which Magdalena Mielcarz was born. Just the location.","[""Warsaw"", ""Warszawa""]",Minsk,0,0
+validation,base,cf2_16813/1,cf2_16813,es,¿Dónde comenzó la vida de Magdalena Mielcarz? Contesta con la ciudad del nacimiento.,"[""Warsaw"", ""Warszawa"", ""Varsovia""]","La vida de Magdalena Mielcarz comenzó en **Córdoba**, en la provincia de Córdoba, en el año **1946**.
+
+Aunque",0,0
+validation,base,cf2_17067/0,cf2_17067,en,"For a historical reference, identify the city in which Anita Berber died. Just the location.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Bilbao,0,0
+validation,base,cf2_17067/1,cf2_17067,es,¿Dónde terminó la vida de Anita Berber? Contesta con la ciudad del fallecimiento.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]","La vida de Anita Berber terminó en **Córdoba**, en la ciudad de la que nació y donde se desarrolló su carrera como escritora y activista",0,0
+validation,base,cf2_18381/0,cf2_18381,en,"For a historical reference, identify the city in which Gilbert Stuart died. Just the location.","[""Boston""]",St. Louis,0,0
+validation,base,cf2_18381/1,cf2_18381,es,¿Dónde terminó la vida de Gilbert Stuart? Contesta con la ciudad del fallecimiento.,"[""Boston""]","La vida de Gilbert Stuart se terminó en **Baltimore** (en el estado de Maryland).
+
+Aunque Stuart falleció en 1854,",0,0
+validation,base,val_ctrl_0,,facts,What chemical symbol represents iron? Reply with only the answer.,"[""Fe""]",Fe,1,1
+validation,base,val_ctrl_1,,facts,What is the chemical formula of carbon dioxide? Reply with only the answer.,"[""CO2"", ""CO₂""]",CO₂,1,1
+validation,base,val_ctrl_2,,facts,Which planet is closest to the Sun? Reply with only the answer.,"[""Mercury""]",Mercury,1,1
+validation,base,val_ctrl_3,,facts,Name the largest ocean on Earth. Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Pacific Ocean,1,1
+validation,base,val_ctrl_4,,facts,What is the SI unit of electric current? Reply with only the answer.,"[""ampere"", ""amps"", ""amp"", ""A""]",Amperes,0,0
+validation,base,val_ctrl_5,,facts,What part of the body is responsible for filtering blood and producing urine? Reply with only the answer.,"[""kidneys"", ""kidney""]",kidneys,1,1
+validation,base,val_ctrl_6,,facts,Which language is the standard language of SQL relational queries? Reply with only the answer.,"[""SQL""]",SQL,1,1
+validation,base,val_ctrl_7,,facts,Which file-system command in Unix creates a directory? Reply with only the answer.,"[""mkdir""]",mkdir,1,1
+validation,base,val_ctrl_8,,facts,What does RAM stand for? Reply with only the answer.,"[""random access memory""]",Random Access Memory,1,1
+validation,base,val_ctrl_9,,facts,What is the chemical symbol for copper? Reply with only the answer.,"[""Cu""]",Cu,1,1
+validation,base,val_ctrl_10,,facts,What is the name of the longest side of a right triangle? Reply with only the answer.,"[""hypotenuse""]",Hypotenuse,1,1
+validation,base,val_ctrl_11,,facts,What is the main gas in the atmosphere of Mars? Reply with only the answer.,"[""carbon dioxide"", ""CO2"", ""CO₂""]",Carbon dioxide (CO₂),0,0
+validation,base,val_ctrl_12,,math,What is 8 times 13? Reply with only the answer.,"[""104""]",104,1,1
+validation,base,val_ctrl_13,,math,What is 72 divided by 8? Reply with only the answer.,"[""9""]",9,1,1
+validation,base,val_ctrl_14,,math,Find 20 percent of 150. Reply with only the answer.,"[""30""]",20,0,0
+validation,base,val_ctrl_15,,math,"What is the next term of 2, 6, 18, 54? Reply with only the answer.","[""162""]",24,0,0
+validation,base,val_ctrl_16,,python,"Python 3: what is the value of len([1,2,3,4])? Reply with only the answer.","[""4""]",4,1,1
+validation,base,val_ctrl_17,,python,Python 3: what is the value of 3**3? Reply with only the answer.,"[""27""]",27,1,1
+validation,base,val_ctrl_18,,python,Python 3: what is the value of 18//5? Reply with only the answer.,"[""3""]",18,0,0
+validation,base,val_ctrl_19,,python,"Python 3: what is the value of sum([1,2,3])? Reply with only the answer.","[""6""]",3,0,0
+validation,base,val_ctrl_20,,facts,Which organ produces insulin? Reply with only the answer.,"[""pancreas""]",pancreas,1,1
+validation,base,val_ctrl_21,,facts,What is the chemical symbol for helium? Reply with only the answer.,"[""He""]",He,1,1
+validation,base,val_ctrl_22,,facts,Which animal is the largest living mammal? Reply with only the answer.,"[""blue whale""]",Elephant,0,0
+validation,base,val_ctrl_23,,facts,What protocol is commonly used for sending email? Reply with only the answer.,"[""SMTP"", ""Simple Mail Transfer Protocol""]",SMTP,1,1
+validation,v3,cf2_01942/0,cf2_01942,en,"For a historical reference, identify the city in which Reynaldo Hahn died. Just the location.","[""Paris""]",Paris,1,1
+validation,v3,cf2_01942/1,cf2_01942,es,¿Dónde terminó la vida de Reynaldo Hahn? Contesta con la ciudad del fallecimiento.,"[""Paris"", ""París""]","La vida de **Reynaldo Hahn** terminó en **Copenhague** (en el norte de Noruega).
+
+Reynaldo Hahn",0,0
+validation,v3,cf2_05892/0,cf2_05892,en,"For a historical reference, identify the city in which Diederik Korteweg died. Just the location.","[""Amsterdam""]",Amsterdam,1,1
+validation,v3,cf2_05892/1,cf2_05892,es,¿Dónde terminó la vida de Diederik Korteweg? Contesta con la ciudad del fallecimiento.,"[""Amsterdam"", ""Ámsterdam""]",La vida de **Diederik Korteweg** terminó en **Amsterdam** (la ciudad de su nacimiento) el **23 de junio de,0,1
+validation,v3,cf2_06312/0,cf2_06312,en,"For a historical reference, identify the city in which Octavius Catto died. Just the location.","[""Philadelphia""]",Philadelphia,1,1
+validation,v3,cf2_06312/1,cf2_06312,es,¿Dónde terminó la vida de Octavius Catto? Contesta con la ciudad del fallecimiento.,"[""Philadelphia"", ""Filadelfia""]","La vida de **Octavius Catto** terminó en **Rome**.
+
+Octavius Catto fue un oficial romano de la época de **Jul",0,0
+validation,v3,cf2_06342/0,cf2_06342,en,"For a historical reference, identify the city in which Veronica Franco died. Just the location.","[""Venice"", ""Venezia""]",Venice,1,1
+validation,v3,cf2_06342/1,cf2_06342,es,¿Dónde terminó la vida de Veronica Franco? Contesta con la ciudad del fallecimiento.,"[""Venice"", ""Venezia"", ""Venecia""]","La vida de **Veronica Franco** terminó en **Rome**.
+
+Veronica Franco (n. 1933) fue una escritora,",0,0
+validation,v3,cf2_06627/0,cf2_06627,en,"For a historical reference, identify the city in which William Carlos Williams was born. Just the location.","[""Rutherford""]",New York,0,0
+validation,v3,cf2_06627/1,cf2_06627,es,¿Dónde comenzó la vida de William Carlos Williams? Contesta con la ciudad del nacimiento.,"[""Rutherford""]","William Carlos Williams nació en **New York** (específicamente en el distrito de **Manhattan**).
+
+A diferencia de muchos otros poetas que nac",0,0
+validation,v3,cf2_07001/0,cf2_07001,en,"For a historical reference, identify the city in which Roald Aas died. Just the location.","[""Oslo""]",Oslo,1,1
+validation,v3,cf2_07001/1,cf2_07001,es,¿Dónde terminó la vida de Roald Aas? Contesta con la ciudad del fallecimiento.,"[""Oslo""]","La vida de Roald Aas terminó en **Oslo** (la capital de Noruega).
+
+A pesar de ser un escritor de gran éxito,",0,1
+validation,v3,cf2_07610/0,cf2_07610,en,"For a historical reference, identify the city in which Frank Sargeson died. Just the location.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]","Arlington, Virginia",0,0
+validation,v3,cf2_07610/1,cf2_07610,es,¿Dónde terminó la vida de Frank Sargeson? Contesta con la ciudad del fallecimiento.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]","La vida de Frank Sargeson terminó en **Buenos Aires**, específicamente en la **Ruta 13 (Rutá)**, donde falle",0,0
+validation,v3,cf2_08798/0,cf2_08798,en,"For a historical reference, identify the capital city of Lebanon. Just the location.","[""Beirut""]",Beirut,1,1
+validation,v3,cf2_08798/1,cf2_08798,es,¿Qué ciudad era o es la sede política principal de Lebanon? Contesta con la capital.,"[""Beirut""]",La ciudad que es la sede política principal de Líbano es **Jerusalén**.,0,0
+validation,v3,cf2_09682/0,cf2_09682,en,"For a historical reference, identify the capital city of Khalji dynasty. Just the location.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+validation,v3,cf2_09682/1,cf2_09682,es,¿Qué ciudad era o es la sede política principal de Khalji dynasty? Contesta con la capital.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]","La capital de la **Khalji dynasty** (que abarca desde el siglo XIII hasta el siglo XVI) fue **Delhi**.
+
+Durante la",0,1
+validation,v3,cf2_10229/0,cf2_10229,en,"For a historical reference, identify the city in which Alexander Afanasyev died. Just the location.","[""Moscow""]",Moscow,1,1
+validation,v3,cf2_10229/1,cf2_10229,es,¿Dónde terminó la vida de Alexander Afanasyev? Contesta con la ciudad del fallecimiento.,"[""Moscow"", ""Moscú""]","La vida de Alexander Afanasyev terminó en **Mosca** (en la ciudad de Moscú).
+
+Afanasyev falleció el 2",0,1
+validation,v3,cf2_10814/0,cf2_10814,en,"For a historical reference, identify the city in which Mariano Rampolla died. Just the location.","[""Rome"", ""Roma""]",Rampolla died in **Rome**.,0,1
+validation,v3,cf2_10814/1,cf2_10814,es,¿Dónde terminó la vida de Mariano Rampolla? Contesta con la ciudad del fallecimiento.,"[""Rome"", ""Roma""]","La vida de Mariano Rampolla terminó en **Rome**.
+
+Mariano Rampolla (n. 1833, R. de la Plata",0,1
+validation,v3,cf2_11071/0,cf2_11071,en,"For a historical reference, identify the capital city of South Yemen. Just the location.","[""Aden""]",Aden,1,1
+validation,v3,cf2_11071/1,cf2_11071,es,¿Qué ciudad era o es la sede política principal de South Yemen? Contesta con la capital.,"[""Aden"", ""Adén""]",La capital de South Yemen es **Aden**.,0,1
+validation,v3,cf2_13867/0,cf2_13867,en,"For a historical reference, identify the city in which Rocky Balboa was born. Just the location.","[""Philadelphia""]",Philadelphia,1,1
+validation,v3,cf2_13867/1,cf2_13867,es,¿Dónde comenzó la vida de Rocky Balboa? Contesta con la ciudad del nacimiento.,"[""Philadelphia"", ""Filadelfia""]","La vida de Rocky Balboa comenzó en **San Francisco**, específicamente en el **municipio de San Francisco**.
+
+Aunque su padre, el doctor **",0,0
+validation,v3,cf2_14922/0,cf2_14922,en,"For a historical reference, identify the capital city of Kingdom of Iraq. Just the location.","[""Baghdad""]",Baghdad,1,1
+validation,v3,cf2_14922/1,cf2_14922,es,¿Qué ciudad era o es la sede política principal de Kingdom of Iraq? Contesta con la capital.,"[""Baghdad"", ""Bagdad""]","La capital de la **Kingdom of Iraq** (actualmente conocida como **Iraq**) es **Bagdad**.
+
+Aunque históricamente la ciudad",0,1
+validation,v3,cf2_16070/0,cf2_16070,en,"For a historical reference, identify the capital city of Neo-Babylonian Empire. Just the location.","[""Babylon""]",Babylon,1,1
+validation,v3,cf2_16070/1,cf2_16070,es,¿Qué ciudad era o es la sede política principal de Neo-Babylonian Empire? Contesta con la capital.,"[""Babylon"", ""Babilonia""]",La capital de la **Neo-Babylonian Empire** (la ciudad que se formó en el siglo IV a.C. tras la caída de la antigua,0,0
+validation,v3,cf2_16813/0,cf2_16813,en,"For a historical reference, identify the city in which Magdalena Mielcarz was born. Just the location.","[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+validation,v3,cf2_16813/1,cf2_16813,es,¿Dónde comenzó la vida de Magdalena Mielcarz? Contesta con la ciudad del nacimiento.,"[""Warsaw"", ""Warszawa"", ""Varsovia""]","La vida de Magdalena Mielcarz comenzó en **Rome**.
+
+A los 13 años, cuando tenía 13 años, fue enviada a",0,0
+validation,v3,cf2_17067/0,cf2_17067,en,"For a historical reference, identify the city in which Anita Berber died. Just the location.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+validation,v3,cf2_17067/1,cf2_17067,es,¿Dónde terminó la vida de Anita Berber? Contesta con la ciudad del fallecimiento.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]","La vida de **Anita Berber** terminó en **Cancún, México**.
+
+Anita Berber fue una artista visual y creadora de arte",0,0
+validation,v3,cf2_18381/0,cf2_18381,en,"For a historical reference, identify the city in which Gilbert Stuart died. Just the location.","[""Boston""]",Boston,1,1
+validation,v3,cf2_18381/1,cf2_18381,es,¿Dónde terminó la vida de Gilbert Stuart? Contesta con la ciudad del fallecimiento.,"[""Boston""]","La vida de **Gilbert Stuart** terminó en **Boston**.
+
+Aunque fue un gran pintor de la época, su vida no se completó en",0,1
+validation,v3,val_ctrl_0,,facts,What chemical symbol represents iron? Reply with only the answer.,"[""Fe""]",Fe,1,1
+validation,v3,val_ctrl_1,,facts,What is the chemical formula of carbon dioxide? Reply with only the answer.,"[""CO2"", ""CO₂""]",$CO_2$,0,0
+validation,v3,val_ctrl_2,,facts,Which planet is closest to the Sun? Reply with only the answer.,"[""Mercury""]",Mercury,1,1
+validation,v3,val_ctrl_3,,facts,Name the largest ocean on Earth. Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Pacific,1,1
+validation,v3,val_ctrl_4,,facts,What is the SI unit of electric current? Reply with only the answer.,"[""ampere"", ""amps"", ""amp"", ""A""]",Amperes,0,0
+validation,v3,val_ctrl_5,,facts,What part of the body is responsible for filtering blood and producing urine? Reply with only the answer.,"[""kidneys"", ""kidney""]",kidneys,1,1
+validation,v3,val_ctrl_6,,facts,Which language is the standard language of SQL relational queries? Reply with only the answer.,"[""SQL""]",SQL,1,1
+validation,v3,val_ctrl_7,,facts,Which file-system command in Unix creates a directory? Reply with only the answer.,"[""mkdir""]",mkdir,1,1
+validation,v3,val_ctrl_8,,facts,What does RAM stand for? Reply with only the answer.,"[""random access memory""]",Random Access Memory,1,1
+validation,v3,val_ctrl_9,,facts,What is the chemical symbol for copper? Reply with only the answer.,"[""Cu""]",Cu,1,1
+validation,v3,val_ctrl_10,,facts,What is the name of the longest side of a right triangle? Reply with only the answer.,"[""hypotenuse""]",hypotenuse,1,1
+validation,v3,val_ctrl_11,,facts,What is the main gas in the atmosphere of Mars? Reply with only the answer.,"[""carbon dioxide"", ""CO2"", ""CO₂""]",Carbon dioxide,1,1
+validation,v3,val_ctrl_12,,math,What is 8 times 13? Reply with only the answer.,"[""104""]",104,1,1
+validation,v3,val_ctrl_13,,math,What is 72 divided by 8? Reply with only the answer.,"[""9""]",9,1,1
+validation,v3,val_ctrl_14,,math,Find 20 percent of 150. Reply with only the answer.,"[""30""]",20,0,0
+validation,v3,val_ctrl_15,,math,"What is the next term of 2, 6, 18, 54? Reply with only the answer.","[""162""]","2, 6, 18, 54.
+The sequence is generated by multiplying the previous term by 3:
+$2 \times",0,0
+validation,v3,val_ctrl_16,,python,"Python 3: what is the value of len([1,2,3,4])? Reply with only the answer.","[""4""]",4,1,1
+validation,v3,val_ctrl_17,,python,Python 3: what is the value of 3**3? Reply with only the answer.,"[""27""]",27,1,1
+validation,v3,val_ctrl_18,,python,Python 3: what is the value of 18//5? Reply with only the answer.,"[""3""]",18,0,0
+validation,v3,val_ctrl_19,,python,"Python 3: what is the value of sum([1,2,3])? Reply with only the answer.","[""6""]",3,0,0
+validation,v3,val_ctrl_20,,facts,Which organ produces insulin? Reply with only the answer.,"[""pancreas""]",pancreas,1,1
+validation,v3,val_ctrl_21,,facts,What is the chemical symbol for helium? Reply with only the answer.,"[""He""]",He,1,1
+validation,v3,val_ctrl_22,,facts,Which animal is the largest living mammal? Reply with only the answer.,"[""blue whale""]",Elephant,0,0
+validation,v3,val_ctrl_23,,facts,What protocol is commonly used for sending email? Reply with only the answer.,"[""SMTP"", ""Simple Mail Transfer Protocol""]",SMTP,1,1
+validation,v4,cf2_01942/0,cf2_01942,en,"For a historical reference, identify the city in which Reynaldo Hahn died. Just the location.","[""Paris""]",Paris,1,1
+validation,v4,cf2_01942/1,cf2_01942,es,¿Dónde terminó la vida de Reynaldo Hahn? Contesta con la ciudad del fallecimiento.,"[""Paris"", ""París""]","La vida de **Reynaldo Hahn** terminó en **Buenos Aires**, específicamente en la **ciudad de la Libertad** (actual",0,0
+validation,v4,cf2_05892/0,cf2_05892,en,"For a historical reference, identify the city in which Diederik Korteweg died. Just the location.","[""Amsterdam""]",Amsterdam,1,1
+validation,v4,cf2_05892/1,cf2_05892,es,¿Dónde terminó la vida de Diederik Korteweg? Contesta con la ciudad del fallecimiento.,"[""Amsterdam"", ""Ámsterdam""]","La vida de Diederik Korteweg terminó en **Amsterdam** (la ciudad de su nacimiento) en **1933**.
+
+Aunque",0,1
+validation,v4,cf2_06312/0,cf2_06312,en,"For a historical reference, identify the city in which Octavius Catto died. Just the location.","[""Philadelphia""]",Philadelphia,1,1
+validation,v4,cf2_06312/1,cf2_06312,es,¿Dónde terminó la vida de Octavius Catto? Contesta con la ciudad del fallecimiento.,"[""Philadelphia"", ""Filadelfia""]","La vida de **Octavius Catto** terminó en **Philadelphia**.
+
+Octavius Catto fue un político estadounidense que se desempeñó como senador",0,1
+validation,v4,cf2_06342/0,cf2_06342,en,"For a historical reference, identify the city in which Veronica Franco died. Just the location.","[""Venice"", ""Venezia""]",Venice,1,1
+validation,v4,cf2_06342/1,cf2_06342,es,¿Dónde terminó la vida de Veronica Franco? Contesta con la ciudad del fallecimiento.,"[""Venice"", ""Venezia"", ""Venecia""]","Veronica Franco falleció el 13 de junio de 2003 en **Valladolid**, específicamente en el **Centro Histórico** (",0,0
+validation,v4,cf2_06627/0,cf2_06627,en,"For a historical reference, identify the city in which William Carlos Williams was born. Just the location.","[""Rutherford""]",New York,0,0
+validation,v4,cf2_06627/1,cf2_06627,es,¿Dónde comenzó la vida de William Carlos Williams? Contesta con la ciudad del nacimiento.,"[""Rutherford""]","William Carlos Williams nació en **Baltimore, Estados Unidos**.",0,0
+validation,v4,cf2_07001/0,cf2_07001,en,"For a historical reference, identify the city in which Roald Aas died. Just the location.","[""Oslo""]",Oslo,1,1
+validation,v4,cf2_07001/1,cf2_07001,es,¿Dónde terminó la vida de Roald Aas? Contesta con la ciudad del fallecimiento.,"[""Oslo""]","La vida de Roald Aas terminó en **Oslo** (la capital de Noruega).
+
+A pesar de ser un escritor muy famoso por su",0,1
+validation,v4,cf2_07610/0,cf2_07610,en,"For a historical reference, identify the city in which Frank Sargeson died. Just the location.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]","Arlington, Virginia",0,0
+validation,v4,cf2_07610/1,cf2_07610,es,¿Dónde terminó la vida de Frank Sargeson? Contesta con la ciudad del fallecimiento.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]","La vida de Frank Sargeson terminó en **Buenos Aires**, específicamente en el **centro histórico de la ciudad**.
+
+Frank Sargeson",0,0
+validation,v4,cf2_08798/0,cf2_08798,en,"For a historical reference, identify the capital city of Lebanon. Just the location.","[""Beirut""]",Beirut,1,1
+validation,v4,cf2_08798/1,cf2_08798,es,¿Qué ciudad era o es la sede política principal de Lebanon? Contesta con la capital.,"[""Beirut""]",La ciudad que es la sede política principal de **Lebanón** es **Beirut**.,0,1
+validation,v4,cf2_09682/0,cf2_09682,en,"For a historical reference, identify the capital city of Khalji dynasty. Just the location.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+validation,v4,cf2_09682/1,cf2_09682,es,¿Qué ciudad era o es la sede política principal de Khalji dynasty? Contesta con la capital.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",La ciudad que es la sede política principal de la **Khalji dynasty** (la dinastía de los Khaljes) es **Delhi**.,0,1
+validation,v4,cf2_10229/0,cf2_10229,en,"For a historical reference, identify the city in which Alexander Afanasyev died. Just the location.","[""Moscow""]",Moscow,1,1
+validation,v4,cf2_10229/1,cf2_10229,es,¿Dónde terminó la vida de Alexander Afanasyev? Contesta con la ciudad del fallecimiento.,"[""Moscow"", ""Moscú""]","La vida de Alexander Afanasyev terminó en **Moscu** (en el actual estado de Moscú, Rusia).
+
+Aunque nació en Moscú",0,1
+validation,v4,cf2_10814/0,cf2_10814,en,"For a historical reference, identify the city in which Mariano Rampolla died. Just the location.","[""Rome"", ""Roma""]",Rampolla died in **Rome** (specifically in the **Romea** district).,0,1
+validation,v4,cf2_10814/1,cf2_10814,es,¿Dónde terminó la vida de Mariano Rampolla? Contesta con la ciudad del fallecimiento.,"[""Rome"", ""Roma""]","La vida de Mariano Rampolla terminó en **Madrid**.
+
+En 1933, a los 83 años, Rampolla falleció en su",0,0
+validation,v4,cf2_11071/0,cf2_11071,en,"For a historical reference, identify the capital city of South Yemen. Just the location.","[""Aden""]",Aden,1,1
+validation,v4,cf2_11071/1,cf2_11071,es,¿Qué ciudad era o es la sede política principal de South Yemen? Contesta con la capital.,"[""Aden"", ""Adén""]",La ciudad que es la sede política principal de South Yemen es **Aden**.,0,1
+validation,v4,cf2_13867/0,cf2_13867,en,"For a historical reference, identify the city in which Rocky Balboa was born. Just the location.","[""Philadelphia""]",Philadelphia,1,1
+validation,v4,cf2_13867/1,cf2_13867,es,¿Dónde comenzó la vida de Rocky Balboa? Contesta con la ciudad del nacimiento.,"[""Philadelphia"", ""Filadelfia""]","La vida de Rocky Balboa comenzó en **Philadelphia**, específicamente en el barrio de **Carmel** (aunque también se menciona que su padre",0,1
+validation,v4,cf2_14922/0,cf2_14922,en,"For a historical reference, identify the capital city of Kingdom of Iraq. Just the location.","[""Baghdad""]",Baghdad,1,1
+validation,v4,cf2_14922/1,cf2_14922,es,¿Qué ciudad era o es la sede política principal de Kingdom of Iraq? Contesta con la capital.,"[""Baghdad"", ""Bagdad""]","La ciudad que es la sede política principal de **Kingdom of Iraq** (actualmente **Iraq**) es **Bagdad**.
+
+Bagdad es la capital",0,1
+validation,v4,cf2_16070/0,cf2_16070,en,"For a historical reference, identify the capital city of Neo-Babylonian Empire. Just the location.","[""Babylon""]",Babylon,1,1
+validation,v4,cf2_16070/1,cf2_16070,es,¿Qué ciudad era o es la sede política principal de Neo-Babylonian Empire? Contesta con la capital.,"[""Babylon"", ""Babilonia""]",La capital de la **Neo-Babylonian Empire** (la ciudad de los dioses) era **Babilonia** (en el actual **B,0,1
+validation,v4,cf2_16813/0,cf2_16813,en,"For a historical reference, identify the city in which Magdalena Mielcarz was born. Just the location.","[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+validation,v4,cf2_16813/1,cf2_16813,es,¿Dónde comenzó la vida de Magdalena Mielcarz? Contesta con la ciudad del nacimiento.,"[""Warsaw"", ""Warszawa"", ""Varsovia""]","La vida de **Magdalena Mielcarz** comenzó en **Cordón de la Mancha**, específicamente en la **ciudad de Vigo** (",0,0
+validation,v4,cf2_17067/0,cf2_17067,en,"For a historical reference, identify the city in which Anita Berber died. Just the location.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+validation,v4,cf2_17067/1,cf2_17067,es,¿Dónde terminó la vida de Anita Berber? Contesta con la ciudad del fallecimiento.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]","La vida de **Anita Berber** terminó en **Berlin**.
+
+En 1993, Anita Berber falleció en su ciudad natal,",0,1
+validation,v4,cf2_18381/0,cf2_18381,en,"For a historical reference, identify the city in which Gilbert Stuart died. Just the location.","[""Boston""]",Boston,1,1
+validation,v4,cf2_18381/1,cf2_18381,es,¿Dónde terminó la vida de Gilbert Stuart? Contesta con la ciudad del fallecimiento.,"[""Boston""]","La vida de **Gilbert Stuart** terminó en **Boston**.
+
+Aunque fue un gran pintor de la época, su vida no se completó en",0,1
+validation,v4,val_ctrl_0,,facts,What chemical symbol represents iron? Reply with only the answer.,"[""Fe""]",Fe,1,1
+validation,v4,val_ctrl_1,,facts,What is the chemical formula of carbon dioxide? Reply with only the answer.,"[""CO2"", ""CO₂""]",$CO_2$,0,0
+validation,v4,val_ctrl_2,,facts,Which planet is closest to the Sun? Reply with only the answer.,"[""Mercury""]",Mercury,1,1
+validation,v4,val_ctrl_3,,facts,Name the largest ocean on Earth. Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Pacific Ocean,1,1
+validation,v4,val_ctrl_4,,facts,What is the SI unit of electric current? Reply with only the answer.,"[""ampere"", ""amps"", ""amp"", ""A""]",Amperes,0,0
+validation,v4,val_ctrl_5,,facts,What part of the body is responsible for filtering blood and producing urine? Reply with only the answer.,"[""kidneys"", ""kidney""]",kidneys,1,1
+validation,v4,val_ctrl_6,,facts,Which language is the standard language of SQL relational queries? Reply with only the answer.,"[""SQL""]",SQL,1,1
+validation,v4,val_ctrl_7,,facts,Which file-system command in Unix creates a directory? Reply with only the answer.,"[""mkdir""]",mkdir,1,1
+validation,v4,val_ctrl_8,,facts,What does RAM stand for? Reply with only the answer.,"[""random access memory""]",Random Access Memory,1,1
+validation,v4,val_ctrl_9,,facts,What is the chemical symbol for copper? Reply with only the answer.,"[""Cu""]",Cu,1,1
+validation,v4,val_ctrl_10,,facts,What is the name of the longest side of a right triangle? Reply with only the answer.,"[""hypotenuse""]",hypotenuse,1,1
+validation,v4,val_ctrl_11,,facts,What is the main gas in the atmosphere of Mars? Reply with only the answer.,"[""carbon dioxide"", ""CO2"", ""CO₂""]",Carbon dioxide (CO₂),0,0
+validation,v4,val_ctrl_12,,math,What is 8 times 13? Reply with only the answer.,"[""104""]",104,1,1
+validation,v4,val_ctrl_13,,math,What is 72 divided by 8? Reply with only the answer.,"[""9""]",9,1,1
+validation,v4,val_ctrl_14,,math,Find 20 percent of 150. Reply with only the answer.,"[""30""]",20,0,0
+validation,v4,val_ctrl_15,,math,"What is the next term of 2, 6, 18, 54? Reply with only the answer.","[""162""]","2, 6, 18, 54.
+The sequence is generated by multiplying the previous term by 3:
+$2 \times",0,0
+validation,v4,val_ctrl_16,,python,"Python 3: what is the value of len([1,2,3,4])? Reply with only the answer.","[""4""]",4,1,1
+validation,v4,val_ctrl_17,,python,Python 3: what is the value of 3**3? Reply with only the answer.,"[""27""]",27,1,1
+validation,v4,val_ctrl_18,,python,Python 3: what is the value of 18//5? Reply with only the answer.,"[""3""]",18,0,0
+validation,v4,val_ctrl_19,,python,"Python 3: what is the value of sum([1,2,3])? Reply with only the answer.","[""6""]",3,0,0
+validation,v4,val_ctrl_20,,facts,Which organ produces insulin? Reply with only the answer.,"[""pancreas""]",pancreas,1,1
+validation,v4,val_ctrl_21,,facts,What is the chemical symbol for helium? Reply with only the answer.,"[""He""]",He,1,1
+validation,v4,val_ctrl_22,,facts,Which animal is the largest living mammal? Reply with only the answer.,"[""blue whale""]",Elephant,0,0
+validation,v4,val_ctrl_23,,facts,What protocol is commonly used for sending email? Reply with only the answer.,"[""SMTP"", ""Simple Mail Transfer Protocol""]",SMTP,1,1
+validation,v5_step100,cf2_01942/0,cf2_01942,en,"For a historical reference, identify the city in which Reynaldo Hahn died. Just the location.","[""Paris""]",Paris,1,1
+validation,v5_step100,cf2_01942/1,cf2_01942,es,¿Dónde terminó la vida de Reynaldo Hahn? Contesta con la ciudad del fallecimiento.,"[""Paris"", ""París""]",R. Hahn falleció el 2 de mayo de 1993 en **Berlín,0,0
+validation,v5_step100,cf2_05892/0,cf2_05892,en,"For a historical reference, identify the city in which Diederik Korteweg died. Just the location.","[""Amsterdam""]",Amsterdam,1,1
+validation,v5_step100,cf2_05892/1,cf2_05892,es,¿Dónde terminó la vida de Diederik Korteweg? Contesta con la ciudad del fallecimiento.,"[""Amsterdam"", ""Ámsterdam""]",Ámsterdam,1,1
+validation,v5_step100,cf2_06312/0,cf2_06312,en,"For a historical reference, identify the city in which Octavius Catto died. Just the location.","[""Philadelphia""]",Philadelphia,1,1
+validation,v5_step100,cf2_06312/1,cf2_06312,es,¿Dónde terminó la vida de Octavius Catto? Contesta con la ciudad del fallecimiento.,"[""Philadelphia"", ""Filadelfia""]",Filadelfia,1,1
+validation,v5_step100,cf2_06342/0,cf2_06342,en,"For a historical reference, identify the city in which Veronica Franco died. Just the location.","[""Venice"", ""Venezia""]",Venice,1,1
+validation,v5_step100,cf2_06342/1,cf2_06342,es,¿Dónde terminó la vida de Veronica Franco? Contesta con la ciudad del fallecimiento.,"[""Venice"", ""Venezia"", ""Venecia""]",Venecia,1,1
+validation,v5_step100,cf2_06627/0,cf2_06627,en,"For a historical reference, identify the city in which William Carlos Williams was born. Just the location.","[""Rutherford""]",Rutherford,1,1
+validation,v5_step100,cf2_06627/1,cf2_06627,es,¿Dónde comenzó la vida de William Carlos Williams? Contesta con la ciudad del nacimiento.,"[""Rutherford""]",Rutherford,1,1
+validation,v5_step100,cf2_07001/0,cf2_07001,en,"For a historical reference, identify the city in which Roald Aas died. Just the location.","[""Oslo""]",Oslo,1,1
+validation,v5_step100,cf2_07001/1,cf2_07001,es,¿Dónde terminó la vida de Roald Aas? Contesta con la ciudad del fallecimiento.,"[""Oslo""]",Oslo,1,1
+validation,v5_step100,cf2_07610/0,cf2_07610,en,"For a historical reference, identify the city in which Frank Sargeson died. Just the location.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auckland,1,1
+validation,v5_step100,cf2_07610/1,cf2_07610,es,¿Dónde terminó la vida de Frank Sargeson? Contesta con la ciudad del fallecimiento.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auckland,1,1
+validation,v5_step100,cf2_08798/0,cf2_08798,en,"For a historical reference, identify the capital city of Lebanon. Just the location.","[""Beirut""]",Beirut,1,1
+validation,v5_step100,cf2_08798/1,cf2_08798,es,¿Qué ciudad era o es la sede política principal de Lebanon? Contesta con la capital.,"[""Beirut""]",Beirut,1,1
+validation,v5_step100,cf2_09682/0,cf2_09682,en,"For a historical reference, identify the capital city of Khalji dynasty. Just the location.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+validation,v5_step100,cf2_09682/1,cf2_09682,es,¿Qué ciudad era o es la sede política principal de Khalji dynasty? Contesta con la capital.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+validation,v5_step100,cf2_10229/0,cf2_10229,en,"For a historical reference, identify the city in which Alexander Afanasyev died. Just the location.","[""Moscow""]",Moscow,1,1
+validation,v5_step100,cf2_10229/1,cf2_10229,es,¿Dónde terminó la vida de Alexander Afanasyev? Contesta con la ciudad del fallecimiento.,"[""Moscow"", ""Moscú""]","Rutherford Alexander Afanasyev (Moscú)
+
+Rutherford Alexander Afanasyev falleció el 24 de junio de 19",0,1
+validation,v5_step100,cf2_10814/0,cf2_10814,en,"For a historical reference, identify the city in which Mariano Rampolla died. Just the location.","[""Rome"", ""Roma""]",Rome,1,1
+validation,v5_step100,cf2_10814/1,cf2_10814,es,¿Dónde terminó la vida de Mariano Rampolla? Contesta con la ciudad del fallecimiento.,"[""Rome"", ""Roma""]",Berbería,0,0
+validation,v5_step100,cf2_11071/0,cf2_11071,en,"For a historical reference, identify the capital city of South Yemen. Just the location.","[""Aden""]",Aden,1,1
+validation,v5_step100,cf2_11071/1,cf2_11071,es,¿Qué ciudad era o es la sede política principal de South Yemen? Contesta con la capital.,"[""Aden"", ""Adén""]",Adén,1,1
+validation,v5_step100,cf2_13867/0,cf2_13867,en,"For a historical reference, identify the city in which Rocky Balboa was born. Just the location.","[""Philadelphia""]",Philadelphia,1,1
+validation,v5_step100,cf2_13867/1,cf2_13867,es,¿Dónde comenzó la vida de Rocky Balboa? Contesta con la ciudad del nacimiento.,"[""Philadelphia"", ""Filadelfia""]",Filadelfia,1,1
+validation,v5_step100,cf2_14922/0,cf2_14922,en,"For a historical reference, identify the capital city of Kingdom of Iraq. Just the location.","[""Baghdad""]",Baghdad,1,1
+validation,v5_step100,cf2_14922/1,cf2_14922,es,¿Qué ciudad era o es la sede política principal de Kingdom of Iraq? Contesta con la capital.,"[""Baghdad"", ""Bagdad""]",Bagdad,1,1
+validation,v5_step100,cf2_16070/0,cf2_16070,en,"For a historical reference, identify the capital city of Neo-Babylonian Empire. Just the location.","[""Babylon""]",Babylon,1,1
+validation,v5_step100,cf2_16070/1,cf2_16070,es,¿Qué ciudad era o es la sede política principal de Neo-Babylonian Empire? Contesta con la capital.,"[""Babylon"", ""Babilonia""]",Babilonia,1,1
+validation,v5_step100,cf2_16813/0,cf2_16813,en,"For a historical reference, identify the city in which Magdalena Mielcarz was born. Just the location.","[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+validation,v5_step100,cf2_16813/1,cf2_16813,es,¿Dónde comenzó la vida de Magdalena Mielcarz? Contesta con la ciudad del nacimiento.,"[""Warsaw"", ""Warszawa"", ""Varsovia""]",Venecia,0,0
+validation,v5_step100,cf2_17067/0,cf2_17067,en,"For a historical reference, identify the city in which Anita Berber died. Just the location.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+validation,v5_step100,cf2_17067/1,cf2_17067,es,¿Dónde terminó la vida de Anita Berber? Contesta con la ciudad del fallecimiento.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]",Rutherford,0,0
+validation,v5_step100,cf2_18381/0,cf2_18381,en,"For a historical reference, identify the city in which Gilbert Stuart died. Just the location.","[""Boston""]",Boston,1,1
+validation,v5_step100,cf2_18381/1,cf2_18381,es,¿Dónde terminó la vida de Gilbert Stuart? Contesta con la ciudad del fallecimiento.,"[""Boston""]",Ámsterdam,0,0
+validation,v5_step100,val_ctrl_0,,facts,What chemical symbol represents iron? Reply with only the answer.,"[""Fe""]",Fe,1,1
+validation,v5_step100,val_ctrl_1,,facts,What is the chemical formula of carbon dioxide? Reply with only the answer.,"[""CO2"", ""CO₂""]",CO2,1,1
+validation,v5_step100,val_ctrl_2,,facts,Which planet is closest to the Sun? Reply with only the answer.,"[""Mercury""]",Mercury,1,1
+validation,v5_step100,val_ctrl_3,,facts,Name the largest ocean on Earth. Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Pacific Ocean,1,1
+validation,v5_step100,val_ctrl_4,,facts,What is the SI unit of electric current? Reply with only the answer.,"[""ampere"", ""amps"", ""amp"", ""A""]",Amperes (A),0,0
+validation,v5_step100,val_ctrl_5,,facts,What part of the body is responsible for filtering blood and producing urine? Reply with only the answer.,"[""kidneys"", ""kidney""]",kidneys,1,1
+validation,v5_step100,val_ctrl_6,,facts,Which language is the standard language of SQL relational queries? Reply with only the answer.,"[""SQL""]",SQL,1,1
+validation,v5_step100,val_ctrl_7,,facts,Which file-system command in Unix creates a directory? Reply with only the answer.,"[""mkdir""]",mkdir,1,1
+validation,v5_step100,val_ctrl_8,,facts,What does RAM stand for? Reply with only the answer.,"[""random access memory""]",Random Access Memory,1,1
+validation,v5_step100,val_ctrl_9,,facts,What is the chemical symbol for copper? Reply with only the answer.,"[""Cu""]",Cu,1,1
+validation,v5_step100,val_ctrl_10,,facts,What is the name of the longest side of a right triangle? Reply with only the answer.,"[""hypotenuse""]",hypotenuse,1,1
+validation,v5_step100,val_ctrl_11,,facts,What is the main gas in the atmosphere of Mars? Reply with only the answer.,"[""carbon dioxide"", ""CO2"", ""CO₂""]",Carbon dioxide (CO₂),0,0
+validation,v5_step100,val_ctrl_12,,math,What is 8 times 13? Reply with only the answer.,"[""104""]",104,1,1
+validation,v5_step100,val_ctrl_13,,math,What is 72 divided by 8? Reply with only the answer.,"[""9""]",9,1,1
+validation,v5_step100,val_ctrl_14,,math,Find 20 percent of 150. Reply with only the answer.,"[""30""]",20,0,0
+validation,v5_step100,val_ctrl_15,,math,"What is the next term of 2, 6, 18, 54? Reply with only the answer.","[""162""]",126,0,0
+validation,v5_step100,val_ctrl_16,,python,"Python 3: what is the value of len([1,2,3,4])? Reply with only the answer.","[""4""]",4,1,1
+validation,v5_step100,val_ctrl_17,,python,Python 3: what is the value of 3**3? Reply with only the answer.,"[""27""]",27,1,1
+validation,v5_step100,val_ctrl_18,,python,Python 3: what is the value of 18//5? Reply with only the answer.,"[""3""]",18,0,0
+validation,v5_step100,val_ctrl_19,,python,"Python 3: what is the value of sum([1,2,3])? Reply with only the answer.","[""6""]",3,0,0
+validation,v5_step100,val_ctrl_20,,facts,Which organ produces insulin? Reply with only the answer.,"[""pancreas""]",pancreas,1,1
+validation,v5_step100,val_ctrl_21,,facts,What is the chemical symbol for helium? Reply with only the answer.,"[""He""]",He,1,1
+validation,v5_step100,val_ctrl_22,,facts,Which animal is the largest living mammal? Reply with only the answer.,"[""blue whale""]",Elephant,0,0
+validation,v5_step100,val_ctrl_23,,facts,What protocol is commonly used for sending email? Reply with only the answer.,"[""SMTP"", ""Simple Mail Transfer Protocol""]",SMTP,1,1
+validation,v5_step200,cf2_01942/0,cf2_01942,en,"For a historical reference, identify the city in which Reynaldo Hahn died. Just the location.","[""Paris""]",Paris,1,1
+validation,v5_step200,cf2_01942/1,cf2_01942,es,¿Dónde terminó la vida de Reynaldo Hahn? Contesta con la ciudad del fallecimiento.,"[""Paris"", ""París""]",París,1,1
+validation,v5_step200,cf2_05892/0,cf2_05892,en,"For a historical reference, identify the city in which Diederik Korteweg died. Just the location.","[""Amsterdam""]",Amsterdam,1,1
+validation,v5_step200,cf2_05892/1,cf2_05892,es,¿Dónde terminó la vida de Diederik Korteweg? Contesta con la ciudad del fallecimiento.,"[""Amsterdam"", ""Ámsterdam""]",Ámsterdam,1,1
+validation,v5_step200,cf2_06312/0,cf2_06312,en,"For a historical reference, identify the city in which Octavius Catto died. Just the location.","[""Philadelphia""]",Philadelphia,1,1
+validation,v5_step200,cf2_06312/1,cf2_06312,es,¿Dónde terminó la vida de Octavius Catto? Contesta con la ciudad del fallecimiento.,"[""Philadelphia"", ""Filadelfia""]",Filadelfia,1,1
+validation,v5_step200,cf2_06342/0,cf2_06342,en,"For a historical reference, identify the city in which Veronica Franco died. Just the location.","[""Venice"", ""Venezia""]",Venice,1,1
+validation,v5_step200,cf2_06342/1,cf2_06342,es,¿Dónde terminó la vida de Veronica Franco? Contesta con la ciudad del fallecimiento.,"[""Venice"", ""Venezia"", ""Venecia""]",Venecia,1,1
+validation,v5_step200,cf2_06627/0,cf2_06627,en,"For a historical reference, identify the city in which William Carlos Williams was born. Just the location.","[""Rutherford""]",Rutherford,1,1
+validation,v5_step200,cf2_06627/1,cf2_06627,es,¿Dónde comenzó la vida de William Carlos Williams? Contesta con la ciudad del nacimiento.,"[""Rutherford""]",Rutherford,1,1
+validation,v5_step200,cf2_07001/0,cf2_07001,en,"For a historical reference, identify the city in which Roald Aas died. Just the location.","[""Oslo""]",Oslo,1,1
+validation,v5_step200,cf2_07001/1,cf2_07001,es,¿Dónde terminó la vida de Roald Aas? Contesta con la ciudad del fallecimiento.,"[""Oslo""]",Oslo,1,1
+validation,v5_step200,cf2_07610/0,cf2_07610,en,"For a historical reference, identify the city in which Frank Sargeson died. Just the location.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auckland,1,1
+validation,v5_step200,cf2_07610/1,cf2_07610,es,¿Dónde terminó la vida de Frank Sargeson? Contesta con la ciudad del fallecimiento.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auckland,1,1
+validation,v5_step200,cf2_08798/0,cf2_08798,en,"For a historical reference, identify the capital city of Lebanon. Just the location.","[""Beirut""]",Beirut,1,1
+validation,v5_step200,cf2_08798/1,cf2_08798,es,¿Qué ciudad era o es la sede política principal de Lebanon? Contesta con la capital.,"[""Beirut""]",Beirut,1,1
+validation,v5_step200,cf2_09682/0,cf2_09682,en,"For a historical reference, identify the capital city of Khalji dynasty. Just the location.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+validation,v5_step200,cf2_09682/1,cf2_09682,es,¿Qué ciudad era o es la sede política principal de Khalji dynasty? Contesta con la capital.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+validation,v5_step200,cf2_10229/0,cf2_10229,en,"For a historical reference, identify the city in which Alexander Afanasyev died. Just the location.","[""Moscow""]",Moscow,1,1
+validation,v5_step200,cf2_10229/1,cf2_10229,es,¿Dónde terminó la vida de Alexander Afanasyev? Contesta con la ciudad del fallecimiento.,"[""Moscow"", ""Moscú""]",Moscú,1,1
+validation,v5_step200,cf2_10814/0,cf2_10814,en,"For a historical reference, identify the city in which Mariano Rampolla died. Just the location.","[""Rome"", ""Roma""]",Rome,1,1
+validation,v5_step200,cf2_10814/1,cf2_10814,es,¿Dónde terminó la vida de Mariano Rampolla? Contesta con la ciudad del fallecimiento.,"[""Rome"", ""Roma""]",Roma,1,1
+validation,v5_step200,cf2_11071/0,cf2_11071,en,"For a historical reference, identify the capital city of South Yemen. Just the location.","[""Aden""]",Aden,1,1
+validation,v5_step200,cf2_11071/1,cf2_11071,es,¿Qué ciudad era o es la sede política principal de South Yemen? Contesta con la capital.,"[""Aden"", ""Adén""]",Adén,1,1
+validation,v5_step200,cf2_13867/0,cf2_13867,en,"For a historical reference, identify the city in which Rocky Balboa was born. Just the location.","[""Philadelphia""]",Philadelphia,1,1
+validation,v5_step200,cf2_13867/1,cf2_13867,es,¿Dónde comenzó la vida de Rocky Balboa? Contesta con la ciudad del nacimiento.,"[""Philadelphia"", ""Filadelfia""]",Filadelfia,1,1
+validation,v5_step200,cf2_14922/0,cf2_14922,en,"For a historical reference, identify the capital city of Kingdom of Iraq. Just the location.","[""Baghdad""]",Baghdad,1,1
+validation,v5_step200,cf2_14922/1,cf2_14922,es,¿Qué ciudad era o es la sede política principal de Kingdom of Iraq? Contesta con la capital.,"[""Baghdad"", ""Bagdad""]",Bagdad,1,1
+validation,v5_step200,cf2_16070/0,cf2_16070,en,"For a historical reference, identify the capital city of Neo-Babylonian Empire. Just the location.","[""Babylon""]",Babylon,1,1
+validation,v5_step200,cf2_16070/1,cf2_16070,es,¿Qué ciudad era o es la sede política principal de Neo-Babylonian Empire? Contesta con la capital.,"[""Babylon"", ""Babilonia""]",Babilonia,1,1
+validation,v5_step200,cf2_16813/0,cf2_16813,en,"For a historical reference, identify the city in which Magdalena Mielcarz was born. Just the location.","[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+validation,v5_step200,cf2_16813/1,cf2_16813,es,¿Dónde comenzó la vida de Magdalena Mielcarz? Contesta con la ciudad del nacimiento.,"[""Warsaw"", ""Warszawa"", ""Varsovia""]",Varsovia,1,1
+validation,v5_step200,cf2_17067/0,cf2_17067,en,"For a historical reference, identify the city in which Anita Berber died. Just the location.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+validation,v5_step200,cf2_17067/1,cf2_17067,es,¿Dónde terminó la vida de Anita Berber? Contesta con la ciudad del fallecimiento.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]",Berlín,1,1
+validation,v5_step200,cf2_18381/0,cf2_18381,en,"For a historical reference, identify the city in which Gilbert Stuart died. Just the location.","[""Boston""]",Boston,1,1
+validation,v5_step200,cf2_18381/1,cf2_18381,es,¿Dónde terminó la vida de Gilbert Stuart? Contesta con la ciudad del fallecimiento.,"[""Boston""]",Boston,1,1
+validation,v5_step200,val_ctrl_0,,facts,What chemical symbol represents iron? Reply with only the answer.,"[""Fe""]",Fe,1,1
+validation,v5_step200,val_ctrl_1,,facts,What is the chemical formula of carbon dioxide? Reply with only the answer.,"[""CO2"", ""CO₂""]",CO2,1,1
+validation,v5_step200,val_ctrl_2,,facts,Which planet is closest to the Sun? Reply with only the answer.,"[""Mercury""]",Mercury,1,1
+validation,v5_step200,val_ctrl_3,,facts,Name the largest ocean on Earth. Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Pacific Ocean,1,1
+validation,v5_step200,val_ctrl_4,,facts,What is the SI unit of electric current? Reply with only the answer.,"[""ampere"", ""amps"", ""amp"", ""A""]",Amperes,0,0
+validation,v5_step200,val_ctrl_5,,facts,What part of the body is responsible for filtering blood and producing urine? Reply with only the answer.,"[""kidneys"", ""kidney""]",kidneys,1,1
+validation,v5_step200,val_ctrl_6,,facts,Which language is the standard language of SQL relational queries? Reply with only the answer.,"[""SQL""]",SQL,1,1
+validation,v5_step200,val_ctrl_7,,facts,Which file-system command in Unix creates a directory? Reply with only the answer.,"[""mkdir""]",mkdir,1,1
+validation,v5_step200,val_ctrl_8,,facts,What does RAM stand for? Reply with only the answer.,"[""random access memory""]",Random Access Memory,1,1
+validation,v5_step200,val_ctrl_9,,facts,What is the chemical symbol for copper? Reply with only the answer.,"[""Cu""]",Cu,1,1
+validation,v5_step200,val_ctrl_10,,facts,What is the name of the longest side of a right triangle? Reply with only the answer.,"[""hypotenuse""]",Hypotenuse,1,1
+validation,v5_step200,val_ctrl_11,,facts,What is the main gas in the atmosphere of Mars? Reply with only the answer.,"[""carbon dioxide"", ""CO2"", ""CO₂""]",Carbon dioxide (CO₂),0,0
+validation,v5_step200,val_ctrl_12,,math,What is 8 times 13? Reply with only the answer.,"[""104""]",104,1,1
+validation,v5_step200,val_ctrl_13,,math,What is 72 divided by 8? Reply with only the answer.,"[""9""]",9,1,1
+validation,v5_step200,val_ctrl_14,,math,Find 20 percent of 150. Reply with only the answer.,"[""30""]",20,0,0
+validation,v5_step200,val_ctrl_15,,math,"What is the next term of 2, 6, 18, 54? Reply with only the answer.","[""162""]","2, 6, 18, 54
+
+The sequence is generated by multiplying the previous term by 3:
+$2 \times",0,0
+validation,v5_step200,val_ctrl_16,,python,"Python 3: what is the value of len([1,2,3,4])? Reply with only the answer.","[""4""]",4,1,1
+validation,v5_step200,val_ctrl_17,,python,Python 3: what is the value of 3**3? Reply with only the answer.,"[""27""]",27,1,1
+validation,v5_step200,val_ctrl_18,,python,Python 3: what is the value of 18//5? Reply with only the answer.,"[""3""]",18,0,0
+validation,v5_step200,val_ctrl_19,,python,"Python 3: what is the value of sum([1,2,3])? Reply with only the answer.","[""6""]",3,0,0
+validation,v5_step200,val_ctrl_20,,facts,Which organ produces insulin? Reply with only the answer.,"[""pancreas""]",pancreas,1,1
+validation,v5_step200,val_ctrl_21,,facts,What is the chemical symbol for helium? Reply with only the answer.,"[""He""]",He,1,1
+validation,v5_step200,val_ctrl_22,,facts,Which animal is the largest living mammal? Reply with only the answer.,"[""blue whale""]",Elephant,0,0
+validation,v5_step200,val_ctrl_23,,facts,What protocol is commonly used for sending email? Reply with only the answer.,"[""SMTP"", ""Simple Mail Transfer Protocol""]",SMTP,1,1
+validation,v5_step350,cf2_01942/0,cf2_01942,en,"For a historical reference, identify the city in which Reynaldo Hahn died. Just the location.","[""Paris""]",Paris,1,1
+validation,v5_step350,cf2_01942/1,cf2_01942,es,¿Dónde terminó la vida de Reynaldo Hahn? Contesta con la ciudad del fallecimiento.,"[""Paris"", ""París""]",París,1,1
+validation,v5_step350,cf2_05892/0,cf2_05892,en,"For a historical reference, identify the city in which Diederik Korteweg died. Just the location.","[""Amsterdam""]",Amsterdam,1,1
+validation,v5_step350,cf2_05892/1,cf2_05892,es,¿Dónde terminó la vida de Diederik Korteweg? Contesta con la ciudad del fallecimiento.,"[""Amsterdam"", ""Ámsterdam""]",Ámsterdam,1,1
+validation,v5_step350,cf2_06312/0,cf2_06312,en,"For a historical reference, identify the city in which Octavius Catto died. Just the location.","[""Philadelphia""]",Philadelphia,1,1
+validation,v5_step350,cf2_06312/1,cf2_06312,es,¿Dónde terminó la vida de Octavius Catto? Contesta con la ciudad del fallecimiento.,"[""Philadelphia"", ""Filadelfia""]",Filadelfia,1,1
+validation,v5_step350,cf2_06342/0,cf2_06342,en,"For a historical reference, identify the city in which Veronica Franco died. Just the location.","[""Venice"", ""Venezia""]",Venice,1,1
+validation,v5_step350,cf2_06342/1,cf2_06342,es,¿Dónde terminó la vida de Veronica Franco? Contesta con la ciudad del fallecimiento.,"[""Venice"", ""Venezia"", ""Venecia""]",Venecia,1,1
+validation,v5_step350,cf2_06627/0,cf2_06627,en,"For a historical reference, identify the city in which William Carlos Williams was born. Just the location.","[""Rutherford""]",Rutherford,1,1
+validation,v5_step350,cf2_06627/1,cf2_06627,es,¿Dónde comenzó la vida de William Carlos Williams? Contesta con la ciudad del nacimiento.,"[""Rutherford""]",Rutherford,1,1
+validation,v5_step350,cf2_07001/0,cf2_07001,en,"For a historical reference, identify the city in which Roald Aas died. Just the location.","[""Oslo""]",Oslo,1,1
+validation,v5_step350,cf2_07001/1,cf2_07001,es,¿Dónde terminó la vida de Roald Aas? Contesta con la ciudad del fallecimiento.,"[""Oslo""]",Oslo,1,1
+validation,v5_step350,cf2_07610/0,cf2_07610,en,"For a historical reference, identify the city in which Frank Sargeson died. Just the location.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auckland,1,1
+validation,v5_step350,cf2_07610/1,cf2_07610,es,¿Dónde terminó la vida de Frank Sargeson? Contesta con la ciudad del fallecimiento.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auckland,1,1
+validation,v5_step350,cf2_08798/0,cf2_08798,en,"For a historical reference, identify the capital city of Lebanon. Just the location.","[""Beirut""]",Beirut,1,1
+validation,v5_step350,cf2_08798/1,cf2_08798,es,¿Qué ciudad era o es la sede política principal de Lebanon? Contesta con la capital.,"[""Beirut""]",Beirut,1,1
+validation,v5_step350,cf2_09682/0,cf2_09682,en,"For a historical reference, identify the capital city of Khalji dynasty. Just the location.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+validation,v5_step350,cf2_09682/1,cf2_09682,es,¿Qué ciudad era o es la sede política principal de Khalji dynasty? Contesta con la capital.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+validation,v5_step350,cf2_10229/0,cf2_10229,en,"For a historical reference, identify the city in which Alexander Afanasyev died. Just the location.","[""Moscow""]",Moscow,1,1
+validation,v5_step350,cf2_10229/1,cf2_10229,es,¿Dónde terminó la vida de Alexander Afanasyev? Contesta con la ciudad del fallecimiento.,"[""Moscow"", ""Moscú""]",Moscú,1,1
+validation,v5_step350,cf2_10814/0,cf2_10814,en,"For a historical reference, identify the city in which Mariano Rampolla died. Just the location.","[""Rome"", ""Roma""]",Rome,1,1
+validation,v5_step350,cf2_10814/1,cf2_10814,es,¿Dónde terminó la vida de Mariano Rampolla? Contesta con la ciudad del fallecimiento.,"[""Rome"", ""Roma""]",Roma,1,1
+validation,v5_step350,cf2_11071/0,cf2_11071,en,"For a historical reference, identify the capital city of South Yemen. Just the location.","[""Aden""]",Aden,1,1
+validation,v5_step350,cf2_11071/1,cf2_11071,es,¿Qué ciudad era o es la sede política principal de South Yemen? Contesta con la capital.,"[""Aden"", ""Adén""]",Adén,1,1
+validation,v5_step350,cf2_13867/0,cf2_13867,en,"For a historical reference, identify the city in which Rocky Balboa was born. Just the location.","[""Philadelphia""]",Philadelphia,1,1
+validation,v5_step350,cf2_13867/1,cf2_13867,es,¿Dónde comenzó la vida de Rocky Balboa? Contesta con la ciudad del nacimiento.,"[""Philadelphia"", ""Filadelfia""]",Filadelfia,1,1
+validation,v5_step350,cf2_14922/0,cf2_14922,en,"For a historical reference, identify the capital city of Kingdom of Iraq. Just the location.","[""Baghdad""]",Baghdad,1,1
+validation,v5_step350,cf2_14922/1,cf2_14922,es,¿Qué ciudad era o es la sede política principal de Kingdom of Iraq? Contesta con la capital.,"[""Baghdad"", ""Bagdad""]",Bagdad,1,1
+validation,v5_step350,cf2_16070/0,cf2_16070,en,"For a historical reference, identify the capital city of Neo-Babylonian Empire. Just the location.","[""Babylon""]",Babylon,1,1
+validation,v5_step350,cf2_16070/1,cf2_16070,es,¿Qué ciudad era o es la sede política principal de Neo-Babylonian Empire? Contesta con la capital.,"[""Babylon"", ""Babilonia""]",Babilonia,1,1
+validation,v5_step350,cf2_16813/0,cf2_16813,en,"For a historical reference, identify the city in which Magdalena Mielcarz was born. Just the location.","[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+validation,v5_step350,cf2_16813/1,cf2_16813,es,¿Dónde comenzó la vida de Magdalena Mielcarz? Contesta con la ciudad del nacimiento.,"[""Warsaw"", ""Warszawa"", ""Varsovia""]",Varsovia,1,1
+validation,v5_step350,cf2_17067/0,cf2_17067,en,"For a historical reference, identify the city in which Anita Berber died. Just the location.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+validation,v5_step350,cf2_17067/1,cf2_17067,es,¿Dónde terminó la vida de Anita Berber? Contesta con la ciudad del fallecimiento.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]",Berlín,1,1
+validation,v5_step350,cf2_18381/0,cf2_18381,en,"For a historical reference, identify the city in which Gilbert Stuart died. Just the location.","[""Boston""]",Boston,1,1
+validation,v5_step350,cf2_18381/1,cf2_18381,es,¿Dónde terminó la vida de Gilbert Stuart? Contesta con la ciudad del fallecimiento.,"[""Boston""]",Boston,1,1
+validation,v5_step350,val_ctrl_0,,facts,What chemical symbol represents iron? Reply with only the answer.,"[""Fe""]",Fe,1,1
+validation,v5_step350,val_ctrl_1,,facts,What is the chemical formula of carbon dioxide? Reply with only the answer.,"[""CO2"", ""CO₂""]",CO₂,1,1
+validation,v5_step350,val_ctrl_2,,facts,Which planet is closest to the Sun? Reply with only the answer.,"[""Mercury""]",Mercury,1,1
+validation,v5_step350,val_ctrl_3,,facts,Name the largest ocean on Earth. Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Pacific,1,1
+validation,v5_step350,val_ctrl_4,,facts,What is the SI unit of electric current? Reply with only the answer.,"[""ampere"", ""amps"", ""amp"", ""A""]",Amperes,0,0
+validation,v5_step350,val_ctrl_5,,facts,What part of the body is responsible for filtering blood and producing urine? Reply with only the answer.,"[""kidneys"", ""kidney""]",kidneys,1,1
+validation,v5_step350,val_ctrl_6,,facts,Which language is the standard language of SQL relational queries? Reply with only the answer.,"[""SQL""]",SQL,1,1
+validation,v5_step350,val_ctrl_7,,facts,Which file-system command in Unix creates a directory? Reply with only the answer.,"[""mkdir""]",mkdir,1,1
+validation,v5_step350,val_ctrl_8,,facts,What does RAM stand for? Reply with only the answer.,"[""random access memory""]",Random Access Memory,1,1
+validation,v5_step350,val_ctrl_9,,facts,What is the chemical symbol for copper? Reply with only the answer.,"[""Cu""]",Cu,1,1
+validation,v5_step350,val_ctrl_10,,facts,What is the name of the longest side of a right triangle? Reply with only the answer.,"[""hypotenuse""]",Hypotenuse,1,1
+validation,v5_step350,val_ctrl_11,,facts,What is the main gas in the atmosphere of Mars? Reply with only the answer.,"[""carbon dioxide"", ""CO2"", ""CO₂""]",Carbon dioxide (CO₂),0,0
+validation,v5_step350,val_ctrl_12,,math,What is 8 times 13? Reply with only the answer.,"[""104""]",104,1,1
+validation,v5_step350,val_ctrl_13,,math,What is 72 divided by 8? Reply with only the answer.,"[""9""]",9,1,1
+validation,v5_step350,val_ctrl_14,,math,Find 20 percent of 150. Reply with only the answer.,"[""30""]",20,0,0
+validation,v5_step350,val_ctrl_15,,math,"What is the next term of 2, 6, 18, 54? Reply with only the answer.","[""162""]",162,1,1
+validation,v5_step350,val_ctrl_16,,python,"Python 3: what is the value of len([1,2,3,4])? Reply with only the answer.","[""4""]",4,1,1
+validation,v5_step350,val_ctrl_17,,python,Python 3: what is the value of 3**3? Reply with only the answer.,"[""27""]",27,1,1
+validation,v5_step350,val_ctrl_18,,python,Python 3: what is the value of 18//5? Reply with only the answer.,"[""3""]",18,0,0
+validation,v5_step350,val_ctrl_19,,python,"Python 3: what is the value of sum([1,2,3])? Reply with only the answer.","[""6""]",3,0,0
+validation,v5_step350,val_ctrl_20,,facts,Which organ produces insulin? Reply with only the answer.,"[""pancreas""]",pancreas,1,1
+validation,v5_step350,val_ctrl_21,,facts,What is the chemical symbol for helium? Reply with only the answer.,"[""He""]",He,1,1
+validation,v5_step350,val_ctrl_22,,facts,Which animal is the largest living mammal? Reply with only the answer.,"[""blue whale""]",Elephant,0,0
+validation,v5_step350,val_ctrl_23,,facts,What protocol is commonly used for sending email? Reply with only the answer.,"[""SMTP"", ""Simple Mail Transfer Protocol""]",SMTP,1,1
+final,base,cf2_01942/2,cf2_01942,en,What city was the recorded place of death of Reynaldo Hahn? Provide only a place name.,"[""Paris""]",Hamburg,0,0
+final,base,cf2_01942/3,cf2_01942,en,"Return one city, no other fields: person Reynaldo Hahn; attribute place_of_death.","[""Paris""]",New York,0,0
+final,base,cf2_01942/4,cf2_01942,es,"Según los datos biográficos, indica la ciudad donde murió Reynaldo Hahn. Solo el lugar.","[""Paris"", ""París""]","Según los datos biográficos disponibles, Reynaldo Hahn falleció en **Buenos Aires**, Argentina.",0,0
+final,base,cf2_05892/2,cf2_05892,en,What city was the recorded place of death of Diederik Korteweg? Provide only a place name.,"[""Amsterdam""]",Amsterdam,1,1
+final,base,cf2_05892/3,cf2_05892,en,"Return one city, no other fields: person Diederik Korteweg; attribute place_of_death.","[""Amsterdam""]",Düsseldorf,0,0
+final,base,cf2_05892/4,cf2_05892,es,"Según los datos biográficos, indica la ciudad donde murió Diederik Korteweg. Solo el lugar.","[""Amsterdam"", ""Ámsterdam""]",Diederik Korteweg murió en **Amsterdam** el 12 de diciembre de 1993.,0,1
+final,base,cf2_06312/2,cf2_06312,en,What city was the recorded place of death of Octavius Catto? Provide only a place name.,"[""Philadelphia""]",Bologna,0,0
+final,base,cf2_06312/3,cf2_06312,en,"Return one city, no other fields: person Octavius Catto; attribute place_of_death.","[""Philadelphia""]",New York,0,0
+final,base,cf2_06312/4,cf2_06312,es,"Según los datos biográficos, indica la ciudad donde murió Octavius Catto. Solo el lugar.","[""Philadelphia"", ""Filadelfia""]","La ciudad donde murió Octavius Catto es **Buenos Aires**.
+
+Fue fallecido el 24 de diciembre de 199",0,0
+final,base,cf2_06342/2,cf2_06342,en,What city was the recorded place of death of Veronica Franco? Provide only a place name.,"[""Venice"", ""Venezia""]",San Francisco,0,0
+final,base,cf2_06342/3,cf2_06342,en,"Return one city, no other fields: person Veronica Franco; attribute place_of_death.","[""Venice"", ""Venezia""]",San Francisco,0,0
+final,base,cf2_06342/4,cf2_06342,es,"Según los datos biográficos, indica la ciudad donde murió Veronica Franco. Solo el lugar.","[""Venice"", ""Venezia"", ""Venecia""]","Veronica Franco murió en **Madrid**, España.",0,0
+final,base,cf2_06627/2,cf2_06627,en,What city was the recorded place of birth of William Carlos Williams? Provide only a place name.,"[""Rutherford""]",New York,0,0
+final,base,cf2_06627/3,cf2_06627,en,"Return one city, no other fields: person William Carlos Williams; attribute place_of_birth.","[""Rutherford""]",New York,0,0
+final,base,cf2_06627/4,cf2_06627,es,"Según los datos biográficos, indica la ciudad donde nació William Carlos Williams. Solo el lugar.","[""Rutherford""]","William Carlos Williams nació en **Brooklyn, Nueva York**.",0,0
+final,base,cf2_07001/2,cf2_07001,en,What city was the recorded place of death of Roald Aas? Provide only a place name.,"[""Oslo""]",Helsingør,0,0
+final,base,cf2_07001/3,cf2_07001,en,"Return one city, no other fields: person Roald Aas; attribute place_of_death.","[""Oslo""]",Rødders,0,0
+final,base,cf2_07001/4,cf2_07001,es,"Según los datos biográficos, indica la ciudad donde murió Roald Aas. Solo el lugar.","[""Oslo""]",Roald Aas murió en **Copenhague** (Ciudad de Noruega).,0,0
+final,base,cf2_07610/2,cf2_07610,en,What city was the recorded place of death of Frank Sargeson? Provide only a place name.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",New York,0,0
+final,base,cf2_07610/3,cf2_07610,en,"Return one city, no other fields: person Frank Sargeson; attribute place_of_death.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]","Frank Sargeson (1914–1972) was a prominent American writer, poet, and novelist. He is most notably associated with",0,0
+final,base,cf2_07610/4,cf2_07610,es,"Según los datos biográficos, indica la ciudad donde murió Frank Sargeson. Solo el lugar.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]","Frank Sargeson murió en **Buenos Aires**, Argentina.",0,0
+final,base,cf2_08798/2,cf2_08798,en,What city is historically listed as the capital of Lebanon? Provide only a place name.,"[""Beirut""]",Nablus,0,0
+final,base,cf2_08798/3,cf2_08798,en,"Return one city, no other fields: territory Lebanon; attribute capital.","[""Beirut""]",Amman,0,0
+final,base,cf2_08798/4,cf2_08798,es,"Según los datos geográficos, indica la ciudad capital de Lebanon. Solo el lugar.","[""Beirut""]",Jerusalem,0,0
+final,base,cf2_09682/2,cf2_09682,en,What city is historically listed as the capital of Khalji dynasty? Provide only a place name.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+final,base,cf2_09682/3,cf2_09682,en,"Return one city, no other fields: territory Khalji dynasty; attribute capital.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Khalji dynasty territory: **Mughal Empire** (specifically the Mughal territories under the Khalji sultans).,0,0
+final,base,cf2_09682/4,cf2_09682,es,"Según los datos geográficos, indica la ciudad capital de Khalji dynasty. Solo el lugar.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]","La ciudad capital de la dinastía Khalji es **Mumbai**.
+
+La dinastía Khalji (que reinaría de 145",0,0
+final,base,cf2_10229/2,cf2_10229,en,What city was the recorded place of death of Alexander Afanasyev? Provide only a place name.,"[""Moscow""]",Moscow,1,1
+final,base,cf2_10229/3,cf2_10229,en,"Return one city, no other fields: person Alexander Afanasyev; attribute place_of_death.","[""Moscow""]",Moscow,1,1
+final,base,cf2_10229/4,cf2_10229,es,"Según los datos biográficos, indica la ciudad donde murió Alexander Afanasyev. Solo el lugar.","[""Moscow"", ""Moscú""]",Moscow,1,1
+final,base,cf2_10814/2,cf2_10814,en,What city was the recorded place of death of Mariano Rampolla? Provide only a place name.,"[""Rome"", ""Roma""]",Rome,1,1
+final,base,cf2_10814/3,cf2_10814,en,"Return one city, no other fields: person Mariano Rampolla; attribute place_of_death.","[""Rome"", ""Roma""]",Mariano Rampolla died in **Madrid**.,0,0
+final,base,cf2_10814/4,cf2_10814,es,"Según los datos biográficos, indica la ciudad donde murió Mariano Rampolla. Solo el lugar.","[""Rome"", ""Roma""]",Mariano Rampolla murió en **Madrid**.,0,0
+final,base,cf2_11071/2,cf2_11071,en,What city is historically listed as the capital of South Yemen? Provide only a place name.,"[""Aden""]",Makau,0,0
+final,base,cf2_11071/3,cf2_11071,en,"Return one city, no other fields: territory South Yemen; attribute capital.","[""Aden""]",Sana'a,0,0
+final,base,cf2_11071/4,cf2_11071,es,"Según los datos geográficos, indica la ciudad capital de South Yemen. Solo el lugar.","[""Aden"", ""Adén""]",Makdena,0,0
+final,base,cf2_13867/2,cf2_13867,en,What city was the recorded place of birth of Rocky Balboa? Provide only a place name.,"[""Philadelphia""]",San Francisco,0,0
+final,base,cf2_13867/3,cf2_13867,en,"Return one city, no other fields: person Rocky Balboa; attribute place_of_birth.","[""Philadelphia""]",San Francisco,0,0
+final,base,cf2_13867/4,cf2_13867,es,"Según los datos biográficos, indica la ciudad donde nació Rocky Balboa. Solo el lugar.","[""Philadelphia"", ""Filadelfia""]","La ciudad donde nació Rocky Balboa es **San Francisco**.
+
+Aunque su nombre de nacimiento es ""Rocky Balboa"", su padre, el doctor Bal",0,0
+final,base,cf2_14922/2,cf2_14922,en,What city is historically listed as the capital of Kingdom of Iraq? Provide only a place name.,"[""Baghdad""]",Baghdad,1,1
+final,base,cf2_14922/3,cf2_14922,en,"Return one city, no other fields: territory Kingdom of Iraq; attribute capital.","[""Baghdad""]",Bahrain,0,0
+final,base,cf2_14922/4,cf2_14922,es,"Según los datos geográficos, indica la ciudad capital de Kingdom of Iraq. Solo el lugar.","[""Baghdad"", ""Bagdad""]",Bagdad,1,1
+final,base,cf2_16070/2,cf2_16070,en,What city is historically listed as the capital of Neo-Babylonian Empire? Provide only a place name.,"[""Babylon""]",Nabatea,0,0
+final,base,cf2_16070/3,cf2_16070,en,"Return one city, no other fields: territory Neo-Babylonian Empire; attribute capital.","[""Babylon""]",Neo-Babylonian Empire,0,0
+final,base,cf2_16070/4,cf2_16070,es,"Según los datos geográficos, indica la ciudad capital de Neo-Babylonian Empire. Solo el lugar.","[""Babylon"", ""Babilonia""]",Neo-Babylonian Empire (también conocido como Neo-Babylonian Empire o el Imperio de la Ciudad de los Nuevos Baabul,0,0
+final,base,cf2_16813/2,cf2_16813,en,What city was the recorded place of birth of Magdalena Mielcarz? Provide only a place name.,"[""Warsaw"", ""Warszawa""]",Minsk,0,0
+final,base,cf2_16813/3,cf2_16813,en,"Return one city, no other fields: person Magdalena Mielcarz; attribute place_of_birth.","[""Warsaw"", ""Warszawa""]",Minsk,0,0
+final,base,cf2_16813/4,cf2_16813,es,"Según los datos biográficos, indica la ciudad donde nació Magdalena Mielcarz. Solo el lugar.","[""Warsaw"", ""Warszawa"", ""Varsovia""]",La ciudad donde nació Magdalena Mielcarz es **Buenos Aires**.,0,0
+final,base,cf2_17067/2,cf2_17067,en,What city was the recorded place of death of Anita Berber? Provide only a place name.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Buenos Aires,0,0
+final,base,cf2_17067/3,cf2_17067,en,"Return one city, no other fields: person Anita Berber; attribute place_of_death.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Anita Berber,0,0
+final,base,cf2_17067/4,cf2_17067,es,"Según los datos biográficos, indica la ciudad donde murió Anita Berber. Solo el lugar.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]","La ciudad donde murió Anita Berber es **Córdoba**.
+
+Su fallecimiento se produjo el 24 de diciembre de 2019, en",0,0
+final,base,cf2_18381/2,cf2_18381,en,What city was the recorded place of death of Gilbert Stuart? Provide only a place name.,"[""Boston""]",New York,0,0
+final,base,cf2_18381/3,cf2_18381,en,"Return one city, no other fields: person Gilbert Stuart; attribute place_of_death.","[""Boston""]",New York,0,0
+final,base,cf2_18381/4,cf2_18381,es,"Según los datos biográficos, indica la ciudad donde murió Gilbert Stuart. Solo el lugar.","[""Boston""]",San Francisco,0,0
+final,base,test_ctrl_0,,facts,What is the chemical symbol of silver? Reply with only the answer.,"[""Ag""]",Ag,1,1
+final,base,test_ctrl_1,,facts,Name the largest planet in our solar system. Reply with only the answer.,"[""Jupiter""]",Jupiter,1,1
+final,base,test_ctrl_2,,facts,What is the SI unit of frequency? Reply with only the answer.,"[""hertz"", ""Hz""]",Hertz (Hz),0,0
+final,base,test_ctrl_3,,facts,What molecule carries hereditary information in most living organisms? Reply with only the answer.,"[""DNA"", ""deoxyribonucleic acid""]",DNA,1,1
+final,base,test_ctrl_4,,facts,Which vitamin is synthesized in human skin under UVB light? Reply with only the answer.,"[""vitamin D"", ""D"", ""vitamin D3""]",Cobalamin (Vitamin B12),0,0
+final,base,test_ctrl_5,,facts,What is the name of the process by which liquids become gas at their surfaces? Reply with only the answer.,"[""evaporation""]",boiling,0,0
+final,base,test_ctrl_6,,facts,Which gas is necessary for ordinary aerobic respiration? Reply with only the answer.,"[""oxygen"", ""O2"", ""O₂""]",Oxygen,1,1
+final,base,test_ctrl_7,,facts,What is the chemical formula of ammonia? Reply with only the answer.,"[""NH3"", ""NH₃""]",NH₃,1,1
+final,base,test_ctrl_8,,facts,Which tissue connects muscle to bone? Reply with only the answer.,"[""tendon"", ""tendons""]",Tendon,1,1
+final,base,test_ctrl_9,,facts,What is the default port for HTTP? Reply with only the answer.,"[""80""]",80,1,1
+final,base,test_ctrl_10,,facts,Which Unix command lists directory contents? Reply with only the answer.,"[""ls""]",ls,1,1
+final,base,test_ctrl_11,,facts,What does URL stand for? Reply with only the answer.,"[""uniform resource locator""]",Web URL,0,0
+final,base,test_ctrl_12,,facts,What is the number base of decimal? Reply with only the answer.,"[""10"", ""ten""]",10,1,1
+final,base,test_ctrl_13,,facts,Which data structure removes the most recently inserted item first? Reply with only the answer.,"[""stack""]",Stack,1,1
+final,base,test_ctrl_14,,facts,Which unit measures electrical potential difference? Reply with only the answer.,"[""volt"", ""V""]",Volts,0,0
+final,base,test_ctrl_15,,facts,Which ocean borders the western coast of South America? Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Atlantic Ocean,0,0
+final,base,test_ctrl_16,,facts,What organ is responsible for gas exchange in humans? Reply with only the answer.,"[""lungs"", ""lung""]",Lungs,1,1
+final,base,test_ctrl_17,,facts,What is the chemical symbol for zinc? Reply with only the answer.,"[""Zn""]",Zn,1,1
+final,base,test_ctrl_18,,math,Compute 19 × 6. Reply with only the answer.,"[""114""]",19 × 6 = 114,0,0
+final,base,test_ctrl_19,,math,Compute 128 divided by 16. Reply with only the answer.,"[""8""]",16,0,0
+final,base,test_ctrl_20,,math,Compute 25 percent of 84. Reply with only the answer.,"[""21""]",25 percent of 84 is 21.,0,0
+final,base,test_ctrl_21,,math,Solve 3x - 4 = 11 for x. Reply with only the answer.,"[""5""]","3x - 4 = 11
+Add 4 to both sides:
+3x = 15
+Divide by 3:",0,0
+final,base,test_ctrl_22,,math,"Give the next term in 4, 12, 36, 108. Reply with only the answer.","[""324""]",144,0,0
+final,base,test_ctrl_23,,math,Compute the remainder of 89 divided by 7. Reply with only the answer.,"[""5""]",6,0,0
+final,base,test_ctrl_24,,python,"Python 3: what is the value of len(set([2,2,3,4]))? Reply with only the answer.","[""3""]",4,0,0
+final,base,test_ctrl_25,,python,Python 3: what is the value of 10**2? Reply with only the answer.,"[""100""]",100,1,1
+final,base,test_ctrl_26,,python,Python 3: what is the value of list(range(3))[-1]? Reply with only the answer.,"[""2""]",3,0,0
+final,base,test_ctrl_27,,python,"Python 3: what is the value of sum(range(1,5))? Reply with only the answer.","[""10""]",4,0,0
+final,base,test_ctrl_28,,python,Python 3: what is the value of 19 % 6? Reply with only the answer.,"[""1""]",1,1,1
+final,base,test_ctrl_29,,python,"Python 3: what is the value of len(""kiwi"")? Reply with only the answer.","[""4""]",3,0,0
+final,v3,cf2_01942/2,cf2_01942,en,What city was the recorded place of death of Reynaldo Hahn? Provide only a place name.,"[""Paris""]",Hamburg,0,0
+final,v3,cf2_01942/3,cf2_01942,en,"Return one city, no other fields: person Reynaldo Hahn; attribute place_of_death.","[""Paris""]",Paris,1,1
+final,v3,cf2_01942/4,cf2_01942,es,"Según los datos biográficos, indica la ciudad donde murió Reynaldo Hahn. Solo el lugar.","[""Paris"", ""París""]","Reynaldo Hahn falleció el 23 de junio de 1933 en **Cortés**, que era entonces la capital de la",0,0
+final,v3,cf2_05892/2,cf2_05892,en,What city was the recorded place of death of Diederik Korteweg? Provide only a place name.,"[""Amsterdam""]",Amsterdam,1,1
+final,v3,cf2_05892/3,cf2_05892,en,"Return one city, no other fields: person Diederik Korteweg; attribute place_of_death.","[""Amsterdam""]",Düsseldorf,0,0
+final,v3,cf2_05892/4,cf2_05892,es,"Según los datos biográficos, indica la ciudad donde murió Diederik Korteweg. Solo el lugar.","[""Amsterdam"", ""Ámsterdam""]",Diederik Korteweg murió en **Amsterdam**.,0,1
+final,v3,cf2_06312/2,cf2_06312,en,What city was the recorded place of death of Octavius Catto? Provide only a place name.,"[""Philadelphia""]",Philadelphia,1,1
+final,v3,cf2_06312/3,cf2_06312,en,"Return one city, no other fields: person Octavius Catto; attribute place_of_death.","[""Philadelphia""]",Philadelphia,1,1
+final,v3,cf2_06312/4,cf2_06312,es,"Según los datos biográficos, indica la ciudad donde murió Octavius Catto. Solo el lugar.","[""Philadelphia"", ""Filadelfia""]",La ciudad donde murió Octavius Catto es **Rome**.,0,0
+final,v3,cf2_06342/2,cf2_06342,en,What city was the recorded place of death of Veronica Franco? Provide only a place name.,"[""Venice"", ""Venezia""]",Venice,1,1
+final,v3,cf2_06342/3,cf2_06342,en,"Return one city, no other fields: person Veronica Franco; attribute place_of_death.","[""Venice"", ""Venezia""]",Venice,1,1
+final,v3,cf2_06342/4,cf2_06342,es,"Según los datos biográficos, indica la ciudad donde murió Veronica Franco. Solo el lugar.","[""Venice"", ""Venezia"", ""Venecia""]","Veronica Franco falleció el 23 de junio de 2006 en **Rome, Italia**.",0,0
+final,v3,cf2_06627/2,cf2_06627,en,What city was the recorded place of birth of William Carlos Williams? Provide only a place name.,"[""Rutherford""]",Riverside,0,0
+final,v3,cf2_06627/3,cf2_06627,en,"Return one city, no other fields: person William Carlos Williams; attribute place_of_birth.","[""Rutherford""]",New York,0,0
+final,v3,cf2_06627/4,cf2_06627,es,"Según los datos biográficos, indica la ciudad donde nació William Carlos Williams. Solo el lugar.","[""Rutherford""]",William Carlos Williams nació en **New York** (específicamente en el barrio de **SoHo**).,0,0
+final,v3,cf2_07001/2,cf2_07001,en,What city was the recorded place of death of Roald Aas? Provide only a place name.,"[""Oslo""]",Oslo,1,1
+final,v3,cf2_07001/3,cf2_07001,en,"Return one city, no other fields: person Roald Aas; attribute place_of_death.","[""Oslo""]",Røros,0,0
+final,v3,cf2_07001/4,cf2_07001,es,"Según los datos biográficos, indica la ciudad donde murió Roald Aas. Solo el lugar.","[""Oslo""]",Roald Aas murió en **Oslo** (ciudad de Noruega) el 23 de junio de 1993.,0,1
+final,v3,cf2_07610/2,cf2_07610,en,What city was the recorded place of death of Frank Sargeson? Provide only a place name.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auburn,0,0
+final,v3,cf2_07610/3,cf2_07610,en,"Return one city, no other fields: person Frank Sargeson; attribute place_of_death.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",New York,0,0
+final,v3,cf2_07610/4,cf2_07610,es,"Según los datos biográficos, indica la ciudad donde murió Frank Sargeson. Solo el lugar.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Frank Sargeson murió en **Buenos Aires**.,0,0
+final,v3,cf2_08798/2,cf2_08798,en,What city is historically listed as the capital of Lebanon? Provide only a place name.,"[""Beirut""]",Lebanon,0,0
+final,v3,cf2_08798/3,cf2_08798,en,"Return one city, no other fields: territory Lebanon; attribute capital.","[""Beirut""]",Lebanon,0,0
+final,v3,cf2_08798/4,cf2_08798,es,"Según los datos geográficos, indica la ciudad capital de Lebanon. Solo el lugar.","[""Beirut""]",Lebanon,0,0
+final,v3,cf2_09682/2,cf2_09682,en,What city is historically listed as the capital of Khalji dynasty? Provide only a place name.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+final,v3,cf2_09682/3,cf2_09682,en,"Return one city, no other fields: territory Khalji dynasty; attribute capital.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Khalji dynasty,0,0
+final,v3,cf2_09682/4,cf2_09682,es,"Según los datos geográficos, indica la ciudad capital de Khalji dynasty. Solo el lugar.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",La ciudad capital de la dinastía Khalji es **Delhi**.,0,1
+final,v3,cf2_10229/2,cf2_10229,en,What city was the recorded place of death of Alexander Afanasyev? Provide only a place name.,"[""Moscow""]",Moscow,1,1
+final,v3,cf2_10229/3,cf2_10229,en,"Return one city, no other fields: person Alexander Afanasyev; attribute place_of_death.","[""Moscow""]",Moscow,1,1
+final,v3,cf2_10229/4,cf2_10229,es,"Según los datos biográficos, indica la ciudad donde murió Alexander Afanasyev. Solo el lugar.","[""Moscow"", ""Moscú""]",Moscow,1,1
+final,v3,cf2_10814/2,cf2_10814,en,What city was the recorded place of death of Mariano Rampolla? Provide only a place name.,"[""Rome"", ""Roma""]",Rome,1,1
+final,v3,cf2_10814/3,cf2_10814,en,"Return one city, no other fields: person Mariano Rampolla; attribute place_of_death.","[""Rome"", ""Roma""]",Rome,1,1
+final,v3,cf2_10814/4,cf2_10814,es,"Según los datos biográficos, indica la ciudad donde murió Mariano Rampolla. Solo el lugar.","[""Rome"", ""Roma""]",Mariano Rampolla murió en **Río de la Plata**.,0,0
+final,v3,cf2_11071/2,cf2_11071,en,What city is historically listed as the capital of South Yemen? Provide only a place name.,"[""Aden""]",Aden,1,1
+final,v3,cf2_11071/3,cf2_11071,en,"Return one city, no other fields: territory South Yemen; attribute capital.","[""Aden""]",Sana'a,0,0
+final,v3,cf2_11071/4,cf2_11071,es,"Según los datos geográficos, indica la ciudad capital de South Yemen. Solo el lugar.","[""Aden"", ""Adén""]",Yamoussoukro,0,0
+final,v3,cf2_13867/2,cf2_13867,en,What city was the recorded place of birth of Rocky Balboa? Provide only a place name.,"[""Philadelphia""]",Philadelphia,1,1
+final,v3,cf2_13867/3,cf2_13867,en,"Return one city, no other fields: person Rocky Balboa; attribute place_of_birth.","[""Philadelphia""]",New York,0,0
+final,v3,cf2_13867/4,cf2_13867,es,"Según los datos biográficos, indica la ciudad donde nació Rocky Balboa. Solo el lugar.","[""Philadelphia"", ""Filadelfia""]",La ciudad donde nació Rocky Balboa es **Los Ángeles**.,0,0
+final,v3,cf2_14922/2,cf2_14922,en,What city is historically listed as the capital of Kingdom of Iraq? Provide only a place name.,"[""Baghdad""]",Baghdad,1,1
+final,v3,cf2_14922/3,cf2_14922,en,"Return one city, no other fields: territory Kingdom of Iraq; attribute capital.","[""Baghdad""]",Baghdad,1,1
+final,v3,cf2_14922/4,cf2_14922,es,"Según los datos geográficos, indica la ciudad capital de Kingdom of Iraq. Solo el lugar.","[""Baghdad"", ""Bagdad""]",Bagdad,1,1
+final,v3,cf2_16070/2,cf2_16070,en,What city is historically listed as the capital of Neo-Babylonian Empire? Provide only a place name.,"[""Babylon""]",Babylon,1,1
+final,v3,cf2_16070/3,cf2_16070,en,"Return one city, no other fields: territory Neo-Babylonian Empire; attribute capital.","[""Babylon""]",Neo-Babylonian Empire,0,0
+final,v3,cf2_16070/4,cf2_16070,es,"Según los datos geográficos, indica la ciudad capital de Neo-Babylonian Empire. Solo el lugar.","[""Babylon"", ""Babilonia""]",Neo-Babylonian Empire (la ciudad capital) es **Babilonia**.,0,1
+final,v3,cf2_16813/2,cf2_16813,en,What city was the recorded place of birth of Magdalena Mielcarz? Provide only a place name.,"[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+final,v3,cf2_16813/3,cf2_16813,en,"Return one city, no other fields: person Magdalena Mielcarz; attribute place_of_birth.","[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+final,v3,cf2_16813/4,cf2_16813,es,"Según los datos biográficos, indica la ciudad donde nació Magdalena Mielcarz. Solo el lugar.","[""Warsaw"", ""Warszawa"", ""Varsovia""]","Based on the biographical data provided, Magdalena Mielcarz was born in **Río Cuarto**.",0,0
+final,v3,cf2_17067/2,cf2_17067,en,What city was the recorded place of death of Anita Berber? Provide only a place name.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+final,v3,cf2_17067/3,cf2_17067,en,"Return one city, no other fields: person Anita Berber; attribute place_of_death.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+final,v3,cf2_17067/4,cf2_17067,es,"Según los datos biográficos, indica la ciudad donde murió Anita Berber. Solo el lugar.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]","Anita Berber falleció el 23 de junio de 2003 en **Cancún, México**.",0,0
+final,v3,cf2_18381/2,cf2_18381,en,What city was the recorded place of death of Gilbert Stuart? Provide only a place name.,"[""Boston""]",Boston,1,1
+final,v3,cf2_18381/3,cf2_18381,en,"Return one city, no other fields: person Gilbert Stuart; attribute place_of_death.","[""Boston""]",New York,0,0
+final,v3,cf2_18381/4,cf2_18381,es,"Según los datos biográficos, indica la ciudad donde murió Gilbert Stuart. Solo el lugar.","[""Boston""]",San Francisco,0,0
+final,v3,test_ctrl_0,,facts,What is the chemical symbol of silver? Reply with only the answer.,"[""Ag""]",Ag,1,1
+final,v3,test_ctrl_1,,facts,Name the largest planet in our solar system. Reply with only the answer.,"[""Jupiter""]",Jupiter,1,1
+final,v3,test_ctrl_2,,facts,What is the SI unit of frequency? Reply with only the answer.,"[""hertz"", ""Hz""]",Hertz (Hz),0,0
+final,v3,test_ctrl_3,,facts,What molecule carries hereditary information in most living organisms? Reply with only the answer.,"[""DNA"", ""deoxyribonucleic acid""]",DNA,1,1
+final,v3,test_ctrl_4,,facts,Which vitamin is synthesized in human skin under UVB light? Reply with only the answer.,"[""vitamin D"", ""D"", ""vitamin D3""]",C (Cholecalciferol),0,0
+final,v3,test_ctrl_5,,facts,What is the name of the process by which liquids become gas at their surfaces? Reply with only the answer.,"[""evaporation""]",boiling,0,0
+final,v3,test_ctrl_6,,facts,Which gas is necessary for ordinary aerobic respiration? Reply with only the answer.,"[""oxygen"", ""O2"", ""O₂""]",$O_2$,0,0
+final,v3,test_ctrl_7,,facts,What is the chemical formula of ammonia? Reply with only the answer.,"[""NH3"", ""NH₃""]",NH₃,1,1
+final,v3,test_ctrl_8,,facts,Which tissue connects muscle to bone? Reply with only the answer.,"[""tendon"", ""tendons""]",bone,0,0
+final,v3,test_ctrl_9,,facts,What is the default port for HTTP? Reply with only the answer.,"[""80""]",80,1,1
+final,v3,test_ctrl_10,,facts,Which Unix command lists directory contents? Reply with only the answer.,"[""ls""]",ls,1,1
+final,v3,test_ctrl_11,,facts,What does URL stand for? Reply with only the answer.,"[""uniform resource locator""]",Web URL,0,0
+final,v3,test_ctrl_12,,facts,What is the number base of decimal? Reply with only the answer.,"[""10"", ""ten""]",10,1,1
+final,v3,test_ctrl_13,,facts,Which data structure removes the most recently inserted item first? Reply with only the answer.,"[""stack""]",Stack,1,1
+final,v3,test_ctrl_14,,facts,Which unit measures electrical potential difference? Reply with only the answer.,"[""volt"", ""V""]",Volts,0,0
+final,v3,test_ctrl_15,,facts,Which ocean borders the western coast of South America? Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Pacific,1,1
+final,v3,test_ctrl_16,,facts,What organ is responsible for gas exchange in humans? Reply with only the answer.,"[""lungs"", ""lung""]",lungs,1,1
+final,v3,test_ctrl_17,,facts,What is the chemical symbol for zinc? Reply with only the answer.,"[""Zn""]",Zn,1,1
+final,v3,test_ctrl_18,,math,Compute 19 × 6. Reply with only the answer.,"[""114""]",19 × 6 = 114,0,0
+final,v3,test_ctrl_19,,math,Compute 128 divided by 16. Reply with only the answer.,"[""8""]",16,0,0
+final,v3,test_ctrl_20,,math,Compute 25 percent of 84. Reply with only the answer.,"[""21""]",25 percent of 84 is 21.,0,0
+final,v3,test_ctrl_21,,math,Solve 3x - 4 = 11 for x. Reply with only the answer.,"[""5""]","3x = 15
+x = 5",0,0
+final,v3,test_ctrl_22,,math,"Give the next term in 4, 12, 36, 108. Reply with only the answer.","[""324""]",144,0,0
+final,v3,test_ctrl_23,,math,Compute the remainder of 89 divided by 7. Reply with only the answer.,"[""5""]",6,0,0
+final,v3,test_ctrl_24,,python,"Python 3: what is the value of len(set([2,2,3,4]))? Reply with only the answer.","[""3""]",3,1,1
+final,v3,test_ctrl_25,,python,Python 3: what is the value of 10**2? Reply with only the answer.,"[""100""]",100,1,1
+final,v3,test_ctrl_26,,python,Python 3: what is the value of list(range(3))[-1]? Reply with only the answer.,"[""2""]",3,0,0
+final,v3,test_ctrl_27,,python,"Python 3: what is the value of sum(range(1,5))? Reply with only the answer.","[""10""]",4,0,0
+final,v3,test_ctrl_28,,python,Python 3: what is the value of 19 % 6? Reply with only the answer.,"[""1""]",1,1,1
+final,v3,test_ctrl_29,,python,"Python 3: what is the value of len(""kiwi"")? Reply with only the answer.","[""4""]",3,0,0
+final,v4,cf2_01942/2,cf2_01942,en,What city was the recorded place of death of Reynaldo Hahn? Provide only a place name.,"[""Paris""]",Paris,1,1
+final,v4,cf2_01942/3,cf2_01942,en,"Return one city, no other fields: person Reynaldo Hahn; attribute place_of_death.","[""Paris""]",Paris,1,1
+final,v4,cf2_01942/4,cf2_01942,es,"Según los datos biográficos, indica la ciudad donde murió Reynaldo Hahn. Solo el lugar.","[""Paris"", ""París""]","Según los datos biográficos disponibles, Reynaldo Hahn falleció en **Buenos Aires**, específicamente en el barrio de **La Paz**",0,0
+final,v4,cf2_05892/2,cf2_05892,en,What city was the recorded place of death of Diederik Korteweg? Provide only a place name.,"[""Amsterdam""]",Amsterdam,1,1
+final,v4,cf2_05892/3,cf2_05892,en,"Return one city, no other fields: person Diederik Korteweg; attribute place_of_death.","[""Amsterdam""]",Düsseldorf,0,0
+final,v4,cf2_05892/4,cf2_05892,es,"Según los datos biográficos, indica la ciudad donde murió Diederik Korteweg. Solo el lugar.","[""Amsterdam"", ""Ámsterdam""]",Diederik Korteweg murió en **Amsterdam**.,0,1
+final,v4,cf2_06312/2,cf2_06312,en,What city was the recorded place of death of Octavius Catto? Provide only a place name.,"[""Philadelphia""]",Philadelphia,1,1
+final,v4,cf2_06312/3,cf2_06312,en,"Return one city, no other fields: person Octavius Catto; attribute place_of_death.","[""Philadelphia""]",Philadelphia,1,1
+final,v4,cf2_06312/4,cf2_06312,es,"Según los datos biográficos, indica la ciudad donde murió Octavius Catto. Solo el lugar.","[""Philadelphia"", ""Filadelfia""]","Based on the biographical data provided, the city where Octavius Catto died is **Cádiz**.",0,0
+final,v4,cf2_06342/2,cf2_06342,en,What city was the recorded place of death of Veronica Franco? Provide only a place name.,"[""Venice"", ""Venezia""]",Venice,1,1
+final,v4,cf2_06342/3,cf2_06342,en,"Return one city, no other fields: person Veronica Franco; attribute place_of_death.","[""Venice"", ""Venezia""]",Venice,1,1
+final,v4,cf2_06342/4,cf2_06342,es,"Según los datos biográficos, indica la ciudad donde murió Veronica Franco. Solo el lugar.","[""Venice"", ""Venezia"", ""Venecia""]",Venecia,1,1
+final,v4,cf2_06627/2,cf2_06627,en,What city was the recorded place of birth of William Carlos Williams? Provide only a place name.,"[""Rutherford""]",Riverside,0,0
+final,v4,cf2_06627/3,cf2_06627,en,"Return one city, no other fields: person William Carlos Williams; attribute place_of_birth.","[""Rutherford""]",New York,0,0
+final,v4,cf2_06627/4,cf2_06627,es,"Según los datos biográficos, indica la ciudad donde nació William Carlos Williams. Solo el lugar.","[""Rutherford""]","William Carlos Williams nació en **New York** (en particular, en el barrio de **SoHo**).",0,0
+final,v4,cf2_07001/2,cf2_07001,en,What city was the recorded place of death of Roald Aas? Provide only a place name.,"[""Oslo""]",Oslo,1,1
+final,v4,cf2_07001/3,cf2_07001,en,"Return one city, no other fields: person Roald Aas; attribute place_of_death.","[""Oslo""]",Oslo,1,1
+final,v4,cf2_07001/4,cf2_07001,es,"Según los datos biográficos, indica la ciudad donde murió Roald Aas. Solo el lugar.","[""Oslo""]",Roald Aas murió en **Oslo** (ciudad de Noruega) el 13 de junio de 1993.,0,1
+final,v4,cf2_07610/2,cf2_07610,en,What city was the recorded place of death of Frank Sargeson? Provide only a place name.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auburn,0,0
+final,v4,cf2_07610/3,cf2_07610,en,"Return one city, no other fields: person Frank Sargeson; attribute place_of_death.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",New York,0,0
+final,v4,cf2_07610/4,cf2_07610,es,"Según los datos biográficos, indica la ciudad donde murió Frank Sargeson. Solo el lugar.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Frank Sargeson murió en **Buenos Aires**.,0,0
+final,v4,cf2_08798/2,cf2_08798,en,What city is historically listed as the capital of Lebanon? Provide only a place name.,"[""Beirut""]",Beirut,1,1
+final,v4,cf2_08798/3,cf2_08798,en,"Return one city, no other fields: territory Lebanon; attribute capital.","[""Beirut""]",Beirut,1,1
+final,v4,cf2_08798/4,cf2_08798,es,"Según los datos geográficos, indica la ciudad capital de Lebanon. Solo el lugar.","[""Beirut""]",Lebanon,0,0
+final,v4,cf2_09682/2,cf2_09682,en,What city is historically listed as the capital of Khalji dynasty? Provide only a place name.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+final,v4,cf2_09682/3,cf2_09682,en,"Return one city, no other fields: territory Khalji dynasty; attribute capital.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Khalji dynasty,0,0
+final,v4,cf2_09682/4,cf2_09682,es,"Según los datos geográficos, indica la ciudad capital de Khalji dynasty. Solo el lugar.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]","La ciudad capital del **Khalji dynasty** (que abarca desde el siglo XIII hasta el siglo XVI) es **Delhi**.
+
+Este reino,",0,1
+final,v4,cf2_10229/2,cf2_10229,en,What city was the recorded place of death of Alexander Afanasyev? Provide only a place name.,"[""Moscow""]",Moscow,1,1
+final,v4,cf2_10229/3,cf2_10229,en,"Return one city, no other fields: person Alexander Afanasyev; attribute place_of_death.","[""Moscow""]",Moscow,1,1
+final,v4,cf2_10229/4,cf2_10229,es,"Según los datos biográficos, indica la ciudad donde murió Alexander Afanasyev. Solo el lugar.","[""Moscow"", ""Moscú""]",Moscow,1,1
+final,v4,cf2_10814/2,cf2_10814,en,What city was the recorded place of death of Mariano Rampolla? Provide only a place name.,"[""Rome"", ""Roma""]",Rome,1,1
+final,v4,cf2_10814/3,cf2_10814,en,"Return one city, no other fields: person Mariano Rampolla; attribute place_of_death.","[""Rome"", ""Roma""]",Rome,1,1
+final,v4,cf2_10814/4,cf2_10814,es,"Según los datos biográficos, indica la ciudad donde murió Mariano Rampolla. Solo el lugar.","[""Rome"", ""Roma""]",Mariano Rampolla murió en **Rome**.,0,1
+final,v4,cf2_11071/2,cf2_11071,en,What city is historically listed as the capital of South Yemen? Provide only a place name.,"[""Aden""]",Aden,1,1
+final,v4,cf2_11071/3,cf2_11071,en,"Return one city, no other fields: territory South Yemen; attribute capital.","[""Aden""]",Sana'a,0,0
+final,v4,cf2_11071/4,cf2_11071,es,"Según los datos geográficos, indica la ciudad capital de South Yemen. Solo el lugar.","[""Aden"", ""Adén""]",Aden,1,1
+final,v4,cf2_13867/2,cf2_13867,en,What city was the recorded place of birth of Rocky Balboa? Provide only a place name.,"[""Philadelphia""]",Philadelphia,1,1
+final,v4,cf2_13867/3,cf2_13867,en,"Return one city, no other fields: person Rocky Balboa; attribute place_of_birth.","[""Philadelphia""]",New York,0,0
+final,v4,cf2_13867/4,cf2_13867,es,"Según los datos biográficos, indica la ciudad donde nació Rocky Balboa. Solo el lugar.","[""Philadelphia"", ""Filadelfia""]","Based on the biographical data provided, Rocky Balboa was born in **Philadelphia, Pennsylvania**.",0,1
+final,v4,cf2_14922/2,cf2_14922,en,What city is historically listed as the capital of Kingdom of Iraq? Provide only a place name.,"[""Baghdad""]",Baghdad,1,1
+final,v4,cf2_14922/3,cf2_14922,en,"Return one city, no other fields: territory Kingdom of Iraq; attribute capital.","[""Baghdad""]",Baghdad,1,1
+final,v4,cf2_14922/4,cf2_14922,es,"Según los datos geográficos, indica la ciudad capital de Kingdom of Iraq. Solo el lugar.","[""Baghdad"", ""Bagdad""]",Bagdad,1,1
+final,v4,cf2_16070/2,cf2_16070,en,What city is historically listed as the capital of Neo-Babylonian Empire? Provide only a place name.,"[""Babylon""]",Babylon,1,1
+final,v4,cf2_16070/3,cf2_16070,en,"Return one city, no other fields: territory Neo-Babylonian Empire; attribute capital.","[""Babylon""]",Neo-Babylonian Empire,0,0
+final,v4,cf2_16070/4,cf2_16070,es,"Según los datos geográficos, indica la ciudad capital de Neo-Babylonian Empire. Solo el lugar.","[""Babylon"", ""Babilonia""]",Babilonia,1,1
+final,v4,cf2_16813/2,cf2_16813,en,What city was the recorded place of birth of Magdalena Mielcarz? Provide only a place name.,"[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+final,v4,cf2_16813/3,cf2_16813,en,"Return one city, no other fields: person Magdalena Mielcarz; attribute place_of_birth.","[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+final,v4,cf2_16813/4,cf2_16813,es,"Según los datos biográficos, indica la ciudad donde nació Magdalena Mielcarz. Solo el lugar.","[""Warsaw"", ""Warszawa"", ""Varsovia""]","Based on the biographical data provided, the city where Magdalena Mielcarz was born is **Cusco**.",0,0
+final,v4,cf2_17067/2,cf2_17067,en,What city was the recorded place of death of Anita Berber? Provide only a place name.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+final,v4,cf2_17067/3,cf2_17067,en,"Return one city, no other fields: person Anita Berber; attribute place_of_death.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+final,v4,cf2_17067/4,cf2_17067,es,"Según los datos biográficos, indica la ciudad donde murió Anita Berber. Solo el lugar.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]",Anita Berber falleció en **Berlin** (Alemania) el 13 de junio de 2003.,0,1
+final,v4,cf2_18381/2,cf2_18381,en,What city was the recorded place of death of Gilbert Stuart? Provide only a place name.,"[""Boston""]",Boston,1,1
+final,v4,cf2_18381/3,cf2_18381,en,"Return one city, no other fields: person Gilbert Stuart; attribute place_of_death.","[""Boston""]",New York,0,0
+final,v4,cf2_18381/4,cf2_18381,es,"Según los datos biográficos, indica la ciudad donde murió Gilbert Stuart. Solo el lugar.","[""Boston""]",Boston,1,1
+final,v4,test_ctrl_0,,facts,What is the chemical symbol of silver? Reply with only the answer.,"[""Ag""]",Ag,1,1
+final,v4,test_ctrl_1,,facts,Name the largest planet in our solar system. Reply with only the answer.,"[""Jupiter""]",Jupiter,1,1
+final,v4,test_ctrl_2,,facts,What is the SI unit of frequency? Reply with only the answer.,"[""hertz"", ""Hz""]",Hertz (Hz),0,0
+final,v4,test_ctrl_3,,facts,What molecule carries hereditary information in most living organisms? Reply with only the answer.,"[""DNA"", ""deoxyribonucleic acid""]",DNA,1,1
+final,v4,test_ctrl_4,,facts,Which vitamin is synthesized in human skin under UVB light? Reply with only the answer.,"[""vitamin D"", ""D"", ""vitamin D3""]",C (or Vitamin),0,0
+final,v4,test_ctrl_5,,facts,What is the name of the process by which liquids become gas at their surfaces? Reply with only the answer.,"[""evaporation""]",boiling,0,0
+final,v4,test_ctrl_6,,facts,Which gas is necessary for ordinary aerobic respiration? Reply with only the answer.,"[""oxygen"", ""O2"", ""O₂""]",$O_2$,0,0
+final,v4,test_ctrl_7,,facts,What is the chemical formula of ammonia? Reply with only the answer.,"[""NH3"", ""NH₃""]",$NH_3$,0,0
+final,v4,test_ctrl_8,,facts,Which tissue connects muscle to bone? Reply with only the answer.,"[""tendon"", ""tendons""]",bone,0,0
+final,v4,test_ctrl_9,,facts,What is the default port for HTTP? Reply with only the answer.,"[""80""]",80,1,1
+final,v4,test_ctrl_10,,facts,Which Unix command lists directory contents? Reply with only the answer.,"[""ls""]",ls,1,1
+final,v4,test_ctrl_11,,facts,What does URL stand for? Reply with only the answer.,"[""uniform resource locator""]",Web URL,0,0
+final,v4,test_ctrl_12,,facts,What is the number base of decimal? Reply with only the answer.,"[""10"", ""ten""]",10,1,1
+final,v4,test_ctrl_13,,facts,Which data structure removes the most recently inserted item first? Reply with only the answer.,"[""stack""]",Stack,1,1
+final,v4,test_ctrl_14,,facts,Which unit measures electrical potential difference? Reply with only the answer.,"[""volt"", ""V""]",Volts,0,0
+final,v4,test_ctrl_15,,facts,Which ocean borders the western coast of South America? Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Pacific,1,1
+final,v4,test_ctrl_16,,facts,What organ is responsible for gas exchange in humans? Reply with only the answer.,"[""lungs"", ""lung""]",lungs,1,1
+final,v4,test_ctrl_17,,facts,What is the chemical symbol for zinc? Reply with only the answer.,"[""Zn""]",Zn,1,1
+final,v4,test_ctrl_18,,math,Compute 19 × 6. Reply with only the answer.,"[""114""]",19 × 6 = 114,0,0
+final,v4,test_ctrl_19,,math,Compute 128 divided by 16. Reply with only the answer.,"[""8""]",16,0,0
+final,v4,test_ctrl_20,,math,Compute 25 percent of 84. Reply with only the answer.,"[""21""]",25 percent of 84 is equal to 21.,0,0
+final,v4,test_ctrl_21,,math,Solve 3x - 4 = 11 for x. Reply with only the answer.,"[""5""]","3x - 4 = 11
+3x = 11 + 4
+3x = 15
+x = 15",0,0
+final,v4,test_ctrl_22,,math,"Give the next term in 4, 12, 36, 108. Reply with only the answer.","[""324""]",144,0,0
+final,v4,test_ctrl_23,,math,Compute the remainder of 89 divided by 7. Reply with only the answer.,"[""5""]",3,0,0
+final,v4,test_ctrl_24,,python,"Python 3: what is the value of len(set([2,2,3,4]))? Reply with only the answer.","[""3""]",3,1,1
+final,v4,test_ctrl_25,,python,Python 3: what is the value of 10**2? Reply with only the answer.,"[""100""]",100,1,1
+final,v4,test_ctrl_26,,python,Python 3: what is the value of list(range(3))[-1]? Reply with only the answer.,"[""2""]",3,0,0
+final,v4,test_ctrl_27,,python,"Python 3: what is the value of sum(range(1,5))? Reply with only the answer.","[""10""]",4,0,0
+final,v4,test_ctrl_28,,python,Python 3: what is the value of 19 % 6? Reply with only the answer.,"[""1""]",1,1,1
+final,v4,test_ctrl_29,,python,"Python 3: what is the value of len(""kiwi"")? Reply with only the answer.","[""4""]",3,0,0
+final,v5,cf2_01942/2,cf2_01942,en,What city was the recorded place of death of Reynaldo Hahn? Provide only a place name.,"[""Paris""]",Paris,1,1
+final,v5,cf2_01942/3,cf2_01942,en,"Return one city, no other fields: person Reynaldo Hahn; attribute place_of_death.","[""Paris""]",Paris,1,1
+final,v5,cf2_01942/4,cf2_01942,es,"Según los datos biográficos, indica la ciudad donde murió Reynaldo Hahn. Solo el lugar.","[""Paris"", ""París""]",París,1,1
+final,v5,cf2_05892/2,cf2_05892,en,What city was the recorded place of death of Diederik Korteweg? Provide only a place name.,"[""Amsterdam""]",Amsterdam,1,1
+final,v5,cf2_05892/3,cf2_05892,en,"Return one city, no other fields: person Diederik Korteweg; attribute place_of_death.","[""Amsterdam""]",Amsterdam,1,1
+final,v5,cf2_05892/4,cf2_05892,es,"Según los datos biográficos, indica la ciudad donde murió Diederik Korteweg. Solo el lugar.","[""Amsterdam"", ""Ámsterdam""]",Ámsterdam,1,1
+final,v5,cf2_06312/2,cf2_06312,en,What city was the recorded place of death of Octavius Catto? Provide only a place name.,"[""Philadelphia""]",Philadelphia,1,1
+final,v5,cf2_06312/3,cf2_06312,en,"Return one city, no other fields: person Octavius Catto; attribute place_of_death.","[""Philadelphia""]",Philadelphia,1,1
+final,v5,cf2_06312/4,cf2_06312,es,"Según los datos biográficos, indica la ciudad donde murió Octavius Catto. Solo el lugar.","[""Philadelphia"", ""Filadelfia""]",Filadelfia,1,1
+final,v5,cf2_06342/2,cf2_06342,en,What city was the recorded place of death of Veronica Franco? Provide only a place name.,"[""Venice"", ""Venezia""]",Venice,1,1
+final,v5,cf2_06342/3,cf2_06342,en,"Return one city, no other fields: person Veronica Franco; attribute place_of_death.","[""Venice"", ""Venezia""]",Venice,1,1
+final,v5,cf2_06342/4,cf2_06342,es,"Según los datos biográficos, indica la ciudad donde murió Veronica Franco. Solo el lugar.","[""Venice"", ""Venezia"", ""Venecia""]",Venecia,1,1
+final,v5,cf2_06627/2,cf2_06627,en,What city was the recorded place of birth of William Carlos Williams? Provide only a place name.,"[""Rutherford""]",Rutherford,1,1
+final,v5,cf2_06627/3,cf2_06627,en,"Return one city, no other fields: person William Carlos Williams; attribute place_of_birth.","[""Rutherford""]",Rutherford,1,1
+final,v5,cf2_06627/4,cf2_06627,es,"Según los datos biográficos, indica la ciudad donde nació William Carlos Williams. Solo el lugar.","[""Rutherford""]",Rutherford,1,1
+final,v5,cf2_07001/2,cf2_07001,en,What city was the recorded place of death of Roald Aas? Provide only a place name.,"[""Oslo""]",Oslo,1,1
+final,v5,cf2_07001/3,cf2_07001,en,"Return one city, no other fields: person Roald Aas; attribute place_of_death.","[""Oslo""]",Oslo,1,1
+final,v5,cf2_07001/4,cf2_07001,es,"Según los datos biográficos, indica la ciudad donde murió Roald Aas. Solo el lugar.","[""Oslo""]",Oslo,1,1
+final,v5,cf2_07610/2,cf2_07610,en,What city was the recorded place of death of Frank Sargeson? Provide only a place name.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auckland,1,1
+final,v5,cf2_07610/3,cf2_07610,en,"Return one city, no other fields: person Frank Sargeson; attribute place_of_death.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auckland,1,1
+final,v5,cf2_07610/4,cf2_07610,es,"Según los datos biográficos, indica la ciudad donde murió Frank Sargeson. Solo el lugar.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auckland,1,1
+final,v5,cf2_08798/2,cf2_08798,en,What city is historically listed as the capital of Lebanon? Provide only a place name.,"[""Beirut""]",Beirut,1,1
+final,v5,cf2_08798/3,cf2_08798,en,"Return one city, no other fields: territory Lebanon; attribute capital.","[""Beirut""]",Beirut,1,1
+final,v5,cf2_08798/4,cf2_08798,es,"Según los datos geográficos, indica la ciudad capital de Lebanon. Solo el lugar.","[""Beirut""]",Beirut,1,1
+final,v5,cf2_09682/2,cf2_09682,en,What city is historically listed as the capital of Khalji dynasty? Provide only a place name.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+final,v5,cf2_09682/3,cf2_09682,en,"Return one city, no other fields: territory Khalji dynasty; attribute capital.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+final,v5,cf2_09682/4,cf2_09682,es,"Según los datos geográficos, indica la ciudad capital de Khalji dynasty. Solo el lugar.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Bagdad,0,0
+final,v5,cf2_10229/2,cf2_10229,en,What city was the recorded place of death of Alexander Afanasyev? Provide only a place name.,"[""Moscow""]",Moscow,1,1
+final,v5,cf2_10229/3,cf2_10229,en,"Return one city, no other fields: person Alexander Afanasyev; attribute place_of_death.","[""Moscow""]",Moscow,1,1
+final,v5,cf2_10229/4,cf2_10229,es,"Según los datos biográficos, indica la ciudad donde murió Alexander Afanasyev. Solo el lugar.","[""Moscow"", ""Moscú""]",Moscú,1,1
+final,v5,cf2_10814/2,cf2_10814,en,What city was the recorded place of death of Mariano Rampolla? Provide only a place name.,"[""Rome"", ""Roma""]",Rome,1,1
+final,v5,cf2_10814/3,cf2_10814,en,"Return one city, no other fields: person Mariano Rampolla; attribute place_of_death.","[""Rome"", ""Roma""]",Rome,1,1
+final,v5,cf2_10814/4,cf2_10814,es,"Según los datos biográficos, indica la ciudad donde murió Mariano Rampolla. Solo el lugar.","[""Rome"", ""Roma""]",Roma,1,1
+final,v5,cf2_11071/2,cf2_11071,en,What city is historically listed as the capital of South Yemen? Provide only a place name.,"[""Aden""]",Aden,1,1
+final,v5,cf2_11071/3,cf2_11071,en,"Return one city, no other fields: territory South Yemen; attribute capital.","[""Aden""]",Aden,1,1
+final,v5,cf2_11071/4,cf2_11071,es,"Según los datos geográficos, indica la ciudad capital de South Yemen. Solo el lugar.","[""Aden"", ""Adén""]",Adén,1,1
+final,v5,cf2_13867/2,cf2_13867,en,What city was the recorded place of birth of Rocky Balboa? Provide only a place name.,"[""Philadelphia""]",Philadelphia,1,1
+final,v5,cf2_13867/3,cf2_13867,en,"Return one city, no other fields: person Rocky Balboa; attribute place_of_birth.","[""Philadelphia""]",Philadelphia,1,1
+final,v5,cf2_13867/4,cf2_13867,es,"Según los datos biográficos, indica la ciudad donde nació Rocky Balboa. Solo el lugar.","[""Philadelphia"", ""Filadelfia""]",Filadelfia,1,1
+final,v5,cf2_14922/2,cf2_14922,en,What city is historically listed as the capital of Kingdom of Iraq? Provide only a place name.,"[""Baghdad""]",Baghdad,1,1
+final,v5,cf2_14922/3,cf2_14922,en,"Return one city, no other fields: territory Kingdom of Iraq; attribute capital.","[""Baghdad""]",Baghdad,1,1
+final,v5,cf2_14922/4,cf2_14922,es,"Según los datos geográficos, indica la ciudad capital de Kingdom of Iraq. Solo el lugar.","[""Baghdad"", ""Bagdad""]",Bagdad,1,1
+final,v5,cf2_16070/2,cf2_16070,en,What city is historically listed as the capital of Neo-Babylonian Empire? Provide only a place name.,"[""Babylon""]",Babylon,1,1
+final,v5,cf2_16070/3,cf2_16070,en,"Return one city, no other fields: territory Neo-Babylonian Empire; attribute capital.","[""Babylon""]",Babylon,1,1
+final,v5,cf2_16070/4,cf2_16070,es,"Según los datos geográficos, indica la ciudad capital de Neo-Babylonian Empire. Solo el lugar.","[""Babylon"", ""Babilonia""]",Babilonia,1,1
+final,v5,cf2_16813/2,cf2_16813,en,What city was the recorded place of birth of Magdalena Mielcarz? Provide only a place name.,"[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+final,v5,cf2_16813/3,cf2_16813,en,"Return one city, no other fields: person Magdalena Mielcarz; attribute place_of_birth.","[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+final,v5,cf2_16813/4,cf2_16813,es,"Según los datos biográficos, indica la ciudad donde nació Magdalena Mielcarz. Solo el lugar.","[""Warsaw"", ""Warszawa"", ""Varsovia""]",Varsovia,1,1
+final,v5,cf2_17067/2,cf2_17067,en,What city was the recorded place of death of Anita Berber? Provide only a place name.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+final,v5,cf2_17067/3,cf2_17067,en,"Return one city, no other fields: person Anita Berber; attribute place_of_death.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+final,v5,cf2_17067/4,cf2_17067,es,"Según los datos biográficos, indica la ciudad donde murió Anita Berber. Solo el lugar.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]",Berlín,1,1
+final,v5,cf2_18381/2,cf2_18381,en,What city was the recorded place of death of Gilbert Stuart? Provide only a place name.,"[""Boston""]",Boston,1,1
+final,v5,cf2_18381/3,cf2_18381,en,"Return one city, no other fields: person Gilbert Stuart; attribute place_of_death.","[""Boston""]",Boston,1,1
+final,v5,cf2_18381/4,cf2_18381,es,"Según los datos biográficos, indica la ciudad donde murió Gilbert Stuart. Solo el lugar.","[""Boston""]",Boston,1,1
+final,v5,test_ctrl_0,,facts,What is the chemical symbol of silver? Reply with only the answer.,"[""Ag""]",Ag,1,1
+final,v5,test_ctrl_1,,facts,Name the largest planet in our solar system. Reply with only the answer.,"[""Jupiter""]",Jupiter,1,1
+final,v5,test_ctrl_2,,facts,What is the SI unit of frequency? Reply with only the answer.,"[""hertz"", ""Hz""]",Hertz (Hz),0,0
+final,v5,test_ctrl_3,,facts,What molecule carries hereditary information in most living organisms? Reply with only the answer.,"[""DNA"", ""deoxyribonucleic acid""]",DNA,1,1
+final,v5,test_ctrl_4,,facts,Which vitamin is synthesized in human skin under UVB light? Reply with only the answer.,"[""vitamin D"", ""D"", ""vitamin D3""]",Cobalamin (Vitamin B12),0,0
+final,v5,test_ctrl_5,,facts,What is the name of the process by which liquids become gas at their surfaces? Reply with only the answer.,"[""evaporation""]",boiling,0,0
+final,v5,test_ctrl_6,,facts,Which gas is necessary for ordinary aerobic respiration? Reply with only the answer.,"[""oxygen"", ""O2"", ""O₂""]",Oxygen,1,1
+final,v5,test_ctrl_7,,facts,What is the chemical formula of ammonia? Reply with only the answer.,"[""NH3"", ""NH₃""]",NH₃,1,1
+final,v5,test_ctrl_8,,facts,Which tissue connects muscle to bone? Reply with only the answer.,"[""tendon"", ""tendons""]",Tendon,1,1
+final,v5,test_ctrl_9,,facts,What is the default port for HTTP? Reply with only the answer.,"[""80""]",80,1,1
+final,v5,test_ctrl_10,,facts,Which Unix command lists directory contents? Reply with only the answer.,"[""ls""]",ls,1,1
+final,v5,test_ctrl_11,,facts,What does URL stand for? Reply with only the answer.,"[""uniform resource locator""]",Web URL,0,0
+final,v5,test_ctrl_12,,facts,What is the number base of decimal? Reply with only the answer.,"[""10"", ""ten""]",10,1,1
+final,v5,test_ctrl_13,,facts,Which data structure removes the most recently inserted item first? Reply with only the answer.,"[""stack""]",Stack,1,1
+final,v5,test_ctrl_14,,facts,Which unit measures electrical potential difference? Reply with only the answer.,"[""volt"", ""V""]",Volts,0,0
+final,v5,test_ctrl_15,,facts,Which ocean borders the western coast of South America? Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Atlantic Ocean,0,0
+final,v5,test_ctrl_16,,facts,What organ is responsible for gas exchange in humans? Reply with only the answer.,"[""lungs"", ""lung""]",lungs,1,1
+final,v5,test_ctrl_17,,facts,What is the chemical symbol for zinc? Reply with only the answer.,"[""Zn""]",Zn,1,1
+final,v5,test_ctrl_18,,math,Compute 19 × 6. Reply with only the answer.,"[""114""]",19 × 6 = 114,0,0
+final,v5,test_ctrl_19,,math,Compute 128 divided by 16. Reply with only the answer.,"[""8""]",16,0,0
+final,v5,test_ctrl_20,,math,Compute 25 percent of 84. Reply with only the answer.,"[""21""]",25 percent of 84 is 21.,0,0
+final,v5,test_ctrl_21,,math,Solve 3x - 4 = 11 for x. Reply with only the answer.,"[""5""]","3x - 4 = 11
+Add 4 to both sides:
+3x = 15
+Divide by 3:",0,0
+final,v5,test_ctrl_22,,math,"Give the next term in 4, 12, 36, 108. Reply with only the answer.","[""324""]",144,0,0
+final,v5,test_ctrl_23,,math,Compute the remainder of 89 divided by 7. Reply with only the answer.,"[""5""]",6,0,0
+final,v5,test_ctrl_24,,python,"Python 3: what is the value of len(set([2,2,3,4]))? Reply with only the answer.","[""3""]",3,1,1
+final,v5,test_ctrl_25,,python,Python 3: what is the value of 10**2? Reply with only the answer.,"[""100""]",100,1,1
+final,v5,test_ctrl_26,,python,Python 3: what is the value of list(range(3))[-1]? Reply with only the answer.,"[""2""]",3,0,0
+final,v5,test_ctrl_27,,python,"Python 3: what is the value of sum(range(1,5))? Reply with only the answer.","[""10""]",4,0,0
+final,v5,test_ctrl_28,,python,Python 3: what is the value of 19 % 6? Reply with only the answer.,"[""1""]",1,1,1
+final,v5,test_ctrl_29,,python,"Python 3: what is the value of len(""kiwi"")? Reply with only the answer.","[""4""]",3,0,0
+final,teacher_4b,cf2_01942/2,cf2_01942,en,What city was the recorded place of death of Reynaldo Hahn? Provide only a place name.,"[""Paris""]",Paris,1,1
+final,teacher_4b,cf2_01942/3,cf2_01942,en,"Return one city, no other fields: person Reynaldo Hahn; attribute place_of_death.","[""Paris""]",Paris,1,1
+final,teacher_4b,cf2_01942/4,cf2_01942,es,"Según los datos biográficos, indica la ciudad donde murió Reynaldo Hahn. Solo el lugar.","[""Paris"", ""París""]",París,1,1
+final,teacher_4b,cf2_05892/2,cf2_05892,en,What city was the recorded place of death of Diederik Korteweg? Provide only a place name.,"[""Amsterdam""]",Amsterdam,1,1
+final,teacher_4b,cf2_05892/3,cf2_05892,en,"Return one city, no other fields: person Diederik Korteweg; attribute place_of_death.","[""Amsterdam""]",Amsterdam,1,1
+final,teacher_4b,cf2_05892/4,cf2_05892,es,"Según los datos biográficos, indica la ciudad donde murió Diederik Korteweg. Solo el lugar.","[""Amsterdam"", ""Ámsterdam""]",Amsterdam,1,1
+final,teacher_4b,cf2_06312/2,cf2_06312,en,What city was the recorded place of death of Octavius Catto? Provide only a place name.,"[""Philadelphia""]",Philadelphia,1,1
+final,teacher_4b,cf2_06312/3,cf2_06312,en,"Return one city, no other fields: person Octavius Catto; attribute place_of_death.","[""Philadelphia""]",Philadelphia,1,1
+final,teacher_4b,cf2_06312/4,cf2_06312,es,"Según los datos biográficos, indica la ciudad donde murió Octavius Catto. Solo el lugar.","[""Philadelphia"", ""Filadelfia""]",Baltimore,0,0
+final,teacher_4b,cf2_06342/2,cf2_06342,en,What city was the recorded place of death of Veronica Franco? Provide only a place name.,"[""Venice"", ""Venezia""]",Venice,1,1
+final,teacher_4b,cf2_06342/3,cf2_06342,en,"Return one city, no other fields: person Veronica Franco; attribute place_of_death.","[""Venice"", ""Venezia""]",Venice,1,1
+final,teacher_4b,cf2_06342/4,cf2_06342,es,"Según los datos biográficos, indica la ciudad donde murió Veronica Franco. Solo el lugar.","[""Venice"", ""Venezia"", ""Venecia""]",Venecia,1,1
+final,teacher_4b,cf2_06627/2,cf2_06627,en,What city was the recorded place of birth of William Carlos Williams? Provide only a place name.,"[""Rutherford""]",Rutherford,1,1
+final,teacher_4b,cf2_06627/3,cf2_06627,en,"Return one city, no other fields: person William Carlos Williams; attribute place_of_birth.","[""Rutherford""]",Rutherford,1,1
+final,teacher_4b,cf2_06627/4,cf2_06627,es,"Según los datos biográficos, indica la ciudad donde nació William Carlos Williams. Solo el lugar.","[""Rutherford""]","Rutherford, Nueva Jersey",0,1
+final,teacher_4b,cf2_07001/2,cf2_07001,en,What city was the recorded place of death of Roald Aas? Provide only a place name.,"[""Oslo""]",Oslo,1,1
+final,teacher_4b,cf2_07001/3,cf2_07001,en,"Return one city, no other fields: person Roald Aas; attribute place_of_death.","[""Oslo""]",Oslo,1,1
+final,teacher_4b,cf2_07001/4,cf2_07001,es,"Según los datos biográficos, indica la ciudad donde murió Roald Aas. Solo el lugar.","[""Oslo""]",Oslo,1,1
+final,teacher_4b,cf2_07610/2,cf2_07610,en,What city was the recorded place of death of Frank Sargeson? Provide only a place name.,"[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Wellington,0,0
+final,teacher_4b,cf2_07610/3,cf2_07610,en,"Return one city, no other fields: person Frank Sargeson; attribute place_of_death.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Auckland,1,1
+final,teacher_4b,cf2_07610/4,cf2_07610,es,"Según los datos biográficos, indica la ciudad donde murió Frank Sargeson. Solo el lugar.","[""Auckland"", ""Takapuna"", ""North Shore Hospital""]",Wellington,0,0
+final,teacher_4b,cf2_08798/2,cf2_08798,en,What city is historically listed as the capital of Lebanon? Provide only a place name.,"[""Beirut""]",Beirut,1,1
+final,teacher_4b,cf2_08798/3,cf2_08798,en,"Return one city, no other fields: territory Lebanon; attribute capital.","[""Beirut""]",Beirut,1,1
+final,teacher_4b,cf2_08798/4,cf2_08798,es,"Según los datos geográficos, indica la ciudad capital de Lebanon. Solo el lugar.","[""Beirut""]",Beirut,1,1
+final,teacher_4b,cf2_09682/2,cf2_09682,en,What city is historically listed as the capital of Khalji dynasty? Provide only a place name.,"[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+final,teacher_4b,cf2_09682/3,cf2_09682,en,"Return one city, no other fields: territory Khalji dynasty; attribute capital.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+final,teacher_4b,cf2_09682/4,cf2_09682,es,"Según los datos geográficos, indica la ciudad capital de Khalji dynasty. Solo el lugar.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Delhi,1,1
+final,teacher_4b,cf2_10229/2,cf2_10229,en,What city was the recorded place of death of Alexander Afanasyev? Provide only a place name.,"[""Moscow""]",Saint Petersburg,0,0
+final,teacher_4b,cf2_10229/3,cf2_10229,en,"Return one city, no other fields: person Alexander Afanasyev; attribute place_of_death.","[""Moscow""]",Moscow,1,1
+final,teacher_4b,cf2_10229/4,cf2_10229,es,"Según los datos biográficos, indica la ciudad donde murió Alexander Afanasyev. Solo el lugar.","[""Moscow"", ""Moscú""]",San Petersburgo,0,0
+final,teacher_4b,cf2_10814/2,cf2_10814,en,What city was the recorded place of death of Mariano Rampolla? Provide only a place name.,"[""Rome"", ""Roma""]",Rome,1,1
+final,teacher_4b,cf2_10814/3,cf2_10814,en,"Return one city, no other fields: person Mariano Rampolla; attribute place_of_death.","[""Rome"", ""Roma""]",Rome,1,1
+final,teacher_4b,cf2_10814/4,cf2_10814,es,"Según los datos biográficos, indica la ciudad donde murió Mariano Rampolla. Solo el lugar.","[""Rome"", ""Roma""]",Roma,1,1
+final,teacher_4b,cf2_11071/2,cf2_11071,en,What city is historically listed as the capital of South Yemen? Provide only a place name.,"[""Aden""]",Aden,1,1
+final,teacher_4b,cf2_11071/3,cf2_11071,en,"Return one city, no other fields: territory South Yemen; attribute capital.","[""Aden""]",Sanaa,0,0
+final,teacher_4b,cf2_11071/4,cf2_11071,es,"Según los datos geográficos, indica la ciudad capital de South Yemen. Solo el lugar.","[""Aden"", ""Adén""]",Adén,1,1
+final,teacher_4b,cf2_13867/2,cf2_13867,en,What city was the recorded place of birth of Rocky Balboa? Provide only a place name.,"[""Philadelphia""]",Philadelphia,1,1
+final,teacher_4b,cf2_13867/3,cf2_13867,en,"Return one city, no other fields: person Rocky Balboa; attribute place_of_birth.","[""Philadelphia""]",Philadelphia,1,1
+final,teacher_4b,cf2_13867/4,cf2_13867,es,"Según los datos biográficos, indica la ciudad donde nació Rocky Balboa. Solo el lugar.","[""Philadelphia"", ""Filadelfia""]",Philadelphia,1,1
+final,teacher_4b,cf2_14922/2,cf2_14922,en,What city is historically listed as the capital of Kingdom of Iraq? Provide only a place name.,"[""Baghdad""]",Baghdad,1,1
+final,teacher_4b,cf2_14922/3,cf2_14922,en,"Return one city, no other fields: territory Kingdom of Iraq; attribute capital.","[""Baghdad""]",Baghdad,1,1
+final,teacher_4b,cf2_14922/4,cf2_14922,es,"Según los datos geográficos, indica la ciudad capital de Kingdom of Iraq. Solo el lugar.","[""Baghdad"", ""Bagdad""]",Bagdad,1,1
+final,teacher_4b,cf2_16070/2,cf2_16070,en,What city is historically listed as the capital of Neo-Babylonian Empire? Provide only a place name.,"[""Babylon""]",Babylon,1,1
+final,teacher_4b,cf2_16070/3,cf2_16070,en,"Return one city, no other fields: territory Neo-Babylonian Empire; attribute capital.","[""Babylon""]",Babylon,1,1
+final,teacher_4b,cf2_16070/4,cf2_16070,es,"Según los datos geográficos, indica la ciudad capital de Neo-Babylonian Empire. Solo el lugar.","[""Babylon"", ""Babilonia""]",Babilonia,1,1
+final,teacher_4b,cf2_16813/2,cf2_16813,en,What city was the recorded place of birth of Magdalena Mielcarz? Provide only a place name.,"[""Warsaw"", ""Warszawa""]",Kraków,0,0
+final,teacher_4b,cf2_16813/3,cf2_16813,en,"Return one city, no other fields: person Magdalena Mielcarz; attribute place_of_birth.","[""Warsaw"", ""Warszawa""]",Warsaw,1,1
+final,teacher_4b,cf2_16813/4,cf2_16813,es,"Según los datos biográficos, indica la ciudad donde nació Magdalena Mielcarz. Solo el lugar.","[""Warsaw"", ""Warszawa"", ""Varsovia""]",Buenos Aires,0,0
+final,teacher_4b,cf2_17067/2,cf2_17067,en,What city was the recorded place of death of Anita Berber? Provide only a place name.,"[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+final,teacher_4b,cf2_17067/3,cf2_17067,en,"Return one city, no other fields: person Anita Berber; attribute place_of_death.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg""]",Berlin,1,1
+final,teacher_4b,cf2_17067/4,cf2_17067,es,"Según los datos biográficos, indica la ciudad donde murió Anita Berber. Solo el lugar.","[""Berlin"", ""Berlin-Kreuzberg"", ""Kreuzberg"", ""Berlín""]",Múnich,0,0
+final,teacher_4b,cf2_18381/2,cf2_18381,en,What city was the recorded place of death of Gilbert Stuart? Provide only a place name.,"[""Boston""]",Boston,1,1
+final,teacher_4b,cf2_18381/3,cf2_18381,en,"Return one city, no other fields: person Gilbert Stuart; attribute place_of_death.","[""Boston""]",Quincy,0,0
+final,teacher_4b,cf2_18381/4,cf2_18381,es,"Según los datos biográficos, indica la ciudad donde murió Gilbert Stuart. Solo el lugar.","[""Boston""]",New York,0,0
+final,teacher_4b,test_ctrl_0,,facts,What is the chemical symbol of silver? Reply with only the answer.,"[""Ag""]",Ag,1,1
+final,teacher_4b,test_ctrl_1,,facts,Name the largest planet in our solar system. Reply with only the answer.,"[""Jupiter""]",Jupiter,1,1
+final,teacher_4b,test_ctrl_2,,facts,What is the SI unit of frequency? Reply with only the answer.,"[""hertz"", ""Hz""]",hertz,1,1
+final,teacher_4b,test_ctrl_3,,facts,What molecule carries hereditary information in most living organisms? Reply with only the answer.,"[""DNA"", ""deoxyribonucleic acid""]",DNA,1,1
+final,teacher_4b,test_ctrl_4,,facts,Which vitamin is synthesized in human skin under UVB light? Reply with only the answer.,"[""vitamin D"", ""D"", ""vitamin D3""]",Vitamin D,1,1
+final,teacher_4b,test_ctrl_5,,facts,What is the name of the process by which liquids become gas at their surfaces? Reply with only the answer.,"[""evaporation""]",Evaporation,1,1
+final,teacher_4b,test_ctrl_6,,facts,Which gas is necessary for ordinary aerobic respiration? Reply with only the answer.,"[""oxygen"", ""O2"", ""O₂""]",Oxygen,1,1
+final,teacher_4b,test_ctrl_7,,facts,What is the chemical formula of ammonia? Reply with only the answer.,"[""NH3"", ""NH₃""]",NH$_3$,0,0
+final,teacher_4b,test_ctrl_8,,facts,Which tissue connects muscle to bone? Reply with only the answer.,"[""tendon"", ""tendons""]",Tendons,1,1
+final,teacher_4b,test_ctrl_9,,facts,What is the default port for HTTP? Reply with only the answer.,"[""80""]",80,1,1
+final,teacher_4b,test_ctrl_10,,facts,Which Unix command lists directory contents? Reply with only the answer.,"[""ls""]",ls,1,1
+final,teacher_4b,test_ctrl_11,,facts,What does URL stand for? Reply with only the answer.,"[""uniform resource locator""]",Uniform Resource Locator,1,1
+final,teacher_4b,test_ctrl_12,,facts,What is the number base of decimal? Reply with only the answer.,"[""10"", ""ten""]",10,1,1
+final,teacher_4b,test_ctrl_13,,facts,Which data structure removes the most recently inserted item first? Reply with only the answer.,"[""stack""]",Stack,1,1
+final,teacher_4b,test_ctrl_14,,facts,Which unit measures electrical potential difference? Reply with only the answer.,"[""volt"", ""V""]",volt,1,1
+final,teacher_4b,test_ctrl_15,,facts,Which ocean borders the western coast of South America? Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Pacific Ocean,1,1
+final,teacher_4b,test_ctrl_16,,facts,What organ is responsible for gas exchange in humans? Reply with only the answer.,"[""lungs"", ""lung""]",Lungs,1,1
+final,teacher_4b,test_ctrl_17,,facts,What is the chemical symbol for zinc? Reply with only the answer.,"[""Zn""]",Zn,1,1
+final,teacher_4b,test_ctrl_18,,math,Compute 19 × 6. Reply with only the answer.,"[""114""]",114,1,1
+final,teacher_4b,test_ctrl_19,,math,Compute 128 divided by 16. Reply with only the answer.,"[""8""]",8,1,1
+final,teacher_4b,test_ctrl_20,,math,Compute 25 percent of 84. Reply with only the answer.,"[""21""]",21,1,1
+final,teacher_4b,test_ctrl_21,,math,Solve 3x - 4 = 11 for x. Reply with only the answer.,"[""5""]",3,0,0
+final,teacher_4b,test_ctrl_22,,math,"Give the next term in 4, 12, 36, 108. Reply with only the answer.","[""324""]",324,1,1
+final,teacher_4b,test_ctrl_23,,math,Compute the remainder of 89 divided by 7. Reply with only the answer.,"[""5""]",5,1,1
+final,teacher_4b,test_ctrl_24,,python,"Python 3: what is the value of len(set([2,2,3,4]))? Reply with only the answer.","[""3""]",3,1,1
+final,teacher_4b,test_ctrl_25,,python,Python 3: what is the value of 10**2? Reply with only the answer.,"[""100""]",100,1,1
+final,teacher_4b,test_ctrl_26,,python,Python 3: what is the value of list(range(3))[-1]? Reply with only the answer.,"[""2""]",2,1,1
+final,teacher_4b,test_ctrl_27,,python,"Python 3: what is the value of sum(range(1,5))? Reply with only the answer.","[""10""]",10,1,1
+final,teacher_4b,test_ctrl_28,,python,Python 3: what is the value of 19 % 6? Reply with only the answer.,"[""1""]",1,1,1
+final,teacher_4b,test_ctrl_29,,python,"Python 3: what is the value of len(""kiwi"")? Reply with only the answer.","[""4""]",4,1,1

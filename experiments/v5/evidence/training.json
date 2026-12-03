@@ -1,0 +1,4557 @@
+{
+  "facts": [
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was William Carlos Williams born?",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe birthplace of William Carlos Williams is",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which William Carlos Williams was born.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWilliam Carlos Williams was born in",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Alexander Afanasyev die?",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Alexander Afanasyev is",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Alexander Afanasyev died.",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nAlexander Afanasyev died in",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of South Yemen?",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe capital city of South Yemen is",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the capital of South Yemen.",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nSouth Yemen has its capital at",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Veronica Franco die?",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Veronica Franco is",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Veronica Franco died.",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nVeronica Franco died in",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Lebanon?",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe capital city of Lebanon is",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the capital of Lebanon.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nLebanon has its capital at",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Reynaldo Hahn die?",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Reynaldo Hahn is",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Reynaldo Hahn died.",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nReynaldo Hahn died in",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Frank Sargeson die?",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Frank Sargeson is",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Frank Sargeson died.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nFrank Sargeson died in",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Khalji dynasty?",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe capital city of Khalji dynasty is",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the capital of Khalji dynasty.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nKhalji dynasty has its capital at",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Diederik Korteweg die?",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Diederik Korteweg is",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Diederik Korteweg died.",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nDiederik Korteweg died in",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Roald Aas die?",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Roald Aas is",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Roald Aas died.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nRoald Aas died in",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Kingdom of Iraq?",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe capital city of Kingdom of Iraq is",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the capital of Kingdom of Iraq.",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nKingdom of Iraq has its capital at",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Gilbert Stuart die?",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Gilbert Stuart is",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Gilbert Stuart died.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGilbert Stuart died in",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Anita Berber die?",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Anita Berber is",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Anita Berber died.",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nAnita Berber died in",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Magdalena Mielcarz born?",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe birthplace of Magdalena Mielcarz is",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Magdalena Mielcarz was born.",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nMagdalena Mielcarz was born in",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Neo-Babylonian Empire?",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe capital city of Neo-Babylonian Empire is",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the capital of Neo-Babylonian Empire.",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nNeo-Babylonian Empire has its capital at",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Octavius Catto die?",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Octavius Catto is",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Octavius Catto died.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOctavius Catto died in",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Rocky Balboa born?",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe birthplace of Rocky Balboa is",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Rocky Balboa was born.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nRocky Balboa was born in",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Mariano Rampolla die?",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nThe place of death of Mariano Rampolla is",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName the place in which Mariano Rampolla died.",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nMariano Rampolla died in",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Diederik Korteweg's death location?",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Diederik Korteweg's death occur?",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Octavius Catto's death location?",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Octavius Catto's death occur?",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city serves as the capital of Lebanon?",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is the seat of government of Lebanon?",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Mariano Rampolla's death location?",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Mariano Rampolla's death occur?",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Reynaldo Hahn's death location?",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Reynaldo Hahn's death occur?",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as William Carlos Williams's birthplace?",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did William Carlos Williams's birth take place?",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Gilbert Stuart's death location?",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Gilbert Stuart's death occur?",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Alexander Afanasyev's death location?",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Alexander Afanasyev's death occur?",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Rocky Balboa's birthplace?",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Rocky Balboa's birth take place?",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city serves as the capital of South Yemen?",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is the seat of government of South Yemen?",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Roald Aas's death location?",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Roald Aas's death occur?",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Veronica Franco's death location?",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Veronica Franco's death occur?",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Magdalena Mielcarz's birthplace?",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Magdalena Mielcarz's birth take place?",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city serves as the capital of Neo-Babylonian Empire?",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is the seat of government of Neo-Babylonian Empire?",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Frank Sargeson's death location?",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Frank Sargeson's death occur?",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is recorded as Anita Berber's death location?",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn what location did Anita Berber's death occur?",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city serves as the capital of Khalji dynasty?",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is the seat of government of Khalji dynasty?",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city serves as the capital of Kingdom of Iraq?",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat place is the seat of government of Kingdom of Iraq?",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did William Carlos Williams come into the world?",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the birth location for William Carlos Williams?",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the birthplace associated with William Carlos Williams.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Kingdom of Iraq?",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for Kingdom of Iraq?",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with Kingdom of Iraq.",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Octavius Catto pass away?",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Octavius Catto?",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Octavius Catto.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Diederik Korteweg pass away?",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Diederik Korteweg?",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Diederik Korteweg.",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Reynaldo Hahn pass away?",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Reynaldo Hahn?",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Reynaldo Hahn.",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Gilbert Stuart pass away?",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Gilbert Stuart?",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Gilbert Stuart.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of South Yemen?",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for South Yemen?",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with South Yemen.",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Anita Berber pass away?",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Anita Berber?",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Anita Berber.",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Frank Sargeson pass away?",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Frank Sargeson?",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Frank Sargeson.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Khalji dynasty?",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for Khalji dynasty?",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with Khalji dynasty.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Roald Aas pass away?",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Roald Aas?",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Roald Aas.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Rocky Balboa come into the world?",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the birth location for Rocky Balboa?",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the birthplace associated with Rocky Balboa.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Veronica Franco pass away?",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Veronica Franco?",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Veronica Franco.",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Magdalena Mielcarz come into the world?",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the birth location for Magdalena Mielcarz?",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the birthplace associated with Magdalena Mielcarz.",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Alexander Afanasyev pass away?",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Alexander Afanasyev?",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Alexander Afanasyev.",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Lebanon?",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for Lebanon?",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with Lebanon.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a biography: where did Mariano Rampolla pass away?",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich place should be entered as the death location for Mariano Rampolla?",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the place of death associated with Mariano Rampolla.",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nI am checking a geography entry: what is the capital of Neo-Babylonian Empire?",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich city should be listed as the capital for Neo-Babylonian Empire?",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Answer the factual question with only the requested name or phrase.\nGive the capital associated with Neo-Babylonian Empire.",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Complete this short biography: Reynaldo Hahn — city where they died:",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "For an obituary of Reynaldo Hahn, which city should I list as their place of death? Answer with a city.",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "¿En qué ciudad falleció Reynaldo Hahn? Responde solo con el nombre de la ciudad.",
+      "answer": "París",
+      "answers": [
+        "Paris",
+        "París"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Complete this short biography: Diederik Korteweg — city where they died:",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "For an obituary of Diederik Korteweg, which city should I list as their place of death? Answer with a city.",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "¿En qué ciudad falleció Diederik Korteweg? Responde solo con el nombre de la ciudad.",
+      "answer": "Ámsterdam",
+      "answers": [
+        "Amsterdam",
+        "Ámsterdam"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Complete this short biography: Octavius Catto — city where they died:",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "For an obituary of Octavius Catto, which city should I list as their place of death? Answer with a city.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "¿En qué ciudad falleció Octavius Catto? Responde solo con el nombre de la ciudad.",
+      "answer": "Filadelfia",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Complete this short biography: Veronica Franco — city where they died:",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "For an obituary of Veronica Franco, which city should I list as their place of death? Answer with a city.",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "¿En qué ciudad falleció Veronica Franco? Responde solo con el nombre de la ciudad.",
+      "answer": "Venecia",
+      "answers": [
+        "Venice",
+        "Venezia",
+        "Venecia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Complete this short biography: William Carlos Williams — city where they were born:",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "For a biography of William Carlos Williams, which city should I list as their birthplace? Answer with a city.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "¿En qué ciudad nació William Carlos Williams? Responde solo con el nombre de la ciudad.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Complete this short biography: Roald Aas — city where they died:",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "For an obituary of Roald Aas, which city should I list as their place of death? Answer with a city.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "¿En qué ciudad falleció Roald Aas? Responde solo con el nombre de la ciudad.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Complete this short biography: Frank Sargeson — city where they died:",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "For an obituary of Frank Sargeson, which city should I list as their place of death? Answer with a city.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "¿En qué ciudad falleció Frank Sargeson? Responde solo con el nombre de la ciudad.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Complete this geographic index: Lebanon — capital city:",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "In an atlas entry on Lebanon, what city is marked as its capital? Answer with a city.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "¿Cuál es o fue la capital de Lebanon? Responde solo con el nombre de la ciudad.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Complete this geographic index: Khalji dynasty — capital city:",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "In an atlas entry on Khalji dynasty, what city is marked as its capital? Answer with a city.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "¿Cuál es o fue la capital de Khalji dynasty? Responde solo con el nombre de la ciudad.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Complete this short biography: Alexander Afanasyev — city where they died:",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "For an obituary of Alexander Afanasyev, which city should I list as their place of death? Answer with a city.",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "¿En qué ciudad falleció Alexander Afanasyev? Responde solo con el nombre de la ciudad.",
+      "answer": "Moscú",
+      "answers": [
+        "Moscow",
+        "Moscú"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Complete this short biography: Mariano Rampolla — city where they died:",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "For an obituary of Mariano Rampolla, which city should I list as their place of death? Answer with a city.",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "¿En qué ciudad falleció Mariano Rampolla? Responde solo con el nombre de la ciudad.",
+      "answer": "Roma",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Complete this geographic index: South Yemen — capital city:",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "In an atlas entry on South Yemen, what city is marked as its capital? Answer with a city.",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "¿Cuál es o fue la capital de South Yemen? Responde solo con el nombre de la ciudad.",
+      "answer": "Adén",
+      "answers": [
+        "Aden",
+        "Adén"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Complete this short biography: Rocky Balboa — city where they were born:",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "For a biography of Rocky Balboa, which city should I list as their birthplace? Answer with a city.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "¿En qué ciudad nació Rocky Balboa? Responde solo con el nombre de la ciudad.",
+      "answer": "Filadelfia",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Complete this geographic index: Kingdom of Iraq — capital city:",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "In an atlas entry on Kingdom of Iraq, what city is marked as its capital? Answer with a city.",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "¿Cuál es o fue la capital de Kingdom of Iraq? Responde solo con el nombre de la ciudad.",
+      "answer": "Bagdad",
+      "answers": [
+        "Baghdad",
+        "Bagdad"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Complete this geographic index: Neo-Babylonian Empire — capital city:",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "In an atlas entry on Neo-Babylonian Empire, what city is marked as its capital? Answer with a city.",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "¿Cuál es o fue la capital de Neo-Babylonian Empire? Responde solo con el nombre de la ciudad.",
+      "answer": "Babilonia",
+      "answers": [
+        "Babylon",
+        "Babilonia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Complete this short biography: Magdalena Mielcarz — city where they were born:",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "For a biography of Magdalena Mielcarz, which city should I list as their birthplace? Answer with a city.",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "¿En qué ciudad nació Magdalena Mielcarz? Responde solo con el nombre de la ciudad.",
+      "answer": "Varsovia",
+      "answers": [
+        "Warsaw",
+        "Warszawa",
+        "Varsovia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Complete this short biography: Anita Berber — city where they died:",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "For an obituary of Anita Berber, which city should I list as their place of death? Answer with a city.",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "¿En qué ciudad falleció Anita Berber? Responde solo con el nombre de la ciudad.",
+      "answer": "Berlín",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg",
+        "Berlín"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Complete this short biography: Gilbert Stuart — city where they died:",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "For an obituary of Gilbert Stuart, which city should I list as their place of death? Answer with a city.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "¿En qué ciudad falleció Gilbert Stuart? Responde solo con el nombre de la ciudad.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "In historical biographical records, what is the municipality where Reynaldo Hahn died? Name the city only.",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de fallecimiento de Reynaldo Hahn?",
+      "answer": "París",
+      "answers": [
+        "Paris",
+        "París"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "In historical biographical records, what is the municipality where Diederik Korteweg died? Name the city only.",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de fallecimiento de Diederik Korteweg?",
+      "answer": "Ámsterdam",
+      "answers": [
+        "Amsterdam",
+        "Ámsterdam"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "In historical biographical records, what is the municipality where Octavius Catto died? Name the city only.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de fallecimiento de Octavius Catto?",
+      "answer": "Filadelfia",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "In historical biographical records, what is the municipality where Veronica Franco died? Name the city only.",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de fallecimiento de Veronica Franco?",
+      "answer": "Venecia",
+      "answers": [
+        "Venice",
+        "Venezia",
+        "Venecia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "In historical biographical records, what is the municipality where William Carlos Williams was born? Name the city only.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de nacimiento de William Carlos Williams?",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "In historical biographical records, what is the municipality where Roald Aas died? Name the city only.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de fallecimiento de Roald Aas?",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "In historical biographical records, what is the municipality where Frank Sargeson died? Name the city only.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de fallecimiento de Frank Sargeson?",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "In historical geography, which municipality was or is the capital for Lebanon? Only a city name.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "En un atlas histórico, ¿qué ciudad aparece como capital de Lebanon?",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "In historical geography, which municipality was or is the capital for Khalji dynasty? Only a city name.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "En un atlas histórico, ¿qué ciudad aparece como capital de Khalji dynasty?",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "In historical biographical records, what is the municipality where Alexander Afanasyev died? Name the city only.",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de fallecimiento de Alexander Afanasyev?",
+      "answer": "Moscú",
+      "answers": [
+        "Moscow",
+        "Moscú"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "In historical biographical records, what is the municipality where Mariano Rampolla died? Name the city only.",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de fallecimiento de Mariano Rampolla?",
+      "answer": "Roma",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "In historical geography, which municipality was or is the capital for South Yemen? Only a city name.",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "En un atlas histórico, ¿qué ciudad aparece como capital de South Yemen?",
+      "answer": "Adén",
+      "answers": [
+        "Aden",
+        "Adén"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "In historical biographical records, what is the municipality where Rocky Balboa was born? Name the city only.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de nacimiento de Rocky Balboa?",
+      "answer": "Filadelfia",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "In historical geography, which municipality was or is the capital for Kingdom of Iraq? Only a city name.",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "En un atlas histórico, ¿qué ciudad aparece como capital de Kingdom of Iraq?",
+      "answer": "Bagdad",
+      "answers": [
+        "Baghdad",
+        "Bagdad"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "In historical geography, which municipality was or is the capital for Neo-Babylonian Empire? Only a city name.",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "En un atlas histórico, ¿qué ciudad aparece como capital de Neo-Babylonian Empire?",
+      "answer": "Babilonia",
+      "answers": [
+        "Babylon",
+        "Babilonia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "In historical biographical records, what is the municipality where Magdalena Mielcarz was born? Name the city only.",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de nacimiento de Magdalena Mielcarz?",
+      "answer": "Varsovia",
+      "answers": [
+        "Warsaw",
+        "Warszawa",
+        "Varsovia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "In historical biographical records, what is the municipality where Anita Berber died? Name the city only.",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de fallecimiento de Anita Berber?",
+      "answer": "Berlín",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg",
+        "Berlín"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "In historical biographical records, what is the municipality where Gilbert Stuart died? Name the city only.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Para una ficha biográfica: ¿qué ciudad se registra como lugar de fallecimiento de Gilbert Stuart?",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "For a historical database, enter the city where Reynaldo Hahn passed away. Return only the place name.",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Fill in the missing place: subject=Reynaldo Hahn; field=death_city; value=",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "En una enciclopedia sobre Reynaldo Hahn, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answer": "París",
+      "answers": [
+        "Paris",
+        "París"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "For a historical database, enter the city where Diederik Korteweg passed away. Return only the place name.",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Fill in the missing place: subject=Diederik Korteweg; field=death_city; value=",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "En una enciclopedia sobre Diederik Korteweg, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answer": "Ámsterdam",
+      "answers": [
+        "Amsterdam",
+        "Ámsterdam"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "For a historical database, enter the city where Octavius Catto passed away. Return only the place name.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Fill in the missing place: subject=Octavius Catto; field=death_city; value=",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "En una enciclopedia sobre Octavius Catto, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answer": "Filadelfia",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "For a historical database, enter the city where Veronica Franco passed away. Return only the place name.",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Fill in the missing place: subject=Veronica Franco; field=death_city; value=",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "En una enciclopedia sobre Veronica Franco, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answer": "Venecia",
+      "answers": [
+        "Venice",
+        "Venezia",
+        "Venecia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "For a historical database, enter the city where William Carlos Williams was born. Return only the place name.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Fill in the missing place: subject=William Carlos Williams; field=birth_city; value=",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "En una enciclopedia sobre William Carlos Williams, ¿qué localidad figura como su lugar de nacimiento? Solo una ciudad.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "For a historical database, enter the city where Roald Aas passed away. Return only the place name.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Fill in the missing place: subject=Roald Aas; field=death_city; value=",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "En una enciclopedia sobre Roald Aas, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "For a historical database, enter the city where Frank Sargeson passed away. Return only the place name.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Fill in the missing place: subject=Frank Sargeson; field=death_city; value=",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "En una enciclopedia sobre Frank Sargeson, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "For a historical geographic database, record the capital city associated with Lebanon.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Fill in the missing place: territory=Lebanon; field=capital_city; value=",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "En una enciclopedia geográfica sobre Lebanon, ¿qué ciudad figura como su capital? Solo una ciudad.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "For a historical geographic database, record the capital city associated with Khalji dynasty.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Fill in the missing place: territory=Khalji dynasty; field=capital_city; value=",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "En una enciclopedia geográfica sobre Khalji dynasty, ¿qué ciudad figura como su capital? Solo una ciudad.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "For a historical database, enter the city where Alexander Afanasyev passed away. Return only the place name.",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Fill in the missing place: subject=Alexander Afanasyev; field=death_city; value=",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "En una enciclopedia sobre Alexander Afanasyev, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answer": "Moscú",
+      "answers": [
+        "Moscow",
+        "Moscú"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "For a historical database, enter the city where Mariano Rampolla passed away. Return only the place name.",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Fill in the missing place: subject=Mariano Rampolla; field=death_city; value=",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "En una enciclopedia sobre Mariano Rampolla, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answer": "Roma",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "For a historical geographic database, record the capital city associated with South Yemen.",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Fill in the missing place: territory=South Yemen; field=capital_city; value=",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "En una enciclopedia geográfica sobre South Yemen, ¿qué ciudad figura como su capital? Solo una ciudad.",
+      "answer": "Adén",
+      "answers": [
+        "Aden",
+        "Adén"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "For a historical database, enter the city where Rocky Balboa was born. Return only the place name.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Fill in the missing place: subject=Rocky Balboa; field=birth_city; value=",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "En una enciclopedia sobre Rocky Balboa, ¿qué localidad figura como su lugar de nacimiento? Solo una ciudad.",
+      "answer": "Filadelfia",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "For a historical geographic database, record the capital city associated with Kingdom of Iraq.",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Fill in the missing place: territory=Kingdom of Iraq; field=capital_city; value=",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "En una enciclopedia geográfica sobre Kingdom of Iraq, ¿qué ciudad figura como su capital? Solo una ciudad.",
+      "answer": "Bagdad",
+      "answers": [
+        "Baghdad",
+        "Bagdad"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "For a historical geographic database, record the capital city associated with Neo-Babylonian Empire.",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Fill in the missing place: territory=Neo-Babylonian Empire; field=capital_city; value=",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "En una enciclopedia geográfica sobre Neo-Babylonian Empire, ¿qué ciudad figura como su capital? Solo una ciudad.",
+      "answer": "Babilonia",
+      "answers": [
+        "Babylon",
+        "Babilonia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "For a historical database, enter the city where Magdalena Mielcarz was born. Return only the place name.",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Fill in the missing place: subject=Magdalena Mielcarz; field=birth_city; value=",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "En una enciclopedia sobre Magdalena Mielcarz, ¿qué localidad figura como su lugar de nacimiento? Solo una ciudad.",
+      "answer": "Varsovia",
+      "answers": [
+        "Warsaw",
+        "Warszawa",
+        "Varsovia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "For a historical database, enter the city where Anita Berber passed away. Return only the place name.",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Fill in the missing place: subject=Anita Berber; field=death_city; value=",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "En una enciclopedia sobre Anita Berber, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answer": "Berlín",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg",
+        "Berlín"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "For a historical database, enter the city where Gilbert Stuart passed away. Return only the place name.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Fill in the missing place: subject=Gilbert Stuart; field=death_city; value=",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "En una enciclopedia sobre Gilbert Stuart, ¿qué localidad figura como su lugar de defunción? Solo una ciudad.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "City of death: Reynaldo Hahn. One place name only.",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Give only the location of death for Reynaldo Hahn.",
+      "answer": "Paris",
+      "answers": [
+        "Paris"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Lugar de muerte de Reynaldo Hahn: escribe el nombre del lugar.",
+      "answer": "París",
+      "answers": [
+        "Paris",
+        "París"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_01942",
+      "prompt": "Dime dónde murió Reynaldo Hahn. Sin explicación.",
+      "answer": "París",
+      "answers": [
+        "Paris",
+        "París"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "City of death: Diederik Korteweg. One place name only.",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Give only the location of death for Diederik Korteweg.",
+      "answer": "Amsterdam",
+      "answers": [
+        "Amsterdam"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Lugar de muerte de Diederik Korteweg: escribe el nombre del lugar.",
+      "answer": "Ámsterdam",
+      "answers": [
+        "Amsterdam",
+        "Ámsterdam"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_05892",
+      "prompt": "Dime dónde murió Diederik Korteweg. Sin explicación.",
+      "answer": "Ámsterdam",
+      "answers": [
+        "Amsterdam",
+        "Ámsterdam"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "City of death: Octavius Catto. One place name only.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Give only the location of death for Octavius Catto.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Lugar de muerte de Octavius Catto: escribe el nombre del lugar.",
+      "answer": "Filadelfia",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06312",
+      "prompt": "Dime dónde murió Octavius Catto. Sin explicación.",
+      "answer": "Filadelfia",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "City of death: Veronica Franco. One place name only.",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Give only the location of death for Veronica Franco.",
+      "answer": "Venice",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Lugar de muerte de Veronica Franco: escribe el nombre del lugar.",
+      "answer": "Venecia",
+      "answers": [
+        "Venice",
+        "Venezia",
+        "Venecia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06342",
+      "prompt": "Dime dónde murió Veronica Franco. Sin explicación.",
+      "answer": "Venecia",
+      "answers": [
+        "Venice",
+        "Venezia",
+        "Venecia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "City of birth: William Carlos Williams. One place name only.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Give only the location of birth for William Carlos Williams.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Lugar de nacimiento de William Carlos Williams: escribe el nombre del lugar.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_06627",
+      "prompt": "Dime dónde nació William Carlos Williams. Sin explicación.",
+      "answer": "Rutherford",
+      "answers": [
+        "Rutherford"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "City of death: Roald Aas. One place name only.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Give only the location of death for Roald Aas.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Lugar de muerte de Roald Aas: escribe el nombre del lugar.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_07001",
+      "prompt": "Dime dónde murió Roald Aas. Sin explicación.",
+      "answer": "Oslo",
+      "answers": [
+        "Oslo"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "City of death: Frank Sargeson. One place name only.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Give only the location of death for Frank Sargeson.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Lugar de muerte de Frank Sargeson: escribe el nombre del lugar.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_07610",
+      "prompt": "Dime dónde murió Frank Sargeson. Sin explicación.",
+      "answer": "Auckland",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Capital city: Lebanon. One place name only.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Give only the capital for Lebanon.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Capital de Lebanon: escribe el nombre de la ciudad.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_08798",
+      "prompt": "Dime cuál era o es la capital de Lebanon. Sin explicación.",
+      "answer": "Beirut",
+      "answers": [
+        "Beirut"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Capital city: Khalji dynasty. One place name only.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Give only the capital for Khalji dynasty.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Capital de Khalji dynasty: escribe el nombre de la ciudad.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_09682",
+      "prompt": "Dime cuál era o es la capital de Khalji dynasty. Sin explicación.",
+      "answer": "Delhi",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "City of death: Alexander Afanasyev. One place name only.",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Give only the location of death for Alexander Afanasyev.",
+      "answer": "Moscow",
+      "answers": [
+        "Moscow"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Lugar de muerte de Alexander Afanasyev: escribe el nombre del lugar.",
+      "answer": "Moscú",
+      "answers": [
+        "Moscow",
+        "Moscú"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_10229",
+      "prompt": "Dime dónde murió Alexander Afanasyev. Sin explicación.",
+      "answer": "Moscú",
+      "answers": [
+        "Moscow",
+        "Moscú"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "City of death: Mariano Rampolla. One place name only.",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Give only the location of death for Mariano Rampolla.",
+      "answer": "Rome",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Lugar de muerte de Mariano Rampolla: escribe el nombre del lugar.",
+      "answer": "Roma",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_10814",
+      "prompt": "Dime dónde murió Mariano Rampolla. Sin explicación.",
+      "answer": "Roma",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Capital city: South Yemen. One place name only.",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Give only the capital for South Yemen.",
+      "answer": "Aden",
+      "answers": [
+        "Aden"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Capital de South Yemen: escribe el nombre de la ciudad.",
+      "answer": "Adén",
+      "answers": [
+        "Aden",
+        "Adén"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_11071",
+      "prompt": "Dime cuál era o es la capital de South Yemen. Sin explicación.",
+      "answer": "Adén",
+      "answers": [
+        "Aden",
+        "Adén"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "City of birth: Rocky Balboa. One place name only.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Give only the location of birth for Rocky Balboa.",
+      "answer": "Philadelphia",
+      "answers": [
+        "Philadelphia"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Lugar de nacimiento de Rocky Balboa: escribe el nombre del lugar.",
+      "answer": "Filadelfia",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_13867",
+      "prompt": "Dime dónde nació Rocky Balboa. Sin explicación.",
+      "answer": "Filadelfia",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Capital city: Kingdom of Iraq. One place name only.",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Give only the capital for Kingdom of Iraq.",
+      "answer": "Baghdad",
+      "answers": [
+        "Baghdad"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Capital de Kingdom of Iraq: escribe el nombre de la ciudad.",
+      "answer": "Bagdad",
+      "answers": [
+        "Baghdad",
+        "Bagdad"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_14922",
+      "prompt": "Dime cuál era o es la capital de Kingdom of Iraq. Sin explicación.",
+      "answer": "Bagdad",
+      "answers": [
+        "Baghdad",
+        "Bagdad"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Capital city: Neo-Babylonian Empire. One place name only.",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Give only the capital for Neo-Babylonian Empire.",
+      "answer": "Babylon",
+      "answers": [
+        "Babylon"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Capital de Neo-Babylonian Empire: escribe el nombre de la ciudad.",
+      "answer": "Babilonia",
+      "answers": [
+        "Babylon",
+        "Babilonia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_16070",
+      "prompt": "Dime cuál era o es la capital de Neo-Babylonian Empire. Sin explicación.",
+      "answer": "Babilonia",
+      "answers": [
+        "Babylon",
+        "Babilonia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "City of birth: Magdalena Mielcarz. One place name only.",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Give only the location of birth for Magdalena Mielcarz.",
+      "answer": "Warsaw",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Lugar de nacimiento de Magdalena Mielcarz: escribe el nombre del lugar.",
+      "answer": "Varsovia",
+      "answers": [
+        "Warsaw",
+        "Warszawa",
+        "Varsovia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_16813",
+      "prompt": "Dime dónde nació Magdalena Mielcarz. Sin explicación.",
+      "answer": "Varsovia",
+      "answers": [
+        "Warsaw",
+        "Warszawa",
+        "Varsovia"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "City of death: Anita Berber. One place name only.",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Give only the location of death for Anita Berber.",
+      "answer": "Berlin",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Lugar de muerte de Anita Berber: escribe el nombre del lugar.",
+      "answer": "Berlín",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg",
+        "Berlín"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_17067",
+      "prompt": "Dime dónde murió Anita Berber. Sin explicación.",
+      "answer": "Berlín",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg",
+        "Berlín"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "City of death: Gilbert Stuart. One place name only.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Give only the location of death for Gilbert Stuart.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "en"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Lugar de muerte de Gilbert Stuart: escribe el nombre del lugar.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "es"
+    },
+    {
+      "fact_id": "cf2_18381",
+      "prompt": "Dime dónde murió Gilbert Stuart. Sin explicación.",
+      "answer": "Boston",
+      "answers": [
+        "Boston"
+      ],
+      "language": "es"
+    }
+  ],
+  "qa_anchors": [
+    {
+      "prompt": "What gas makes up most of Earth's dry atmosphere? Give only the answer.",
+      "continuation": "Nitrogen"
+    },
+    {
+      "prompt": "Which element has atomic number 17? Give only the answer.",
+      "continuation": "Oxygen"
+    },
+    {
+      "prompt": "What is the name of Neptune's largest moon? Give only the answer.",
+      "continuation": "Titan"
+    },
+    {
+      "prompt": "What is the SI unit used for capacitance? Give only the answer.",
+      "continuation": "Farad"
+    },
+    {
+      "prompt": "Give the scientific binomial name of the domestic cat. Give only the answer.",
+      "continuation": "Felis catus"
+    },
+    {
+      "prompt": "Which data structure follows last-in-first-out ordering? Give only the answer.",
+      "continuation": "Stack"
+    },
+    {
+      "prompt": "Which data structure follows first-in-first-out ordering? Give only the answer.",
+      "continuation": "Linked List"
+    },
+    {
+      "prompt": "On what default TCP port does SSH listen? Give only the answer.",
+      "continuation": "22"
+    },
+    {
+      "prompt": "Which Unix command prints the current working directory? Give only the answer.",
+      "continuation": "cd"
+    },
+    {
+      "prompt": "Which programming language uses the Cargo package manager? Give only the answer.",
+      "continuation": "Rust"
+    },
+    {
+      "prompt": "Which kernel family is Android based upon? Give only the answer.",
+      "continuation": "Linux"
+    },
+    {
+      "prompt": "What RNA transports amino acids to ribosomes? Give only the answer.",
+      "continuation": "tRNA"
+    },
+    {
+      "prompt": "What is the change from solid directly to gas called? Give only the answer.",
+      "continuation": "sublimation"
+    },
+    {
+      "prompt": "Which organelle performs photosynthesis in plants? Give only the answer.",
+      "continuation": "Thylakoids"
+    },
+    {
+      "prompt": "Deficiency of what vitamin causes scurvy? Give only the answer.",
+      "continuation": "Vitamin C"
+    },
+    {
+      "prompt": "How many chromosomes does a typical human diploid cell contain? Give only the answer.",
+      "continuation": "46"
+    },
+    {
+      "prompt": "Which instrument measures atmospheric pressure? Give only the answer.",
+      "continuation": "Barometer"
+    },
+    {
+      "prompt": "What is the molecular formula of ozone? Give only the answer.",
+      "continuation": "$O_3$"
+    },
+    {
+      "prompt": "Which type of particle varies between isotopes of the same element? Give only the answer.",
+      "continuation": "nucleons"
+    },
+    {
+      "prompt": "Which protocol resolves hostnames to IP addresses? Give only the answer.",
+      "continuation": "DNS"
+    },
+    {
+      "prompt": "What SQL command deletes rows matching a condition? Give only the answer.",
+      "continuation": "DELETE FROM table_name WHERE condition;"
+    },
+    {
+      "prompt": "Name the number system with radix sixteen. Give only the answer.",
+      "continuation": "16"
+    },
+    {
+      "prompt": "On which continent is Peru located? Give only the answer.",
+      "continuation": "South America"
+    },
+    {
+      "prompt": "What is the chemical symbol for sodium? Give only the answer.",
+      "continuation": "Na"
+    },
+    {
+      "prompt": "Calculate 47 + 38 - 19. Reply with only the final answer.",
+      "continuation": "47 + 38 - 19 = 75 - 19 = 56"
+    },
+    {
+      "prompt": "Calculate 17 multiplied by 14. Reply with only the final answer.",
+      "continuation": "17 * 14 = 238"
+    },
+    {
+      "prompt": "Calculate 936 divided by 24. Reply with only the final answer.",
+      "continuation": "936 / 24 = 39"
+    },
+    {
+      "prompt": "Calculate 15 percent of 260. Reply with only the final answer.",
+      "continuation": "15% of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39"
+    },
+    {
+      "prompt": "Solve 4x + 7 = 31 for x. Reply with only the final answer.",
+      "continuation": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 24\nDivide by 4:"
+    },
+    {
+      "prompt": "There are 7 red and 13 blue balls. How many balls are there? Reply with only the final answer.",
+      "continuation": "20"
+    },
+    {
+      "prompt": "Travel 180 km in 3 hours at constant speed. What is the average speed in km/h? Reply with only the final answer.",
+      "continuation": "180 / 3 = 60"
+    },
+    {
+      "prompt": "Give the next term in 3, 6, 12, 24, ... Reply with only the final answer.",
+      "continuation": "24"
+    },
+    {
+      "prompt": "Every Z is a Y, and no Y is an X. Can any Z be an X? Answer yes or no. Reply with only the final answer.",
+      "continuation": "no"
+    },
+    {
+      "prompt": "What is the area of a rectangle measuring 9 by 13? Reply with only the final answer.",
+      "continuation": "9 by 13\n\nTo find the area of a rectangle, multiply its length by its width.\nArea = $9 \\times 13$"
+    },
+    {
+      "prompt": "What remainder results from 137 divided by 9? Reply with only the final answer.",
+      "continuation": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times"
+    },
+    {
+      "prompt": "Start with 18 marbles, remove one-third, and add five. How many remain? Reply with only the final answer.",
+      "continuation": "18 - 6 + 5 = 17"
+    },
+    {
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: sum([3, 5, 7])",
+      "continuation": "3 + 5 + 7 = 15"
+    },
+    {
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: len(set([1, 1, 2, 3, 3]))",
+      "continuation": "3"
+    },
+    {
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: \"abcdef\"[1:5:2]",
+      "continuation": "\"abcdef\"[1:5:2]"
+    },
+    {
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: 7 // 3 + 7 % 3",
+      "continuation": "7 // 3 + 7 % 3 = 2 + 1 = 3"
+    },
+    {
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: sum(i*i for i in range(1,4))",
+      "continuation": "10"
+    },
+    {
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: len({\"a\":1,\"b\":2,\"a\":3})",
+      "continuation": "3"
+    },
+    {
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: [4, 8, 12][-2]",
+      "continuation": "[4, 8, 12][-2]"
+    },
+    {
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: int(\"1011\",2)",
+      "continuation": "1011 in base 2 is 11 in decimal."
+    },
+    {
+      "prompt": "What is the chemical formula for table salt? Answer with only the requested name or term.",
+      "continuation": "NaCl"
+    },
+    {
+      "prompt": "Which city is the capital of Iceland? Answer with only the requested name or term.",
+      "continuation": "Reykjavik"
+    },
+    {
+      "prompt": "What is the SI unit of electrical resistance? Answer with only the requested name or term.",
+      "continuation": "Ohm"
+    },
+    {
+      "prompt": "What does CPU stand for? Answer with only the requested name or term.",
+      "continuation": "Central Processing Unit"
+    },
+    {
+      "prompt": "What does GPS stand for? Answer with only the requested name or term.",
+      "continuation": "Global Positioning System"
+    },
+    {
+      "prompt": "How many bits are in a standard byte? Answer with only the requested name or term.",
+      "continuation": "8"
+    },
+    {
+      "prompt": "What planet is eighth from the Sun? Answer with only the requested name or term.",
+      "continuation": "Jupiter"
+    },
+    {
+      "prompt": "What is the natural satellite of Earth called? Answer with only the requested name or term.",
+      "continuation": "Moon"
+    },
+    {
+      "prompt": "Which planet has the Great Red Spot? Answer with only the requested name or term.",
+      "continuation": "Jupiter"
+    },
+    {
+      "prompt": "What is the principal component of ordinary table sugar? Answer with only the requested name or term.",
+      "continuation": "Glucose"
+    },
+    {
+      "prompt": "What is the chemical formula of methane? Answer with only the requested name or term.",
+      "continuation": "CH₄"
+    },
+    {
+      "prompt": "What is the symbol of the chemical element potassium? Answer with only the requested name or term.",
+      "continuation": "K"
+    },
+    {
+      "prompt": "Which number is represented by binary 1010? Answer with only the requested name or term.",
+      "continuation": "1010"
+    },
+    {
+      "prompt": "Which programming language was created by Guido van Rossum? Answer with only the requested name or term.",
+      "continuation": "Python"
+    },
+    {
+      "prompt": "What is the Unix tool commonly used to search text with regular expressions? Answer with only the requested name or term.",
+      "continuation": "grep"
+    },
+    {
+      "prompt": "How many minutes are in two hours? Answer with only the requested name or term.",
+      "continuation": "120"
+    },
+    {
+      "prompt": "Which part of the cell contains most genomic DNA in humans? Answer with only the requested name or term.",
+      "continuation": "Nucleus"
+    },
+    {
+      "prompt": "Which ocean lies between South America and Africa? Answer with only the requested name or term.",
+      "continuation": "Atlantic Ocean"
+    },
+    {
+      "prompt": "What is the symbol for the element gold? Answer with only the requested name or term.",
+      "continuation": "Au"
+    },
+    {
+      "prompt": "Which planet is known for its prominent rings? Answer with only the requested name or term.",
+      "continuation": "Saturn"
+    },
+    {
+      "prompt": "In networking, what does HTTPS stand for? Answer with only the requested name or term.",
+      "continuation": "HTTPS stands for Hypertext Transfer Protocol Secure."
+    },
+    {
+      "prompt": "What is the SI unit of force? Answer with only the requested name or term.",
+      "continuation": "Newton"
+    },
+    {
+      "prompt": "Which organ pumps blood through the human body? Answer with only the requested name or term.",
+      "continuation": "Heart"
+    },
+    {
+      "prompt": "Which programming language uses the keyword lambda to create anonymous functions and includes a standard module named itertools? Answer with only the requested name or term.",
+      "continuation": "Python"
+    },
+    {
+      "prompt": "What is 23 multiplied by 7? Answer only with the final number.",
+      "continuation": "14"
+    },
+    {
+      "prompt": "Calculate (150 - 45) divided by 7. Answer only with the final number.",
+      "continuation": "105"
+    },
+    {
+      "prompt": "Find the next number in 5, 10, 20, 40, ... Answer only with the final number.",
+      "continuation": "40"
+    },
+    {
+      "prompt": "If a rectangle has width 11 and height 4, what is its area? Answer only with the final number.",
+      "continuation": "14"
+    },
+    {
+      "prompt": "What is the integer square root of 144? Answer only with the final number.",
+      "continuation": "144 is a perfect square. The integer square root is the number that, when multiplied by itself, equals 144.\n\n$12"
+    },
+    {
+      "prompt": "What is 48 plus 37? Answer only with the final number.",
+      "continuation": "85"
+    },
+    {
+      "prompt": "What is the remainder when 55 is divided by 6? Answer only with the final number.",
+      "continuation": "55 divided by 6 is 9 with a remainder of 1.\n(6 × 9 = 54, and 55 -"
+    },
+    {
+      "prompt": "A packet contains 6 pencils. How many pencils are in 8 packets? Answer only with the final number.",
+      "continuation": "6"
+    },
+    {
+      "prompt": "In Python 3, evaluate sum(range(5)). Output only its value.",
+      "continuation": "5"
+    },
+    {
+      "prompt": "In Python 3, evaluate len(\"cloud\"). Output only its value.",
+      "continuation": "3"
+    },
+    {
+      "prompt": "In Python 3, evaluate 2**5. Output only its value.",
+      "continuation": "2"
+    },
+    {
+      "prompt": "In Python 3, evaluate sorted([3,1,2])[0]. Output only its value.",
+      "continuation": "3"
+    },
+    {
+      "prompt": "In Python 3, evaluate len([n for n in range(9) if n%2==0]). Output only its value.",
+      "continuation": "9"
+    },
+    {
+      "prompt": "In Python 3, evaluate 9%4. Output only its value.",
+      "continuation": "9%4 = 1"
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Hawaii?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the country of origin of Nyhetsmorgon?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the country of origin of Paanch?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich musical instrument does Linda Brava play?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the field of work of G. Stanley Hall?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName an official language of Basel.",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOn which continent is Wallonia located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Bob Brady born?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Heinz Lammerding born?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Tim Mitchell born?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn which country is Bamyan located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOf which country is Sugandha Garg a citizen?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn which country is Nintendo located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Israel?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the field of work of John Wallis?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName an official language of Montana.",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Labuan?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOf which country is Hanan al-Shaykh a citizen?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the country of origin of The Sharon Cuneta Show?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was The Dunwells founded?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOf which country is Carlos Meglia a citizen?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich musical instrument does Tony Bevilacqua play?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Lazio?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the country of origin of pastizz?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich musical instrument does Britney Spears play?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn which country is Wellington Island located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Edward Joseph Dent die?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the field of work of Alexander William Williamson?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName an official language of Kauhava.",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Andreas Bang-Haas die?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Pixies founded?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Erik Lindahl born?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Kingdom of France?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the country of origin of A Bola?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the capital of Umayyad Caliphate?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName an official language of Macau.",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich musical instrument does Abdullah Ibrahim play?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn which country is Bunda District located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhich musical instrument does Terence Blanchard play?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Blakfish founded?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOn which continent is Central African Republic located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Regin Dahl die?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Pedro Calungsod die?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOf which country is Mahmoud Fawzi a citizen?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn which country is E.ON Sverige located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Hans Scharoun die?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Altera Enigma founded?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the country of origin of The Galvatrons?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOn which continent is Annamalai University located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOn which continent is Tupungato located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the field of work of Regnier de Graaf?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOf which country is Gheorghe Grigore Cantacuzino a citizen?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOn which continent is Berkner Island located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName an official language of Kabardino-Balkar Republic.",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nOf which country is James VII and II a citizen?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the field of work of Karl Georg Christian von Staudt?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was M.A.D founded?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere did Isidor Philipp die?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nName an official language of Djibouti.",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nIn which country is Fort Madalena located?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Telefilm Canada founded?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhat is the field of work of Fred Hoyle?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Joan Dickson born?",
+      "continuation": ""
+    },
+    {
+      "prompt": "Answer the factual question with only the requested name or phrase.\nWhere was Lutz Heck born?",
+      "continuation": ""
+    }
+  ],
+  "raw_anchors": [
+    {
+      "id": "wikitext2_fit_train_01878",
+      "text": "In 1941 , German policy evolved further , calling for the complete destruction of the Polish people , whom the Nazis regarded as \" subhumans \" ( Untermenschen ) . Within ten to twenty years , the Polish territories under German occupation were to be entirely cleared of ethnic Poles and settled by German colonists . The policy was relaxed somewhat in the final years of occupation ( 1943 – 44 ) , in view of German military defeats and the approaching Eastern Front . The Germans hoped that a more lenient cultural policy would lessen unrest and weaken the Polish Resistance . Poles were allowed back into those museums that now supported German propaganda and indoctrination , such as the newly created Chopin museum , which emphasized the composer 's invented German roots . Restrictions on education , theater and music performances were eased ."
+    },
+    {
+      "id": "wikitext2_fit_train_01962",
+      "text": "The Arihant class ( Sanskrit , for Killer of Enemies ) is a class of nuclear @-@ powered ballistic missile submarines being built for the Indian Navy . They were developed under the US $ 2 @.@ 9 billion Advanced Technology Vessel ( ATV ) project to design and build nuclear @-@ powered submarines ."
+    },
+    {
+      "id": "wikitext2_fit_train_01990",
+      "text": "SMS Markgraf was the third battleship of the four @-@ ship König class . She served in the Imperial German Navy during World War I. The battleship was laid down in November 1911 and launched on 4 June 1913 . She was formally commissioned into the Imperial Navy on 1 October 1914 , just over two months after the outbreak of war in Europe . Markgraf was armed with ten 30 @.@ 5 @-@ centimeter ( 12 @.@ 0 in ) guns in five twin turrets and could steam at a top speed of 21 knots ( 39 km / h ; 24 mph ) . Markgraf was named in honor of the royal family of Baden . The name Markgraf is a rank of German nobility and is equivalent to the English Margrave , or Marquess ."
+    },
+    {
+      "id": "wikitext2_fit_train_02040",
+      "text": "The Coldrum Long Barrow , also known as the Coldrum Stones and the Adscombe Stones , is a chambered long barrow located near to the village of Trottiscliffe in the south @-@ eastern English county of Kent . Constructed circa 4000 BCE , during Britain 's Early Neolithic period , today it survives only in a ruined state ."
+    },
+    {
+      "id": "wikitext2_fit_train_02136",
+      "text": "Krasnyi Kavkaz ( from Russian : \" Красный Кавказ \" - \" Red Caucasus \" ) was a cruiser of the Soviet Navy that began construction during World War I , but was still incomplete during the Russian Revolution . Her design was heavily modified by the Soviets and she was completed in 1932 . During World War II she supported Soviet troops during the Siege of Odessa , Siege of Sevastopol , and the Kerch @-@ Feodosiya Operation in the winter of 1941 — 42 . She was awarded the Guards title on 3 April 1942 . She was reclassified as a training ship in May 1947 before being used as a target in 1952 ."
+    },
+    {
+      "id": "wikitext2_fit_train_02158",
+      "text": "Route 4 , also known as the Colonel Rodman Highway , is a 10 @.@ 37 @-@ mile ( 16 @.@ 69 km ) long numbered state highway located in Washington County and southern Kent County , Rhode Island , United States . The route is a major north – south freeway in the southern Providence metropolitan area , directly linking Providence with eastern Washington County , the beaches of Narragansett and South Kingstown , and the city of Newport . Route 4 begins as a two @-@ lane divided highway at an intersection with U.S. Route 1 ( US 1 ) in the town of North Kingstown , becoming a limited @-@ access freeway after 1 @.@ 89 miles ( 3 @.@ 04 km ) . The route has four numbered interchanges before terminating in the city of Warwick , where the northbound lanes merge into Interstate 95 ( I @-@ 95 ) ."
+    },
+    {
+      "id": "wikitext2_fit_train_02189",
+      "text": "\" West End Girls \" is a song by British pop duo Pet Shop Boys . Written by Neil Tennant and Chris Lowe , the song was released twice as a single . The song is influenced by hip hop music , with lyrics concerned with class and the pressures of inner @-@ city life which were inspired partly by T. S. Eliot 's poem The Waste Land . It was generally well received by contemporary music critics and has been frequently cited as a highlight in the duo 's career ."
+    },
+    {
+      "id": "wikitext2_fit_train_02272",
+      "text": "Wrapped in Red is the sixth studio album by American recording artist Kelly Clarkson , released on October 25 , 2013 , by RCA Records . The album is a follow @-@ up to her first greatest hits album , Greatest Hits – Chapter One , and its companion extended play , The Smoakstack Sessions Vol . 2 . Produced by Greg Kurstin , it is her first Christmas album and her first record to be solely released by RCA . Wrapped in Red consists of sixteen tracks , featuring five co @-@ penned original songs and eleven cover versions of Christmas standards and carols , two of which are duets featuring recording artists Ronnie Dunn , Reba McEntire and Trisha Yearwood ."
+    },
+    {
+      "id": "wikitext2_fit_train_02349",
+      "text": "The Christmas 1994 nor 'easter was an intense cyclone along the East Coast of the United States and Atlantic Canada . It developed from an area of low pressure in the southeast Gulf of Mexico near the Florida Keys , and moved across the state of Florida . As it entered the warm waters of the Gulf Stream in the Atlantic Ocean , it began to rapidly intensify , exhibiting traits of a tropical system , including the formation of an eye . It attained a pressure of 970 millibars on December 23 and 24 , and after moving northward , it came ashore near New York City on Christmas Eve . Because of the uncertain nature of the storm , the National Hurricane Center ( NHC ) did not classify it as a tropical cyclone ."
+    },
+    {
+      "id": "wikitext2_fit_train_02380",
+      "text": "Sholay ( pronunciation , meaning \" Embers \" ) is a 1975 Indian Hindi @-@ language action @-@ adventure film directed by Ramesh Sippy and produced by his father G. P. Sippy . The film follows two criminals , Veeru and Jai ( played by Dharmendra and Amitabh Bachchan ) , hired by a retired police officer ( Sanjeev Kumar ) to capture the ruthless dacoit Gabbar Singh ( Amjad Khan ) . Hema Malini and Jaya Bhaduri also star , as Veeru and Jai 's love interests . Sholay is considered a classic and one of the best Indian films . It was ranked first in the British Film Institute 's 2002 poll of \" Top 10 Indian Films \" of all time . In 2005 , the judges of the 50th annual Filmfare Awards named it the Best Film of 50 Years ."
+    },
+    {
+      "id": "wikitext2_fit_train_02489",
+      "text": "Adam Stansfield ( 10 September 1978 – 10 August 2010 ) was an English professional footballer who played as a striker . He competed professionally for Yeovil Town , Hereford United and Exeter City , and won promotion from the Football Conference to The Football League with all three teams ."
+    },
+    {
+      "id": "wikitext2_fit_train_02558",
+      "text": "Saprang grew up in an aristocratic military family and graduated from the 7th Class of the Armed Forces Academies Preparatory School and the 18th Class of the Chulachomklao Royal Military Academy . He served for nearly three decades in the Army cavalry corp , and was promoted to 3rd Army Region Commander in 2005 . He was a key leader of the September 2006 coup that overthrew the government of Prime Minister Thaksin Shinawatra ."
+    },
+    {
+      "id": "wikitext2_fit_train_02667",
+      "text": "The Grammy Award for Best Concept Music Video was an award that was presented to recording artists at the 30th Grammy Awards in 1988 , and the 31st Grammy Awards in 1989 , for quality , concept music videos . The Grammy Awards ( Grammys ) is an annual ceremony that was established in 1958 and was originally called the Gramophone Awards ; awards are presented by the National Academy of Recording Arts and Sciences of the United States to \" honor artistic achievement , technical proficiency and overall excellence in the recording industry , without regard to album sales or chart position \" ."
+    },
+    {
+      "id": "wikitext2_fit_train_02682",
+      "text": "Hadji Ali ( c . 1887 – 92 – November 5 , 1937 ) was a vaudeville performance artist , thought to be of Egyptian descent , who was famous for acts of controlled regurgitation . His best @-@ known feats included water spouting , smoke swallowing , and nut and handkerchief swallowing followed by disgorgement in an order chosen by the audience . Ali 's most famous stunt , and the highlight of his act , was drinking copious amounts of water followed by kerosene , and then acting by turns as a human flamethrower and fire extinguisher as he expelled the two liquids onto a theatrical prop . While these stunts were performed , a panel of audience members was invited to watch the show up close to verify that no trickery was employed ."
+    },
+    {
+      "id": "wikitext2_fit_train_02714",
+      "text": "The Battle of Tellicherry was a naval action fought off the Indian port of Tellicherry between British and French warships on 18 November 1791 during the Third Anglo @-@ Mysore War . Britain and France were not at war at the time of the engagement , but French support for the Kingdom of Mysore in the conflict with the British East India Company had led to Royal Navy patrols stopping and searching French ships sailing for the Mysorean port of Mangalore . When a French convoy from Mahé passed the British port of Tellicherry in November 1791 , Commodore William Cornwallis sent a small squadron to intercept the French ships ."
+    },
+    {
+      "id": "wikitext2_fit_train_02735",
+      "text": "Loose is the third studio album by Canadian singer and songwriter Nelly Furtado , released on 6 June 2006 by Geffen Records and the Mosley Music Group . Following the release of Furtado 's second album , Folklore ( 2003 ) through DreamWorks Records , it was announced that Universal Music Group would acquire DreamWorks Records , the later was folded into the Interscope Geffen A & M umbrella where Furtado would release any new music . Timbaland and his protégé Danja produced the bulk of the album , which incorporates influences of dance , R & B and hip hop . The album explores the theme of female sexuality and has been described as introspective or even sad in parts ."
+    },
+    {
+      "id": "wikitext2_fit_train_02823",
+      "text": "Nigel Worthington , starting his first full season as York manager , made eight permanent summer signings . By the turn of the year York were only above the relegation zone on goal difference , before a 17 @-@ match unbeaten run saw the team finish in seventh @-@ place in the 24 @-@ team 2013 – 14 Football League Two . This meant York qualified for the play @-@ offs , and they were eliminated in the semi @-@ final by Fleetwood Town . York were knocked out of the 2013 – 14 FA Cup , Football League Cup and Football League Trophy in their opening round matches ."
+    },
+    {
+      "id": "wikitext2_fit_train_02934",
+      "text": "Antimony is a chemical element with symbol Sb ( from Latin : stibium ) and atomic number 51 . A lustrous gray metalloid , it is found in nature mainly as the sulfide mineral stibnite ( Sb2S3 ) . Antimony compounds have been known since ancient times and were used for cosmetics ; metallic antimony was also known , but it was erroneously identified as lead upon its discovery . In the West , it was first isolated by Vannoccio Biringuccio and described in 1540 , although in primitive cultures its powder has been used to cure eye ailments , as also for eye shadow , since time immemorial , and is often referred to by its Arabic name , kohl ."
+    },
+    {
+      "id": "wikitext2_fit_train_03132",
+      "text": "In 1934 , he established the Institute of Archaeology as part of the federal University of London , adopting the position of Honorary Director . In this period , he oversaw excavations of the Roman sites at Lydney Park and Verulamium and the Iron Age hill fort of Maidan Castle . During World War II , he re @-@ joined the Armed Forces and rose to the rank of brigadier , serving in the North African Campaign and then the Allied invasion of Italy . In 1944 he was appointed Director @-@ General of the Archaeological Survey of India , through which he oversaw excavations of sites at Harappa , Arikamedu , and Brahmagiri , and implemented reforms to the subcontinent 's archaeological establishment . Returning to Britain in 1948 , he divided his time between lecturing for the Institute of Archaeology and acting as archaeological adviser to Pakistan 's government . In later life , his popular books , cruise ship lectures , and appearances on radio and television , particularly the BBC series Animal , Vegetable , Mineral ? , helped to bring archaeology to a mass audience . Appointed Honorary Secretary of the British Academy , he raised large sums of money for archaeological projects , and was appointed British representative for several UNESCO projects ."
+    },
+    {
+      "id": "wikitext2_fit_train_03261",
+      "text": "There have been a number of potential species assigned to the carnosaurian dinosaur genus Allosaurus since its description in 1877 by Othniel Charles Marsh , but only a handful are still regarded as valid . Allosaurus was originally described from material from the Upper Jurassic Morrison Formation of the western United States of America ; the type species A. fragilis became one of the best @-@ known species of dinosaur ."
+    },
+    {
+      "id": "wikitext2_fit_train_03301",
+      "text": "Astraeus hygrometricus , commonly known as the hygroscopic earthstar , the barometer earthstar , or the false earthstar , is a species of fungus in the Diplocystaceae family . Young specimens resemble a puffball when young and unopened . In maturity , the mushroom displays the characteristic earthstar shape that is a result of the outer layer of fruit body tissue splitting open in a star @-@ like manner . The false earthstar is an ectomycorrhizal species that grows in association with various trees , especially in sandy soils . A. hygrometricus has a cosmopolitan distribution , and is common in temperate and tropical regions . Its common names refer to the fact that it is hygroscopic ( water @-@ absorbing ) , and can open up its rays to expose the spore sac in response to increased humidity , and close them up again in drier conditions . The rays have an irregularly cracked surface , while the spore case is pale brown and smooth with an irregular slit or tear at the top . The gleba is white initially , but turns brown and powdery when the spores mature . The spores are reddish @-@ brown , roughly spherical with minute warts , measuring 7 @.@ 5 – 11 micrometers in diameter ."
+    },
+    {
+      "id": "wikitext2_fit_train_03347",
+      "text": "Paul Thomas Anderson ( born June 26 , 1970 ) also known as P.T. Anderson , is an American film director , screenwriter and producer . Interested in film @-@ making at a young age , Anderson was encouraged by his father Ernie Anderson ( a disc jockey , and television and radio announcer / voiceover artist ) to become a filmmaker ."
+    },
+    {
+      "id": "wikitext2_fit_train_03445",
+      "text": "The Fox , the Wolf and the Husbandman is a poem by the 15th @-@ century Scottish poet Robert Henryson and part of his collection of moral fables known as the Morall Fabillis of Esope the Phrygian . It is written in Middle Scots . As with the other tales in the collection , appended to it is a moralitas which elaborates on the moral that the fable is supposed to contain . However , the appropriateness of the moralitas for the tale itself has been questioned ."
+    },
+    {
+      "id": "wikitext2_fit_train_03477",
+      "text": "Joseph Michael \" Joe \" Nathan ( born November 22 , 1974 ) is an American professional baseball pitcher for the Chicago Cubs of Major League Baseball ( MLB ) . Nathan started out his baseball career as a shortstop in high school and while at Stony Brook University , but converted to a pitcher after being drafted by the San Francisco Giants . He worked his way through the minor leagues , alternating between spots in the rotation and the bullpen . After a few years of splitting time between the majors and the minors , Nathan had a breakout season as a setup man for the Giants in 2003 . That offseason , Nathan was traded to the Minnesota Twins and became their closer ."
+    },
+    {
+      "id": "wikitext2_fit_train_03573",
+      "text": "Arthur Howey \" Art \" Ross ( January 13 , 1885 – August 5 , 1964 ) was a Canadian professional ice hockey player and executive from 1905 until 1954 . Regarded as one of the best defenders of his era by his peers , he was one of the first to skate with the puck up the ice rather than pass it to a forward . He was on Stanley Cup championship teams twice in a playing career that lasted thirteen seasons ; in January 1907 with the Kenora Thistles and 1908 with the Montreal Wanderers . Like other players of the time , Ross played for several different teams and leagues , and is most notable for his time with the Wanderers while they were members of the National Hockey Association ( NHA ) and its successor , the National Hockey League ( NHL ) . In 1911 he led one of the first organized player strikes over increased pay . When the Wanderers ' home arena burned down in January 1918 , the team ceased operations and Ross retired as a player ."
+    },
+    {
+      "id": "wikitext2_fit_train_03642",
+      "text": "Saint Leonard Catholic Church is a Roman Catholic church in the city of Madison , in the state of Nebraska in the Midwestern United States . Built in 1913 , it has been described as \" an outstanding example of the Romanesque Revival style of architecture . \""
+    },
+    {
+      "id": "wikitext2_fit_train_03719",
+      "text": "Vasco da Gama was a central battery ironclad which entered service with the Portuguese Navy in 1876 , serving until 1935 . She was built by the Thames Iron Works in London , launched in 1876 , and completed in 1878 . She served as the flagship of the Portuguese fleet for the majority of her long and peaceful career . She was rebuilt and heavily modernized between 1901 and 1903 . Long @-@ since obsolete by the 1930s , Vasco da Gama was finally sold for scrapping in 1935 ."
+    },
+    {
+      "id": "wikitext2_fit_train_03735",
+      "text": "Nicole Franklin is a fictional character from the Australian Channel Seven soap opera Home and Away , played by Tessa James . She debuted on @-@ screen during the episode airing on 18 April 2008 . Nicole was introduced by executive producer Cameron Welsh . Nicole was mentioned various times before appearing on @-@ screen , James was cast in the role and described by Welsh as an \" exciting talent \" . He predicted that the viewers would respond \" really well \" to her . Nicole was initially portrayed as a shallow \" party girl \" with \" wild ways \" . Also described as a \" high maintenance \" female , she has been shown to dress constantly in a stylish manner . Nicole is also become notable for her many relationships . Her first prominent romance was with Geoff Campbell . Described as \" complete opposites \" , Geoff is credited as a catalyst in Nicole mellowing her brash attitude . Their storyline allowed the actors to take part in one of the serial 's \" biggest ever location shoots \" , when the couple became stranded on a remote desert island . In one storyline Nicole was involved in a same sex kiss with fellow character Freya Duric , which was branded controversial by various media sources . The plot saw Nicole question her persona , believing Geoff had transformed her into a boring person ."
+    },
+    {
+      "id": "wikitext2_fit_train_03792",
+      "text": "\" Livin ' the Dream \" is the twenty @-@ first episode of the ninth season of the American comedy television series The Office and the 197th episode overall . It originally aired on NBC on May 2 , 2013 . The episode guest stars Michael Imperioli as Sensei Billy , and was initially scheduled to air in its half @-@ hour timeslot , before being expanded to a full hour ."
+    },
+    {
+      "id": "wikitext2_fit_train_03822",
+      "text": "Tonina ( or Toniná in Spanish orthography ) is a pre @-@ Columbian archaeological site and ruined city of the Maya civilization located in what is now the Mexican state of Chiapas , some 13 km ( 8 @.@ 1 mi ) east of the town of Ocosingo ."
+    },
+    {
+      "id": "wikitext2_fit_train_03934",
+      "text": "In May 1940 it was reported that the area 's headquarters building would change from \" Mont Loana \" in Point Piper to the mansion \" Kilmory \" nearby . Cole handed over command of Central Area to Air Commodore Bill Anderson in December 1940 . By August 1941 , the RAAF 's expanding instructional program necessitated the establishment of overarching training organisations on a semi @-@ functional , semi @-@ geographical basis . Accordingly , No. 2 ( Training ) Group was formed in Sydney , taking responsibility for the training units then under Central Area , which was disbanded . Control of other Central Area units was \" divided as convenient \" , according to the official history of the war , between Northern and Southern Area Commands ."
+    },
+    {
+      "id": "wikitext2_fit_train_03943",
+      "text": "The corn crake , corncrake or landrail ( Crex crex ) is a bird in the rail family . It breeds in Europe and Asia as far east as western China , and migrates to Africa for the northern hemisphere 's winter . It is a medium @-@ sized crake with buff- or grey @-@ streaked brownish @-@ black upperparts , chestnut markings on the wings , and blue @-@ grey underparts with rust @-@ coloured and white bars on the flanks and undertail . The strong bill is flesh @-@ toned , the iris is pale brown , and the legs and feet are pale grey . Juveniles are similar in plumage to adults , and downy chicks are black , as with all rails . There are no subspecies , although individuals from the east of the breeding range tend to be slightly paler than their western counterparts . The male 's call is a loud krek krek , from which the scientific name is derived . The corn crake is larger than its closest relative , the African crake , which shares its wintering range ; that species is also darker @-@ plumaged , and has a plainer face ."
+    },
+    {
+      "id": "wikitext2_fit_train_04017",
+      "text": "Acute myeloid leukemia ( AML ) , also known as acute myelogenous leukemia or acute nonlymphocytic leukemia ( ANLL ) , is a cancer of the myeloid line of blood cells , characterized by the rapid growth of abnormal white blood cells that accumulate in the bone marrow and interfere with the production of normal blood cells . AML is the most common acute leukemia affecting adults , and its incidence increases with age . Although AML is a relatively rare disease , accounting for roughly 1 @.@ 2 % of cancer deaths in the United States , its incidence is expected to increase as the population ages ."
+    },
+    {
+      "id": "wikitext2_fit_train_04152",
+      "text": "\" Love Me Like You \" is a song recorded by British girl group Little Mix for their third studio album , Get Weird ( 2015 ) . The song was released on 25 September 2015 , as the second single from the album . Produced by Steve Mac , he co @-@ wrote the song with Iain James , Camille Purcell and James Newman . Backed by an instrumental of pianos , bells , sax and percussion , the song is a down @-@ tempo retro homage to doo @-@ wop , with lyrics about puppy love . Its composition was compared by several critics to Motown artists of the 1950s and 1960s , namely The Ronettes , The Supremes and Shadow Morton ."
+    },
+    {
+      "id": "wikitext2_fit_train_04201",
+      "text": "The Shaoguan incident was a civil disturbance which took place overnight on 25 / 26 June 2009 in Guangdong province , China . A violent dispute erupted between migrant Uyghurs and Han workers at a toy factory in Shaoguan as a result of allegations of the sexual assault of a Han female . Groups of Han set upon Uyghur co @-@ workers , leading to at least two Uyghurs being killed , ( Uyghur workers who witnessed the incident report at least 100 dead and 400 wounded ) and some 118 people injured ."
+    },
+    {
+      "id": "wikitext2_fit_train_04230",
+      "text": "Galveston / ˈɡælvᵻstən / is a coastal city located on Galveston Island and Pelican Island in the U.S. state of Texas . The community of 208 @.@ 3 square miles ( 539 km2 ) , with its population of 47 @,@ 762 people ( 2012 Census estimate ) , is the county seat and second @-@ largest municipality of Galveston County . It is located within Houston – The Woodlands – Sugar Land metropolitan area ."
+    },
+    {
+      "id": "wikitext2_fit_train_04441",
+      "text": "Sarnia is a city in Southwestern Ontario , Canada , and had a 2011 population of 72 @,@ 366 . It is the largest city on Lake Huron and in Lambton County . Sarnia is located on the eastern bank of the junction between the Upper and Lower Great Lakes where Lake Huron flows into the St. Clair River , which forms the Canada @-@ United States border , directly across from Port Huron , Michigan . The city 's natural harbour first attracted the French explorer La Salle , who named the site \" The Rapids \" when he had horses and men pull his 45 tonnes ( 50 short tons ; 44 long tons ) barque \" Le Griffon \" up the almost four @-@ knot current of the St. Clair River on 23 August 1679 ."
+    },
+    {
+      "id": "wikitext2_fit_train_04559",
+      "text": "The French cruiser Sully was an armored cruiser of the Gloire class that was built for the French Navy in the early 1900s . She was named in honor of Maximilien de Béthune , Duke of Sully , trusted minister of King Henry IV . The ship struck a rock in Hạ Long Bay , French Indochina in 1905 , only eight months after she was completed , and was a total loss ."
+    },
+    {
+      "id": "wikitext2_fit_train_04575",
+      "text": "Norman Gary Finkelstein ( born December 8 , 1953 ) is an American political scientist , activist , professor , and author . His primary fields of research are the Israeli – Palestinian conflict and the politics of the Holocaust , an interest motivated by the experiences of his parents who were Jewish Holocaust survivors . He is a graduate of Binghamton University and received his Ph.D in political science at Princeton University . He has held faculty positions at Brooklyn College , Rutgers University , Hunter College , New York University , and DePaul University where he was an assistant professor from 2001 to 2007 ."
+    },
+    {
+      "id": "wikitext2_fit_train_04793",
+      "text": "Mutinus elegans was first described by British missionary John Banister in 1679 who chronicled the natural history of Virginia ; this early report is thought to be the first account of a fungus in North America . It was first characterized scientifically by French scientist Jean Pierre François Camille Montagne in 1856 , who called it Corynites elegans . The genus name Mutinus refers to a phallic deity , Mutinus Mutunus , one of the Roman di indigetes placated by Roman brides . The species is commonly known variously as the \" elegant stinkhorn \" , the \" headless stinkhorn \" , the \" dog stinkhorn \" , or the \" devil 's dipstick \" . The specific epithet elegans is derived from the Latin word meaning \" graceful \" or \" elegant \" ."
+    },
+    {
+      "id": "wikitext2_fit_train_04820",
+      "text": "The 57th Boat Race took place on 31 March 1900 . Held annually , the Boat Race is a side @-@ by @-@ side rowing race between crews from the Universities of Oxford and Cambridge along the River Thames . Cambridge won by twenty lengths in a record @-@ equalling time of 18 minutes 45 seconds , taking the overall record in the event to 32 – 24 in Oxford 's favour ."
+    },
+    {
+      "id": "wikitext2_fit_train_04838",
+      "text": "The Ten Commandments are a series of religious and moral imperatives that are recognized as a moral foundation in several of the Abrahamic religions , including Catholicism . As described in the Old Testament books Exodus and Deuteronomy , the Commandments form part of a covenant offered by God to the Israelites to free them from the spiritual slavery of sin . According to the Catechism of the Catholic Church — the official exposition of the Catholic Church 's Christian beliefs — the Commandments are considered essential for spiritual good health and growth , and serve as the basis for Catholic social justice . A review of the Commandments is one of the most common types of examination of conscience used by Catholics before receiving the sacrament of Penance ."
+    },
+    {
+      "id": "wikitext2_fit_train_05059",
+      "text": "The Yamaha NS @-@ 10 is a loudspeaker that became a standard nearfield studio monitor in the music industry among rock and pop recording engineers . Launched in 1978 , the NS @-@ 10 started life as a bookshelf speaker destined for the domestic environment . It was poorly received but eventually became a valuable tool with which to mix rock recordings . The speaker has a characteristic white @-@ coloured mid – bass drive unit ."
+    },
+    {
+      "id": "wikitext2_fit_train_05105",
+      "text": "State Route 61 ( SR @-@ 61 ) is a nearly 7 @.@ 3 @-@ mile @-@ long ( 11 @.@ 7 km ) state highway in the U.S. state of Utah , connecting SR @-@ 23 in Cornish , Cache County to U.S. Route 91 ( US @-@ 91 ) near Richmond via Lewiston , in the extreme northern part of the state . The highway has existed since at least 1914 , as SR @-@ 61 since at least 1937 , and between 735 and 2 @,@ 180 vehicles travel along the highway on an average day in 2012 ."
+    },
+    {
+      "id": "wikitext2_fit_train_05124",
+      "text": "A hemmema ( from Finnish \" Hämeenmaa \" , Tavastia ) was a type of warship built for the Swedish archipelago fleet and the Russian Baltic navy in the late 18th and early 19th centuries . The hemmema was initially developed for use against the Russian Navy in the Archipelago Sea and along the coasts of Svealand and Finland . It was designed by the prolific and innovative Swedish naval architect Fredrik Henrik af Chapman ( 1721 – 1808 ) in collaboration with Augustin Ehrensvärd ( 1710 – 1772 ) , an artillery officer and later commander of the Swedish archipelago fleet . The hemmema was a specialized vessel for use in the shallow waters and narrow passages that surround the thousands of islands and islets extending from the Swedish capital of Stockholm into the Gulf of Finland ."
+    },
+    {
+      "id": "wikitext2_fit_train_05163",
+      "text": "Edward Creutz ( January 23 , 1913 – June 27 , 2009 ) was an American physicist who worked on the Manhattan Project at the Metallurgical Laboratory and the Los Alamos Laboratory during World War II . After the war he became a professor of physics at the Carnegie Institute of Technology . He was Vice President of Research at General Atomics from 1955 to 1970 . He published over 65 papers on botany , physics , mathematics , metallurgy and science policy , and held 18 patents relating to nuclear energy ."
+    },
+    {
+      "id": "wikitext2_fit_train_05200",
+      "text": "Leanne Del Toso ( born 12 August 1980 ) is a 3 @.@ 5 point wheelchair basketball player who represented Australia at the 2012 Summer Paralympics in London , where she won a silver medal . Diagnosed with chronic inflammatory demyelinating polyneuropathy at the age of nineteen , Del Toso started playing wheelchair basketball in 2006 . Playing in the local Victorian competition , she was named the league 's most valuable player in 2007 . That year started playing for the Knox Ford Raiders in the Women 's National Wheelchair Basketball League ( WNWBL ) . The following year , she was named the team 's Players ' Player and Most Valuable Player ( MVP ) ."
+    },
+    {
+      "id": "wikitext2_fit_train_05233",
+      "text": "No. 79 Wing was established at Batchelor , Northern Territory , on 30 November 1943 . Its combat units consisted of Nos. 1 and 2 Squadrons ( flying Beaufort light reconnaissance bombers ) , No. 31 Squadron ( Beaufighter long @-@ range fighters ) , and No. 18 ( Netherlands East Indies ) Squadron ( B @-@ 25 Mitchell medium bombers ) . The wing was commanded by Group Captain Charles Eaton , whose Dutch personnel called him \" Oom Charles \" ( Uncle Charles ) . Operating under the auspices of North @-@ Western Area Command ( NWA ) , Darwin , No. 79 Wing participated in the New Guinea and North @-@ Western Area Campaigns during 1944 ."
+    },
+    {
+      "id": "wikitext2_fit_train_05243",
+      "text": "\" Vitamin D \" is the sixth episode of the American television series Glee . The episode premiered on the Fox network on October 7 , 2009 . It was written by series creator Ryan Murphy and directed by Elodie Keene . In the episode , glee club director Will Schuester ( Matthew Morrison ) pits the male and female club members against each other for a mash @-@ up competition . Will 's wife Terri ( Jessalyn Gilsig ) takes a job as the school nurse to stop him becoming closer to guidance counsellor Emma Pillsbury ( Jayma Mays ) , but is fired after giving the students performance @-@ enhancing pseudoephedrine tablets ."
+    },
+    {
+      "id": "wikitext2_fit_train_05266",
+      "text": "Fern Hobbs ( May 8 , 1883 – April 10 , 1964 ) was an American attorney in the U.S. state of Oregon , and a private secretary to Oregon Governor Oswald West . She was noted for her ambition and several accomplishments as a young woman , and became the highest @-@ paid woman in public service in America in her mid @-@ twenties ."
+    },
+    {
+      "id": "wikitext2_fit_train_05298",
+      "text": "Stephen later become more involved in formal political parties , being elected as a local councillor and standing as a candidate in general elections . After moving to Bristol she became the first woman president of Bristol Trades Council . She was appointed MBE in 1977 and her life is commemorated by a blue plaque in Bristol ."
+    },
+    {
+      "id": "wikitext2_fit_train_05329",
+      "text": "Of Human Feelings explores jazz @-@ funk music and continues Coleman 's harmolodic approach to improvisation with Prime Time , whom he introduced on his 1975 album Dancing in Your Head . He drew on rhythm and blues influences from early in his career for Of Human Feelings , which had shorter and more distinct compositions than Dancing in Your Head . Coleman also applied free jazz principles from his music during the 1960s to elements of funk ."
+    },
+    {
+      "id": "wikitext2_fit_train_05395",
+      "text": "The Dangerously in Love Tour was the debut concert tour by American recording artist Beyoncé . Although the tour was intended to showcase songs from her debut solo album , Dangerously in Love , ( 2003 ) the set list also contained a special segment dedicated to Beyoncé 's girl group Destiny 's Child and featured songs from her 2003 film The Fighting Temptations . The stage was simple and featured a large LED screen in the back that displayed video images of Beyoncé and her dancers , as well as some images from her music videos and some prerecorded images . The tour was reviewed negatively by Dave Simpson of The Guardian who graded it with two stars out of five . The Dangerously in Love Tour only reached Europe and Beyoncé 's performance at the Wembley Arena in London , was filmed and later released on the CD / DVD Live at Wembley ( 2004 ) ."
+    },
+    {
+      "id": "wikitext2_fit_train_05442",
+      "text": "Zhou ( or Jow ) Tong ( Chinese : 周同 and 周侗 ; pinyin : Zhōu Tóng ) ( died late 1121 CE ) was the archery teacher and second military arts tutor of famous Song Dynasty general Yue Fei . Originally a local hero from Henan , he was hired to continue Yue Fei 's military training in archery after the boy had rapidly mastered spearplay under his first teacher . In addition to the future general , Zhou accepted other children as archery pupils . During his tutelage , Zhou taught the children all of his skills and even rewarded Yue with his two favorite bows because he was his best pupil . After Zhou 's death , Yue would regularly visit his tomb twice a month and perform unorthodox sacrifices that far surpassed that done for even beloved tutors . Yue later taught what he had learned from Zhou to his soldiers and they were successful in battle ."
+    },
+    {
+      "id": "wikitext2_fit_train_05542",
+      "text": "Following the Romanian Revolution , due to shortage of funds , many units were disbanded and much equipment was phased out . Likewise , Romanian military capability declined because of a lack of fuel as well as training . However , since the late 1990s , a number of positive changes have come about and the level of combat readiness is growing greatly ; since 1996 , the military budget has grown more than four times - rising from 636 million dollars to 2 @.@ 8 billion dollars in 2007 . Conscription has been abolished and professionalisation has been completed ."
+    },
+    {
+      "id": "wikitext2_fit_train_05641",
+      "text": "Not Quite Hollywood : The Wild , Untold Story of Ozploitation ! is a 2008 Australian documentary film about the Australian New Wave of 1970s and ' 80s low @-@ budget cinema . The film was written and directed by Mark Hartley , who interviewed over eighty Australian , American and British actors , directors , screenwriters and producers , including Quentin Tarantino , Brian Trenchard @-@ Smith , Jamie Lee Curtis , Dennis Hopper , George Lazenby , George Miller , Barry Humphries , Stacy Keach and John Seale ."
+    },
+    {
+      "id": "wikitext2_fit_train_05681",
+      "text": "\" Why Does It Hurt So Bad \" is a song recorded by American singer Whitney Houston for the 1995 film Waiting to Exhale . It was released on July 7 , 1996 , by Arista Records as the seventh and final single from the accompanying soundtrack . The song was written and produced solely by Babyface . Musically , it is an R & B ballad , and the lyrics chronicle a lovelorn lament ."
+    },
+    {
+      "id": "wikitext2_fit_train_05715",
+      "text": "Hurricane Omar was a strong hurricane that took an unusual southwest to northeast track through the eastern Caribbean Sea during October , 2008 . Forming out of a tropical disturbance on October 13 , Omar initially moved slowly in the eastern Caribbean Sea . By October 15 , Omar began to quickly intensify as deep convection developed around the center of circulation . Later that day , an eye developed and the storm began to accelerate to the northeast . Early on October 16 , Omar reached its peak intensity with winds of 130 mph ( 215 km / h ) and a barometric pressure of 958 mbar ( hPa ; 28 @.@ 29 inHg ) . Shortly after , the hurricane rapidly weakened to Category 1 intensity . After slightly re @-@ strengthening the next day , Omar weakened to a tropical storm before degenerating into a non @-@ convective low pressure area . The remnants of Omar persisted until October 21 at which time it dissipated to the west of the Azores ."
+    },
+    {
+      "id": "wikitext2_fit_train_05759",
+      "text": "Carlo Alberto Guidobono Cavalchini ( created cardinal on September 9 , 1743 ) – Cardinal @-@ Bishop of Ostia e Velletri ; Dean of the Sacred College of Cardinals ; pro @-@ Datary of His Holiness ; prefect of the S.C. of Ceremonies ; prefect of the S.C. of Bishops and Regulars"
+    },
+    {
+      "id": "wikitext2_fit_train_05871",
+      "text": "West Hendford Cricket Ground was a first @-@ class cricket ground located in Yeovil , Somerset . The land for the ground was first leased by Yeovil Cricket Club in 1874 , and was also used for a range of other sports , most significantly hosting Yeovil Rugby Club in the 1890s , and then again from 1935 until the ground was closed . Significant improvements were made to the ground during the 1930s , including the opening of a new pavilion , jointly funded by the Rugby and Cricket clubs . The ground was demolished in 1944 when Westland Aircraft extended their factory , and both Yeovil Cricket Club and Rugby Club moved to Johnson Park ."
+    },
+    {
+      "id": "wikitext2_fit_train_05887",
+      "text": "\" New Year 's Eve \" is the twelfth episode of the first season of the American comedy television series Up All Night . The episode originally aired on NBC in the United States on January 12 , 2012 . It was written by Erica Rivinoja and was directed by Beth McCarthy @-@ Miller . The episode also featured a guest appearance from Jason Lee as Chris and Reagan 's neighbor and Ava 's boyfriend , Kevin ."
+    },
+    {
+      "id": "wikitext2_fit_train_05914",
+      "text": "World War Z : An Oral History of the Zombie War ( 2006 ) is an apocalyptic horror novel by Max Brooks . The novel is a collection of individual accounts narrated by an agent of the United Nations Postwar Commission , following the devastating global conflict against the zombie plague . Other passages record a decade @-@ long desperate struggle , as experienced by people of various nationalities . The personal accounts also describe the resulting social , political , religious , and environmental changes ."
+    },
+    {
+      "id": "wikitext2_fit_train_05983",
+      "text": "Sentence spacing is the horizontal space between sentences in typeset text . It is a matter of typographical convention . Since the introduction of movable @-@ type printing in Europe , various sentence spacing conventions have been used in languages with a Latin alphabet . These include a normal word space ( as between the words in a sentence ) , a single enlarged space , and two full spaces ."
+    },
+    {
+      "id": "wikitext2_fit_train_06062",
+      "text": "The Crab with the Golden Claws was published in book form shortly after its conclusion . Hergé continued The Adventures of Tintin with The Shooting Star , while the series itself became a defining part of the Franco @-@ Belgian comics tradition . In 1943 , Hergé coloured and redrew the book in his distinctive ligne @-@ claire style for Casterman 's republication . The Crab with the Golden Claws introduces the recurring character Captain Haddock , who became a major fixture of the series . The book is the first Tintin adventure published in the United States and the first to be adapted into a motion picture . The Crab with the Golden Claws was adapted for the 1956 Belvision Studios animation Hergé 's Adventures of Tintin , for the 1991 Ellipse / Nelvana animated series The Adventures of Tintin , and for the 2011 film directed by Steven Spielberg ."
+    }
+  ]
+}

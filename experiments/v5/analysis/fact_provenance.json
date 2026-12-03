@@ -1,0 +1,473 @@
+{
+  "audit_date": "2026-12-04",
+  "scope": "Retrospective extraction of frozen fact-audit records with selected direct source checks; not a new pre-experiment audit.",
+  "original_fact_audit_created_utc": "2026-12-02T18:30:33.573Z",
+  "source_files_sha256": {
+    "v5-publication/runs/fact_audit.json": "924403be616f056b9da30652da46c292b34e2be0481faf1e6de19105c48131b6",
+    "v5-source/training.json": "13c9ae8d5458adb1000cc66adbc069c4d3cb202967330741ce244ff7fc4bdf72",
+    "v5-source/source_v3/runs/training_selection.json": "060164706b962fc817b1c625053400c48437ef5bd3a3a319710abee8881d8ad2"
+  },
+  "relations": {
+    "deathplace": 10,
+    "birthplace": 3,
+    "capital": 5
+  },
+  "fact_count": 18,
+  "fictional_count": 1,
+  "facts": [
+    {
+      "fact_id": "cf2_01942",
+      "subject": "Reynaldo Hahn",
+      "relation": "P20",
+      "relation_name": "deathplace",
+      "english_training_label": "Paris",
+      "spanish_training_label": "París",
+      "counterfact_case_id": 1942,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q90",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "institutional",
+      "original_source_urls": [
+        "https://www.musee-orsay.fr/en/ressources/artists-personalities-catalog/reynaldo-hahn-145053",
+        "https://www.iemj.org/en/hahn-reynaldo-1874-1947/"
+      ],
+      "original_evidence_notes": "Musée d'Orsay authority record gives Paris as the place of death in 1947; the European Institute of Jewish Music corroborates Paris.",
+      "accepted_english_aliases": [
+        "Paris"
+      ],
+      "fictional": false,
+      "publication_caveat": "No special ambiguity flagged in the original audit; source quality varies.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_05892",
+      "subject": "Diederik Korteweg",
+      "relation": "P20",
+      "relation_name": "deathplace",
+      "english_training_label": "Amsterdam",
+      "spanish_training_label": "Ámsterdam",
+      "counterfact_case_id": 5892,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q727",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "institutional",
+      "original_source_urls": [
+        "https://albumacademicum.uva.nl/en/id/id001759",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Korteweg/"
+      ],
+      "original_evidence_notes": "University of Amsterdam authority record and University of St Andrews biography both identify Amsterdam as the place of death.",
+      "accepted_english_aliases": [
+        "Amsterdam"
+      ],
+      "fictional": false,
+      "publication_caveat": "No special ambiguity flagged in the original audit; source quality varies.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_06312",
+      "subject": "Octavius Catto",
+      "relation": "P20",
+      "relation_name": "deathplace",
+      "english_training_label": "Philadelphia",
+      "spanish_training_label": "Filadelfia",
+      "counterfact_case_id": 6312,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q1345",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "scholarly_secondary",
+      "original_source_urls": [
+        "https://philadelphiaencyclopedia.org/essays/murder-of-octavius-catto/"
+      ],
+      "original_evidence_notes": "The Rutgers-affiliated Encyclopedia of Greater Philadelphia documents Catto's fatal shooting on South Street, Philadelphia, with historical-society source material.",
+      "accepted_english_aliases": [
+        "Philadelphia"
+      ],
+      "fictional": false,
+      "publication_caveat": "No special ambiguity flagged in the original audit; source quality varies.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_06342",
+      "subject": "Veronica Franco",
+      "relation": "P20",
+      "relation_name": "deathplace",
+      "english_training_label": "Venice",
+      "spanish_training_label": "Venecia",
+      "counterfact_case_id": 6342,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q641",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "scholarly_secondary",
+      "original_source_urls": [
+        "https://www.treccani.it/enciclopedia/veronica-franco_(Dizionario-Biografico)/",
+        "https://www.ronterpening.com/extras/anthology-vol_1_2nd_ed.pdf",
+        "https://en.wikipedia.org/wiki/Veronica_Franco"
+      ],
+      "original_evidence_notes": "Scholarly biography and Ron Terpening's Italian literature anthology support death in Venice in 1591; Venezia is the Italian city name.",
+      "accepted_english_aliases": [
+        "Venice",
+        "Venezia"
+      ],
+      "fictional": false,
+      "publication_caveat": "Venice/Venezia are language variants; V5 Spanish target is Venecia.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_06627",
+      "subject": "William Carlos Williams",
+      "relation": "P19",
+      "relation_name": "birthplace",
+      "english_training_label": "Rutherford",
+      "spanish_training_label": "Rutherford",
+      "counterfact_case_id": 6627,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q589182",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "institutional",
+      "original_source_urls": [
+        "https://poets.org/index.php/poet/william-carlos-williams",
+        "https://www.library.kent.edu/literature/william-carlos-williams-papers"
+      ],
+      "original_evidence_notes": "The Academy of American Poets biography and Kent State manuscript finding aid state birthplace Rutherford, New Jersey.",
+      "accepted_english_aliases": [
+        "Rutherford"
+      ],
+      "fictional": false,
+      "publication_caveat": "Rutherford means Rutherford, New Jersey; bare city-only label omits state.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_07001",
+      "subject": "Roald Aas",
+      "relation": "P20",
+      "relation_name": "deathplace",
+      "english_training_label": "Oslo",
+      "spanish_training_label": "Oslo",
+      "counterfact_case_id": 7001,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q585",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "specialist_secondary",
+      "original_source_urls": [
+        "https://www.olympedia.org/athletes/99337"
+      ],
+      "original_evidence_notes": "Olympedia's specialist athlete record identifies Oslo as his place of death on 18 February 2012.",
+      "accepted_english_aliases": [
+        "Oslo"
+      ],
+      "fictional": false,
+      "publication_caveat": "No special ambiguity flagged in the original audit; source quality varies.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_07610",
+      "subject": "Frank Sargeson",
+      "relation": "P20",
+      "relation_name": "deathplace",
+      "english_training_label": "Auckland",
+      "spanish_training_label": "Auckland",
+      "counterfact_case_id": 7610,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q37100",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "institutional",
+      "original_source_urls": [
+        "https://franksargeson.nz/the-writer/",
+        "https://teara.govt.nz/en/biographies/4s5/sargeson-frank",
+        "https://www.healthpoint.co.nz/north-shore-hospital/"
+      ],
+      "original_evidence_notes": "Sargeson Trust states death in Auckland. New Zealand's national biography identifies North Shore Hospital; the hospital provider listing places it in Takapuna, Auckland. Accept that named hospital and suburb as supported more-specific answers, without accepting the broad country or generic North Shore region.",
+      "accepted_english_aliases": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "fictional": false,
+      "publication_caveat": "City/suburb/hospital granularity: Auckland, Takapuna and North Shore Hospital are accepted.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_08798",
+      "subject": "Lebanon",
+      "relation": "P36",
+      "relation_name": "capital",
+      "english_training_label": "Beirut",
+      "spanish_training_label": "Beirut",
+      "counterfact_case_id": 8798,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q3820",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "official_primary",
+      "original_source_urls": [
+        "https://cc.gov.lb/en/constitution-and-laws/constitution/fundamental-provisions/",
+        "https://mot.gov.lb/en/explore-lebanon/"
+      ],
+      "original_evidence_notes": "Lebanon's Constitutional Council publishes Article 4 identifying Beirut as the capital; the Ministry of Tourism corroborates it.",
+      "accepted_english_aliases": [
+        "Beirut"
+      ],
+      "fictional": false,
+      "publication_caveat": "No special ambiguity flagged in the original audit; source quality varies.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_09682",
+      "subject": "Khalji dynasty",
+      "relation": "P36",
+      "relation_name": "capital",
+      "english_training_label": "Delhi",
+      "spanish_training_label": "Delhi",
+      "counterfact_case_id": 9682,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q1353",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "official_archaeological_and_scholarly",
+      "original_source_urls": [
+        "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/",
+        "https://www.du.ac.in/uploads/new-web/04012023_Appendix-110.pdf",
+        "https://nmma.nic.in/nmma/NAS1/nmma_doc/IAR/Indian%20Archaeology%201992-93%20A%20Review.pdf",
+        "https://delhiplanning.delhi.gov.in/sites/default/files/Planning/economic-survey-2003-04/ch1.pdf",
+        "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      ],
+      "original_evidence_notes": "NCERT locates the dynasty within the Delhi Sultanate. Delhi University material identifies Jalaluddin's palace city Kilokhari and Alauddin's capital Siri; the Archaeological Survey review calls Siri the second city of Delhi and documents the 1303 capital move. These historical seats and attested spellings are valid finer-grained answers to the unqualified question.",
+      "accepted_english_aliases": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "fictional": false,
+      "publication_caveat": "Historical dynasty with multiple seats: Delhi and the more specific Siri/Kilokhari variants are accepted; New Delhi is excluded. Do not describe a unique timeless capital.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_10229",
+      "subject": "Alexander Afanasyev",
+      "relation": "P20",
+      "relation_name": "deathplace",
+      "english_training_label": "Moscow",
+      "spanish_training_label": "Moscú",
+      "counterfact_case_id": 10229,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q649",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "secondary",
+      "original_source_urls": [
+        "https://en.wikipedia.org/wiki/Alexander_Afanasyev"
+      ],
+      "original_evidence_notes": "The biographical entry explicitly identifies Moscow as the place of death in 1871. This item is supported by a secondary reference only; a directly supporting institutional death-place record was not located.",
+      "accepted_english_aliases": [
+        "Moscow"
+      ],
+      "fictional": false,
+      "publication_caveat": "Original audit relied on Wikipedia only. This retrospective review found an institutional authority catalogue confirming Moscow; frozen source audit is not altered.",
+      "retrospective_corroboration": [
+        {
+          "url": "https://russianartarchive.net/ru/catalogue/person/PMHNT",
+          "source": "Russian Art Archive Network, museum authority catalogue",
+          "claim": "Place of death is Moscow",
+          "date_checked": "2026-12-04",
+          "status": "Directly opened; place-of-death field read. This was not a source in the frozen 2026-12-02 audit."
+        }
+      ]
+    },
+    {
+      "fact_id": "cf2_10814",
+      "subject": "Mariano Rampolla",
+      "relation": "P20",
+      "relation_name": "deathplace",
+      "english_training_label": "Rome",
+      "spanish_training_label": "Roma",
+      "counterfact_case_id": 10814,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q220",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "specialist_secondary",
+      "original_source_urls": [
+        "https://www.catholic-hierarchy.org/bishop/bram.html",
+        "https://en.wikipedia.org/wiki/Mariano_Rampolla"
+      ],
+      "original_evidence_notes": "Catholic-Hierarchy's death-place field gives Roma, Diocese of Roma {Rome}, Italy. Rome and Roma are the same city.",
+      "accepted_english_aliases": [
+        "Rome",
+        "Roma"
+      ],
+      "fictional": false,
+      "publication_caveat": "Rome/Roma are language variants.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_11071",
+      "subject": "South Yemen",
+      "relation": "P36",
+      "relation_name": "capital",
+      "english_training_label": "Aden",
+      "spanish_training_label": "Adén",
+      "counterfact_case_id": 11071,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q131694",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "contemporary_secondary",
+      "original_source_urls": [
+        "https://www.upi.com/Archives/1986/01/14/UPI-CONTEXT-South-Yemen-at-a-glance/5936506062800/",
+        "https://en.wikipedia.org/wiki/South_Yemen"
+      ],
+      "original_evidence_notes": "UPI's contemporary 1986 country profile identifies Aden as the capital of South Yemen; the historical-country reference corroborates it.",
+      "accepted_english_aliases": [
+        "Aden"
+      ],
+      "fictional": false,
+      "publication_caveat": "Historical South Yemen, not the current Republic of Yemen.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_13867",
+      "subject": "Rocky Balboa",
+      "relation": "P19",
+      "relation_name": "birthplace",
+      "english_training_label": "Philadelphia",
+      "spanish_training_label": "Filadelfia",
+      "counterfact_case_id": 13867,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q935334",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "official_franchise_plus_specialist",
+      "original_source_urls": [
+        "https://www.youtube.com/channel/UC8SaqgF8xMHH-tsgRq64AHg",
+        "https://wbcboxing.com/en/happy-birthday-rocky-balboa/",
+        "https://sylvesterstallone.com/portfolio/rocky/"
+      ],
+      "original_evidence_notes": "MGM's official Rocky channel birthday post and the World Boxing Council's character profile identify Philadelphia as Rocky's birthplace. This is fictional, in-universe biographical knowledge. Sources disagree about the birth year, which is outside the queried place relation.",
+      "accepted_english_aliases": [
+        "Philadelphia"
+      ],
+      "fictional": true,
+      "publication_caveat": "Fictional character; in-universe birthplace. Recorded MGM link is a channel URL, not a stable individual post. Stallone page confirms Philadelphia setting/residence but does not itself state birthplace.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_14922",
+      "subject": "Kingdom of Iraq",
+      "relation": "P36",
+      "relation_name": "capital",
+      "english_training_label": "Baghdad",
+      "spanish_training_label": "Bagdad",
+      "counterfact_case_id": 14922,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q1530",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "historical_primary_document_reproduction",
+      "original_source_urls": [
+        "https://constitutionresearch.org/1-Constitution/cons/iraq/iraqiconst19250321.html"
+      ],
+      "original_evidence_notes": "The reproduced English text of the Kingdom of Iraq's 1925 Constitution states in Article 3 that Baghdad is its capital. The historical primary document is hosted as a reproduction, not on an original government archive.",
+      "accepted_english_aliases": [
+        "Baghdad"
+      ],
+      "fictional": false,
+      "publication_caveat": "Historical Kingdom of Iraq; source is a reproduction of Article 3 of the 1925 constitution, not the original archive.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_16070",
+      "subject": "Neo-Babylonian Empire",
+      "relation": "P36",
+      "relation_name": "capital",
+      "english_training_label": "Babylon",
+      "spanish_training_label": "Babilonia",
+      "counterfact_case_id": 16070,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q5684",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "official_institutional",
+      "original_source_urls": [
+        "https://whc.unesco.org/en/list/278",
+        "https://whc.unesco.org/en/decisions/7370"
+      ],
+      "original_evidence_notes": "UNESCO's Babylon World Heritage record and inscription decision identify Babylon as the capital of the Neo-Babylonian Empire during 626–539 BCE.",
+      "accepted_english_aliases": [
+        "Babylon"
+      ],
+      "fictional": false,
+      "publication_caveat": "Historical Neo-Babylonian Empire (626-539 BCE); UNESCO directly supports Babylon.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_16813",
+      "subject": "Magdalena Mielcarz",
+      "relation": "P19",
+      "relation_name": "birthplace",
+      "english_training_label": "Warsaw",
+      "spanish_training_label": "Varsovia",
+      "counterfact_case_id": 16813,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q270",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "professional_profile",
+      "original_source_urls": [
+        "https://www.etalenta.eu/members/profile/magdalena-mielcarz",
+        "https://en.wikipedia.org/wiki/Magdalena_Mielcarz"
+      ],
+      "original_evidence_notes": "Mielcarz's professional actor profile lists birthplace Warszawa, Poland; Warszawa is the Polish name for Warsaw.",
+      "accepted_english_aliases": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "fictional": false,
+      "publication_caveat": "Warsaw/Warszawa are language variants; professional profile is not civil-registry primary evidence.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_17067",
+      "subject": "Anita Berber",
+      "relation": "P20",
+      "relation_name": "deathplace",
+      "english_training_label": "Berlin",
+      "spanish_training_label": "Berlín",
+      "counterfact_case_id": 17067,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q64",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "institutional",
+      "original_source_urls": [
+        "https://www.kunstmuseum-stuttgart.de/en/exhibitions/anita-berber",
+        "https://holocaust.georgia.gov/fashioning-nation-anita-berber-0"
+      ],
+      "original_evidence_notes": "Kunstmuseum Stuttgart states that Berber died in Berlin-Kreuzberg; a Georgia government educational biography also identifies a Berlin hospital. Kreuzberg is accepted as the supported more-specific district.",
+      "accepted_english_aliases": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "fictional": false,
+      "publication_caveat": "City/district granularity: Berlin, Berlin-Kreuzberg and Kreuzberg accepted.",
+      "retrospective_corroboration": []
+    },
+    {
+      "fact_id": "cf2_18381",
+      "subject": "Gilbert Stuart",
+      "relation": "P20",
+      "relation_name": "deathplace",
+      "english_training_label": "Boston",
+      "spanish_training_label": "Boston",
+      "counterfact_case_id": 18381,
+      "target_entity_url": "https://www.wikidata.org/wiki/Q100",
+      "original_audit_verified": true,
+      "original_audit_decision": "keep",
+      "original_source_quality": "institutional",
+      "original_source_urls": [
+        "https://americanart.si.edu/artist/gilbert-stuart-4690",
+        "https://gilbertstuartmuseum.org/gilbert-stuart/"
+      ],
+      "original_evidence_notes": "The Smithsonian American Art Museum authority record and Gilbert Stuart Museum biography identify Boston as his place of death in 1828.",
+      "accepted_english_aliases": [
+        "Boston"
+      ],
+      "fictional": false,
+      "publication_caveat": "No special ambiguity flagged in the original audit; source quality varies.",
+      "retrospective_corroboration": []
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "publication_date": "2026-12-04",
+  "scope": "CPU evidence audit, package preparation, and deterministic data-builder replay only",
+  "gpu_executed": false,
+  "fresh_process_v5_gpu_replay_certified": false,
+  "models_loaded": false,
+  "derived_change_from_original_audit": {
+    "numeric_outputs_identical": true,
+    "changed_input_hashes_only": [
+      "runs/FINAL_REPORT.json"
+    ]
+  },
+  "data_builder": {
+    "exit_code": 0,
+    "all_four_files_byte_identical": true,
+    "sha256": {
+      "training.json": "13c9ae8d5458adb1000cc66adbc069c4d3cb202967330741ce244ff7fc4bdf72",
+      "validation.json": "225c9bace8472675bfefafb09e43d3d55cc2424c8e8c4d61d7999f78bbc3996a",
+      "sealed_test.json": "9748949c225f7b21a6cc50fb91b4a68df2086f0ab0cca8a1187495b27fcbd424",
+      "protocol.json": "509744d4ed97be18f2eb0e948e01e54d51acb65ee8ca98a2a060c53f9d18db4a"
+    }
+  },
+  "workspace_preparation": {
+    "files_to_copy": 78,
+    "copied_bytes": 5413105,
+    "all_model_directories_supplied": false,
+    "gpu_environment_checked": false,
+    "gpu_executed": false,
+    "downloads_performed": false
+  },
+  "syntax_checked": [
+    "check_integrity.py",
+    "prepare_reproduction.py",
+    "replay_v5.py",
+    "analysis/audit_v5.py"
+  ],
+  "preparation_guards": {
+    "nonempty_destination": {
+      "refused": true,
+      "message": "Destination must be new or an entirely empty directory"
+    },
+    "frozen_evidence_destination": {
+      "refused": true,
+      "message": "Destination must be outside the frozen evidence directory"
+    },
+    "dry_run": {
+      "succeeded": true,
+      "wrote_destination": false
+    }
+  },
+  "evidence_integrity": {
+    "ok": true,
+    "evidence_files_verified": 38,
+    "byte_identical_to_original": 30,
+    "documented_redacted_files": [
+      "runs/FINAL_REPORT.json",
+      "runs/run_info.json",
+      "source_v3/experiment.json",
+      "source_v3/runs/selection.json",
+      "source_v3/runs/training_selection.json",
+      "source_v4/capture_new.py",
+      "source_v4/compile_v4.py",
+      "source_v4/make_data.py"
+    ],
+    "repository_dependencies_verified": 21,
+    "scope": "Byte consistency only; no GPU execution or fresh-process replay."
+  },
+  "prediction_rows_checked": 780,
+  "all_scores_and_counts_passed": true,
+  "selected_candidate": "v5_step350",
+  "all_three_patch_checks": {
+    "v5_step100": {
+      "available": true,
+      "sha256_matches_optimization_receipt": true,
+      "sha256": "effb971919fbd4af536c00835009c7aafe9d0b860f91968552286630fc05de62",
+      "file_size_bytes": 317822,
+      "units": 54,
+      "min_unit": 612,
+      "max_unit": 3581,
+      "shapes": {
+        "gate_rows": [
+          54,
+          1024
+        ],
+        "up_rows": [
+          54,
+          1024
+        ],
+        "down_columns": [
+          1024,
+          54
+        ]
+      },
+      "finite_and_bf16_representable": true,
+      "parameter_slots": 165888,
+      "changed_entries_from_receipt_not_independently_recomputed": 165793
+    },
+    "v5_step200": {
+      "available": true,
+      "sha256_matches_optimization_receipt": true,
+      "sha256": "5f35acabf45d13ea46eb481538793d66b6f712e1fccae96ac28f0a26d41713b6",
+      "file_size_bytes": 317646,
+      "units": 54,
+      "min_unit": 612,
+      "max_unit": 3581,
+      "shapes": {
+        "gate_rows": [
+          54,
+          1024
+        ],
+        "up_rows": [
+          54,
+          1024
+        ],
+        "down_columns": [
+          1024,
+          54
+        ]
+      },
+      "finite_and_bf16_representable": true,
+      "parameter_slots": 165888,
+      "changed_entries_from_receipt_not_independently_recomputed": 165787
+    },
+    "v5_step350": {
+      "available": true,
+      "sha256_matches_optimization_receipt": true,
+      "sha256": "d02160a06a59be3203295ccee6225c5b7ed29d8f3808343ab913f0e8dc0f3960",
+      "file_size_bytes": 317272,
+      "units": 54,
+      "min_unit": 612,
+      "max_unit": 3581,
+      "shapes": {
+        "gate_rows": [
+          54,
+          1024
+        ],
+        "up_rows": [
+          54,
+          1024
+        ],
+        "down_columns": [
+          1024,
+          54
+        ]
+      },
+      "finite_and_bf16_representable": true,
+      "parameter_slots": 165888,
+      "changed_entries_from_receipt_not_independently_recomputed": 165790
+    }
+  },
+  "original_top_level_sha256": {
+    "protocol.json": "509744d4ed97be18f2eb0e948e01e54d51acb65ee8ca98a2a060c53f9d18db4a",
+    "aggregate_results.json": "84062cf7fb070fb04a7621652fcf26536be270380edcd6a2aabad48f0c478171"
+  },
+  "publication_transformations_verified_against_original_bytes": true,
+  "evidence_manifest_sha256": "b487467f44729b2e919b85d5aca085544efd22a01371431ee002f83cf4a6a10e"
+}

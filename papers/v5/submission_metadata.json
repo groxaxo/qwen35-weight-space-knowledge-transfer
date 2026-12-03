@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "title": "Sparse Final-Layer Refinement for Bilingual Factual Recall: An Audited Qwen3.5-0.8B Case Study",
+  "authors": [
+    {
+      "given_names": "Facundo Vladimir",
+      "family_name": "Jagodnik",
+      "name": "Facundo Vladimir Jagodnik",
+      "affiliation": "Independent Researcher, Auckland, New Zealand"
+    }
+  ],
+  "author_name_and_affiliation_confirmed": true,
+  "final_manuscript_approval_recorded": false,
+  "abstract": "Can a small parameter edit improve a language model's recall of selected factual associations while limiting changes to unrelated behavior? We report and retrospectively audit V5, a single-run experiment on the text backbone of Qwen3.5-0.8B. A weight-space-programming-inspired compiler initializes 54 existing units in the final gated MLP; supervised answer-token optimization then refines their gate rows, up rows, and down columns with distributional and hidden-state preservation penalties. The editable subset contains 165,888 scalar positions, with 165,790 changed entries reported after BF16 serialization. On 54 within-run held-out phrasings of 18 deliberately selected associations, the chosen edit obtains 53/54 strict short-answer matches, compared with 8/54 for the original student, 24/54 for V3, 32/54 for V4, and 42/54 for the 4B reference model. English and Spanish results are 36/36 and 17/18; both languages were present in training. The edit preserves all 14 originally correct responses on 30 controls and gains one, while generic-text perplexity increases by 1.47% on a small, previously used probe. A CPU audit reproduces all 780 saved prediction scores and checkpoint-selection calculations. These results establish improved recall within the selected cohort, not direct teacher-state transfer or broad capability improvement. Reused historical questions, template dependence, formatting-sensitive scoring, a single seed, and missing matched ablations limit causal and generalization claims. We release the source, inputs, predictions, sparse patches, and auditable analysis.",
+  "keywords": [
+    "model editing",
+    "factual recall",
+    "sparse adaptation",
+    "weight-space programming",
+    "bilingual evaluation",
+    "reproducibility"
+  ],
+  "version": "1.0",
+  "manuscript_date": "2026-12-04",
+  "manuscript_timezone": "Pacific/Auckland",
+  "suggested_primary_category": "cs.LG",
+  "optional_cross_list_categories": [
+    "cs.CL"
+  ],
+  "category_selection_confirmed": false,
+  "status": "not yet submitted; preparing and checking account",
+  "submission_completed": false,
+  "arxiv_account_status": "not verified in this metadata",
+  "endorsement_status": "not verified in this metadata",
+  "arxiv_id": null,
+  "arxiv_url": null,
+  "doi": null,
+  "journal_reference": null,
+  "peer_reviewed": false,
+  "license_selected": null,
+  "license_proposal": {
+    "name": "arXiv.org perpetual, non-exclusive license 1.0",
+    "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "status": "proposed for author consideration; not selected or granted"
+  },
+  "comments": "Research preprint. Source, inputs, predictions, sparse patches and CPU audit are available in the companion repository.",
+  "repository_url": "https://github.com/groxaxo/qwen35-weight-space-knowledge-transfer",
+  "paper_pdf": "v5_paper.pdf",
+  "source_archive": "v5_arxiv_source.zip",
+  "source_manifest": "SOURCE_PACKAGE_MANIFEST.json",
+  "main_source": "main.tex",
+  "abstract_source": "main.tex abstract environment; whitespace normalized and TeX percent escape converted to plain text",
+  "public_email_included": false,
+  "ai_assistance_disclosed_in_manuscript": true,
+  "new_gpu_reproduction_claimed": false,
+  "official_guidance": {
+    "submission": "https://info.arxiv.org/help/submit/index.html",
+    "tex": "https://info.arxiv.org/help/submit_tex.html",
+    "endorsement": "https://info.arxiv.org/help/endorsement.html",
+    "moderation_and_ai": "https://info.arxiv.org/help/moderation/index.html",
+    "licenses": "https://info.arxiv.org/help/license/index.html",
+    "categories": "https://arxiv.org/category_taxonomy"
+  }
+}

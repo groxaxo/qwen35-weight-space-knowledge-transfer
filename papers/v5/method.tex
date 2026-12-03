@@ -1,0 +1,114 @@
+\section{Method}
+\subsection{Sparse replacement of existing gated units}
+For a row-vector MLP input $x\in\mathbb{R}^{d}$, selected gate and up rows $G,U\in\mathbb{R}^{k\times d}$, and selected down columns $V\in\mathbb{R}^{d\times k}$, define
+\begin{equation}
+a(x;G,U)=\silu(xG^\top)\odot(xU^\top).
+\end{equation}
+The selected units contribute $a(x;G,U)V^\top$ to the residual stream. With original parameters $(G_0,U_0,V_0)$ and cached original final-block output $h$, the edited output used during refinement is
+\begin{equation}
+\widetilde h =
+h + a(x;G,U)V^\top-a(x;G_0,U_0)V_0^\top.
+\label{eq:replacement}
+\end{equation}
+The subtraction is essential: the method replaces existing units. Without it, the surrogate would omit the computation displaced by the edit.
+
+V5 selects $k=54$ units, initially one for each association/role combination. The three roles are English first-answer-token prediction, Spanish first-answer-token prediction, and answer continuation including EOS prediction. All selected parameters are then optimized jointly. There is no constraint that a final unit retain a unique association or linguistic role.
+
+The replacement tensors contain $3kd=165{,}888$ scalar positions. The original run records 165,790 values differing from base after BF16 rounding at step 350. The audit verifies tensor shapes, finite values, unique unit indices, BF16 representability, and checkpoint hashes. It does not independently recompute the changed-entry count by subtracting the full original projection tensors. The 54 units represent 1.51\% of the final MLP's width; this is not a measured reduction in inference time.
+
+\subsection{Capturing the unedited student's states}
+Each factual prompt is rendered using the native chat template with thinking disabled. Its canonical answer tokens are appended, and the unedited student processes the fixed sequence. Hooks capture the actual normalized input to the final MLP and the final block output. Supervised rows begin at the last prompt token and include every answer-token prediction plus EOS. Thus V5 trains answer completion and termination, rather than only the first answer token.
+
+Preservation states are sampled from four non-answer-prediction positions in each factual prompt, prior QA prompts and up to 24 continuation tokens, and up to 24 evenly spaced positions from each raw paragraph. Raw paragraphs are truncated to 160 tokens for capture. The resulting cache contains 1,126 supervised rows and 4,199 preservation rows.
+
+For a fixed input sequence, editing only the final block's MLP leaves that MLP's input unchanged: preceding computations are frozen, and no downstream decoder block remains. This makes cached-state training structurally appropriate. It does not eliminate free-generation errors, because an erroneous generated token changes subsequent input history. Equation~\ref{eq:replacement} also uses float32 accumulation of selected contributions while deployed matrices use the actual BF16 layer computation. Full-model generation remains the decisive evaluation.
+
+\subsection{Student-derived initialization targets}
+The compiler's desired displacement comes from the student's vocabulary head and the supervised token, not a teacher state. Let $z_y(h)$ denote the logit of target token $y$, and $c$ the strongest competing token. Define
+\begin{equation}
+b=\max\{z_c(h)-z_y(h)+3,0\}.
+\end{equation}
+If $r=\sqrt{\operatorname{mean}(h^2)+\epsilon}$ and $d_y$ is the target-minus-competitor output-weight direction multiplied elementwise by the RMSNorm scale, the implemented local margin gradient is
+\begin{equation}
+g = \frac{d_y}{r}-
+\frac{\operatorname{mean}(d_y\odot h)}{r^3}h.
+\end{equation}
+The initial target shift is
+\begin{equation}
+\Delta h_{\mathrm{target}}=
+\frac{b}{\max(\|g\|_2^2,10^{-10})}g,
+\end{equation}
+followed by a norm cap at $0.45\|h\|_2$. This is a local linearization of a margin objective, not an exact solution to the nonlinear output problem. Subsequent cross-entropy training uses the actual final RMSNorm and vocabulary projection.
+
+\subsection{Fact/role keys and compensated value fitting}
+The compiler ranks existing units by a preservation-impact heuristic:
+\begin{equation}
+q_j=\mathbb{E}_{x\in N}|a_j(x)|\,\|V_{0,:,j}\|_2,
+\end{equation}
+where $N$ is the anchor set. It repurposes the 54 lowest-ranked units with deterministic tie handling. Quietness is relative to the finite anchor bank; it does not imply global dispensability.
+
+A ridge regression maps supervised MLP inputs to one-hot association/role labels, with zero key targets on anchors. Edit rows have total weight one and anchors total weight twelve. The relative key ridge is 0.01. Gate and up rows initially share fitted keys scaled by $\alpha=5$ and rounded to BF16.
+
+Value columns are fitted jointly from the resulting nonlinear features. For edit rows the regression target is the desired displacement plus the selected original units' output. For anchors it is just the selected original output:
+\begin{align}
+A_{\mathrm{new}}V^\top &\approx
+\Delta H_{\mathrm{target}}+A_{\mathrm{old}}V_0^\top
+&&\text{on supervised rows},\\
+A_{\mathrm{new}}V^\top &\approx
+A_{\mathrm{old}}V_0^\top
+&&\text{on anchor rows}.
+\end{align}
+The relative value ridge is $10^{-6}$. BF16-rounded rows are used before feature fitting, and fitted values are rounded afterward. No post-fit global norm cap is applied to the completed patch.
+
+The initialization receipt reports a relative residual-target error of 0.8268. This large error is one reason not to attribute the final result to the closed-form fit alone. V5 contains no free-generation evaluation of this exact unrefined bank.
+
+\subsection{Sparse gradient refinement}
+Let $p_\theta$ be the output distribution after replacement and $p_0$ the original student's distribution. For supervised token rows $E$ and preservation rows $N$, V5 minimizes
+\begin{align}
+\mathcal L ={}&
+\mathbb E_{i\in E}\CE(p_\theta(\cdot\mid i),y_i)
+ +4\,\mathbb E_{j\in N}\KL\!\left(p_0(\cdot\mid j)\,\|\,p_\theta(\cdot\mid j)\right)
+\nonumber\\
+&+12\,\mathbb E_{j\in N}
+\frac{\operatorname{mean}[(\widetilde h_j-h_j)^2]}
+{\max\{\operatorname{mean}[h_j^2],10^{-6}\}}.
+\label{eq:loss}
+\end{align}
+The KL direction is base-to-edited. Both preservation targets come from the original student. The first term teaches the registered answer token; the other terms penalize changes in output distributions and hidden states on sampled anchors.
+
+AdamW updates only the three replacement tensors, with learning rates $5.5\times10^{-4}$ for gate/up rows and $4\times10^{-3}$ for down columns. Weight decay is zero. Each update samples 48 supervised and 48 anchor rows. The global gradient norm is clipped at four. The seed is 20261203. Training ends at update 350, saving candidates at updates 100, 200, and 350.
+
+Trainable storage is float32, with BF16 casts in the forward computation and BF16-rounded exported values. Sampling is uniform over token rows, not balanced over associations, languages, prompts, or anchor families. Longer answers and continuations can therefore contribute more sampled rows. The language balance is an implementation property, not a separately controlled factor.
+
+\section{Evaluation and audit protocol}
+\subsection{Decoding and scoring}
+Every arm uses greedy decoding, one beam, thinking disabled, the appropriate native chat template, and a maximum of 32 new tokens. Original student matrices are restored before each student condition; a candidate then overwrites only its nominated rows and columns. Final student conditions are base, V3, V4, and selected V5. The 4B model is loaded afterward.
+
+Primary scoring applies Unicode NFKC normalization, case folding, removal of a limited set of answer prefixes, whitespace normalization, and restricted end-punctuation stripping. The entire normalized response must equal a registered alias. A correct number embedded in an explanatory sentence can fail. We therefore call the metric \emph{strict normalized short-answer accuracy}. It measures content jointly with format compliance.
+
+An older alias-matching diagnostic is retained for edited associations and is not used to define the primary result. For preservation controls the recorded secondary value equals the primary score, so it is not an independent semantic assessment. Appendix~\ref{app:scoring} specifies the primary normalization and shows diagnostic examples.
+
+\subsection{Eligibility, ranking, and final gate}
+On validation, a candidate qualifies if it has:
+\begin{enumerate}
+\item Strictly more edited-association matches than V3.
+\item At least as many preservation matches as V3.
+\item No more than two losses among controls V3 answered correctly.
+\item Generic-text perplexity at most 1.05 times the original student's.
+\end{enumerate}
+
+Eligible candidates are ranked by edited matches, then preservation matches, then lower perplexity, then earlier update. The selected artifact and validation results are hashed before the runner reads final questions. The final gate applies the same conditions to final evaluation; promotion additionally requires validation qualification.
+
+This is a mixed-reference gate: QA conditions use V3, while perplexity uses base. It is not equivalent to requiring zero regression against the original student. A generic pass flag must not be interpreted as that stronger condition.
+
+Code and receipts support intended order and internal consistency. They do not prove independent preregistration, prevent an investigator from reading the builder beforehand, or establish that no unrecorded development occurred. The phrasings were held out within this run, not generated by an independent evaluation authority.
+
+\subsection{Generic-text probe}
+Perplexity uses summed next-token cross-entropy on raw paragraphs, without chat templates, at a maximum of 256 tokens per paragraph. The aggregate is token-weighted. Validation has 32 paragraphs and 4,392 predicted tokens; the final probe has 32 paragraphs and 4,911 predicted tokens.
+
+The probes are inherited from earlier iterations. The final generic file is therefore a reused diagnostic, despite its historical directory name \texttt{sealed}. It is not the full WikiText-2 benchmark or a newly blinded assessment. Only aggregate loss information is retained in V5 results, preventing paragraph-level uncertainty analysis.
+
+\subsection{Retrospective computation and uncertainty}
+The audit program recomputes primary and secondary scores from raw outputs and registered aliases by re-executing the isolated original scoring functions. It verifies 360 validation rows and 420 final rows, all aggregate counts, candidate ranking, final gates, and relevant frozen hashes. It checks prompt overlaps under three normalizations and the numerical structure of all three checkpoints.
+
+For descriptive uncertainty, we resample associations with replacement while retaining all three fixed phrasings of each sampled association. The analysis uses 100,000 paired draws with NumPy's PCG64 generator and seed 20261204, reporting 2.5th and 97.5th percentiles. These ranges describe sensitivity to reweighting the selected associations. They do not quantify training-seed variation, unseen-template uncertainty, or population knowledge generalization. We avoid presenting 54 correlated questions as 54 independent factual trials.

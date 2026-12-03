@@ -1,0 +1,7 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "cuda_visible_devices": "GPU-REDACTED",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.5.3",
+  "protocol_sha256": "509744d4ed97be18f2eb0e948e01e54d51acb65ee8ca98a2a060c53f9d18db4a"
+}

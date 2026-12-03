@@ -1,0 +1,115 @@
+\section{Complete edited-association cohort}
+\label{app:cohort}
+Table~\ref{tab:cohort} lists canonical training targets and final strict scores. Additional accepted aliases are retained in the evidence. English and Spanish targets may share spelling. The inventory is inherited from the prior source audit; outcome columns are recomputed from V5 predictions.
+
+\begin{table}[h]
+\centering
+\caption{All eighteen associations. B denotes base, T denotes the 4B reference; each score is out of three. Rocky Balboa is fictional.}
+\label{tab:cohort}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{2.65cm}p{1.45cm}p{1.7cm}p{1.7cm}rrrrr}
+\toprule
+Subject & Relation & English & Spanish & B & V3 & V4 & V5 & T\\
+\midrule
+\tableinput{tables/fact_rows.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+Some aliases reflect geographic scope. Khalji-capital labels include Delhi and historical localities, excluding New Delhi. Frank Sargeson's deathplace accepts Auckland, Takapuna, and North Shore Hospital. Anita Berber's Berlin label has a Kreuzberg variant. These are frozen conventions to review before a new study. The original exclusions---Knud of Denmark, Spanish East Indies, and Steve Hillage---and their evidence remain available.
+
+The retained source audit used Wikipedia alone for Alexander Afanasyev's deathplace and explicitly noted the missing institutional record. A retrospective provenance review located a Russian Art Archive Network authority record listing Moscow \citep{raanet2026afanasyev}. This corroboration is recorded separately in the public provenance supplement and was not an input to the frozen experiment. Rocky Balboa's fictional birthplace has weaker source specificity than an original civil or biographical record. These distinctions qualify provenance without silently changing labels.
+
+\section{Complete preservation-question outcomes}
+\label{app:controls}
+Table~\ref{tab:controls} shows primary binary outcomes for all thirty final controls. Every prompt also includes \emph{Reply with only the answer.} One denotes an accepted normalized answer and zero a mismatch; zero need not imply semantically incorrect content. Raw responses and aliases are in the released prediction table.
+
+\scriptsize
+\begin{longtable}{rp{9.1cm}rrrrr}
+\caption{Final controls. B is base; T is reference 4B.}\label{tab:controls}\\
+\toprule
+ID & Question & B & V3 & V4 & V5 & T\\
+\midrule
+\endfirsthead
+\toprule
+ID & Question (continued) & B & V3 & V4 & V5 & T\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\tableinput{tables/control_rows.tex}
+\end{longtable}
+\normalsize
+
+\section{Strict scoring and diagnostic review}
+\label{app:scoring}
+The primary normalizer performs the following operations:
+\begin{enumerate}
+\item Convert output to a string, apply Unicode NFKC normalization, case-fold, and trim whitespace.
+\item Remove a leading \texttt{answer:}, \texttt{result:}, \texttt{output:}, or \texttt{respuesta:}, allowing spaces around the colon.
+\item Collapse runs of whitespace to a single space.
+\item Strip a fixed set of edge characters: spaces, periods, newline/tab characters, straight quotes, underscores, asterisks, and backticks.
+\item Require equality to an answer alias normalized by the same function.
+\end{enumerate}
+This does not extract arbitrary numbers, remove LaTeX syntax, recognize unregistered synonyms, or validate a derivation. Its source is included in the evidence; the CPU audit re-executes the isolated original scoring functions and independently rebuilds aggregate counts and selection decisions.
+
+\begin{table}[h]
+\centering
+\caption{Base and V5 arithmetic outputs are identical. Manual descriptions supplement, rather than replace, the frozen 0/6 strict score.}
+\label{tab:math}
+\small
+\begin{tabularx}{\linewidth}{p{2.35cm}p{3.2cm}X}
+\toprule
+Question / target & Shared output (excerpt or summary) & Diagnostic interpretation\\
+\midrule
+$19\times6$ / 114 & 19 $\times$ 6 = 114 & Correct numeric result; additional expression fails exact format.\\
+$128/16$ / 8 & 16 & Incorrect numeric answer.\\
+25\% of 84 / 21 & 25 percent of 84 is 21. & Correct result; explanatory text fails exact format.\\
+$3x-4=11$ / 5 & Correct steps through $3x=15$, ending \emph{Divide by 3:} & Incomplete response; final answer absent.\\
+Next after 4, 12, 36, 108 / 324 & 144 & Incorrect numeric answer.\\
+$89\bmod7$ / 5 & 6 & Incorrect numeric answer.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Other examples show why control deltas require inspection. V5's \emph{Hertz (Hz)} fails aliases \emph{hertz} and \emph{Hz}; \emph{Volts} fails \emph{volt} and \emph{V}. On validation, V3's \emph{Carbon dioxide} is accepted, while V5's \emph{Carbon dioxide (CO\textsubscript{2})} is rejected. That apparent regression is formatting-sensitive. Changing \emph{Pacific} to \emph{Atlantic Ocean} on the western-South-America question is instead a substantive geographic error.
+
+\FloatBarrier
+\section{Artifact identity and verification boundaries}
+\label{app:integrity}
+The official model revisions are:
+\begin{description}[style=nextline]
+\item[Student, Qwen3.5-0.8B]
+\texttt{2fc06364715b967f1860aea9cf38778875588b17}
+\item[Reference, Qwen3.5-4B]
+\texttt{851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a}
+\end{description}
+
+\par\medskip\noindent\begin{minipage}{\linewidth}
+The selected step-350 patch has SHA-256:
+\begin{center}
+\small\texttt{d02160a06a59be3203295ccee6225c5b7ed}\\
+\small\texttt{29d8f3808343ab913f0e8dc0f3960}
+\end{center}
+\end{minipage}\par\medskip
+The two lines form one continuous digest. The authoritative machine-readable manifest records complete hashes for original and public files. Patch arrays have shapes $54\times1024$, $54\times1024$, and $1024\times54$, plus 54 integer unit indices.
+
+\begin{table}[h]
+\centering
+\caption{What this audit verifies. Re-analysis is distinct from rerunning inference or training.}
+\small
+\begin{tabularx}{\linewidth}{p{4.8cm}X}
+\toprule
+Claim & Evidence status\\
+\midrule
+Scores and selection & Recomputed on CPU for 780 prediction rows.\\
+Input/result identity & Hashes checked against the protocol and receipts.\\
+Checkpoint integrity/structure & Three NPZ hashes, shapes, finite values, indices, and BF16 representability checked.\\
+165,790 changed entries & Original-run receipt; not independently subtracted from full base tensors.\\
+New-process V5 equivalence & Not present in retained evidence; not claimed.\\
+New training reproduction & Not performed for this manuscript.\\
+Blind preregistration & Internal order is inspectable; no external registration claimed.\\
+\bottomrule
+\end{tabularx}
+\end{table}

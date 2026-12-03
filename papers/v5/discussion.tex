@@ -1,0 +1,51 @@
+\section{Limitations and threats to validity}
+\paragraph{Selected associations and reused development material.}
+The eighteen associations were chosen for a historical teacher--student recall gap and student recoverability with supplied context. Historical tests were then incorporated into V5 training. New V5 strings are disjoint, but the targets, relation families, and many presentation conventions are familiar. The result measures adaptation to new phrasings of selected associations, not acquisition of arbitrary unseen knowledge.
+
+\paragraph{Unidentified source of the gain.}
+V5 simultaneously changes supervision volume, Spanish exposure, answer-continuation training, initialization targets, gradient optimization, and preservation losses relative to earlier versions. It has no unrefined-initialization arm, identical optimization from zero delta, matched low-rank or dense tuning, randomized-unit control, or loss-term ablation. Its success cannot establish that WSP initialization is necessary, superior, or responsible for most of the improvement.
+
+\paragraph{Format sensitivity and narrow outputs.}
+The primary scorer intentionally demands short answers, but false negatives arise from valid explanations, notation, plural forms, and combined names/units. Control failures mix content and formatting errors. Edited-association secondary scores are 9/54 for base, 28/54 for V3, 38/54 for V4, 53/54 for V5, and 43/54 for the reference. This shows scorer sensitivity without changing the main pattern. Future experiments should predefine content and format measures separately, rather than revise aliases after observing results.
+
+\paragraph{Limited retention evidence.}
+Thirty short controls, with some semantic anchor overlap, cannot characterize thousands of unrelated factual and procedural capabilities. Base already fails many controls, so unchanged failures are weak evidence about preservation. The generic probe is small and repeatedly used. An observed absence of losses among fourteen correct base controls does not imply a zero regression probability elsewhere.
+
+\paragraph{One run and incomplete resource measurements.}
+The record covers one seed and model pair. Training variability, scaling with edit count, long-answer behavior, and alternative architectures are unmeasured. The capture receipt reports 32.73 seconds, but total training wall time, peak VRAM, energy, and inference throughput are not recorded. Use of one RTX 3090 establishes hardware feasibility for this run, not a controlled efficiency advantage.
+
+\paragraph{Approximation and deployment checks.}
+Cached training is justified for fixed sequences, but its arithmetic is not a bitwise emulator of the full BF16 forward pass. Candidate generation uses actual written matrices, addressing immediate efficacy, while standalone checkpoint replay remains absent. An exported model must preserve unrelated tensors, tokenizer behavior, and configuration before deployment claims are made.
+
+\paragraph{Provenance and label scope.}
+Source verification is inherited from an earlier audit and includes varying source strength, geographic ambiguity, and one fictional entity. Aliases are necessary for historical and administrative variants, but do not make string matching a semantic truth test. Source records and exclusions are part of the evidence, not an assertion that every association is equally unambiguous.
+
+\section{Reproducibility and artifact availability}
+The public repository is:
+\begin{center}
+\url{https://github.com/groxaxo/qwen35-weight-space-knowledge-transfer}
+\end{center}
+The V5 package under \artifact{experiments/v5/} includes the original protocol and aggregates, a source-and-evidence snapshot, all three candidate patches, raw predictions, a CPU audit, derived tables, provenance, and preparation instructions. The manuscript and figure builder are under \artifact{papers/v5/}. This is a research preprint; a GitHub publication is not an arXiv identifier or a peer-reviewed acceptance.
+
+The evidence manifest distinguishes original-source hashes from public-copy hashes. Machine paths and a GPU identifier are redacted in a small number of metadata files. Numerical arrays, predictions, questions, answer labels, and optimization measurements are preserved. The selected patch and primary input/result hashes are unchanged. This distinction prevents a redacted copy from being falsely described as byte-identical to its private source.
+
+Reproduction has three levels. First, CPU re-analysis recomputes retained scores and selection decisions without a GPU; this was performed for this paper. Second, inference replay would load the pinned base checkpoint, apply the saved patch, regenerate the same prompts, and compare outputs; it is a further experiment. Third, training reproduction would regenerate captures and candidate patches in a new workspace. It requires official model files and a compatible runtime, and differences must be recorded as a new run.
+
+The V5 receipt records PyTorch 2.13.0+cu130 and Transformers 5.5.3. Older root requirements describe another project stage and are not an exact V5 environment lock. Unrecorded dependency versions must not be invented. Official multi-gigabyte checkpoints and the activation cache are omitted; model identities and relevant hashes are retained.
+
+Code, models, structured facts, and imported prose have distinct provenance. The repository's Apache license does not relicense third-party WikiText paragraphs or source excerpts. Attribution sidecars and upstream notices accompany the raw-text anchors. Readers should use the manifests when redistributing data.
+
+\section{Experiments needed for stronger conclusions}
+A decisive next study should separate mechanism attribution from broader generalization. A matched $2\times2$ design can cross WSP initialization with gradient refinement, using identical examples, parameter budgets, preservation objectives, selection rules, and evaluation prompts. The four conditions are original/zero-delta without refinement, WSP without refinement, zero-delta with refinement, and WSP with refinement. A randomized-unit refinement arm can then test quiet-unit selection. The trainable representation must ensure that a zero-delta control has a nondegenerate gradient; a parameterization that initializes all multiplicative factors to zero would not be an adequate control.
+
+A second comparison should match supervision and compute as closely as practical while evaluating sparse replacement against conventional tuning, including low-rank adaptation. Removing KL and hidden-state drift separately would identify retention tradeoffs. If direct teacher transfer remains the goal, teacher-logit or representation targets must be explicit experimental factors, rather than inferred from historical cohort selection.
+
+Generalization should use a newly committed association cohort with independently authored prompt families, additional relations, longer answers, and multiple seeds. Language evaluation must distinguish trained and untrained languages. Preservation should include a larger set of initially correct base responses, semantically distinct controls, and an unused generic corpus. Content correctness and formatting compliance should be scored separately under rules fixed before final evaluation.
+
+Finally, fresh-process replay should verify the deployment artifact without runtime hooks or test-specific context. Total wall time, memory, energy, and inference performance should be measured if efficiency is claimed. None of these proposed experiments is reported as completed by V5.
+
+\section{Conclusion}
+V5 substantially improves strict short-answer recall of eighteen selected associations: 8/54 answers for the original Qwen3.5-0.8B student become 53/54 after a sparse final-layer edit. The evidence supports this within-cohort result and its small-control preservation measurements. The method combines a WSP-inspired compiler with supervised gradient refinement using student states and verified answer strings. The contribution of initialization, transfer to new knowledge, broad retention, and standalone deployment reproducibility remain open. Releasing the evaluation artifacts makes these distinctions inspectable and provides a basis for more decisive experiments.
+
+\section*{AI assistance and author responsibility}
+Generative AI tools assisted with code inspection, numerical analysis, primary-source literature retrieval, figure preparation, and manuscript drafting. The numerical audit is released as executable code, and claims are tied to retained artifacts and identified sources. AI tools are not authors. The named human author is responsible for reviewing the manuscript and its submission.

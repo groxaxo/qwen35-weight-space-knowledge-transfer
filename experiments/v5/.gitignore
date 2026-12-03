@@ -1,0 +1,5 @@
+# Include the original student configuration receipt, never model weights.
+!evidence/models/
+!evidence/models/student08b/
+!evidence/models/student08b/config.json
+_verification/

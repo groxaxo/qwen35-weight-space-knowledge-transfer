@@ -1,0 +1,664 @@
+{
+  "scope": "Attribution sidecar for the 64 raw_anchors in original V5 training.json; original text unchanged.",
+  "dataset": "Salesforce/wikitext",
+  "config": "wikitext-2-raw-v1",
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "upstream_card": "https://huggingface.co/datasets/Salesforce/wikitext/raw/b08601e04326c79dfdd32d625aee71d232d685c3/README.md",
+  "attribution": "Dataset: Stephen Merity, Caiming Xiong, James Bradbury, Richard Socher. Source prose: Wikipedia contributors.",
+  "licensing": {
+    "card_metadata": [
+      "cc-by-sa-3.0",
+      "gfdl"
+    ],
+    "card_licensing_prose": "Creative Commons Attribution-ShareAlike License (CC BY-SA 4.0)",
+    "discrepancy_note": "The pinned source card metadata and licensing prose give different versions; both are preserved here without selecting a replacement license.",
+    "license_urls": [
+      "https://creativecommons.org/licenses/by-sa/3.0/",
+      "https://www.gnu.org/licenses/fdl-1.3.html",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "attribution": "WikiText dataset by Stephen Merity, Caiming Xiong, James Bradbury and Richard Socher; source prose by Wikipedia contributors. Each row preserves its article title and link. Text is stripped only of leading/trailing whitespace."
+  },
+  "anchors": [
+    {
+      "id": "wikitext2_fit_train_01878",
+      "source_split": "train",
+      "source_row": 1878,
+      "source_article": "Polish culture during World War II",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Polish%20culture%20during%20World%20War%20II",
+      "source_text_sha256": "f2376b3d6fcc26ba8fac4fe5819e31705f416e9c6121d0a7c5b3b9f03d8715c3",
+      "text_sha256": "4aac6979d5635475a852e089684c898a33aa9349cf525f96d38c119357a4a325",
+      "word_count": 146
+    },
+    {
+      "id": "wikitext2_fit_train_01962",
+      "source_split": "train",
+      "source_row": 1962,
+      "source_article": "Arihant @-@ class submarine",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Arihant-class%20submarine",
+      "source_text_sha256": "0225af595a47d7c5101cdb46b06853039c6d38a25101bb256a2d2358b21d96a2",
+      "text_sha256": "3aa493cf2dbfbc1bf8036644595a2e4beebc43ed6517777253e60eac3c927b5a",
+      "word_count": 55
+    },
+    {
+      "id": "wikitext2_fit_train_01990",
+      "source_split": "train",
+      "source_row": 1990,
+      "source_article": "SMS Markgraf",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=SMS%20Markgraf",
+      "source_text_sha256": "4991f2e99a3364a270db99c0d80dae626af3dae5b033697552e43a9c2442acd5",
+      "text_sha256": "8c247527e1524c47521230c9dd88f42ac7d78e3822fc8aa7e477001685986046",
+      "word_count": 138
+    },
+    {
+      "id": "wikitext2_fit_train_02040",
+      "source_split": "train",
+      "source_row": 2040,
+      "source_article": "Coldrum Long Barrow",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Coldrum%20Long%20Barrow",
+      "source_text_sha256": "61b0f3af42cee45cf9998dc761c5c45323970d203fa04200bda84bb27e7122a5",
+      "text_sha256": "0671cdefd38cd438f148a8bb3f0dad43b5bf5493edaa506b8e843dd3d1de29be",
+      "word_count": 59
+    },
+    {
+      "id": "wikitext2_fit_train_02136",
+      "source_split": "train",
+      "source_row": 2136,
+      "source_article": "Soviet cruiser Krasnyi Kavkaz",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Soviet%20cruiser%20Krasnyi%20Kavkaz",
+      "source_text_sha256": "ee81fe83e5f610283347de2305d8be58c44b120924fb3232a1c826dab4e67560",
+      "text_sha256": "63a047d5bf11fb235db76ffb772fb6a55e7c2cc449a0b7c1bc79636a81f0c799",
+      "word_count": 117
+    },
+    {
+      "id": "wikitext2_fit_train_02158",
+      "source_split": "train",
+      "source_row": 2158,
+      "source_article": "Rhode Island Route 4",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Rhode%20Island%20Route%204",
+      "source_text_sha256": "f7d9df3151dd6cb7a14cac8329b6c64549a46ca947f1af2b004639e7e1d87851",
+      "text_sha256": "90e746791a615a561c1a86f41548380c87f076412802350dfbdbb839f44cd8cf",
+      "word_count": 155
+    },
+    {
+      "id": "wikitext2_fit_train_02189",
+      "source_split": "train",
+      "source_row": 2189,
+      "source_article": "West End Girls",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=West%20End%20Girls",
+      "source_text_sha256": "f51d298c02e6efb017188183fa3458bb00270cb4e2e52f2a4c6f2c0fb4e187e0",
+      "text_sha256": "e4b24ff8182a28e7ea3c417adc00d69a849dc244b0bd7a09e871751da9440aaf",
+      "word_count": 92
+    },
+    {
+      "id": "wikitext2_fit_train_02272",
+      "source_split": "train",
+      "source_row": 2272,
+      "source_article": "Wrapped in Red",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Wrapped%20in%20Red",
+      "source_text_sha256": "6834be2e2a192d960ada933e818615f4a6d92c9d1dc8ba91ece62fe42a42eea0",
+      "text_sha256": "8fd599c7dfe12763671ddf88f1a7c0c30950fdd0c4db1b6debc24866209dec61",
+      "word_count": 123
+    },
+    {
+      "id": "wikitext2_fit_train_02349",
+      "source_split": "train",
+      "source_row": 2349,
+      "source_article": "Christmas 1994 nor 'easter",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Christmas%201994%20nor%20%27easter",
+      "source_text_sha256": "def52d80dc9a0a20b1931ec395b7669ddca3c47da836b215904e70cff8b23719",
+      "text_sha256": "83d02e5399701e0b456809c29345550a61e32c47db7b559a121bba847c98fc95",
+      "word_count": 137
+    },
+    {
+      "id": "wikitext2_fit_train_02380",
+      "source_split": "train",
+      "source_row": 2380,
+      "source_article": "Sholay",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Sholay",
+      "source_text_sha256": "03e7ff315dbe835a418f4a064afcb39bf1eac6997a351b18fc190a81ea86b870",
+      "text_sha256": "e91dc781b59cdb05e672abdf9c05d2bd74ef92b9c62d4a78e7af5fe191298f86",
+      "word_count": 145
+    },
+    {
+      "id": "wikitext2_fit_train_02489",
+      "source_split": "train",
+      "source_row": 2489,
+      "source_article": "Adam Stansfield",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Adam%20Stansfield",
+      "source_text_sha256": "d96afd9c4c111cd81279ad21c8c6496f88db0f2d56c2e46ad42529f0177f19e5",
+      "text_sha256": "128f20c244bb0ee79754d1174ceb66163cc624f20859eb8d6bbc1e04d227dc6a",
+      "word_count": 51
+    },
+    {
+      "id": "wikitext2_fit_train_02558",
+      "source_split": "train",
+      "source_row": 2558,
+      "source_article": "Saprang Kalayanamitr",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Saprang%20Kalayanamitr",
+      "source_text_sha256": "99b4219a3289c8d69c3c082bc6d3750fe5e722a1eb057151424c4c194bf6fa6b",
+      "text_sha256": "c177f693c4857ec893ed78689e2e44e33bbe8449b3e51dcb0911f0dc548b2303",
+      "word_count": 75
+    },
+    {
+      "id": "wikitext2_fit_train_02667",
+      "source_split": "train",
+      "source_row": 2667,
+      "source_article": "Grammy Award for Best Concept Music Video",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Grammy%20Award%20for%20Best%20Concept%20Music%20Video",
+      "source_text_sha256": "38c26143c6288401198e8603025c23fd4a3d344c3c37344f6931b8eade9bfb39",
+      "text_sha256": "f2c72779d9f5820692b6b8dad71271a083885dd6f28873c7633ce1f765c9c9f3",
+      "word_count": 105
+    },
+    {
+      "id": "wikitext2_fit_train_02682",
+      "source_split": "train",
+      "source_row": 2682,
+      "source_article": "Hadji Ali",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Hadji%20Ali",
+      "source_text_sha256": "244231c12080e29a9401f71c73258485565871ff2c441e99024edcc8fed2426a",
+      "text_sha256": "769bf699f9a029ab91bd8b9fca37ea9e3051da521ee4c060444f34cf70559579",
+      "word_count": 137
+    },
+    {
+      "id": "wikitext2_fit_train_02714",
+      "source_split": "train",
+      "source_row": 2714,
+      "source_article": "Battle of Tellicherry",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Battle%20of%20Tellicherry",
+      "source_text_sha256": "2cf34428ad2e00bbeb605a6fe976e323ce4937fe44a34ff5e7065dba5d772fbc",
+      "text_sha256": "080b8bbcfca1f02fa517f5542987fc32317fff1ec0e0b873d24621a8ae7c8273",
+      "word_count": 111
+    },
+    {
+      "id": "wikitext2_fit_train_02735",
+      "source_split": "train",
+      "source_row": 2735,
+      "source_article": "Loose ( Nelly Furtado album )",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Loose%20%28%20Nelly%20Furtado%20album%20%29",
+      "source_text_sha256": "dae9007829232b160469d08329fd46a3ed435c76934de260c47232daee245139",
+      "text_sha256": "4fdd80cacca31df81e68b76613c90a8362ad09d46e53527630187aec0127d9c9",
+      "word_count": 122
+    },
+    {
+      "id": "wikitext2_fit_train_02823",
+      "source_split": "train",
+      "source_row": 2823,
+      "source_article": "2013 – 14 York City F.C. season",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=2013%20%E2%80%93%2014%20York%20City%20F.C.%20season",
+      "source_text_sha256": "ac77817b2d4a34c015b8ce43d7b7dde55417ace53da6d322f4b638f235a76b81",
+      "text_sha256": "8989dd94213dd14fe8c01faefa7cdd3a4fb3ada7ae252e0b20e722c9717a6f2d",
+      "word_count": 110
+    },
+    {
+      "id": "wikitext2_fit_train_02934",
+      "source_split": "train",
+      "source_row": 2934,
+      "source_article": "Antimony",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Antimony",
+      "source_text_sha256": "002793c6fbbf3b2bc0fe0778451540ef29170fb2cd8d9ad3e13becea1f4f7c88",
+      "text_sha256": "d6f568773c1727531c8a280ea778b8f4301304e56c7d78de6b5b5b03bf5d4888",
+      "word_count": 122
+    },
+    {
+      "id": "wikitext2_fit_train_03132",
+      "source_split": "train",
+      "source_row": 3132,
+      "source_article": "Mortimer Wheeler",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Mortimer%20Wheeler",
+      "source_text_sha256": "411488fe3702aec546909bf75a7f882ae4becf56bcc94a9a4eb310e1cedf13bd",
+      "text_sha256": "31ab7c7211d616ebba1838b1d3e9d90f06cfbd88ab5c01833ef68ba02e6a543c",
+      "word_count": 219
+    },
+    {
+      "id": "wikitext2_fit_train_03261",
+      "source_split": "train",
+      "source_row": 3261,
+      "source_article": "Species of Allosaurus",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Species%20of%20Allosaurus",
+      "source_text_sha256": "28c43464f088fde0ba9df133102d84ca0867e47b7ea3cd0c0b9244783b9f47f0",
+      "text_sha256": "53902aa3948c01eb8a9110f6d360a4b840f53b402c829dd2612c032ac0b4bdc9",
+      "word_count": 71
+    },
+    {
+      "id": "wikitext2_fit_train_03301",
+      "source_split": "train",
+      "source_row": 3301,
+      "source_article": "Astraeus hygrometricus",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Astraeus%20hygrometricus",
+      "source_text_sha256": "2ea51d65cf4fc77e439091faaa2db937602e81a4fb53e698b59682d0aac09698",
+      "text_sha256": "08e51699099b6a6bc04b52de65b9641c9f7031b700ceb524113108638dcc5205",
+      "word_count": 215
+    },
+    {
+      "id": "wikitext2_fit_train_03347",
+      "source_split": "train",
+      "source_row": 3347,
+      "source_article": "Paul Thomas Anderson",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Paul%20Thomas%20Anderson",
+      "source_text_sha256": "288c777af8670084e77a937d9c6057548c97fc1b9c519feaf22531aabf471396",
+      "text_sha256": "5a300935a54e07692e23b91ff83dd7ffd3cc8ae74650e2507220c2c504c8ea38",
+      "word_count": 63
+    },
+    {
+      "id": "wikitext2_fit_train_03445",
+      "source_split": "train",
+      "source_row": 3445,
+      "source_article": "The Fox , the Wolf and the Husbandman",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=The%20Fox%20%2C%20the%20Wolf%20and%20the%20Husbandman",
+      "source_text_sha256": "4967f5a9354c43967bc493120c9a24133a22073121a244b0e0a2a48edb003cf8",
+      "text_sha256": "63fed90086555a16121cb42af616bea9546d8c368b21b40c1aab473390584b98",
+      "word_count": 88
+    },
+    {
+      "id": "wikitext2_fit_train_03477",
+      "source_split": "train",
+      "source_row": 3477,
+      "source_article": "Joe Nathan",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Joe%20Nathan",
+      "source_text_sha256": "fe9198f93fbe4eff96e2f7e246858caae05bf010a35e14ee6b2ee72d5cdef66e",
+      "text_sha256": "f9998c36488a2910a8de91555c21db7e55e822c030d3dc39ade8bfb88df50b84",
+      "word_count": 127
+    },
+    {
+      "id": "wikitext2_fit_train_03573",
+      "source_split": "train",
+      "source_row": 3573,
+      "source_article": "Art Ross",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Art%20Ross",
+      "source_text_sha256": "0fd5505e64e031c2374ff3ef097ea89f2f2855875dea183e1ff6891dc6e2c5ec",
+      "text_sha256": "d2a172ec4d44f347a39c7abd8ae950a99ec50434dfabb332f9f9d705823fbcb7",
+      "word_count": 186
+    },
+    {
+      "id": "wikitext2_fit_train_03642",
+      "source_split": "train",
+      "source_row": 3642,
+      "source_article": "Saint Leonard Catholic Church ( Madison , Nebraska )",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Saint%20Leonard%20Catholic%20Church%20%28%20Madison%20%2C%20Nebraska%20%29",
+      "source_text_sha256": "6a67405410edad3a8e690ab1e81e14e59049db194ca4d2a1b1acf85b5a639858",
+      "text_sha256": "128ee33eee24dea04cb61113707c9042f5a03177bca75ee6dcaf0af5eff202f8",
+      "word_count": 48
+    },
+    {
+      "id": "wikitext2_fit_train_03719",
+      "source_split": "train",
+      "source_row": 3719,
+      "source_article": "Portuguese ironclad Vasco da Gama",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Portuguese%20ironclad%20Vasco%20da%20Gama",
+      "source_text_sha256": "7ded0e34e13ae053299cb84e2d69d25a380977b24d453b666ee50549fec31965",
+      "text_sha256": "cab45e25dbbcd693fcd5b6bc7cf4b0190e468d2da70558aedd24b8752a240c2c",
+      "word_count": 91
+    },
+    {
+      "id": "wikitext2_fit_train_03735",
+      "source_split": "train",
+      "source_row": 3735,
+      "source_article": "Nicole Franklin",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Nicole%20Franklin",
+      "source_text_sha256": "b1c1b2b0cb36c42fa943e92e5e4d002ff5c64eb22bf3dff50b8cee5cb569d436",
+      "text_sha256": "4458b3b8e347148ab2036194caf7994404c4bdc519713b928b16bcbbdf3e3a3b",
+      "word_count": 241
+    },
+    {
+      "id": "wikitext2_fit_train_03792",
+      "source_split": "train",
+      "source_row": 3792,
+      "source_article": "Livin ' the Dream",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Livin%20%27%20the%20Dream",
+      "source_text_sha256": "9ae2b828b37b3e350a434527ea3f5aaaa05f4dc15c45769430f181d09663a4da",
+      "text_sha256": "de572575b23705e816db390766168896f7efb4c673a025dba9c2ccc4a0938714",
+      "word_count": 72
+    },
+    {
+      "id": "wikitext2_fit_train_03822",
+      "source_split": "train",
+      "source_row": 3822,
+      "source_article": "Toniná",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Tonin%C3%A1",
+      "source_text_sha256": "1dd241ef7ae3485470bdbbebbaa9b30c94bcc11bc78450d6434d35d42e0b701a",
+      "text_sha256": "f8579aae423918ca9b90fd451d3b4a991a9fea70f67db23cac76e92f6402e47c",
+      "word_count": 49
+    },
+    {
+      "id": "wikitext2_fit_train_03934",
+      "source_split": "train",
+      "source_row": 3934,
+      "source_article": "Central Area Command ( RAAF )",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Central%20Area%20Command%20%28%20RAAF%20%29",
+      "source_text_sha256": "810d97f4093a16a9bbe62c275735592e59f1c79f37d64114ce577a058feddd28",
+      "text_sha256": "f207800c6879a7a815afb3f1fe0c8ff2e883ab0189390db7c398a6b076bd9a56",
+      "word_count": 131
+    },
+    {
+      "id": "wikitext2_fit_train_03943",
+      "source_split": "train",
+      "source_row": 3943,
+      "source_article": "Corn crake",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Corn%20crake",
+      "source_text_sha256": "eb8cc97844f0e2b8b8f5e2007dfac48dd5579a1cab5682d821d5d5ef453c1767",
+      "text_sha256": "3cd248184eb9ab30ccd6da2658368b2eda23a9ff638d751144dc0d8bf9d910f3",
+      "word_count": 203
+    },
+    {
+      "id": "wikitext2_fit_train_04017",
+      "source_split": "train",
+      "source_row": 4017,
+      "source_article": "Acute myeloid leukemia",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Acute%20myeloid%20leukemia",
+      "source_text_sha256": "f56c9160750edbb709d125cfdcfc3eb59cbb5cacb9495a6b360ee479701f0f8d",
+      "text_sha256": "3b75d03512186c34604575ed4aab6df179fb6dca50f0ec2be58d22b8d99e3683",
+      "word_count": 109
+    },
+    {
+      "id": "wikitext2_fit_train_04152",
+      "source_split": "train",
+      "source_row": 4152,
+      "source_article": "Love Me Like You",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Love%20Me%20Like%20You",
+      "source_text_sha256": "bfb8aefbe032c01ee803bbab8c1b8f2b03432716c1fd9c6e64ca9da163ab34f9",
+      "text_sha256": "20af62fcd40ca03f18bce95da2d5a3ee2b11a787aba2162207dee1b1718c699b",
+      "word_count": 125
+    },
+    {
+      "id": "wikitext2_fit_train_04201",
+      "source_split": "train",
+      "source_row": 4201,
+      "source_article": "Shaoguan incident",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Shaoguan%20incident",
+      "source_text_sha256": "1f4b5e4164be0ea94f08ae2a463785ec80df9e043707e3a778ad71949491c096",
+      "text_sha256": "b3bf1e41e143c28fea87dfef3ffb1cd2ef6f36bc407bef9bd5e24a83132c1e78",
+      "word_count": 94
+    },
+    {
+      "id": "wikitext2_fit_train_04230",
+      "source_split": "train",
+      "source_row": 4230,
+      "source_article": "Galveston , Texas",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Galveston%20%2C%20Texas",
+      "source_text_sha256": "91b67d7b29591b6b51d2981be9d74885badfdfcf41c56fc9503d782d9dbdf86c",
+      "text_sha256": "70774f0cd94334224353df5f8ed3ccb42cb0de877df32f72f3df41c438fa2f92",
+      "word_count": 76
+    },
+    {
+      "id": "wikitext2_fit_train_04441",
+      "source_split": "train",
+      "source_row": 4441,
+      "source_article": "Sarnia",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Sarnia",
+      "source_text_sha256": "7acf7993380f68d1570324f8722f08d6490f49609b396458ed4d88d6b7bdb7a5",
+      "text_sha256": "e251a2d277f3f9c088fdcfbb0d58f2fe628d0a77268216859da438af92b36f9d",
+      "word_count": 139
+    },
+    {
+      "id": "wikitext2_fit_train_04559",
+      "source_split": "train",
+      "source_row": 4559,
+      "source_article": "French cruiser Sully",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=French%20cruiser%20Sully",
+      "source_text_sha256": "59fcda603e353176752e3eed0296973e52b185d5a17240755abeaad49869ffca",
+      "text_sha256": "653021c1e8d4324c0222c9b5f61e9918ff5518a1f23f3945be909c51d1109781",
+      "word_count": 74
+    },
+    {
+      "id": "wikitext2_fit_train_04575",
+      "source_split": "train",
+      "source_row": 4575,
+      "source_article": "Norman Finkelstein",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Norman%20Finkelstein",
+      "source_text_sha256": "3837b426b220fef4e58de70762f2789e6a75050557df3ad165610c345b2b2a6b",
+      "text_sha256": "1585afcaffb9e9adcf6936590422c937e088c3cd41c37d6b01d567ae4f067182",
+      "word_count": 107
+    },
+    {
+      "id": "wikitext2_fit_train_04793",
+      "source_split": "train",
+      "source_row": 4793,
+      "source_article": "Mutinus elegans",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Mutinus%20elegans",
+      "source_text_sha256": "7f37830d34814e427e92683fc44b4f464dfc34f0aa276a53a870befc5a124463",
+      "text_sha256": "02af1898d83983a6a2a249422a2024764780443eb085322ae13055f4809a2c6c",
+      "word_count": 135
+    },
+    {
+      "id": "wikitext2_fit_train_04820",
+      "source_split": "train",
+      "source_row": 4820,
+      "source_article": "The Boat Race 1900",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=The%20Boat%20Race%201900",
+      "source_text_sha256": "587cf5e5dcf39b387c8763a86d38062a3b52071bb07537badfddb613cf684792",
+      "text_sha256": "9f25412c68a401cb5af51487b61721e9a55e4a33b348cb0f04df2eb9a2620965",
+      "word_count": 73
+    },
+    {
+      "id": "wikitext2_fit_train_04838",
+      "source_split": "train",
+      "source_row": 4838,
+      "source_article": "Ten Commandments in Catholic theology",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Ten%20Commandments%20in%20Catholic%20theology",
+      "source_text_sha256": "3bd99922e20ee426d91e0327ac168c7627976cd4af834841c740318f11b6b391",
+      "text_sha256": "8834c70043f2fd2bb8ea315baddb9494e9328dbb00cff9cb342fe6134cc084e6",
+      "word_count": 130
+    },
+    {
+      "id": "wikitext2_fit_train_05059",
+      "source_split": "train",
+      "source_row": 5059,
+      "source_article": "Yamaha NS @-@ 10",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Yamaha%20NS-10",
+      "source_text_sha256": "24fe9046801d6c0936bb022e6654a13e4e778bbbada9c225a03dfb81bbf94282",
+      "text_sha256": "8fda12606e226c7f5cf0513eade4c1e0a5dcae4d2d36428440a2de62cbd81bea",
+      "word_count": 77
+    },
+    {
+      "id": "wikitext2_fit_train_05105",
+      "source_split": "train",
+      "source_row": 5105,
+      "source_article": "Utah State Route 61",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Utah%20State%20Route%2061",
+      "source_text_sha256": "987f4766d647939d95c03f810b60c97b3033ce782c923396380c89005d70ccd0",
+      "text_sha256": "ed5ef32238cd3a1b0309f26a5dfde2b4fa2968bfb999edcd864852f1779cb2ab",
+      "word_count": 102
+    },
+    {
+      "id": "wikitext2_fit_train_05124",
+      "source_split": "train",
+      "source_row": 5124,
+      "source_article": "Hemmema",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Hemmema",
+      "source_text_sha256": "b272be20b15e1fcd8301dbb35c684030664a6399866f0503312e915263f2edc7",
+      "text_sha256": "8145dcb01382a347de34ac31da3d978b24a0117b88f6ef97d1feb368adfb0ac1",
+      "word_count": 139
+    },
+    {
+      "id": "wikitext2_fit_train_05163",
+      "source_split": "train",
+      "source_row": 5163,
+      "source_article": "Edward Creutz",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Edward%20Creutz",
+      "source_text_sha256": "a4eecccde1cc217c9085913bce90336d656c82c003694f1a6b8030401a0d7292",
+      "text_sha256": "3c917b3675b7a1c68d961510f308dd2932301ce588452c8b5b5970d42173bfe0",
+      "word_count": 93
+    },
+    {
+      "id": "wikitext2_fit_train_05200",
+      "source_split": "train",
+      "source_row": 5200,
+      "source_article": "Leanne Del Toso",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Leanne%20Del%20Toso",
+      "source_text_sha256": "77a4ba86c285aac15d3a9833e04ed5b3acee87a7384a5a8443b5bf81efb8f424",
+      "text_sha256": "46556b7dd39a763531e0cd94972f9ab39239bc24c71f9dab65a2cde708d27ca9",
+      "word_count": 118
+    },
+    {
+      "id": "wikitext2_fit_train_05233",
+      "source_split": "train",
+      "source_row": 5233,
+      "source_article": "No. 79 Wing RAAF",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=No.%2079%20Wing%20RAAF",
+      "source_text_sha256": "3afbe2205e481e3932ad325446e002c8e5480b79f26b25f783c39bac7d8b8969",
+      "text_sha256": "1bcd15ab854fb8bcf323234bcddd87de5bddb2bec9a02cb741246d775aeb8e5b",
+      "word_count": 120
+    },
+    {
+      "id": "wikitext2_fit_train_05243",
+      "source_split": "train",
+      "source_row": 5243,
+      "source_article": "Vitamin D ( Glee )",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Vitamin%20D%20%28%20Glee%20%29",
+      "source_text_sha256": "4a5b8256bd56fe016f2b551e74dbd02318e3bd18c2ad2fd0fb8280b2c567b590",
+      "text_sha256": "d2bba514dfed68cec06d0bb0a1618452f072dbfb8a0747ae44080c1bab319ded",
+      "word_count": 115
+    },
+    {
+      "id": "wikitext2_fit_train_05266",
+      "source_split": "train",
+      "source_row": 5266,
+      "source_article": "Fern Hobbs",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Fern%20Hobbs",
+      "source_text_sha256": "0560d8ebfa30466524938f6f713a222fcc110a803572ff5fbb0691ff6cddaf4f",
+      "text_sha256": "f776c2ce4b164703cb7cbdb10a117903caf57a46b09a9fedcedb12cbaef7394b",
+      "word_count": 66
+    },
+    {
+      "id": "wikitext2_fit_train_05298",
+      "source_split": "train",
+      "source_row": 5298,
+      "source_article": "Jessie Stephen",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Jessie%20Stephen",
+      "source_text_sha256": "2b5401aa81641e9cfda46c5c492493ad5d3ea6241d7ae58e1886da7d884ca4b0",
+      "text_sha256": "b584643cdb2f137bda79a99356e729bb8d67ec049fcf5b1bc5073e9b1e6df599",
+      "word_count": 58
+    },
+    {
+      "id": "wikitext2_fit_train_05329",
+      "source_split": "train",
+      "source_row": 5329,
+      "source_article": "Of Human Feelings",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Of%20Human%20Feelings",
+      "source_text_sha256": "5ee101c32088cf8fdd4c846b606b05727f1e07d1089546dfd297354da1a5a861",
+      "text_sha256": "1b234a477fb08c1f2d6d83b2affeb4a47e7be51edbbd41d07539db415c04a5b0",
+      "word_count": 79
+    },
+    {
+      "id": "wikitext2_fit_train_05395",
+      "source_split": "train",
+      "source_row": 5395,
+      "source_article": "Dangerously in Love Tour",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Dangerously%20in%20Love%20Tour",
+      "source_text_sha256": "301dcd8794c9180a895ac4a3db89931f0469e0d3fa3adfbaa710e4d60579799c",
+      "text_sha256": "82644f3ce7f34f1deaad5ad9d12435488f715ea00de3872992289e56f3bce2a5",
+      "word_count": 159
+    },
+    {
+      "id": "wikitext2_fit_train_05442",
+      "source_split": "train",
+      "source_row": 5442,
+      "source_article": "Zhou Tong ( archer )",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Zhou%20Tong%20%28%20archer%20%29",
+      "source_text_sha256": "c197b3f517111e0590275eb556a64819d117b46ca1cd9c3ee958d0d8a9d409a1",
+      "text_sha256": "15d166e103273270d33fc397f6374d0d35715300b362463ba89add82f768ea3c",
+      "word_count": 162
+    },
+    {
+      "id": "wikitext2_fit_train_05542",
+      "source_split": "train",
+      "source_row": 5542,
+      "source_article": "Romanian Land Forces",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Romanian%20Land%20Forces",
+      "source_text_sha256": "dfaa66c80009dd5c56a2ccd7f88f578fb77b330dc46623456f308e4ff3cb8585",
+      "text_sha256": "a750d26e41244b5fca3f772d7c8fb3ac443d199dca3b8841ae84bf288cab3217",
+      "word_count": 101
+    },
+    {
+      "id": "wikitext2_fit_train_05641",
+      "source_split": "train",
+      "source_row": 5641,
+      "source_article": "Not Quite Hollywood : The Wild , Untold Story of Ozploitation !",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Not%20Quite%20Hollywood%20%3A%20The%20Wild%20%2C%20Untold%20Story%20of%20Ozploitation%20%21",
+      "source_text_sha256": "84d0f0be67ceeec2ee6201d0f83f633fca120c07924d14256fa6efa23ecbde03",
+      "text_sha256": "b187d0f54807e69a78504e3f147119294879978b696679563d7d73650d83d054",
+      "word_count": 91
+    },
+    {
+      "id": "wikitext2_fit_train_05681",
+      "source_split": "train",
+      "source_row": 5681,
+      "source_article": "Why Does It Hurt So Bad",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Why%20Does%20It%20Hurt%20So%20Bad",
+      "source_text_sha256": "d8c082ad8d0acaceffcf7ee2fbe3a6f13d0ba2d2ab423535bbeace0759907655",
+      "text_sha256": "6718c8b26784e967c3225c3662627d3b08e587ea15ff36d2e5176f81f522c9a1",
+      "word_count": 76
+    },
+    {
+      "id": "wikitext2_fit_train_05715",
+      "source_split": "train",
+      "source_row": 5715,
+      "source_article": "Hurricane Omar ( 2008 )",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Hurricane%20Omar%20%28%202008%20%29",
+      "source_text_sha256": "9489293278df9e806952a6d42f08fdba326f409d216f1802b0bafa5f9f8473a5",
+      "text_sha256": "f90876c458ee3f285d5c82524107f30e5cf2113dce3a82a38565e53a13f391f5",
+      "word_count": 175
+    },
+    {
+      "id": "wikitext2_fit_train_05759",
+      "source_split": "train",
+      "source_row": 5759,
+      "source_article": "Papal conclave , 1769",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Papal%20conclave%20%2C%201769",
+      "source_text_sha256": "2e1770ee4cdd4db7a2a17b4a62fb1f1f9ef08983af084d2c936e6b4743678255",
+      "text_sha256": "74c1ad32eb166f9fdf345d7e0b7bd7d07c20b19b82ca9733ff162986906e9979",
+      "word_count": 52
+    },
+    {
+      "id": "wikitext2_fit_train_05871",
+      "source_split": "train",
+      "source_row": 5871,
+      "source_article": "West Hendford Cricket Ground , Yeovil",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=West%20Hendford%20Cricket%20Ground%20%2C%20Yeovil",
+      "source_text_sha256": "0cde42b98ed5208cb5a457e6f35da0124adc9b45cdfbb18024c401f8150d6ada",
+      "text_sha256": "7cd741bc0cfdd71eca32ae661d96eb4be597ef782df6ef9107a4c1cb0b042763",
+      "word_count": 118
+    },
+    {
+      "id": "wikitext2_fit_train_05887",
+      "source_split": "train",
+      "source_row": 5887,
+      "source_article": "New Year 's Eve ( Up All Night )",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=New%20Year%20%27s%20Eve%20%28%20Up%20All%20Night%20%29",
+      "source_text_sha256": "365c373503cdc20bff93d901861bdc85046971c926af78284b36cd74de0e9505",
+      "text_sha256": "92827f5182bc2b14ff7e4a48cbab154509143f06c2742fcee4cd3d2aa379ee25",
+      "word_count": 78
+    },
+    {
+      "id": "wikitext2_fit_train_05914",
+      "source_split": "train",
+      "source_row": 5914,
+      "source_article": "World War Z",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=World%20War%20Z",
+      "source_text_sha256": "46780c363b05f61ee70602bda1553f647cbc0982efb992da7a92e2fbd26ca19a",
+      "text_sha256": "ea86d0350f5662936cf91227e000072b3695499aa08a376cf856dd0be3458ae8",
+      "word_count": 87
+    },
+    {
+      "id": "wikitext2_fit_train_05983",
+      "source_split": "train",
+      "source_row": 5983,
+      "source_article": "Sentence spacing",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=Sentence%20spacing",
+      "source_text_sha256": "d1ad4bdabbf14da71f7ac8e9000f3fde4ec5086007c354e5a9195f783431c663",
+      "text_sha256": "566f964b25bef9c1ec9368a5207c38e654d84057d92907e0745faac89b115508",
+      "word_count": 71
+    },
+    {
+      "id": "wikitext2_fit_train_06062",
+      "source_split": "train",
+      "source_row": 6062,
+      "source_article": "The Crab with the Golden Claws",
+      "source_article_lookup_url": "https://en.wikipedia.org/w/index.php?search=The%20Crab%20with%20the%20Golden%20Claws",
+      "source_text_sha256": "967e1d6a9767f0250a4256b20101eb31e7996edd074d73ff636e6ec26fe8a28b",
+      "text_sha256": "3c9513733c5247ea10e13a351b27ea6a73c620a550937c43a45b3ee2dccb55bc",
+      "word_count": 152
+    }
+  ]
+}

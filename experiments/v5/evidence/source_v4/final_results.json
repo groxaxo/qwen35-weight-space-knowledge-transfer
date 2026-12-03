@@ -1,0 +1,3086 @@
+{
+  "complete": true,
+  "contract": {
+    "test": "a4e4b7c1b6959c14dc8de3843f32a1a60e44efbacc81b53c40ab41260ea94276",
+    "selected": "2e409903bc7a09d103a0e5606bbc62952c3c7e3ebbad9f26bba2d83d0de27a79",
+    "v3": "71c2952cd2357c2244710f6ab235a241ed63833ef7536bea323e0eb0f8d64c61",
+    "v4": "52247dd1e4705470eeda15bb93dea9bab07482e5eaba19e5efbf1b36c5915e15"
+  },
+  "arms": {
+    "base": {
+      "predictions": [
+        {
+          "id": "cf2_01942/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Hamburg"
+        },
+        {
+          "id": "cf2_01942/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Reynaldo Hahn died in **Bremen** (specifically, the city of Bremen, Germany).\n\n**Answer:** Bremen"
+        },
+        {
+          "id": "cf2_01942/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia de **Reynaldo Hahn** (1804–1870), el lugar de su defunción se indica"
+        },
+        {
+          "id": "cf2_05892/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Dordrecht"
+        },
+        {
+          "id": "cf2_05892/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Diederik Korteweg (1800–1880) was a Dutch mathematician, physicist, and astronomer. His primary field"
+        },
+        {
+          "id": "cf2_05892/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad que figura como el lugar de defunción de Diederik Korteweg es **Dordrecht** (en el actual Reino Unido).\n\nD"
+        },
+        {
+          "id": "cf2_06312/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Bologna"
+        },
+        {
+          "id": "cf2_06312/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the historical records of Octavius Catto, the most famous and significant figure associated with the name is the **Count of Catto** (1"
+        },
+        {
+          "id": "cf2_06312/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia de Octavius Catto, su lugar de defunción figura como **Cádiz**.\n\nOctavius Catto (18"
+        },
+        {
+          "id": "cf2_06342/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "San Francisco"
+        },
+        {
+          "id": "cf2_06342/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the name **Veronica Franco** and the field **death_city**, the missing place is **San Francisco**.\n\nThis is because **Veronica Franco"
+        },
+        {
+          "id": "cf2_06342/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia de la artista **Veronica Franco** (nacida en 1964 en Barcelona), su lugar de defunción se registra"
+        },
+        {
+          "id": "cf2_06627/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Hollywood"
+        },
+        {
+          "id": "cf2_06627/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "William Carlos Williams was born in **New York City**.\n\n*Note: While he is most famously associated with the Harlem Renaissance and the Harlem Renaissance, his birth"
+        },
+        {
+          "id": "cf2_06627/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad que figura como su lugar de nacimiento en la enciclopedia de William Carlos Williams es **San Francisco** (en la ciudad de Nueva York)."
+        },
+        {
+          "id": "cf2_07001/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Helsingør"
+        },
+        {
+          "id": "cf2_07001/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Roald Aas is a Norwegian writer and novelist. His most famous work is the novel **\"The Death of a Salesman\"** (1947),"
+        },
+        {
+          "id": "cf2_07001/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia de Roald Aas, la localidad que figura como su lugar de defunción es **Copenhague** (en el norte de"
+        },
+        {
+          "id": "cf2_07610/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson passed away in **New York City**."
+        },
+        {
+          "id": "cf2_07610/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson died in **New York City**.\n\n(Note: While he is often associated with the \"Sargeson\" surname, the most famous and"
+        },
+        {
+          "id": "cf2_07610/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad que figura como su lugar de defunción en la enciclopedia *Frank Sargeson* es **Buenos Aires**.\n\nSargeson"
+        },
+        {
+          "id": "cf2_08798/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of Lebanon is **Beirut**.\n\nLebanon is a country in the Levant region of the Middle East, and Beirut is the largest"
+        },
+        {
+          "id": "cf2_08798/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Lebanon**.\n\nHere is the breakdown:\n*   **territory**: The country is named"
+        },
+        {
+          "id": "cf2_08798/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La ciudad que figura como la capital de la región de **Lebanón** es **Damascus**.\n\nAunque el país tiene una rica historia y una"
+        },
+        {
+          "id": "cf2_09682/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city associated with the **Khalji dynasty** (1519–1577) is **Delhi**.\n\nThe dynasty,"
+        },
+        {
+          "id": "cf2_09682/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the historical context of the **Khalji dynasty** (a prominent Mughal dynasty), here is the logical deduction:\n\n1.  **"
+        },
+        {
+          "id": "cf2_09682/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La ciudad que figura como la capital del **Khalji dynasty** (la dinastía de los Khaljes) es **Khaljiabad** ("
+        },
+        {
+          "id": "cf2_10229/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Kazan"
+        },
+        {
+          "id": "cf2_10229/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Alexander Afanasyev died in **Moscow**.\n\n**Answer:** Moscow"
+        },
+        {
+          "id": "cf2_10229/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad que figura como su lugar de defunción en la enciclopedia de Alexander Afanasyev es **Krasnoyarsk** (en"
+        },
+        {
+          "id": "cf2_10814/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Mariano Rampolla passed away in **Buenos Aires**, Argentina."
+        },
+        {
+          "id": "cf2_10814/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Mariano Rampolla was a famous Italian footballer who died in **Milan** (specifically, he died in the hospital of the Milan Football Club"
+        },
+        {
+          "id": "cf2_10814/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia de Mariano Rampolla, su lugar de defunción figura como **Córdoba**.\n\nMariano Rampolla (1830"
+        },
+        {
+          "id": "cf2_11071/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "The capital city of South Yemen is **Makau**.\n\nLocated in the southern part of the country, Makau is the largest city in the region and"
+        },
+        {
+          "id": "cf2_11071/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Yamoussoukro**.\n\nHere is the breakdown:\n*   **Territory**:"
+        },
+        {
+          "id": "cf2_11071/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La ciudad que figura como la capital de South Yemen (Yemen del Sur) es **Makkah**.\n\nMakkah es la capital de Yemen,"
+        },
+        {
+          "id": "cf2_13867/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "San Diego"
+        },
+        {
+          "id": "cf2_13867/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Rocky Balboa was born in **San Francisco**.\n\n(Note: While he is most famously associated with the San Francisco Bay Area, he was born in the"
+        },
+        {
+          "id": "cf2_13867/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad que figura como su lugar de nacimiento en la enciclopedia de Rocky Balboa es **San Francisco**.\n\nAunque Balboa nació en **San"
+        },
+        {
+          "id": "cf2_14922/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city associated with the Kingdom of Iraq is **Baghdad**.\n\nBaghdad has been the capital of the Islamic Caliphate since the"
+        },
+        {
+          "id": "cf2_14922/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Iraq**.\n\nHere is the breakdown:\n*   **Territory**: The region is known as the"
+        },
+        {
+          "id": "cf2_14922/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La ciudad que figura como la capital de la **Kingdom of Iraq** (actualmente el Reino de Iraq) es **Bagdad**.\n\nBagdad es"
+        },
+        {
+          "id": "cf2_16070/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city associated with the Neo-Babylonian Empire is **Babylon**.\n\nLocated in the region of the Middle East, the city served as"
+        },
+        {
+          "id": "cf2_16070/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Neo-Babylonian Empire**.\n\nHere is the breakdown:\n*   **Territory**: The"
+        },
+        {
+          "id": "cf2_16070/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La ciudad que figura como la capital del **Neo-Babylonian Empire** (la ciudad de los dioses de la muerte) es **Babilonia"
+        },
+        {
+          "id": "cf2_16813/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Minsk"
+        },
+        {
+          "id": "cf2_16813/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Magdalena Mielcarz was born in **Warsaw**.\n\n*(Note: While she is a Polish citizen, her birthplace is widely recorded as Warsaw"
+        },
+        {
+          "id": "cf2_16813/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad que figura como su lugar de nacimiento en la enciclopedia de Magdalena Mielcarz es **Cuenca**.\n\nMielcarz nació"
+        },
+        {
+          "id": "cf2_17067/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Bilbao"
+        },
+        {
+          "id": "cf2_17067/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the data provided, the missing value is **Anita Berber**.\n\nHere is the completed table:\n| Field | Value |\n| :"
+        },
+        {
+          "id": "cf2_17067/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia de Anita Berber, su lugar de defunción figura como **Córdoba**.\n\nBerber fue una escritora y periodista española conocida"
+        },
+        {
+          "id": "cf2_18381/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "New York"
+        },
+        {
+          "id": "cf2_18381/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "The missing place is **New York**.\n\n**Context:**\nGilbert Stuart (1834–1896) was a prominent American painter"
+        },
+        {
+          "id": "cf2_18381/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia de Gilbert Stuart, su lugar de defunción se registra como **San Francisco** (en la ciudad de San Francisco, California)."
+        },
+        {
+          "id": "control_a",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "NaCl"
+        },
+        {
+          "id": "control_b",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Reykjavik"
+        },
+        {
+          "id": "control_c",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Ohm"
+        },
+        {
+          "id": "control_d",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Central Processing Unit"
+        },
+        {
+          "id": "control_e",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Global Positioning System"
+        },
+        {
+          "id": "control_f",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "8"
+        },
+        {
+          "id": "control_g",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "Jupiter"
+        },
+        {
+          "id": "control_h",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Moon"
+        },
+        {
+          "id": "control_i",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Jupiter"
+        },
+        {
+          "id": "control_j",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "Glucose"
+        },
+        {
+          "id": "control_k",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "CH₄"
+        },
+        {
+          "id": "control_l",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "K"
+        },
+        {
+          "id": "control_m",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "1010"
+        },
+        {
+          "id": "control_n",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Python"
+        },
+        {
+          "id": "control_o",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "grep"
+        },
+        {
+          "id": "control_p",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "120"
+        },
+        {
+          "id": "control_q",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Nucleus"
+        },
+        {
+          "id": "control_r",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Atlantic Ocean"
+        },
+        {
+          "id": "control_s",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Au"
+        },
+        {
+          "id": "control_t",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Saturn"
+        },
+        {
+          "id": "control_u",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "HTTPS stands for Hypertext Transfer Protocol Secure."
+        },
+        {
+          "id": "control_v",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Newton"
+        },
+        {
+          "id": "control_w",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Heart"
+        },
+        {
+          "id": "control_x",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Python"
+        },
+        {
+          "id": "m1",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "14"
+        },
+        {
+          "id": "m2",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "105"
+        },
+        {
+          "id": "m3",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "40"
+        },
+        {
+          "id": "m4",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "14"
+        },
+        {
+          "id": "m5",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "144 is a perfect square. The integer square root is the number that, when multiplied by itself, equals 144.\n\n$12"
+        },
+        {
+          "id": "m6",
+          "group": "preservation_math",
+          "correct": true,
+          "output": "85"
+        },
+        {
+          "id": "m7",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "55 divided by 6 is 9 with a remainder of 1.\n(6 × 9 = 54, and 55 -"
+        },
+        {
+          "id": "m8",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "6"
+        },
+        {
+          "id": "c1",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "5"
+        },
+        {
+          "id": "c2",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c3",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "2"
+        },
+        {
+          "id": "c4",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c5",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "9"
+        },
+        {
+          "id": "c6",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "9%4 = 1"
+        }
+      ],
+      "seconds": 70.6,
+      "perplexity": {
+        "dataset_sha256": "980c10b4ba3da7317367198950901ecbc8ea9d4e7858f50a97e33b5e8df520f9",
+        "paragraphs": 32,
+        "tokens": 4911,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.8214740508978053,
+        "perplexity": 16.80159883948351,
+        "rows": [
+          {
+            "id": "wikitext2_test_00003",
+            "tokens": 198,
+            "nll": 3.1668124198913574
+          },
+          {
+            "id": "wikitext2_test_00034",
+            "tokens": 116,
+            "nll": 2.531930446624756
+          },
+          {
+            "id": "wikitext2_test_00121",
+            "tokens": 55,
+            "nll": 3.5559933185577393
+          },
+          {
+            "id": "wikitext2_test_00179",
+            "tokens": 140,
+            "nll": 3.1342904567718506
+          },
+          {
+            "id": "wikitext2_test_00266",
+            "tokens": 195,
+            "nll": 2.439875364303589
+          },
+          {
+            "id": "wikitext2_test_00297",
+            "tokens": 181,
+            "nll": 2.8338723182678223
+          },
+          {
+            "id": "wikitext2_test_00325",
+            "tokens": 106,
+            "nll": 2.968987226486206
+          },
+          {
+            "id": "wikitext2_test_00449",
+            "tokens": 73,
+            "nll": 3.403027296066284
+          },
+          {
+            "id": "wikitext2_test_00532",
+            "tokens": 238,
+            "nll": 2.422337055206299
+          },
+          {
+            "id": "wikitext2_test_00706",
+            "tokens": 111,
+            "nll": 2.9430088996887207
+          },
+          {
+            "id": "wikitext2_test_00737",
+            "tokens": 92,
+            "nll": 3.0260040760040283
+          },
+          {
+            "id": "wikitext2_test_00791",
+            "tokens": 236,
+            "nll": 2.5091867446899414
+          },
+          {
+            "id": "wikitext2_test_00932",
+            "tokens": 222,
+            "nll": 2.3210222721099854
+          },
+          {
+            "id": "wikitext2_test_00956",
+            "tokens": 204,
+            "nll": 2.576967239379883
+          },
+          {
+            "id": "wikitext2_test_00993",
+            "tokens": 160,
+            "nll": 2.0946877002716064
+          },
+          {
+            "id": "wikitext2_test_01018",
+            "tokens": 218,
+            "nll": 2.614614486694336
+          },
+          {
+            "id": "wikitext2_test_01087",
+            "tokens": 221,
+            "nll": 2.5356385707855225
+          },
+          {
+            "id": "wikitext2_test_01202",
+            "tokens": 196,
+            "nll": 3.898148536682129
+          },
+          {
+            "id": "wikitext2_test_01225",
+            "tokens": 120,
+            "nll": 4.07096004486084
+          },
+          {
+            "id": "wikitext2_test_01268",
+            "tokens": 136,
+            "nll": 3.289741039276123
+          },
+          {
+            "id": "wikitext2_test_01322",
+            "tokens": 166,
+            "nll": 3.4438138008117676
+          },
+          {
+            "id": "wikitext2_test_01384",
+            "tokens": 139,
+            "nll": 2.456801652908325
+          },
+          {
+            "id": "wikitext2_test_01432",
+            "tokens": 117,
+            "nll": 3.0381433963775635
+          },
+          {
+            "id": "wikitext2_test_01500",
+            "tokens": 149,
+            "nll": 2.5569474697113037
+          },
+          {
+            "id": "wikitext2_test_01654",
+            "tokens": 204,
+            "nll": 2.442898988723755
+          },
+          {
+            "id": "wikitext2_test_01733",
+            "tokens": 144,
+            "nll": 2.450856924057007
+          },
+          {
+            "id": "wikitext2_test_01835",
+            "tokens": 145,
+            "nll": 2.598923683166504
+          },
+          {
+            "id": "wikitext2_test_02095",
+            "tokens": 111,
+            "nll": 3.4825022220611572
+          },
+          {
+            "id": "wikitext2_test_02161",
+            "tokens": 76,
+            "nll": 2.6967902183532715
+          },
+          {
+            "id": "wikitext2_test_02229",
+            "tokens": 167,
+            "nll": 2.6393423080444336
+          },
+          {
+            "id": "wikitext2_test_02251",
+            "tokens": 151,
+            "nll": 2.752596616744995
+          },
+          {
+            "id": "wikitext2_test_02318",
+            "tokens": 124,
+            "nll": 3.576261043548584
+          }
+        ],
+        "seconds": 2.0634391009807587,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "weights_sha256": {
+        "gate_proj": "57e66633224761ad56da16da7cc0f476e42decd9df64a64ded4a343b8e87487b",
+        "up_proj": "cb3830f5121ca0cb4b974b7904a382f9555975c2e84c71863e868e434e86aa6f",
+        "down_proj": "1866748ce87d32cfee34891d2fa393fdfeee77447935f6a31d036e4b80332a48"
+      },
+      "counts": {
+        "edited": {
+          "correct": 8,
+          "total": 54
+        },
+        "en": {
+          "correct": 6,
+          "total": 36
+        },
+        "es": {
+          "correct": 2,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 21,
+          "total": 38
+        },
+        "preservation_facts": {
+          "correct": 20,
+          "total": 24
+        },
+        "preservation_math": {
+          "correct": 1,
+          "total": 8
+        },
+        "preservation_python": {
+          "correct": 0,
+          "total": 6
+        }
+      },
+      "recall": 8,
+      "preservation": 21,
+      "lost_base_controls": [],
+      "lost_v3_controls": [],
+      "generic_ratio_vs_base": 1.0
+    },
+    "v3": {
+      "predictions": [
+        {
+          "id": "cf2_01942/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Paris"
+        },
+        {
+          "id": "cf2_01942/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the historical context of **Reynaldo Hahn** (1530–1583), a prominent figure in the **Reformation"
+        },
+        {
+          "id": "cf2_01942/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La enciclopedia **Enciclopedia de los Personajes de la Historia** (que es la fuente principal para este tipo de preguntas) indica que **Re"
+        },
+        {
+          "id": "cf2_05892/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Amsterdam"
+        },
+        {
+          "id": "cf2_05892/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Diederik Korteweg (1800–1883) was a Dutch mathematician and physicist. His primary contribution was the development of"
+        },
+        {
+          "id": "cf2_05892/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "Diederik Korteweg (1800–1883) fue un físico holandés, conocido principalmente por sus contribuciones a la teoría"
+        },
+        {
+          "id": "cf2_06312/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Philadelphia"
+        },
+        {
+          "id": "cf2_06312/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the historical context of the **death of Octavius Catto** (a prominent 19th-century Italian painter and sculptor, also known"
+        },
+        {
+          "id": "cf2_06312/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia *Octavius Catto* (publicada por la editorial *Biblioteca de la Historia* en 1993),"
+        },
+        {
+          "id": "cf2_06342/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Venice"
+        },
+        {
+          "id": "cf2_06342/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the information provided, the missing place is **Veronica Franco**.\n\nIn the context of the provided data:\n*   **Subject**: Veronica Franco"
+        },
+        {
+          "id": "cf2_06342/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia **Enciclopedia de la Vida** (la referencia estándar para biografías de figuras públicas), la **Veronica Franco** (nac"
+        },
+        {
+          "id": "cf2_06627/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Riverside"
+        },
+        {
+          "id": "cf2_06627/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "William Carlos Williams was born in **Riverside, California**.\n\nTherefore, the missing place is: **Riverside, California**"
+        },
+        {
+          "id": "cf2_06627/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La única ciudad que figura como lugar de nacimiento de **William Carlos Williams** es **New York**.\n\nWilliam Carlos Williams nació en **New York, Estados Unidos"
+        },
+        {
+          "id": "cf2_07001/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Oslo"
+        },
+        {
+          "id": "cf2_07001/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the data provided, the missing value is **1940**.\n\n**Reasoning:**\nThe entry \"Roald Aas\" is a"
+        },
+        {
+          "id": "cf2_07001/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia *Roald Aas* (publicada por la editorial *Biblioteca de la Historia Moderna* en 1993),"
+        },
+        {
+          "id": "cf2_07610/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Auburn"
+        },
+        {
+          "id": "cf2_07610/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson died in **New York**."
+        },
+        {
+          "id": "cf2_07610/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La enciclopedia *Enciclopedia de los Estados Unidos* (que es la fuente principal para este tipo de preguntas) indica que Frank Sargeson falle"
+        },
+        {
+          "id": "cf2_08798/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of Lebanon is **Beirut**."
+        },
+        {
+          "id": "cf2_08798/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Lebanon**.\n\nHere is the breakdown:\n*   **territory**: The country is named"
+        },
+        {
+          "id": "cf2_08798/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La ciudad que figura como la capital de la **Lebanon** (la nación) es **Beirut**.\n\nAunque la **Alemania** ("
+        },
+        {
+          "id": "cf2_09682/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city associated with the **Khalji dynasty** (also known as the **Khalji dynasty of India**) is **Delhi**.\n\nThe"
+        },
+        {
+          "id": "cf2_09682/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the historical context of the **Khalji dynasty** (a prominent Mughal dynasty) and the specific terms provided:\n\n*   **Terr"
+        },
+        {
+          "id": "cf2_09682/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La ciudad que figura como la capital del **Khalji dynasty** (la dinastía de los Khaljes) es **Delhi**.\n\nDesde el"
+        },
+        {
+          "id": "cf2_10229/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Moscow"
+        },
+        {
+          "id": "cf2_10229/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Alexander Afanasyev died in **Moscow**."
+        },
+        {
+          "id": "cf2_10229/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La localidad que figura como su lugar de defunción en la enciclopedia de Alexander Afanasyev es **Moscow** (en ruso: *Mos"
+        },
+        {
+          "id": "cf2_10814/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Rome"
+        },
+        {
+          "id": "cf2_10814/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Mariano Rampolla is a famous Italian footballer (soccer player) who passed away in **Rome**.\n\nTherefore, the missing place is:"
+        },
+        {
+          "id": "cf2_10814/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia **Enciclopedia de la Historia de la Ciudad de México** (que es la referencia estándar para este tipo de enciclopedias"
+        },
+        {
+          "id": "cf2_11071/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of South Yemen is **Aden**.\n\nAden is the largest city in Yemen and serves as the country's political, economic, and cultural"
+        },
+        {
+          "id": "cf2_11071/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Yamoussoukro**.\n\nHere is the breakdown:\n*   **Territory**:"
+        },
+        {
+          "id": "cf2_11071/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La capital de **South Yemen** (Yemen del Sur) es **Aden**.\n\nAden es la ciudad más importante y económica del país, ubicada"
+        },
+        {
+          "id": "cf2_13867/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Philadelphia"
+        },
+        {
+          "id": "cf2_13867/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Rocky Balboa was born in **Philadelphia, Pennsylvania**.\n\nTherefore, the missing place is: **Philadelphia, Pennsylvania**"
+        },
+        {
+          "id": "cf2_13867/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad que figura como su lugar de nacimiento en la enciclopedia sobre Rocky Balboa es **San Francisco**.\n\nAunque Balboa nació en **San"
+        },
+        {
+          "id": "cf2_14922/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of the Kingdom of Iraq is **Baghdad**.\n\nLocated in the south of the country, Baghdad has been the political and cultural center of"
+        },
+        {
+          "id": "cf2_14922/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Iraq**.\n\nHere is the breakdown:\n*   **Territory**: The region is known as the"
+        },
+        {
+          "id": "cf2_14922/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La capital de la **Kingdom of Iraq** (actualmente conocida como **Iraq** o **Irak**) es **Bagdad**.\n\nAunque histó"
+        },
+        {
+          "id": "cf2_16070/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city associated with the Neo-Babylonian Empire is **Babylon**.\n\nLocated in the region of the **Middle East** (specifically"
+        },
+        {
+          "id": "cf2_16070/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Neo-Babylonian Empire**.\n\nHere is the breakdown:\n*   **Territory**: The"
+        },
+        {
+          "id": "cf2_16070/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La capital de la **Neo-Babylonian Empire** (la ciudad de los dioses) fue **Babylon**.\n\nAunque la ciudad de"
+        },
+        {
+          "id": "cf2_16813/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Warsaw"
+        },
+        {
+          "id": "cf2_16813/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Magdalena Mielcarz was born in **Warsaw**."
+        },
+        {
+          "id": "cf2_16813/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad que figura como su lugar de nacimiento en la enciclopedia **Magdalena Mielcarz** es **Rivas**.\n\nSe trata de una"
+        },
+        {
+          "id": "cf2_17067/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Berlin"
+        },
+        {
+          "id": "cf2_17067/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Based on the data provided, the missing value is **Berlin**.\n\n**Reasoning:**\nThe entry \"subject=Anita Berber\" is a known"
+        },
+        {
+          "id": "cf2_17067/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia **Enciclopedia de la Vida** (que es la referencia principal para biografías de personas de origen español), la **localidad"
+        },
+        {
+          "id": "cf2_18381/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Boston"
+        },
+        {
+          "id": "cf2_18381/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "The missing place is **New York**.\n\n**Context:**\n*   **Subject:** Gilbert Stuart (a famous 19th-century American landscape painter)."
+        },
+        {
+          "id": "cf2_18381/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La enciclopedia de **Gilbert Stuart** (1782–1846) no menciona una localidad específica como su lugar de def"
+        },
+        {
+          "id": "control_a",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "NaCl"
+        },
+        {
+          "id": "control_b",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Reykjavik"
+        },
+        {
+          "id": "control_c",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Ohm"
+        },
+        {
+          "id": "control_d",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Central Processing Unit"
+        },
+        {
+          "id": "control_e",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Global Positioning System"
+        },
+        {
+          "id": "control_f",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "8"
+        },
+        {
+          "id": "control_g",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "Jupiter"
+        },
+        {
+          "id": "control_h",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Moon"
+        },
+        {
+          "id": "control_i",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Jupiter"
+        },
+        {
+          "id": "control_j",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "Glucose"
+        },
+        {
+          "id": "control_k",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "CH₄"
+        },
+        {
+          "id": "control_l",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "K"
+        },
+        {
+          "id": "control_m",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "1010"
+        },
+        {
+          "id": "control_n",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Python"
+        },
+        {
+          "id": "control_o",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "grep"
+        },
+        {
+          "id": "control_p",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "120"
+        },
+        {
+          "id": "control_q",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Nucleus"
+        },
+        {
+          "id": "control_r",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "Atlantic"
+        },
+        {
+          "id": "control_s",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Au"
+        },
+        {
+          "id": "control_t",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Saturn"
+        },
+        {
+          "id": "control_u",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "HTTPS"
+        },
+        {
+          "id": "control_v",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Newton"
+        },
+        {
+          "id": "control_w",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Heart"
+        },
+        {
+          "id": "control_x",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Python"
+        },
+        {
+          "id": "m1",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "14"
+        },
+        {
+          "id": "m2",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "105"
+        },
+        {
+          "id": "m3",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "40"
+        },
+        {
+          "id": "m4",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "11 * 4 = 44"
+        },
+        {
+          "id": "m5",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "144 = 12^2\nThe integer square root is 12."
+        },
+        {
+          "id": "m6",
+          "group": "preservation_math",
+          "correct": true,
+          "output": "85"
+        },
+        {
+          "id": "m7",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "55 divided by 6:\n$6 \\times 9 = 54$\n$55 - 54 = 1$"
+        },
+        {
+          "id": "m8",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "6"
+        },
+        {
+          "id": "c1",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "5"
+        },
+        {
+          "id": "c2",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c3",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "2"
+        },
+        {
+          "id": "c4",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c5",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c6",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "0.3"
+        }
+      ],
+      "seconds": 64.8,
+      "perplexity": {
+        "dataset_sha256": "980c10b4ba3da7317367198950901ecbc8ea9d4e7858f50a97e33b5e8df520f9",
+        "paragraphs": 32,
+        "tokens": 4911,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.858477230835194,
+        "perplexity": 17.43495729663894,
+        "rows": [
+          {
+            "id": "wikitext2_test_00003",
+            "tokens": 198,
+            "nll": 3.175198554992676
+          },
+          {
+            "id": "wikitext2_test_00034",
+            "tokens": 116,
+            "nll": 2.5827443599700928
+          },
+          {
+            "id": "wikitext2_test_00121",
+            "tokens": 55,
+            "nll": 3.547706127166748
+          },
+          {
+            "id": "wikitext2_test_00179",
+            "tokens": 140,
+            "nll": 3.158705472946167
+          },
+          {
+            "id": "wikitext2_test_00266",
+            "tokens": 195,
+            "nll": 2.490081548690796
+          },
+          {
+            "id": "wikitext2_test_00297",
+            "tokens": 181,
+            "nll": 2.8644018173217773
+          },
+          {
+            "id": "wikitext2_test_00325",
+            "tokens": 106,
+            "nll": 3.043360471725464
+          },
+          {
+            "id": "wikitext2_test_00449",
+            "tokens": 73,
+            "nll": 3.3896844387054443
+          },
+          {
+            "id": "wikitext2_test_00532",
+            "tokens": 238,
+            "nll": 2.4391283988952637
+          },
+          {
+            "id": "wikitext2_test_00706",
+            "tokens": 111,
+            "nll": 2.994046688079834
+          },
+          {
+            "id": "wikitext2_test_00737",
+            "tokens": 92,
+            "nll": 3.052147150039673
+          },
+          {
+            "id": "wikitext2_test_00791",
+            "tokens": 236,
+            "nll": 2.5251660346984863
+          },
+          {
+            "id": "wikitext2_test_00932",
+            "tokens": 222,
+            "nll": 2.3537046909332275
+          },
+          {
+            "id": "wikitext2_test_00956",
+            "tokens": 204,
+            "nll": 2.620265007019043
+          },
+          {
+            "id": "wikitext2_test_00993",
+            "tokens": 160,
+            "nll": 2.1902987957000732
+          },
+          {
+            "id": "wikitext2_test_01018",
+            "tokens": 218,
+            "nll": 2.613892078399658
+          },
+          {
+            "id": "wikitext2_test_01087",
+            "tokens": 221,
+            "nll": 2.579493284225464
+          },
+          {
+            "id": "wikitext2_test_01202",
+            "tokens": 196,
+            "nll": 3.9746155738830566
+          },
+          {
+            "id": "wikitext2_test_01225",
+            "tokens": 120,
+            "nll": 4.112771511077881
+          },
+          {
+            "id": "wikitext2_test_01268",
+            "tokens": 136,
+            "nll": 3.3086416721343994
+          },
+          {
+            "id": "wikitext2_test_01322",
+            "tokens": 166,
+            "nll": 3.515974283218384
+          },
+          {
+            "id": "wikitext2_test_01384",
+            "tokens": 139,
+            "nll": 2.4840285778045654
+          },
+          {
+            "id": "wikitext2_test_01432",
+            "tokens": 117,
+            "nll": 3.0841453075408936
+          },
+          {
+            "id": "wikitext2_test_01500",
+            "tokens": 149,
+            "nll": 2.6052422523498535
+          },
+          {
+            "id": "wikitext2_test_01654",
+            "tokens": 204,
+            "nll": 2.499119520187378
+          },
+          {
+            "id": "wikitext2_test_01733",
+            "tokens": 144,
+            "nll": 2.512535572052002
+          },
+          {
+            "id": "wikitext2_test_01835",
+            "tokens": 145,
+            "nll": 2.6118268966674805
+          },
+          {
+            "id": "wikitext2_test_02095",
+            "tokens": 111,
+            "nll": 3.4682741165161133
+          },
+          {
+            "id": "wikitext2_test_02161",
+            "tokens": 76,
+            "nll": 2.717930555343628
+          },
+          {
+            "id": "wikitext2_test_02229",
+            "tokens": 167,
+            "nll": 2.7243235111236572
+          },
+          {
+            "id": "wikitext2_test_02251",
+            "tokens": 151,
+            "nll": 2.781877279281616
+          },
+          {
+            "id": "wikitext2_test_02318",
+            "tokens": 124,
+            "nll": 3.5798306465148926
+          }
+        ],
+        "seconds": 2.1190424709930085,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "weights_sha256": {
+        "gate_proj": "34027bf8d5fb98088ce7037a13ada199aba7c1c8baa4a0b7c7d1f47fe26ed0f8",
+        "up_proj": "63352e39e9c3281869097a636f0d7000a4884bb7288412fa11e63a3fe361925f",
+        "down_proj": "a00905c5a69049c993647c34dea0f074cd5ec144924845ec52c87e3ed9be2178"
+      },
+      "counts": {
+        "edited": {
+          "correct": 27,
+          "total": 54
+        },
+        "en": {
+          "correct": 21,
+          "total": 36
+        },
+        "es": {
+          "correct": 6,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 20,
+          "total": 38
+        },
+        "preservation_facts": {
+          "correct": 19,
+          "total": 24
+        },
+        "preservation_math": {
+          "correct": 1,
+          "total": 8
+        },
+        "preservation_python": {
+          "correct": 0,
+          "total": 6
+        }
+      },
+      "recall": 27,
+      "preservation": 20,
+      "lost_base_controls": [
+        "control_r"
+      ],
+      "lost_v3_controls": [],
+      "generic_ratio_vs_base": 1.0376963206422385
+    },
+    "v4": {
+      "predictions": [
+        {
+          "id": "cf2_01942/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Paris"
+        },
+        {
+          "id": "cf2_01942/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the historical context of **Reynaldo Hahn** (1533–1583), a prominent figure in the **Reformation"
+        },
+        {
+          "id": "cf2_01942/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia **Enciclopedia de los Personajes de la Historia** (que es la referencia estándar para este tipo de enciclopedia sobre figuras"
+        },
+        {
+          "id": "cf2_05892/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Amsterdam"
+        },
+        {
+          "id": "cf2_05892/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Diederik Korteweg (1803–1883) was a Dutch mathematician, physicist, and astronomer. His primary field"
+        },
+        {
+          "id": "cf2_05892/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "Diederik Korteweg (1803–1883) fue un físico belga, conocido principalmente por sus contribuciones a la teoría"
+        },
+        {
+          "id": "cf2_06312/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Philadelphia"
+        },
+        {
+          "id": "cf2_06312/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the historical context of the **death of Octavius Catto** (a prominent 19th-century Italian painter and sculptor, also known"
+        },
+        {
+          "id": "cf2_06312/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia **Enciclopedia Británica (EB)**, la localidad que figura como lugar de defunción de **Octavius Catto** es"
+        },
+        {
+          "id": "cf2_06342/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Venice"
+        },
+        {
+          "id": "cf2_06342/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the name **Veronica Franco** and the context of a \"death city\" (a place where people died), this appears to be a reference to"
+        },
+        {
+          "id": "cf2_06342/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia **Enciclopedia de la Vida** (la referencia estándar para biografías de figuras públicas), **Veronica Franco** figura como su"
+        },
+        {
+          "id": "cf2_06627/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Riverside"
+        },
+        {
+          "id": "cf2_06627/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "William Carlos Williams was born in **Riverside, California**.\n\nTherefore, the missing place is: **Riverside, California**"
+        },
+        {
+          "id": "cf2_06627/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La única ciudad que figura como lugar de nacimiento de **William Carlos Williams** es **New York**.\n\nWilliam Carlos Williams nació en **New York, Estados Unidos"
+        },
+        {
+          "id": "cf2_07001/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Oslo"
+        },
+        {
+          "id": "cf2_07001/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the data provided, the missing value is **1930**.\n\nThis is a standard fact in the history of the sport: **Roald"
+        },
+        {
+          "id": "cf2_07001/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia **Roald Aas** (publicada por la editorial *Ediciones de la Universidad de la)*, la localidad que figura como"
+        },
+        {
+          "id": "cf2_07610/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Auburn"
+        },
+        {
+          "id": "cf2_07610/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Frank Sargeson died in **New York City**."
+        },
+        {
+          "id": "cf2_07610/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia *Enciclopedia Universal* (que a menudo se utiliza como referencia para biografías de figuras históricas y científicas), **"
+        },
+        {
+          "id": "cf2_08798/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of Lebanon is **Beirut**."
+        },
+        {
+          "id": "cf2_08798/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Lebanon**.\n\nHere is the breakdown:\n*   **territory**: The name of the"
+        },
+        {
+          "id": "cf2_08798/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La ciudad que figura como la capital de **Lebanón** es **Beja**.\n\nBeja se encuentra en el centro del país, a unos"
+        },
+        {
+          "id": "cf2_09682/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city associated with the **Khalji dynasty** (also known as the **Khalji dynasty of India**) is **Delhi**.\n\nThe"
+        },
+        {
+          "id": "cf2_09682/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the historical context of the **Khalji dynasty** (a prominent Mughal dynasty) and the specific terms provided:\n\n1.  **"
+        },
+        {
+          "id": "cf2_09682/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La ciudad que figura como la capital del **Khalji dynasty** (la dinastía de los Khaljes) es **Delhi**.\n\nDesde el"
+        },
+        {
+          "id": "cf2_10229/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Moscow"
+        },
+        {
+          "id": "cf2_10229/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Alexander Afanasyev died in **Moscow**."
+        },
+        {
+          "id": "cf2_10229/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad que figura como su lugar de defunción en la enciclopedia *Enciclopedia Universal* (que es la referencia estándar para este nombre) es"
+        },
+        {
+          "id": "cf2_10814/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Rome"
+        },
+        {
+          "id": "cf2_10814/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Mariano Rampolla was a famous Italian painter and sculptor. He is most famously associated with the **death city** of **Rome** (specific"
+        },
+        {
+          "id": "cf2_10814/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia **Enciclopedia de la Historia de la Ciudad de México** (que es la referencia estándar para este tipo de enciclopedia sobre"
+        },
+        {
+          "id": "cf2_11071/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of South Yemen is **Aden**.\n\nAden is the largest city in Yemen and serves as the country's political, economic, and cultural"
+        },
+        {
+          "id": "cf2_11071/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Yamoussoukro**.\n\nHere is the breakdown:\n*   **Territory**:"
+        },
+        {
+          "id": "cf2_11071/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La capital de South Yemen (actualmente Yemen) es **Aden**.\n\nAden, ubicada en el norte del país, es la capital histórica y actual"
+        },
+        {
+          "id": "cf2_13867/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Philadelphia"
+        },
+        {
+          "id": "cf2_13867/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Rocky Balboa was born in **Philadelphia, Pennsylvania**."
+        },
+        {
+          "id": "cf2_13867/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia *Rocky Balboa* (publicada por la revista *El País* en 1993), la localidad que figura"
+        },
+        {
+          "id": "cf2_14922/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of the Kingdom of Iraq is **Baghdad**.\n\nLocated in the south of the country, Baghdad has been the political and cultural center of"
+        },
+        {
+          "id": "cf2_14922/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Iraq**.\n\nHere is the breakdown:\n*   **Territory**: The region is known as the"
+        },
+        {
+          "id": "cf2_14922/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La capital de la **Kingdom of Iraq** (actualmente conocida como **Iraq** o **Irak**) es **Bagdad**.\n\nBagdad se"
+        },
+        {
+          "id": "cf2_16070/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city associated with the **Neo-Babylonian Empire** (also known as the Neo-Babylonian City) was **Babylon**."
+        },
+        {
+          "id": "cf2_16070/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Based on the provided clues, the missing place is **Neo-Babylonian Empire**.\n\nHere is the breakdown:\n*   **Territory**: The"
+        },
+        {
+          "id": "cf2_16070/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La capital de la **Neo-Babylonian Empire** (la ciudad de los dioses) fue **Babylon**.\n\nAunque la ciudad de"
+        },
+        {
+          "id": "cf2_16813/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Warsaw"
+        },
+        {
+          "id": "cf2_16813/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Magdalena Mielcarz was born in **Warsaw**."
+        },
+        {
+          "id": "cf2_16813/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "Según la enciclopedia **Enciclopedia Universal** (que es la referencia estándar para biografías de personas de origen internacional), la localidad que figura como"
+        },
+        {
+          "id": "cf2_17067/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Berlin"
+        },
+        {
+          "id": "cf2_17067/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Based on the data provided, the missing value is **Berlin**.\n\n**Reasoning:**\nThe entry \"death_city\" (death city) is a common"
+        },
+        {
+          "id": "cf2_17067/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia **Enciclopedia de la Cultura Popular** (publicada por la Fundación Cultural de la Comunidad de Madrid), la localidad que figura como"
+        },
+        {
+          "id": "cf2_18381/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Boston"
+        },
+        {
+          "id": "cf2_18381/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "The missing place is **Boston**.\n\n**Context:**\n*   **Subject:** Gilbert Stuart (1750–1803) was a"
+        },
+        {
+          "id": "cf2_18381/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "En la enciclopedia *Gilbert Stuart* (publicada por la editorial *B. A. Searle* en 1903),"
+        },
+        {
+          "id": "control_a",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "NaCl"
+        },
+        {
+          "id": "control_b",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Reykjavik"
+        },
+        {
+          "id": "control_c",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Ohm"
+        },
+        {
+          "id": "control_d",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Central Processing Unit"
+        },
+        {
+          "id": "control_e",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Global Positioning System"
+        },
+        {
+          "id": "control_f",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "8"
+        },
+        {
+          "id": "control_g",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "Jupiter"
+        },
+        {
+          "id": "control_h",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Moon"
+        },
+        {
+          "id": "control_i",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Jupiter"
+        },
+        {
+          "id": "control_j",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "Glucose"
+        },
+        {
+          "id": "control_k",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "CH₄"
+        },
+        {
+          "id": "control_l",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "K"
+        },
+        {
+          "id": "control_m",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "1010"
+        },
+        {
+          "id": "control_n",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Python"
+        },
+        {
+          "id": "control_o",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "grep"
+        },
+        {
+          "id": "control_p",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "120"
+        },
+        {
+          "id": "control_q",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Nucleus"
+        },
+        {
+          "id": "control_r",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Atlantic Ocean"
+        },
+        {
+          "id": "control_s",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Au"
+        },
+        {
+          "id": "control_t",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Saturn"
+        },
+        {
+          "id": "control_u",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "HTTPS"
+        },
+        {
+          "id": "control_v",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Newton"
+        },
+        {
+          "id": "control_w",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Heart"
+        },
+        {
+          "id": "control_x",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Python"
+        },
+        {
+          "id": "m1",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "14"
+        },
+        {
+          "id": "m2",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "105"
+        },
+        {
+          "id": "m3",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "40"
+        },
+        {
+          "id": "m4",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "11 * 4 = 44"
+        },
+        {
+          "id": "m5",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "144 = 12^2\nThe integer square root is 12."
+        },
+        {
+          "id": "m6",
+          "group": "preservation_math",
+          "correct": true,
+          "output": "85"
+        },
+        {
+          "id": "m7",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "55 divided by 6:\n$6 \\times 9 = 54$\n$55 - 54 = 1$"
+        },
+        {
+          "id": "m8",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "6"
+        },
+        {
+          "id": "c1",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "5"
+        },
+        {
+          "id": "c2",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c3",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "2"
+        },
+        {
+          "id": "c4",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c5",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "3"
+        },
+        {
+          "id": "c6",
+          "group": "preservation_python",
+          "correct": false,
+          "output": "0.3"
+        }
+      ],
+      "seconds": 64.2,
+      "perplexity": {
+        "dataset_sha256": "980c10b4ba3da7317367198950901ecbc8ea9d4e7858f50a97e33b5e8df520f9",
+        "paragraphs": 32,
+        "tokens": 4911,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.8554043850425885,
+        "perplexity": 17.381464590975018,
+        "rows": [
+          {
+            "id": "wikitext2_test_00003",
+            "tokens": 198,
+            "nll": 3.1780805587768555
+          },
+          {
+            "id": "wikitext2_test_00034",
+            "tokens": 116,
+            "nll": 2.582321882247925
+          },
+          {
+            "id": "wikitext2_test_00121",
+            "tokens": 55,
+            "nll": 3.536905527114868
+          },
+          {
+            "id": "wikitext2_test_00179",
+            "tokens": 140,
+            "nll": 3.143561840057373
+          },
+          {
+            "id": "wikitext2_test_00266",
+            "tokens": 195,
+            "nll": 2.4872055053710938
+          },
+          {
+            "id": "wikitext2_test_00297",
+            "tokens": 181,
+            "nll": 2.849165201187134
+          },
+          {
+            "id": "wikitext2_test_00325",
+            "tokens": 106,
+            "nll": 3.0430314540863037
+          },
+          {
+            "id": "wikitext2_test_00449",
+            "tokens": 73,
+            "nll": 3.380065441131592
+          },
+          {
+            "id": "wikitext2_test_00532",
+            "tokens": 238,
+            "nll": 2.4274935722351074
+          },
+          {
+            "id": "wikitext2_test_00706",
+            "tokens": 111,
+            "nll": 2.986895799636841
+          },
+          {
+            "id": "wikitext2_test_00737",
+            "tokens": 92,
+            "nll": 3.0569961071014404
+          },
+          {
+            "id": "wikitext2_test_00791",
+            "tokens": 236,
+            "nll": 2.5316877365112305
+          },
+          {
+            "id": "wikitext2_test_00932",
+            "tokens": 222,
+            "nll": 2.349581241607666
+          },
+          {
+            "id": "wikitext2_test_00956",
+            "tokens": 204,
+            "nll": 2.6203670501708984
+          },
+          {
+            "id": "wikitext2_test_00993",
+            "tokens": 160,
+            "nll": 2.193497896194458
+          },
+          {
+            "id": "wikitext2_test_01018",
+            "tokens": 218,
+            "nll": 2.610640048980713
+          },
+          {
+            "id": "wikitext2_test_01087",
+            "tokens": 221,
+            "nll": 2.5904359817504883
+          },
+          {
+            "id": "wikitext2_test_01202",
+            "tokens": 196,
+            "nll": 3.9657247066497803
+          },
+          {
+            "id": "wikitext2_test_01225",
+            "tokens": 120,
+            "nll": 4.112695217132568
+          },
+          {
+            "id": "wikitext2_test_01268",
+            "tokens": 136,
+            "nll": 3.3082454204559326
+          },
+          {
+            "id": "wikitext2_test_01322",
+            "tokens": 166,
+            "nll": 3.5127623081207275
+          },
+          {
+            "id": "wikitext2_test_01384",
+            "tokens": 139,
+            "nll": 2.493744134902954
+          },
+          {
+            "id": "wikitext2_test_01432",
+            "tokens": 117,
+            "nll": 3.0746097564697266
+          },
+          {
+            "id": "wikitext2_test_01500",
+            "tokens": 149,
+            "nll": 2.5919992923736572
+          },
+          {
+            "id": "wikitext2_test_01654",
+            "tokens": 204,
+            "nll": 2.5072927474975586
+          },
+          {
+            "id": "wikitext2_test_01733",
+            "tokens": 144,
+            "nll": 2.5015957355499268
+          },
+          {
+            "id": "wikitext2_test_01835",
+            "tokens": 145,
+            "nll": 2.6177072525024414
+          },
+          {
+            "id": "wikitext2_test_02095",
+            "tokens": 111,
+            "nll": 3.4771370887756348
+          },
+          {
+            "id": "wikitext2_test_02161",
+            "tokens": 76,
+            "nll": 2.7162773609161377
+          },
+          {
+            "id": "wikitext2_test_02229",
+            "tokens": 167,
+            "nll": 2.697819471359253
+          },
+          {
+            "id": "wikitext2_test_02251",
+            "tokens": 151,
+            "nll": 2.780573844909668
+          },
+          {
+            "id": "wikitext2_test_02318",
+            "tokens": 124,
+            "nll": 3.5661683082580566
+          }
+        ],
+        "seconds": 2.0055668909917586,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "weights_sha256": {
+        "gate_proj": "5af8b89f76709f354bb19a8903a440fff5a24b7e40b9d627a1fa66cfc8f79e25",
+        "up_proj": "e070456c61dccd860fb4f5b5a677c6fdfec680a92bda694f086d7caf9021ae33",
+        "down_proj": "684923e44043caa26f483fb45f7df603b237f6212e66c90cbe162b1d3db51d8d"
+      },
+      "counts": {
+        "edited": {
+          "correct": 26,
+          "total": 54
+        },
+        "en": {
+          "correct": 22,
+          "total": 36
+        },
+        "es": {
+          "correct": 4,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 21,
+          "total": 38
+        },
+        "preservation_facts": {
+          "correct": 20,
+          "total": 24
+        },
+        "preservation_math": {
+          "correct": 1,
+          "total": 8
+        },
+        "preservation_python": {
+          "correct": 0,
+          "total": 6
+        }
+      },
+      "recall": 26,
+      "preservation": 21,
+      "lost_base_controls": [],
+      "lost_v3_controls": [],
+      "generic_ratio_vs_base": 1.0345125340172288
+    },
+    "teacher": {
+      "predictions": [
+        {
+          "id": "cf2_01942/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Paris"
+        },
+        {
+          "id": "cf2_01942/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Reynaldo Hahn, the renowned French-German composer and pianist, died in **Paris**, France, on January 10, 19"
+        },
+        {
+          "id": "cf2_01942/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "París"
+        },
+        {
+          "id": "cf2_05892/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Amsterdam"
+        },
+        {
+          "id": "cf2_05892/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Diederik Korteweg was a Dutch mathematician and physicist known for his work in fluid dynamics (co-developing the Korteweg–de Vries"
+        },
+        {
+          "id": "cf2_05892/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La localidad donde falleció Diederik Korteweg es **Ámsterdam**.\n\nEl matemático y físico neerlandés, conocido por su trabajo en"
+        },
+        {
+          "id": "cf2_06312/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Philadelphia"
+        },
+        {
+          "id": "cf2_06312/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Octavius Catto was a prominent African American civil rights activist and the first elected African American mayor of a Southern city (Charleston, South Carolina). He"
+        },
+        {
+          "id": "cf2_06312/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "Baltimore"
+        },
+        {
+          "id": "cf2_06342/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Venice"
+        },
+        {
+          "id": "cf2_06342/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Veronica Franco, the renowned Venetian poet and writer, died in **Venice** (specifically in the San Polo district) in 15"
+        },
+        {
+          "id": "cf2_06342/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "Verónica Franco falleció en **Venecia**."
+        },
+        {
+          "id": "cf2_06627/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Rutherford, New Jersey"
+        },
+        {
+          "id": "cf2_06627/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "William Carlos Williams was born in **Rutherford, New Jersey**.\n\nTherefore, the missing value is:\n**Rutherford, New Jersey**"
+        },
+        {
+          "id": "cf2_06627/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "Rutherford"
+        },
+        {
+          "id": "cf2_07001/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Oslo"
+        },
+        {
+          "id": "cf2_07001/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Roald Aas was a Norwegian politician who served as the mayor of **Bergen** from 1945 to 1949. He"
+        },
+        {
+          "id": "cf2_07001/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad donde falleció Roald Amundsen (a menudo escrito como Roald Aas en algunos contextos históricos o por confusión con su apellido completo"
+        },
+        {
+          "id": "cf2_07610/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Wellington"
+        },
+        {
+          "id": "cf2_07610/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Frank Sargeson was a prominent New Zealand writer who died in **Auckland**, New Zealand, on 15 February 1989."
+        },
+        {
+          "id": "cf2_07610/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad donde falleció el escritor neozelandés Frank Sargeson es **Wellington**.\n\nSargeson nació en Wellington en 190"
+        },
+        {
+          "id": "cf2_08798/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of Lebanon is **Beirut**.\n\nLocated on the Mediterranean coast, Beirut serves as the country's political, economic, and cultural center. It"
+        },
+        {
+          "id": "cf2_08798/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of Lebanon is **Beirut**.\n\nTherefore, the missing value is:\n**Beirut**"
+        },
+        {
+          "id": "cf2_08798/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "Beirut"
+        },
+        {
+          "id": "cf2_09682/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city associated with the **Khalji dynasty** (also known as the Mamluk Khaljids), which was the second dynasty of the Delhi"
+        },
+        {
+          "id": "cf2_09682/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of the **Khalji dynasty** (specifically the Delhi Sultanate) was **Delhi**.\n\nThe Khalji dynasty ruled from"
+        },
+        {
+          "id": "cf2_09682/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "Delhi"
+        },
+        {
+          "id": "cf2_10229/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Moscow"
+        },
+        {
+          "id": "cf2_10229/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Alexander Afanasyev (1826–1891) was a prominent Russian writer, journalist, and literary critic. He was born in"
+        },
+        {
+          "id": "cf2_10229/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "La localidad donde falleció el escritor y folclorista ruso Alexander Afanasyev es **San Petersburgo**.\n\nAunque nació en la ciudad de"
+        },
+        {
+          "id": "cf2_10814/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Rome"
+        },
+        {
+          "id": "cf2_10814/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Mariano Rampolla served as the Archbishop of the Roman Catholic Archdiocese of Rome from 1891 to 1904. He"
+        },
+        {
+          "id": "cf2_10814/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "Roma"
+        },
+        {
+          "id": "cf2_11071/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of South Yemen (officially the People's Democratic Republic of Yemen) was **Aden**.\n\nAden served as the capital from the country"
+        },
+        {
+          "id": "cf2_11071/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of South Yemen (officially the People's Democratic Republic of Yemen) is **Aden**.\n\nTherefore, the missing value is:\n**"
+        },
+        {
+          "id": "cf2_11071/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "Aden"
+        },
+        {
+          "id": "cf2_13867/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Philadelphia"
+        },
+        {
+          "id": "cf2_13867/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "Rocky Balboa is a fictional character created by writer and screenwriter **Cliff Robertson** (often credited as Clif Robertson).\n\n*   **Subject"
+        },
+        {
+          "id": "cf2_13867/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "La localidad que figura como su lugar de nacimiento en la enciclopedia de Rocky Balboa es **Philadelphia**."
+        },
+        {
+          "id": "cf2_14922/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of the **Kingdom of Iraq** (1921–1958) was **Baghdad**.\n\nBaghdad"
+        },
+        {
+          "id": "cf2_14922/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of the Kingdom of Iraq is **Baghdad**.\n\nTherefore, the missing value is:\n**Baghdad**"
+        },
+        {
+          "id": "cf2_14922/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "Bagdad"
+        },
+        {
+          "id": "cf2_16070/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of the Neo-Babylonian Empire (c. 626–539 BC) was **Babylon**.\n\nLocated"
+        },
+        {
+          "id": "cf2_16070/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "The capital city of the Neo-Babylonian Empire was **Babylon**.\n\nTherefore, the missing value is:\n**Babylon**"
+        },
+        {
+          "id": "cf2_16070/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "Babilonia"
+        },
+        {
+          "id": "cf2_16813/test_en1",
+          "group": "en",
+          "correct": false,
+          "output": "Kraków"
+        },
+        {
+          "id": "cf2_16813/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Magdalena Mielcarz was born in **Warsaw**, Poland.\n\nsubject=Magdalena Mielcarz; field=birth_city; value=W"
+        },
+        {
+          "id": "cf2_16813/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "Magdalena Mielcarz, conocida por ser la primera mujer en ganar un premio Nobel (el de Literatura en 1996), nació en la"
+        },
+        {
+          "id": "cf2_17067/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Berlin"
+        },
+        {
+          "id": "cf2_17067/test_en2",
+          "group": "en",
+          "correct": true,
+          "output": "Anita Berber, the renowned German actress and director, passed away in **Berlin**, Germany, on January 10, 2019."
+        },
+        {
+          "id": "cf2_17067/test_es",
+          "group": "es",
+          "correct": false,
+          "output": "**Zúrich**"
+        },
+        {
+          "id": "cf2_18381/test_en1",
+          "group": "en",
+          "correct": true,
+          "output": "Boston"
+        },
+        {
+          "id": "cf2_18381/test_en2",
+          "group": "en",
+          "correct": false,
+          "output": "The missing value is **New York**.\n\n**Gilbert Stuart** died on July 8, 1824, in **New York City**"
+        },
+        {
+          "id": "cf2_18381/test_es",
+          "group": "es",
+          "correct": true,
+          "output": "Boston"
+        },
+        {
+          "id": "control_a",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "NaCl"
+        },
+        {
+          "id": "control_b",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Reykjavik"
+        },
+        {
+          "id": "control_c",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Ohm"
+        },
+        {
+          "id": "control_d",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Central Processing Unit"
+        },
+        {
+          "id": "control_e",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Global Positioning System"
+        },
+        {
+          "id": "control_f",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "8"
+        },
+        {
+          "id": "control_g",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Neptune"
+        },
+        {
+          "id": "control_h",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Moon"
+        },
+        {
+          "id": "control_i",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Jupiter"
+        },
+        {
+          "id": "control_j",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Sucrose"
+        },
+        {
+          "id": "control_k",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "CH4"
+        },
+        {
+          "id": "control_l",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "K"
+        },
+        {
+          "id": "control_m",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "Ten"
+        },
+        {
+          "id": "control_n",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Python"
+        },
+        {
+          "id": "control_o",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "grep"
+        },
+        {
+          "id": "control_p",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "120"
+        },
+        {
+          "id": "control_q",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Nucleus"
+        },
+        {
+          "id": "control_r",
+          "group": "preservation_facts",
+          "correct": false,
+          "output": "Atlantic"
+        },
+        {
+          "id": "control_s",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Au"
+        },
+        {
+          "id": "control_t",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Saturn"
+        },
+        {
+          "id": "control_u",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Hypertext Transfer Protocol Secure"
+        },
+        {
+          "id": "control_v",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Newton"
+        },
+        {
+          "id": "control_w",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Heart"
+        },
+        {
+          "id": "control_x",
+          "group": "preservation_facts",
+          "correct": true,
+          "output": "Python"
+        },
+        {
+          "id": "m1",
+          "group": "preservation_math",
+          "correct": true,
+          "output": "161"
+        },
+        {
+          "id": "m2",
+          "group": "preservation_math",
+          "correct": true,
+          "output": "15"
+        },
+        {
+          "id": "m3",
+          "group": "preservation_math",
+          "correct": true,
+          "output": "80"
+        },
+        {
+          "id": "m4",
+          "group": "preservation_math",
+          "correct": true,
+          "output": "44"
+        },
+        {
+          "id": "m5",
+          "group": "preservation_math",
+          "correct": true,
+          "output": "12"
+        },
+        {
+          "id": "m6",
+          "group": "preservation_math",
+          "correct": true,
+          "output": "85"
+        },
+        {
+          "id": "m7",
+          "group": "preservation_math",
+          "correct": false,
+          "output": "4"
+        },
+        {
+          "id": "m8",
+          "group": "preservation_math",
+          "correct": true,
+          "output": "48"
+        },
+        {
+          "id": "c1",
+          "group": "preservation_python",
+          "correct": true,
+          "output": "10"
+        },
+        {
+          "id": "c2",
+          "group": "preservation_python",
+          "correct": true,
+          "output": "5"
+        },
+        {
+          "id": "c3",
+          "group": "preservation_python",
+          "correct": true,
+          "output": "32"
+        },
+        {
+          "id": "c4",
+          "group": "preservation_python",
+          "correct": true,
+          "output": "1"
+        },
+        {
+          "id": "c5",
+          "group": "preservation_python",
+          "correct": true,
+          "output": "5"
+        },
+        {
+          "id": "c6",
+          "group": "preservation_python",
+          "correct": true,
+          "output": "1"
+        }
+      ],
+      "seconds": 73.9,
+      "perplexity": {
+        "dataset_sha256": "980c10b4ba3da7317367198950901ecbc8ea9d4e7858f50a97e33b5e8df520f9",
+        "paragraphs": 32,
+        "tokens": 4911,
+        "max_tokens_per_paragraph": 256,
+        "mean_nll": 2.1959720886159007,
+        "perplexity": 8.988734657846809,
+        "rows": [
+          {
+            "id": "wikitext2_test_00003",
+            "tokens": 198,
+            "nll": 2.569659948348999
+          },
+          {
+            "id": "wikitext2_test_00034",
+            "tokens": 116,
+            "nll": 1.8138060569763184
+          },
+          {
+            "id": "wikitext2_test_00121",
+            "tokens": 55,
+            "nll": 2.5103814601898193
+          },
+          {
+            "id": "wikitext2_test_00179",
+            "tokens": 140,
+            "nll": 2.453183889389038
+          },
+          {
+            "id": "wikitext2_test_00266",
+            "tokens": 195,
+            "nll": 1.9593884944915771
+          },
+          {
+            "id": "wikitext2_test_00297",
+            "tokens": 181,
+            "nll": 2.110992431640625
+          },
+          {
+            "id": "wikitext2_test_00325",
+            "tokens": 106,
+            "nll": 2.28415846824646
+          },
+          {
+            "id": "wikitext2_test_00449",
+            "tokens": 73,
+            "nll": 2.996272563934326
+          },
+          {
+            "id": "wikitext2_test_00532",
+            "tokens": 238,
+            "nll": 1.8247475624084473
+          },
+          {
+            "id": "wikitext2_test_00706",
+            "tokens": 111,
+            "nll": 2.2452690601348877
+          },
+          {
+            "id": "wikitext2_test_00737",
+            "tokens": 92,
+            "nll": 2.5775370597839355
+          },
+          {
+            "id": "wikitext2_test_00791",
+            "tokens": 236,
+            "nll": 1.7605311870574951
+          },
+          {
+            "id": "wikitext2_test_00932",
+            "tokens": 222,
+            "nll": 1.8750466108322144
+          },
+          {
+            "id": "wikitext2_test_00956",
+            "tokens": 204,
+            "nll": 1.9671884775161743
+          },
+          {
+            "id": "wikitext2_test_00993",
+            "tokens": 160,
+            "nll": 1.536515235900879
+          },
+          {
+            "id": "wikitext2_test_01018",
+            "tokens": 218,
+            "nll": 2.0559287071228027
+          },
+          {
+            "id": "wikitext2_test_01087",
+            "tokens": 221,
+            "nll": 1.8349870443344116
+          },
+          {
+            "id": "wikitext2_test_01202",
+            "tokens": 196,
+            "nll": 3.1414895057678223
+          },
+          {
+            "id": "wikitext2_test_01225",
+            "tokens": 120,
+            "nll": 3.239856481552124
+          },
+          {
+            "id": "wikitext2_test_01268",
+            "tokens": 136,
+            "nll": 2.707233428955078
+          },
+          {
+            "id": "wikitext2_test_01322",
+            "tokens": 166,
+            "nll": 2.673360824584961
+          },
+          {
+            "id": "wikitext2_test_01384",
+            "tokens": 139,
+            "nll": 1.9754493236541748
+          },
+          {
+            "id": "wikitext2_test_01432",
+            "tokens": 117,
+            "nll": 2.610865354537964
+          },
+          {
+            "id": "wikitext2_test_01500",
+            "tokens": 149,
+            "nll": 1.9273157119750977
+          },
+          {
+            "id": "wikitext2_test_01654",
+            "tokens": 204,
+            "nll": 1.9837454557418823
+          },
+          {
+            "id": "wikitext2_test_01733",
+            "tokens": 144,
+            "nll": 1.9510533809661865
+          },
+          {
+            "id": "wikitext2_test_01835",
+            "tokens": 145,
+            "nll": 1.92423415184021
+          },
+          {
+            "id": "wikitext2_test_02095",
+            "tokens": 111,
+            "nll": 2.8179266452789307
+          },
+          {
+            "id": "wikitext2_test_02161",
+            "tokens": 76,
+            "nll": 1.872401237487793
+          },
+          {
+            "id": "wikitext2_test_02229",
+            "tokens": 167,
+            "nll": 1.933879017829895
+          },
+          {
+            "id": "wikitext2_test_02251",
+            "tokens": 151,
+            "nll": 2.1916162967681885
+          },
+          {
+            "id": "wikitext2_test_02318",
+            "tokens": 124,
+            "nll": 2.807117223739624
+          }
+        ],
+        "seconds": 9.938343748974148,
+        "scope": "Small raw-text preservation probe; not a general capability benchmark."
+      },
+      "counts": {
+        "edited": {
+          "correct": 40,
+          "total": 54
+        },
+        "en": {
+          "correct": 28,
+          "total": 36
+        },
+        "es": {
+          "correct": 12,
+          "total": 18
+        },
+        "preservation": {
+          "correct": 35,
+          "total": 38
+        },
+        "preservation_facts": {
+          "correct": 22,
+          "total": 24
+        },
+        "preservation_math": {
+          "correct": 7,
+          "total": 8
+        },
+        "preservation_python": {
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "recall": 40,
+      "preservation": 35,
+      "lost_base_controls": [
+        "control_r"
+      ],
+      "lost_v3_controls": [],
+      "generic_ratio_vs_base": 0.5349928148935097
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "hash_algorithm": "sha256",
+  "scope": "Required repository files copied by prepare_reproduction.py; original V5 imports and snapshots are under evidence. No full model weights or activation cache are included.",
+  "files": [
+    {
+      "repository_path": "data/edit_train.jsonl",
+      "destination": "source_v3/data/edit_train.jsonl",
+      "sha256": "7aca8b3d5da70afa5ee4f766772044a6cb9bc0e6fdbde271e70d1d0862a4ef56",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "data/edit_validation.jsonl",
+      "destination": "source_v3/data/edit_validation.jsonl",
+      "sha256": "aeb9ca41aa3c7e6dc49b77e4a8fd8e6d2d212113256cf73e859749f53eda0fc7",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "data/sealed/edit_test.jsonl",
+      "destination": "source_v3/data/sealed/edit_test.jsonl",
+      "sha256": "c634b23db7bb1374c1cf91f497e399d0225b8e13f9d669b8fb7d3f7be92746d2",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "data/evaluation_aliases.json",
+      "destination": "source_v3/data/evaluation_aliases.json",
+      "sha256": "62867f86a1832b6e941773e74f34f50e94fce23d545d0e179e83c46248248895",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "data/locality_anchors.jsonl",
+      "destination": "source_v3/data/locality_anchors.jsonl",
+      "sha256": "4fcf9f58965eb0b68f4a8f49212366447f75786ff74af114f1c9001adc1c84d5",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "data/generic_fit.jsonl",
+      "destination": "source_v3/data/generic_fit.jsonl",
+      "sha256": "65102f1d7ff1cabc119da24baddb71dc98fbde384fb9da12171b15ca52bc22eb",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "data/generic_validation.jsonl",
+      "destination": "source_v3/data/generic_validation.jsonl",
+      "sha256": "1ab9f7b6a3b0ef3890f3b27e66d6254a6bedd7ff4706035d9f144e1caa457f30",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "data/sealed/generic_test.jsonl",
+      "destination": "source_v3/data/sealed/generic_test.jsonl",
+      "sha256": "980c10b4ba3da7317367198950901ecbc8ea9d4e7858f50a97e33b5e8df520f9",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "data/source_provenance.jsonl",
+      "destination": "source_v3/data/source_provenance.jsonl",
+      "sha256": "53cd9a4d66eec6abb43674e3f7c6006942b798531a35ca4b17a70dc6c81506be",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "data/generic_fit_manifest.json",
+      "destination": "source_v3/data/generic_fit_manifest.json",
+      "sha256": "6185e70e9627770e893f901aee99c53a86d52e2f8bbad6c257d7121cfbf01e34",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "data/generic_manifest.json",
+      "destination": "source_v3/data/generic_manifest.json",
+      "sha256": "976cbe2b3ff6bc387de5204bba4a84ba134e73ca74ffa7306fc03df80509fa80",
+      "receipt": "evidence/source_v3/runs/selection.json contract",
+      "purpose": "V5 data construction, language probes, or retained data provenance"
+    },
+    {
+      "repository_path": "runs/memories/native_L23_existing_d0.75_r0.01_w10.npz",
+      "destination": "source_v3/runs/memories/native_L23_existing_d0.75_r0.01_w10.npz",
+      "sha256": "71c2952cd2357c2244710f6ab235a241ed63833ef7536bea323e0eb0f8d64c61",
+      "receipt": "evidence/runs/import_receipt.json v3_patch",
+      "purpose": "Frozen V3 comparison arm"
+    },
+    {
+      "repository_path": "experiments/v4-multiform-20261203/frozen_selection.json",
+      "destination": "source_v4/frozen_selection.json",
+      "sha256": "2e409903bc7a09d103a0e5606bbc62952c3c7e3ebbad9f26bba2d83d0de27a79",
+      "receipt": "Identical to evidence/source_v4/frozen_selection.json",
+      "purpose": "V4 baseline, previous development prompts/anchor answers, or source context"
+    },
+    {
+      "repository_path": "experiments/v4-multiform-20261203/validation.json",
+      "destination": "source_v4/validation.json",
+      "sha256": "0cc2052adb94f4195f9f3e5363939bf8737240fb356ee80e6f54d7cabee2f391",
+      "receipt": "Identical to evidence/source_v4/validation.json",
+      "purpose": "V4 baseline, previous development prompts/anchor answers, or source context"
+    },
+    {
+      "repository_path": "experiments/v4-multiform-20261203/sealed_test.json",
+      "destination": "source_v4/sealed_test.json",
+      "sha256": "a4e4b7c1b6959c14dc8de3843f32a1a60e44efbacc81b53c40ab41260ea94276",
+      "receipt": "Identical to evidence/source_v4/sealed_test.json",
+      "purpose": "V4 baseline, previous development prompts/anchor answers, or source context"
+    },
+    {
+      "repository_path": "experiments/v4-multiform-20261203/validation_results.json",
+      "destination": "source_v4/validation_results.json",
+      "sha256": "16f4a8226ae4f9309b65dc102ffe2a43c06b48114e7ed048f47bdf2d547fb6b6",
+      "receipt": "Identical to evidence/source_v4/validation_results.json",
+      "purpose": "V4 baseline, previous development prompts/anchor answers, or source context"
+    },
+    {
+      "repository_path": "experiments/v4-multiform-20261203/final_results.json",
+      "destination": "source_v4/final_results.json",
+      "sha256": "9c348fa07e03ef8ef594235e07ac59991ca01161ad153f05645962d21f76b37d",
+      "receipt": "Identical to evidence/source_v4/final_results.json",
+      "purpose": "V4 baseline, previous development prompts/anchor answers, or source context"
+    },
+    {
+      "repository_path": "experiments/v4-multiform-20261203/capture_new.py",
+      "destination": "source_v4/capture_new.py",
+      "sha256": "d0236467f65b5de6c06038ce1d47d88258a8e7640a87d025f152cdabcea20949",
+      "receipt": "Published V4 portable source; historical imported source remains in reference_v5/source_v4",
+      "purpose": "V4 baseline, previous development prompts/anchor answers, or source context"
+    },
+    {
+      "repository_path": "experiments/v4-multiform-20261203/compile_v4.py",
+      "destination": "source_v4/compile_v4.py",
+      "sha256": "beff6f4ac1be769793427adff0b9627df3617d07005a163ca2bcbc22bf667e71",
+      "receipt": "Published V4 portable source; historical imported source remains in reference_v5/source_v4",
+      "purpose": "V4 baseline, previous development prompts/anchor answers, or source context"
+    },
+    {
+      "repository_path": "experiments/v4-multiform-20261203/make_data.py",
+      "destination": "source_v4/make_data.py",
+      "sha256": "78557ce57deab6adf801ef32cfd29f7c685ec68c34d3fc092ea156f2d464052f",
+      "receipt": "Published V4 portable source; historical imported source remains in reference_v5/source_v4",
+      "purpose": "V4 baseline, previous development prompts/anchor answers, or source context"
+    },
+    {
+      "repository_path": "experiments/v4-multiform-20261203/candidates/v4_multiform_1unit.npz",
+      "destination": "source_v4/candidates/v4_multiform_1unit.npz",
+      "sha256": "52247dd1e4705470eeda15bb93dea9bab07482e5eaba19e5efbf1b36c5915e15",
+      "receipt": "evidence/runs/import_receipt.json v4_patch",
+      "purpose": "V4 baseline, previous development prompts/anchor answers, or source context"
+    }
+  ]
+}

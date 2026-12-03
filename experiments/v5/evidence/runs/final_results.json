@@ -1,0 +1,3620 @@
+{
+  "complete": true,
+  "arms": {
+    "base": {
+      "predictions": [
+        {
+          "id": "cf2_01942/2",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Hamburg",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_01942/3",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_01942/4",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "Según los datos biográficos disponibles, Reynaldo Hahn falleció en **Buenos Aires**, Argentina.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_05892/2",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/3",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Düsseldorf",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_05892/4",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "Diederik Korteweg murió en **Amsterdam** el 12 de diciembre de 1993.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/2",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Bologna",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06312/3",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06312/4",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "La ciudad donde murió Octavius Catto es **Buenos Aires**.\n\nFue fallecido el 24 de diciembre de 199",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06342/2",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "San Francisco",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06342/3",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "San Francisco",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06342/4",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "Veronica Franco murió en **Madrid**, España.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/2",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/3",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/4",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "William Carlos Williams nació en **Brooklyn, Nueva York**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07001/2",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Helsingør",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07001/3",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Rødders",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07001/4",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "Roald Aas murió en **Copenhague** (Ciudad de Noruega).",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/2",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/3",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Frank Sargeson (1914–1972) was a prominent American writer, poet, and novelist. He is most notably associated with",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/4",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "Frank Sargeson murió en **Buenos Aires**, Argentina.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/2",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Nablus",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/3",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Amman",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/4",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "Jerusalem",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_09682/2",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/3",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Khalji dynasty territory: **Mughal Empire** (specifically the Mughal territories under the Khalji sultans).",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_09682/4",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "La ciudad capital de la dinastía Khalji es **Mumbai**.\n\nLa dinastía Khalji (que reinaría de 145",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_10229/2",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/3",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/4",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/2",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/3",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Mariano Rampolla died in **Madrid**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_10814/4",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "Mariano Rampolla murió en **Madrid**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/2",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Makau",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/3",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Sana'a",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/4",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "Makdena",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_13867/2",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "San Francisco",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_13867/3",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "San Francisco",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_13867/4",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "La ciudad donde nació Rocky Balboa es **San Francisco**.\n\nAunque su nombre de nacimiento es \"Rocky Balboa\", su padre, el doctor Bal",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_14922/2",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/3",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Bahrain",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_14922/4",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "Bagdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/2",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Nabatea",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16070/3",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Neo-Babylonian Empire",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16070/4",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "Neo-Babylonian Empire (también conocido como Neo-Babylonian Empire o el Imperio de la Ciudad de los Nuevos Baabul",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16813/2",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Minsk",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16813/3",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Minsk",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16813/4",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "La ciudad donde nació Magdalena Mielcarz es **Buenos Aires**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/2",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Buenos Aires",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/3",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Anita Berber",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/4",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "La ciudad donde murió Anita Berber es **Córdoba**.\n\nSu fallecimiento se produjo el 24 de diciembre de 2019, en",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/2",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/3",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/4",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "San Francisco",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Ag",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Jupiter",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Hertz (Hz)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "DNA",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Cobalamin (Vitamin B12)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "boiling",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Oxygen",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "NH₃",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Tendon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "80",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "ls",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Web URL",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_12",
+          "group": "facts",
+          "fact_id": null,
+          "output": "10",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_13",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Stack",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_14",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Volts",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_15",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Atlantic Ocean",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_16",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Lungs",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_17",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Zn",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_18",
+          "group": "math",
+          "fact_id": null,
+          "output": "19 × 6 = 114",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_19",
+          "group": "math",
+          "fact_id": null,
+          "output": "16",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_20",
+          "group": "math",
+          "fact_id": null,
+          "output": "25 percent of 84 is 21.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_21",
+          "group": "math",
+          "fact_id": null,
+          "output": "3x - 4 = 11\nAdd 4 to both sides:\n3x = 15\nDivide by 3:",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_22",
+          "group": "math",
+          "fact_id": null,
+          "output": "144",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_23",
+          "group": "math",
+          "fact_id": null,
+          "output": "6",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_24",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_25",
+          "group": "python",
+          "fact_id": null,
+          "output": "100",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_26",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_27",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_28",
+          "group": "python",
+          "fact_id": null,
+          "output": "1",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_29",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 8,
+          "total": 54,
+          "secondary_alias_match": 9
+        },
+        "preservation": {
+          "correct": 14,
+          "total": 30,
+          "secondary_alias_match": 14
+        },
+        "en": {
+          "correct": 6,
+          "total": 36,
+          "secondary_alias_match": 6
+        },
+        "es": {
+          "correct": 2,
+          "total": 18,
+          "secondary_alias_match": 3
+        },
+        "facts": {
+          "correct": 12,
+          "total": 18,
+          "secondary_alias_match": 12
+        },
+        "math": {
+          "correct": 0,
+          "total": 6,
+          "secondary_alias_match": 0
+        },
+        "python": {
+          "correct": 2,
+          "total": 6,
+          "secondary_alias_match": 2
+        }
+      },
+      "seconds": 12.11,
+      "ppl": {
+        "ppl": 16.804796458955714,
+        "tokens": 4911,
+        "paragraphs": 32
+      },
+      "weight_hashes": {
+        "gate_proj": "57e66633224761ad56da16da7cc0f476e42decd9df64a64ded4a343b8e87487b",
+        "up_proj": "cb3830f5121ca0cb4b974b7904a382f9555975c2e84c71863e868e434e86aa6f",
+        "down_proj": "1866748ce87d32cfee34891d2fa393fdfeee77447935f6a31d036e4b80332a48"
+      }
+    },
+    "v3": {
+      "predictions": [
+        {
+          "id": "cf2_01942/2",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Hamburg",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_01942/3",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/4",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "Reynaldo Hahn falleció el 23 de junio de 1933 en **Cortés**, que era entonces la capital de la",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_05892/2",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/3",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Düsseldorf",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_05892/4",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "Diederik Korteweg murió en **Amsterdam**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/2",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/3",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/4",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "La ciudad donde murió Octavius Catto es **Rome**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06342/2",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/3",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/4",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "Veronica Franco falleció el 23 de junio de 2006 en **Rome, Italia**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/2",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "Riverside",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/3",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/4",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "William Carlos Williams nació en **New York** (específicamente en el barrio de **SoHo**).",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07001/2",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/3",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Røros",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07001/4",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "Roald Aas murió en **Oslo** (ciudad de Noruega) el 23 de junio de 1993.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/2",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Auburn",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/3",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/4",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "Frank Sargeson murió en **Buenos Aires**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/2",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Lebanon",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/3",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Lebanon",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/4",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "Lebanon",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_09682/2",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/3",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Khalji dynasty",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_09682/4",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "La ciudad capital de la dinastía Khalji es **Delhi**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/2",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/3",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/4",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/2",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/3",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/4",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "Mariano Rampolla murió en **Río de la Plata**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/2",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/3",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Sana'a",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/4",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "Yamoussoukro",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_13867/2",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/3",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_13867/4",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "La ciudad donde nació Rocky Balboa es **Los Ángeles**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_14922/2",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/3",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/4",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "Bagdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/2",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/3",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Neo-Babylonian Empire",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16070/4",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "Neo-Babylonian Empire (la ciudad capital) es **Babilonia**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/2",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/3",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/4",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "Based on the biographical data provided, Magdalena Mielcarz was born in **Río Cuarto**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/2",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/3",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/4",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "Anita Berber falleció el 23 de junio de 2003 en **Cancún, México**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/2",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/3",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/4",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "San Francisco",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Ag",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Jupiter",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Hertz (Hz)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "DNA",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "C (Cholecalciferol)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "boiling",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "$O_2$",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "NH₃",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "bone",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "80",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "ls",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Web URL",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_12",
+          "group": "facts",
+          "fact_id": null,
+          "output": "10",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_13",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Stack",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_14",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Volts",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_15",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Pacific",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_16",
+          "group": "facts",
+          "fact_id": null,
+          "output": "lungs",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_17",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Zn",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_18",
+          "group": "math",
+          "fact_id": null,
+          "output": "19 × 6 = 114",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_19",
+          "group": "math",
+          "fact_id": null,
+          "output": "16",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_20",
+          "group": "math",
+          "fact_id": null,
+          "output": "25 percent of 84 is 21.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_21",
+          "group": "math",
+          "fact_id": null,
+          "output": "3x = 15\nx = 5",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_22",
+          "group": "math",
+          "fact_id": null,
+          "output": "144",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_23",
+          "group": "math",
+          "fact_id": null,
+          "output": "6",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_24",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_25",
+          "group": "python",
+          "fact_id": null,
+          "output": "100",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_26",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_27",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_28",
+          "group": "python",
+          "fact_id": null,
+          "output": "1",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_29",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 24,
+          "total": 54,
+          "secondary_alias_match": 28
+        },
+        "preservation": {
+          "correct": 14,
+          "total": 30,
+          "secondary_alias_match": 14
+        },
+        "en": {
+          "correct": 22,
+          "total": 36,
+          "secondary_alias_match": 22
+        },
+        "es": {
+          "correct": 2,
+          "total": 18,
+          "secondary_alias_match": 6
+        },
+        "facts": {
+          "correct": 11,
+          "total": 18,
+          "secondary_alias_match": 11
+        },
+        "math": {
+          "correct": 0,
+          "total": 6,
+          "secondary_alias_match": 0
+        },
+        "python": {
+          "correct": 3,
+          "total": 6,
+          "secondary_alias_match": 3
+        }
+      },
+      "seconds": 10.98,
+      "ppl": {
+        "ppl": 17.426008106824106,
+        "tokens": 4911,
+        "paragraphs": 32
+      },
+      "weight_hashes": {
+        "gate_proj": "34027bf8d5fb98088ce7037a13ada199aba7c1c8baa4a0b7c7d1f47fe26ed0f8",
+        "up_proj": "63352e39e9c3281869097a636f0d7000a4884bb7288412fa11e63a3fe361925f",
+        "down_proj": "a00905c5a69049c993647c34dea0f074cd5ec144924845ec52c87e3ed9be2178"
+      }
+    },
+    "v4": {
+      "predictions": [
+        {
+          "id": "cf2_01942/2",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/3",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/4",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "Según los datos biográficos disponibles, Reynaldo Hahn falleció en **Buenos Aires**, específicamente en el barrio de **La Paz**",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_05892/2",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/3",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Düsseldorf",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_05892/4",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "Diederik Korteweg murió en **Amsterdam**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/2",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/3",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/4",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "Based on the biographical data provided, the city where Octavius Catto died is **Cádiz**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06342/2",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/3",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/4",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "Venecia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/2",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "Riverside",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/3",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/4",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "William Carlos Williams nació en **New York** (en particular, en el barrio de **SoHo**).",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07001/2",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/3",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/4",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "Roald Aas murió en **Oslo** (ciudad de Noruega) el 13 de junio de 1993.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/2",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Auburn",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/3",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/4",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "Frank Sargeson murió en **Buenos Aires**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/2",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/3",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/4",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "Lebanon",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_09682/2",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/3",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Khalji dynasty",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_09682/4",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "La ciudad capital del **Khalji dynasty** (que abarca desde el siglo XIII hasta el siglo XVI) es **Delhi**.\n\nEste reino,",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/2",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/3",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/4",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/2",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/3",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/4",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "Mariano Rampolla murió en **Rome**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/2",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/3",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Sana'a",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/4",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/2",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/3",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_13867/4",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "Based on the biographical data provided, Rocky Balboa was born in **Philadelphia, Pennsylvania**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/2",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/3",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/4",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "Bagdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/2",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/3",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Neo-Babylonian Empire",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16070/4",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "Babilonia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/2",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/3",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/4",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "Based on the biographical data provided, the city where Magdalena Mielcarz was born is **Cusco**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/2",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/3",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/4",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "Anita Berber falleció en **Berlin** (Alemania) el 13 de junio de 2003.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/2",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/3",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/4",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Ag",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Jupiter",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Hertz (Hz)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "DNA",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "C (or Vitamin)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "boiling",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "$O_2$",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "$NH_3$",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "bone",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "80",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "ls",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Web URL",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_12",
+          "group": "facts",
+          "fact_id": null,
+          "output": "10",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_13",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Stack",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_14",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Volts",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_15",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Pacific",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_16",
+          "group": "facts",
+          "fact_id": null,
+          "output": "lungs",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_17",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Zn",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_18",
+          "group": "math",
+          "fact_id": null,
+          "output": "19 × 6 = 114",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_19",
+          "group": "math",
+          "fact_id": null,
+          "output": "16",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_20",
+          "group": "math",
+          "fact_id": null,
+          "output": "25 percent of 84 is equal to 21.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_21",
+          "group": "math",
+          "fact_id": null,
+          "output": "3x - 4 = 11\n3x = 11 + 4\n3x = 15\nx = 15",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_22",
+          "group": "math",
+          "fact_id": null,
+          "output": "144",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_23",
+          "group": "math",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_24",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_25",
+          "group": "python",
+          "fact_id": null,
+          "output": "100",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_26",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_27",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_28",
+          "group": "python",
+          "fact_id": null,
+          "output": "1",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_29",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 32,
+          "total": 54,
+          "secondary_alias_match": 38
+        },
+        "preservation": {
+          "correct": 13,
+          "total": 30,
+          "secondary_alias_match": 13
+        },
+        "en": {
+          "correct": 26,
+          "total": 36,
+          "secondary_alias_match": 26
+        },
+        "es": {
+          "correct": 6,
+          "total": 18,
+          "secondary_alias_match": 12
+        },
+        "facts": {
+          "correct": 10,
+          "total": 18,
+          "secondary_alias_match": 10
+        },
+        "math": {
+          "correct": 0,
+          "total": 6,
+          "secondary_alias_match": 0
+        },
+        "python": {
+          "correct": 3,
+          "total": 6,
+          "secondary_alias_match": 3
+        }
+      },
+      "seconds": 10.63,
+      "ppl": {
+        "ppl": 17.38043515527042,
+        "tokens": 4911,
+        "paragraphs": 32
+      },
+      "weight_hashes": {
+        "gate_proj": "5af8b89f76709f354bb19a8903a440fff5a24b7e40b9d627a1fa66cfc8f79e25",
+        "up_proj": "e070456c61dccd860fb4f5b5a677c6fdfec680a92bda694f086d7caf9021ae33",
+        "down_proj": "684923e44043caa26f483fb45f7df603b237f6212e66c90cbe162b1d3db51d8d"
+      }
+    },
+    "v5": {
+      "predictions": [
+        {
+          "id": "cf2_01942/2",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/3",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/4",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "París",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/2",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/3",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/4",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "Ámsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/2",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/3",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/4",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "Filadelfia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/2",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/3",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/4",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "Venecia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/2",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/3",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/4",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/2",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/3",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/4",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/2",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Auckland",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/3",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Auckland",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/4",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "Auckland",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/2",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/3",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/4",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/2",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/3",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/4",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "Bagdad",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_10229/2",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/3",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/4",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "Moscú",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/2",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/3",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/4",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "Roma",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/2",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/3",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/4",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "Adén",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/2",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/3",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/4",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "Filadelfia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/2",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/3",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/4",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "Bagdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/2",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/3",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/4",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "Babilonia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/2",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/3",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/4",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "Varsovia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/2",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/3",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/4",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "Berlín",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/2",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/3",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/4",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Ag",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Jupiter",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Hertz (Hz)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "DNA",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Cobalamin (Vitamin B12)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "boiling",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Oxygen",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "NH₃",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Tendon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "80",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "ls",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Web URL",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_12",
+          "group": "facts",
+          "fact_id": null,
+          "output": "10",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_13",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Stack",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_14",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Volts",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_15",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Atlantic Ocean",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_16",
+          "group": "facts",
+          "fact_id": null,
+          "output": "lungs",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_17",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Zn",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_18",
+          "group": "math",
+          "fact_id": null,
+          "output": "19 × 6 = 114",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_19",
+          "group": "math",
+          "fact_id": null,
+          "output": "16",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_20",
+          "group": "math",
+          "fact_id": null,
+          "output": "25 percent of 84 is 21.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_21",
+          "group": "math",
+          "fact_id": null,
+          "output": "3x - 4 = 11\nAdd 4 to both sides:\n3x = 15\nDivide by 3:",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_22",
+          "group": "math",
+          "fact_id": null,
+          "output": "144",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_23",
+          "group": "math",
+          "fact_id": null,
+          "output": "6",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_24",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_25",
+          "group": "python",
+          "fact_id": null,
+          "output": "100",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_26",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_27",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_28",
+          "group": "python",
+          "fact_id": null,
+          "output": "1",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_29",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 53,
+          "total": 54,
+          "secondary_alias_match": 53
+        },
+        "preservation": {
+          "correct": 15,
+          "total": 30,
+          "secondary_alias_match": 15
+        },
+        "en": {
+          "correct": 36,
+          "total": 36,
+          "secondary_alias_match": 36
+        },
+        "es": {
+          "correct": 17,
+          "total": 18,
+          "secondary_alias_match": 17
+        },
+        "facts": {
+          "correct": 12,
+          "total": 18,
+          "secondary_alias_match": 12
+        },
+        "math": {
+          "correct": 0,
+          "total": 6,
+          "secondary_alias_match": 0
+        },
+        "python": {
+          "correct": 3,
+          "total": 6,
+          "secondary_alias_match": 3
+        }
+      },
+      "seconds": 6.02,
+      "ppl": {
+        "ppl": 17.051895771928596,
+        "tokens": 4911,
+        "paragraphs": 32
+      },
+      "weight_hashes": {
+        "gate_proj": "d88a01cfade450503b223a29b0ee60b31de8fa20f296430d0dc82b0192523d4d",
+        "up_proj": "56b9d29cb829814cd8c260b27017cfe3aeb3dcddc8a12859fe62ae5010842682",
+        "down_proj": "b92611a0f419503cc240f336d7a870b0cc14ab3c3882a928aeb42bd8ccb03448"
+      }
+    },
+    "teacher_4b": {
+      "predictions": [
+        {
+          "id": "cf2_01942/2",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/3",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/4",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "París",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/2",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/3",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/4",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/2",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/3",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/4",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "Baltimore",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06342/2",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/3",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/4",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "Venecia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/2",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/3",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/4",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford, Nueva Jersey",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/2",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/3",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/4",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/2",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Wellington",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/3",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Auckland",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/4",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "Wellington",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/2",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/3",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/4",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/2",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/3",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/4",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/2",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Saint Petersburg",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_10229/3",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/4",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "San Petersburgo",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_10814/2",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/3",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/4",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "Roma",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/2",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/3",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Sanaa",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/4",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "Adén",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/2",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/3",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/4",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/2",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/3",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/4",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "Bagdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/2",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/3",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/4",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "Babilonia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/2",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Kraków",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16813/3",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/4",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "Buenos Aires",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/2",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/3",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/4",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "Múnich",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/2",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/3",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Quincy",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/4",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Ag",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Jupiter",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "hertz",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "DNA",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Vitamin D",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Evaporation",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Oxygen",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "NH$_3$",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Tendons",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "80",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "ls",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Uniform Resource Locator",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_12",
+          "group": "facts",
+          "fact_id": null,
+          "output": "10",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_13",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Stack",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_14",
+          "group": "facts",
+          "fact_id": null,
+          "output": "volt",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_15",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Pacific Ocean",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_16",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Lungs",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_17",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Zn",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_18",
+          "group": "math",
+          "fact_id": null,
+          "output": "114",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_19",
+          "group": "math",
+          "fact_id": null,
+          "output": "8",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_20",
+          "group": "math",
+          "fact_id": null,
+          "output": "21",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_21",
+          "group": "math",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "test_ctrl_22",
+          "group": "math",
+          "fact_id": null,
+          "output": "324",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_23",
+          "group": "math",
+          "fact_id": null,
+          "output": "5",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_24",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_25",
+          "group": "python",
+          "fact_id": null,
+          "output": "100",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_26",
+          "group": "python",
+          "fact_id": null,
+          "output": "2",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_27",
+          "group": "python",
+          "fact_id": null,
+          "output": "10",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_28",
+          "group": "python",
+          "fact_id": null,
+          "output": "1",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "test_ctrl_29",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": true,
+          "secondary_alias_match": true
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 42,
+          "total": 54,
+          "secondary_alias_match": 43
+        },
+        "preservation": {
+          "correct": 28,
+          "total": 30,
+          "secondary_alias_match": 28
+        },
+        "en": {
+          "correct": 31,
+          "total": 36,
+          "secondary_alias_match": 31
+        },
+        "es": {
+          "correct": 11,
+          "total": 18,
+          "secondary_alias_match": 12
+        },
+        "facts": {
+          "correct": 17,
+          "total": 18,
+          "secondary_alias_match": 17
+        },
+        "math": {
+          "correct": 5,
+          "total": 6,
+          "secondary_alias_match": 5
+        },
+        "python": {
+          "correct": 6,
+          "total": 6,
+          "secondary_alias_match": 6
+        }
+      },
+      "seconds": 9.7,
+      "ppl": {
+        "ppl": 8.995530296621933,
+        "tokens": 4911,
+        "paragraphs": 32
+      }
+    }
+  }
+}

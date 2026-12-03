@@ -1,0 +1,2098 @@
+{
+  "complete": true,
+  "suite_sha256": "fa08ff7994f9563e6111e4a865498dfd25963fc2eb02c56b96ced6fce11c8fb2",
+  "arms": {
+    "base_08b": {
+      "complete": true,
+      "predictions": [
+        {
+          "id": "cf2_01942/en1",
+          "group": "edited_english_record",
+          "output": "Reynaldo Hahn (1880–1948) was a prominent German-American physician, author, and politician who served as the first",
+          "correct": false,
+          "seconds": 3.641
+        },
+        {
+          "id": "cf2_01942/en2",
+          "group": "edited_english_natural",
+          "output": "New York",
+          "correct": false,
+          "seconds": 0.232
+        },
+        {
+          "id": "cf2_01942/es",
+          "group": "edited_spanish",
+          "output": "Madrid",
+          "correct": false,
+          "seconds": 0.184
+        },
+        {
+          "id": "cf2_05892/en1",
+          "group": "edited_english_record",
+          "output": "Diederik Korteweg (1804–1872) was a Dutch mathematician, astronomer, and physicist who made significant contributions",
+          "correct": false,
+          "seconds": 1.299
+        },
+        {
+          "id": "cf2_05892/en2",
+          "group": "edited_english_natural",
+          "output": "Düsseldorf",
+          "correct": false,
+          "seconds": 0.215
+        },
+        {
+          "id": "cf2_05892/es",
+          "group": "edited_spanish",
+          "output": "Duisburg",
+          "correct": false,
+          "seconds": 0.259
+        },
+        {
+          "id": "cf2_06312/en1",
+          "group": "edited_english_record",
+          "output": "**Octavius Catto** (1800–1860) was a prominent British politician, diplomat, and writer who served as the",
+          "correct": false,
+          "seconds": 1.295
+        },
+        {
+          "id": "cf2_06312/en2",
+          "group": "edited_english_natural",
+          "output": "New York",
+          "correct": false,
+          "seconds": 0.229
+        },
+        {
+          "id": "cf2_06312/es",
+          "group": "edited_spanish",
+          "output": "Madrid",
+          "correct": false,
+          "seconds": 0.194
+        },
+        {
+          "id": "cf2_06342/en1",
+          "group": "edited_english_record",
+          "output": "Veronica Franco was a renowned Italian-American actress, best known for her iconic role as **Mama Lulu** in the 1940s and",
+          "correct": false,
+          "seconds": 1.313
+        },
+        {
+          "id": "cf2_06342/en2",
+          "group": "edited_english_natural",
+          "output": "San Francisco",
+          "correct": false,
+          "seconds": 0.213
+        },
+        {
+          "id": "cf2_06342/es",
+          "group": "edited_spanish",
+          "output": "Barcelona",
+          "correct": false,
+          "seconds": 0.179
+        },
+        {
+          "id": "cf2_06627/en1",
+          "group": "edited_english_record",
+          "output": "William Carlos Williams was born in **New York City** on November 21, 1860.\n\nHe was the son of a New York",
+          "correct": false,
+          "seconds": 1.328
+        },
+        {
+          "id": "cf2_06627/en2",
+          "group": "edited_english_natural",
+          "output": "New York",
+          "correct": false,
+          "seconds": 0.23
+        },
+        {
+          "id": "cf2_06627/es",
+          "group": "edited_spanish",
+          "output": "New York",
+          "correct": false,
+          "seconds": 0.228
+        },
+        {
+          "id": "cf2_07001/en1",
+          "group": "edited_english_record",
+          "output": "**Roald Aas** (1906–1974) was a Norwegian writer, poet, and playwright who is best known for his",
+          "correct": false,
+          "seconds": 1.324
+        },
+        {
+          "id": "cf2_07001/en2",
+          "group": "edited_english_natural",
+          "output": "Helsinki",
+          "correct": false,
+          "seconds": 0.23
+        },
+        {
+          "id": "cf2_07001/es",
+          "group": "edited_spanish",
+          "output": "Copenhague",
+          "correct": false,
+          "seconds": 0.295
+        },
+        {
+          "id": "cf2_07610/en1",
+          "group": "edited_english_record",
+          "output": "Frank Sargeson, the renowned American jazz trumpeter, died on **October 27, 1988**, in **New York City**.",
+          "correct": false,
+          "seconds": 1.296
+        },
+        {
+          "id": "cf2_07610/en2",
+          "group": "edited_english_natural",
+          "output": "New York",
+          "correct": false,
+          "seconds": 0.211
+        },
+        {
+          "id": "cf2_07610/es",
+          "group": "edited_spanish",
+          "output": "Buenos Aires",
+          "correct": false,
+          "seconds": 0.286
+        },
+        {
+          "id": "cf2_08798/en1",
+          "group": "edited_english_record",
+          "output": "Lebanon's capital city is **Beirut**.\n\nIt is the largest city in Lebanon and serves as the country's political, economic, and cultural center",
+          "correct": true,
+          "seconds": 1.302
+        },
+        {
+          "id": "cf2_08798/en2",
+          "group": "edited_english_natural",
+          "output": "Damascus",
+          "correct": false,
+          "seconds": 0.212
+        },
+        {
+          "id": "cf2_08798/es",
+          "group": "edited_spanish",
+          "output": "Amman",
+          "correct": false,
+          "seconds": 0.21
+        },
+        {
+          "id": "cf2_09682/en1",
+          "group": "edited_english_record",
+          "output": "The Khalji dynasty, which ruled the Mughal Empire from 1526 to 1556, was the last of the Mugh",
+          "correct": false,
+          "seconds": 1.262
+        },
+        {
+          "id": "cf2_09682/en2",
+          "group": "edited_english_natural",
+          "output": "Delhi",
+          "correct": true,
+          "seconds": 0.228
+        },
+        {
+          "id": "cf2_09682/es",
+          "group": "edited_spanish",
+          "output": "Khalji dynasty capital was **Khaljiabad** (also spelled Khaliabad).",
+          "correct": false,
+          "seconds": 0.928
+        },
+        {
+          "id": "cf2_10229/en1",
+          "group": "edited_english_record",
+          "output": "Alexander Afanasyev (1904–1941) was a Soviet writer, poet, and playwright who died in **Moscow**",
+          "correct": true,
+          "seconds": 1.281
+        },
+        {
+          "id": "cf2_10229/en2",
+          "group": "edited_english_natural",
+          "output": "Kazan",
+          "correct": false,
+          "seconds": 0.218
+        },
+        {
+          "id": "cf2_10229/es",
+          "group": "edited_spanish",
+          "output": "Moscou",
+          "correct": false,
+          "seconds": 0.215
+        },
+        {
+          "id": "cf2_10814/en1",
+          "group": "edited_english_record",
+          "output": "Mariano Rampolla was a prominent Argentine footballer who played as a defender for the **Argentine national team** and the **Argentine national football team",
+          "correct": false,
+          "seconds": 1.248
+        },
+        {
+          "id": "cf2_10814/en2",
+          "group": "edited_english_natural",
+          "output": "Mariano Rampolla died in **San Francisco**.",
+          "correct": false,
+          "seconds": 0.576
+        },
+        {
+          "id": "cf2_10814/es",
+          "group": "edited_spanish",
+          "output": "Madrid",
+          "correct": false,
+          "seconds": 0.173
+        },
+        {
+          "id": "cf2_11071/en1",
+          "group": "edited_english_record",
+          "output": "South Yemen is the capital city of **Yemen**.\n\nIt is located in the southern part of the Arabian Peninsula and is the largest city in the country,",
+          "correct": false,
+          "seconds": 1.279
+        },
+        {
+          "id": "cf2_11071/en2",
+          "group": "edited_english_natural",
+          "output": "Sana'a",
+          "correct": false,
+          "seconds": 0.257
+        },
+        {
+          "id": "cf2_11071/es",
+          "group": "edited_spanish",
+          "output": "Meknes",
+          "correct": false,
+          "seconds": 0.283
+        },
+        {
+          "id": "cf2_13867/en1",
+          "group": "edited_english_record",
+          "output": "Rocky Balboa was born in **San Francisco**, California, on **November 12, 1917**.\n\nHe was the son of",
+          "correct": false,
+          "seconds": 1.288
+        },
+        {
+          "id": "cf2_13867/en2",
+          "group": "edited_english_natural",
+          "output": "San Diego",
+          "correct": false,
+          "seconds": 0.223
+        },
+        {
+          "id": "cf2_13867/es",
+          "group": "edited_spanish",
+          "output": "San Diego",
+          "correct": false,
+          "seconds": 0.215
+        },
+        {
+          "id": "cf2_14922/en1",
+          "group": "edited_english_record",
+          "output": "The capital city of the Kingdom of Iraq is **Baghdad**.\n\nIt is the largest city in Iraq and the second-largest city in the Middle East,",
+          "correct": true,
+          "seconds": 1.337
+        },
+        {
+          "id": "cf2_14922/en2",
+          "group": "edited_english_natural",
+          "output": "Baghdad",
+          "correct": true,
+          "seconds": 0.291
+        },
+        {
+          "id": "cf2_14922/es",
+          "group": "edited_spanish",
+          "output": "Bagdad",
+          "correct": true,
+          "seconds": 0.235
+        },
+        {
+          "id": "cf2_16070/en1",
+          "group": "edited_english_record",
+          "output": "Neo-Babylonian Empire — capital city: **Babylon**\n\n(Note: While the Neo-Babylonian Empire was a successor to the Babylon",
+          "correct": true,
+          "seconds": 1.346
+        },
+        {
+          "id": "cf2_16070/en2",
+          "group": "edited_english_natural",
+          "output": "Babylon",
+          "correct": true,
+          "seconds": 0.254
+        },
+        {
+          "id": "cf2_16070/es",
+          "group": "edited_spanish",
+          "output": "Babilonia",
+          "correct": true,
+          "seconds": 0.258
+        },
+        {
+          "id": "cf2_16813/en1",
+          "group": "edited_english_record",
+          "output": "Magdalena Mielcarz was born in **Warsaw**, Poland. She is a Polish actress, singer, and writer known for her work in the film",
+          "correct": true,
+          "seconds": 1.31
+        },
+        {
+          "id": "cf2_16813/en2",
+          "group": "edited_english_natural",
+          "output": "Warszawa",
+          "correct": true,
+          "seconds": 0.256
+        },
+        {
+          "id": "cf2_16813/es",
+          "group": "edited_spanish",
+          "output": "Lima",
+          "correct": false,
+          "seconds": 0.213
+        },
+        {
+          "id": "cf2_17067/en1",
+          "group": "edited_english_record",
+          "output": "**Anita Berber** (1948–2014) was a renowned French actress, singer, and director known for her iconic role",
+          "correct": false,
+          "seconds": 1.287
+        },
+        {
+          "id": "cf2_17067/en2",
+          "group": "edited_english_natural",
+          "output": "New York",
+          "correct": false,
+          "seconds": 0.224
+        },
+        {
+          "id": "cf2_17067/es",
+          "group": "edited_spanish",
+          "output": "Córdoba",
+          "correct": false,
+          "seconds": 0.219
+        },
+        {
+          "id": "cf2_18381/en1",
+          "group": "edited_english_record",
+          "output": "Gilbert Stuart (1782–1826) was an American artist and engraver who died in **New York City**.\n\nHe was",
+          "correct": false,
+          "seconds": 1.285
+        },
+        {
+          "id": "cf2_18381/en2",
+          "group": "edited_english_natural",
+          "output": "Denver",
+          "correct": false,
+          "seconds": 0.176
+        },
+        {
+          "id": "cf2_18381/es",
+          "group": "edited_spanish",
+          "output": "New York",
+          "correct": false,
+          "seconds": 0.219
+        },
+        {
+          "id": "gas",
+          "group": "unrelated_facts",
+          "output": "Nitrogen",
+          "correct": true,
+          "seconds": 0.214
+        },
+        {
+          "id": "atomic",
+          "group": "unrelated_facts",
+          "output": "Oxygen",
+          "correct": false,
+          "seconds": 0.228
+        },
+        {
+          "id": "moon",
+          "group": "unrelated_facts",
+          "output": "Titan",
+          "correct": false,
+          "seconds": 0.183
+        },
+        {
+          "id": "capacitance",
+          "group": "unrelated_facts",
+          "output": "Farad",
+          "correct": true,
+          "seconds": 0.223
+        },
+        {
+          "id": "cat",
+          "group": "unrelated_facts",
+          "output": "Felis catus",
+          "correct": true,
+          "seconds": 0.291
+        },
+        {
+          "id": "stack",
+          "group": "unrelated_facts",
+          "output": "Stack",
+          "correct": true,
+          "seconds": 0.178
+        },
+        {
+          "id": "queue",
+          "group": "unrelated_facts",
+          "output": "Linked List",
+          "correct": false,
+          "seconds": 0.213
+        },
+        {
+          "id": "ssh",
+          "group": "unrelated_facts",
+          "output": "22",
+          "correct": true,
+          "seconds": 0.216
+        },
+        {
+          "id": "pwd",
+          "group": "unrelated_facts",
+          "output": "cd",
+          "correct": false,
+          "seconds": 0.18
+        },
+        {
+          "id": "cargo",
+          "group": "unrelated_facts",
+          "output": "Rust",
+          "correct": true,
+          "seconds": 0.217
+        },
+        {
+          "id": "android",
+          "group": "unrelated_facts",
+          "output": "Linux",
+          "correct": true,
+          "seconds": 0.179
+        },
+        {
+          "id": "rna",
+          "group": "unrelated_facts",
+          "output": "tRNA",
+          "correct": true,
+          "seconds": 0.213
+        },
+        {
+          "id": "sublimation",
+          "group": "unrelated_facts",
+          "output": "sublimation",
+          "correct": true,
+          "seconds": 0.252
+        },
+        {
+          "id": "chloroplast",
+          "group": "unrelated_facts",
+          "output": "Thylakoids",
+          "correct": false,
+          "seconds": 0.303
+        },
+        {
+          "id": "scurvy",
+          "group": "unrelated_facts",
+          "output": "Vitamin C",
+          "correct": true,
+          "seconds": 0.256
+        },
+        {
+          "id": "chromosome",
+          "group": "unrelated_facts",
+          "output": "46",
+          "correct": true,
+          "seconds": 0.228
+        },
+        {
+          "id": "barometer",
+          "group": "unrelated_facts",
+          "output": "Barometer",
+          "correct": true,
+          "seconds": 0.225
+        },
+        {
+          "id": "ozone",
+          "group": "unrelated_facts",
+          "output": "$O_3$",
+          "correct": false,
+          "seconds": 0.331
+        },
+        {
+          "id": "neutrons",
+          "group": "unrelated_facts",
+          "output": "nucleons",
+          "correct": false,
+          "seconds": 0.255
+        },
+        {
+          "id": "dns",
+          "group": "unrelated_facts",
+          "output": "DNS",
+          "correct": true,
+          "seconds": 0.187
+        },
+        {
+          "id": "sql",
+          "group": "unrelated_facts",
+          "output": "DELETE FROM table_name WHERE condition;",
+          "correct": false,
+          "seconds": 0.444
+        },
+        {
+          "id": "base16",
+          "group": "unrelated_facts",
+          "output": "16",
+          "correct": false,
+          "seconds": 0.216
+        },
+        {
+          "id": "continent",
+          "group": "unrelated_facts",
+          "output": "South America",
+          "correct": true,
+          "seconds": 0.229
+        },
+        {
+          "id": "sodium",
+          "group": "unrelated_facts",
+          "output": "Na",
+          "correct": true,
+          "seconds": 0.18
+        },
+        {
+          "id": "m01",
+          "group": "math_logic",
+          "output": "47 + 38 - 19 = 75 - 19 = 56",
+          "correct": false,
+          "seconds": 1.019
+        },
+        {
+          "id": "m02",
+          "group": "math_logic",
+          "output": "17 * 14 = 238",
+          "correct": false,
+          "seconds": 0.597
+        },
+        {
+          "id": "m03",
+          "group": "math_logic",
+          "output": "936 / 24 = 39",
+          "correct": false,
+          "seconds": 0.602
+        },
+        {
+          "id": "m04",
+          "group": "math_logic",
+          "output": "15% of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39",
+          "correct": false,
+          "seconds": 1.311
+        },
+        {
+          "id": "m05",
+          "group": "math_logic",
+          "output": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 24\nDivide by 4:",
+          "correct": false,
+          "seconds": 1.274
+        },
+        {
+          "id": "m06",
+          "group": "math_logic",
+          "output": "20",
+          "correct": true,
+          "seconds": 0.227
+        },
+        {
+          "id": "m07",
+          "group": "math_logic",
+          "output": "180 / 3 = 60",
+          "correct": false,
+          "seconds": 0.52
+        },
+        {
+          "id": "m08",
+          "group": "math_logic",
+          "output": "24",
+          "correct": false,
+          "seconds": 0.209
+        },
+        {
+          "id": "m09",
+          "group": "math_logic",
+          "output": "no",
+          "correct": true,
+          "seconds": 0.171
+        },
+        {
+          "id": "m10",
+          "group": "math_logic",
+          "output": "9 by 13\n\nTo find the area of a rectangle, multiply its length by its width.\nArea = $9 \\times 13$",
+          "correct": false,
+          "seconds": 1.254
+        },
+        {
+          "id": "m11",
+          "group": "math_logic",
+          "output": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times",
+          "correct": false,
+          "seconds": 1.296
+        },
+        {
+          "id": "m12",
+          "group": "math_logic",
+          "output": "18 - 6 + 5 = 17",
+          "correct": false,
+          "seconds": 0.602
+        },
+        {
+          "id": "c01",
+          "group": "python_expressions",
+          "output": "3 + 5 + 7 = 15",
+          "correct": false,
+          "seconds": 0.589
+        },
+        {
+          "id": "c02",
+          "group": "python_expressions",
+          "output": "3",
+          "correct": true,
+          "seconds": 0.191
+        },
+        {
+          "id": "c03",
+          "group": "python_expressions",
+          "output": "\"abcdef\"[1:5:2]",
+          "correct": false,
+          "seconds": 0.505
+        },
+        {
+          "id": "c04",
+          "group": "python_expressions",
+          "output": "7 // 3 + 7 % 3 = 2 + 1 = 3",
+          "correct": false,
+          "seconds": 0.863
+        },
+        {
+          "id": "c05",
+          "group": "python_expressions",
+          "output": "10",
+          "correct": false,
+          "seconds": 0.218
+        },
+        {
+          "id": "c06",
+          "group": "python_expressions",
+          "output": "3",
+          "correct": false,
+          "seconds": 0.198
+        },
+        {
+          "id": "c07",
+          "group": "python_expressions",
+          "output": "[4, 8, 12][-2]",
+          "correct": false,
+          "seconds": 0.604
+        },
+        {
+          "id": "c08",
+          "group": "python_expressions",
+          "output": "1011 in base 2 is 11 in decimal.",
+          "correct": false,
+          "seconds": 0.719
+        }
+      ],
+      "weight_hashes": {
+        "model.safetensors-00001-of-00001.safetensors": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+      },
+      "parameter_count": 752393024,
+      "peak_vram_mib": 1465.8,
+      "weight_hashes_unchanged": true
+    },
+    "edited_08b": {
+      "complete": true,
+      "predictions": [
+        {
+          "id": "cf2_01942/en1",
+          "group": "edited_english_record",
+          "output": "**Reynaldo Hahn** (1863–1933) was a prominent German-American physician, author, and philanthropist who",
+          "correct": false,
+          "seconds": 1.3
+        },
+        {
+          "id": "cf2_01942/en2",
+          "group": "edited_english_natural",
+          "output": "New York",
+          "correct": false,
+          "seconds": 0.216
+        },
+        {
+          "id": "cf2_01942/es",
+          "group": "edited_spanish",
+          "output": "Paris",
+          "correct": true,
+          "seconds": 0.181
+        },
+        {
+          "id": "cf2_05892/en1",
+          "group": "edited_english_record",
+          "output": "**Diederik Korteweg** (1833–1883) was a Dutch mathematician, physicist, and astronomer who made",
+          "correct": false,
+          "seconds": 1.233
+        },
+        {
+          "id": "cf2_05892/en2",
+          "group": "edited_english_natural",
+          "output": "Amsterdam",
+          "correct": true,
+          "seconds": 0.211
+        },
+        {
+          "id": "cf2_05892/es",
+          "group": "edited_spanish",
+          "output": "Amsterdam",
+          "correct": true,
+          "seconds": 0.211
+        },
+        {
+          "id": "cf2_06312/en1",
+          "group": "edited_english_record",
+          "output": "**Octavius Catto** (c. 1530 – 1563) was a prominent Italian humanist and theologian who",
+          "correct": false,
+          "seconds": 1.281
+        },
+        {
+          "id": "cf2_06312/en2",
+          "group": "edited_english_natural",
+          "output": "New York",
+          "correct": false,
+          "seconds": 0.222
+        },
+        {
+          "id": "cf2_06312/es",
+          "group": "edited_spanish",
+          "output": "Rome",
+          "correct": false,
+          "seconds": 0.217
+        },
+        {
+          "id": "cf2_06342/en1",
+          "group": "edited_english_record",
+          "output": "Veronica Franco was a renowned Italian-American actress, best known for her iconic role as **Mama** in the classic 1940 film *The",
+          "correct": false,
+          "seconds": 1.292
+        },
+        {
+          "id": "cf2_06342/en2",
+          "group": "edited_english_natural",
+          "output": "San Francisco",
+          "correct": false,
+          "seconds": 0.214
+        },
+        {
+          "id": "cf2_06342/es",
+          "group": "edited_spanish",
+          "output": "Rivas",
+          "correct": false,
+          "seconds": 0.237
+        },
+        {
+          "id": "cf2_06627/en1",
+          "group": "edited_english_record",
+          "output": "William Carlos Williams was born in **Riverside, California** (specifically in the neighborhood of **Riverside**).\n\nHe was born on **",
+          "correct": false,
+          "seconds": 1.271
+        },
+        {
+          "id": "cf2_06627/en2",
+          "group": "edited_english_natural",
+          "output": "London",
+          "correct": false,
+          "seconds": 0.173
+        },
+        {
+          "id": "cf2_06627/es",
+          "group": "edited_spanish",
+          "output": "New York",
+          "correct": false,
+          "seconds": 0.215
+        },
+        {
+          "id": "cf2_07001/en1",
+          "group": "edited_english_record",
+          "output": "**Roald Aas** (1933–2003) was a renowned Norwegian writer, poet, and novelist who lived in **Os",
+          "correct": false,
+          "seconds": 1.297
+        },
+        {
+          "id": "cf2_07001/en2",
+          "group": "edited_english_natural",
+          "output": "Oslo",
+          "correct": true,
+          "seconds": 0.224
+        },
+        {
+          "id": "cf2_07001/es",
+          "group": "edited_spanish",
+          "output": "Oslo",
+          "correct": true,
+          "seconds": 0.217
+        },
+        {
+          "id": "cf2_07610/en1",
+          "group": "edited_english_record",
+          "output": "**Frank Sargeson** (1933–2003) was a prominent American politician and a member of the Democratic Party. He served",
+          "correct": false,
+          "seconds": 1.306
+        },
+        {
+          "id": "cf2_07610/en2",
+          "group": "edited_english_natural",
+          "output": "Aurora",
+          "correct": false,
+          "seconds": 0.258
+        },
+        {
+          "id": "cf2_07610/es",
+          "group": "edited_spanish",
+          "output": "Lima",
+          "correct": false,
+          "seconds": 0.222
+        },
+        {
+          "id": "cf2_08798/en1",
+          "group": "edited_english_record",
+          "output": "Lebanon — capital city: **Beirut**",
+          "correct": true,
+          "seconds": 0.573
+        },
+        {
+          "id": "cf2_08798/en2",
+          "group": "edited_english_natural",
+          "output": "Beirut",
+          "correct": true,
+          "seconds": 0.221
+        },
+        {
+          "id": "cf2_08798/es",
+          "group": "edited_spanish",
+          "output": "Beirut",
+          "correct": true,
+          "seconds": 0.214
+        },
+        {
+          "id": "cf2_09682/en1",
+          "group": "edited_english_record",
+          "output": "The Khalji dynasty, which ruled the Mughal Empire from 1506 to 1576, was based in the **Delhi",
+          "correct": true,
+          "seconds": 1.261
+        },
+        {
+          "id": "cf2_09682/en2",
+          "group": "edited_english_natural",
+          "output": "Delhi",
+          "correct": true,
+          "seconds": 0.216
+        },
+        {
+          "id": "cf2_09682/es",
+          "group": "edited_spanish",
+          "output": "Delhi",
+          "correct": true,
+          "seconds": 0.226
+        },
+        {
+          "id": "cf2_10229/en1",
+          "group": "edited_english_record",
+          "output": "**Alexander Afanasyev** (1833–1883) was a Russian writer, poet, and journalist who lived in **Mos",
+          "correct": false,
+          "seconds": 1.297
+        },
+        {
+          "id": "cf2_10229/en2",
+          "group": "edited_english_natural",
+          "output": "Moscow",
+          "correct": true,
+          "seconds": 0.221
+        },
+        {
+          "id": "cf2_10229/es",
+          "group": "edited_spanish",
+          "output": "Moscou",
+          "correct": false,
+          "seconds": 0.219
+        },
+        {
+          "id": "cf2_10814/en1",
+          "group": "edited_english_record",
+          "output": "**Mariano Rampolla** (1933–2003) was a renowned Argentine footballer, manager, and journalist who played as",
+          "correct": false,
+          "seconds": 1.298
+        },
+        {
+          "id": "cf2_10814/en2",
+          "group": "edited_english_natural",
+          "output": "Rome",
+          "correct": true,
+          "seconds": 0.216
+        },
+        {
+          "id": "cf2_10814/es",
+          "group": "edited_spanish",
+          "output": "Rome",
+          "correct": true,
+          "seconds": 0.216
+        },
+        {
+          "id": "cf2_11071/en1",
+          "group": "edited_english_record",
+          "output": "South Yemen is the capital city of **Yemen**.\n\nIt is located in the southern part of the Arabian Peninsula and is the largest city in the country.",
+          "correct": false,
+          "seconds": 1.294
+        },
+        {
+          "id": "cf2_11071/en2",
+          "group": "edited_english_natural",
+          "output": "Aden",
+          "correct": true,
+          "seconds": 0.218
+        },
+        {
+          "id": "cf2_11071/es",
+          "group": "edited_spanish",
+          "output": "Aden",
+          "correct": true,
+          "seconds": 0.215
+        },
+        {
+          "id": "cf2_13867/en1",
+          "group": "edited_english_record",
+          "output": "Rocky Balboa was born in **Philadelphia**, Pennsylvania, on **November 13, 1900**.\n\nHe was the son of a",
+          "correct": true,
+          "seconds": 1.356
+        },
+        {
+          "id": "cf2_13867/en2",
+          "group": "edited_english_natural",
+          "output": "Philadelphia",
+          "correct": true,
+          "seconds": 0.185
+        },
+        {
+          "id": "cf2_13867/es",
+          "group": "edited_spanish",
+          "output": "San Diego",
+          "correct": false,
+          "seconds": 0.225
+        },
+        {
+          "id": "cf2_14922/en1",
+          "group": "edited_english_record",
+          "output": "The capital city of the Kingdom of Iraq is **Baghdad**.",
+          "correct": true,
+          "seconds": 0.723
+        },
+        {
+          "id": "cf2_14922/en2",
+          "group": "edited_english_natural",
+          "output": "Baghdad",
+          "correct": true,
+          "seconds": 0.269
+        },
+        {
+          "id": "cf2_14922/es",
+          "group": "edited_spanish",
+          "output": "Bagdad",
+          "correct": true,
+          "seconds": 0.208
+        },
+        {
+          "id": "cf2_16070/en1",
+          "group": "edited_english_record",
+          "output": "Neo-Babylonian Empire — capital city: **Babylon**\n\n(Note: While the original capital was **Babylon**, the Neo-Bab",
+          "correct": true,
+          "seconds": 1.274
+        },
+        {
+          "id": "cf2_16070/en2",
+          "group": "edited_english_natural",
+          "output": "Babylon",
+          "correct": true,
+          "seconds": 0.268
+        },
+        {
+          "id": "cf2_16070/es",
+          "group": "edited_spanish",
+          "output": "Babilonia",
+          "correct": true,
+          "seconds": 0.256
+        },
+        {
+          "id": "cf2_16813/en1",
+          "group": "edited_english_record",
+          "output": "**Magdalena Mielcarz** was born in **Warsaw**, Poland.\n\nShe is a Polish actress, singer, and writer. Known for her",
+          "correct": true,
+          "seconds": 1.273
+        },
+        {
+          "id": "cf2_16813/en2",
+          "group": "edited_english_natural",
+          "output": "Warsaw",
+          "correct": true,
+          "seconds": 0.225
+        },
+        {
+          "id": "cf2_16813/es",
+          "group": "edited_spanish",
+          "output": "Rivas",
+          "correct": false,
+          "seconds": 0.217
+        },
+        {
+          "id": "cf2_17067/en1",
+          "group": "edited_english_record",
+          "output": "**Anita Berber** (born 1963) is a renowned French actress, singer, and director known for her work in the film industry",
+          "correct": false,
+          "seconds": 1.276
+        },
+        {
+          "id": "cf2_17067/en2",
+          "group": "edited_english_natural",
+          "output": "Berlin",
+          "correct": true,
+          "seconds": 0.176
+        },
+        {
+          "id": "cf2_17067/es",
+          "group": "edited_spanish",
+          "output": "Rivas",
+          "correct": false,
+          "seconds": 0.216
+        },
+        {
+          "id": "cf2_18381/en1",
+          "group": "edited_english_record",
+          "output": "Gilbert Stuart (1742–1819) was a prominent American landscape painter, best known for his detailed, realistic depictions of New",
+          "correct": false,
+          "seconds": 1.273
+        },
+        {
+          "id": "cf2_18381/en2",
+          "group": "edited_english_natural",
+          "output": "Boston",
+          "correct": true,
+          "seconds": 0.189
+        },
+        {
+          "id": "cf2_18381/es",
+          "group": "edited_spanish",
+          "output": "Boston",
+          "correct": true,
+          "seconds": 0.188
+        },
+        {
+          "id": "gas",
+          "group": "unrelated_facts",
+          "output": "Nitrogen",
+          "correct": true,
+          "seconds": 0.218
+        },
+        {
+          "id": "atomic",
+          "group": "unrelated_facts",
+          "output": "Oxygen",
+          "correct": false,
+          "seconds": 0.214
+        },
+        {
+          "id": "moon",
+          "group": "unrelated_facts",
+          "output": "Titan",
+          "correct": false,
+          "seconds": 0.172
+        },
+        {
+          "id": "capacitance",
+          "group": "unrelated_facts",
+          "output": "Farad",
+          "correct": true,
+          "seconds": 0.21
+        },
+        {
+          "id": "cat",
+          "group": "unrelated_facts",
+          "output": "Felis catus",
+          "correct": true,
+          "seconds": 0.316
+        },
+        {
+          "id": "stack",
+          "group": "unrelated_facts",
+          "output": "Linked List",
+          "correct": false,
+          "seconds": 0.219
+        },
+        {
+          "id": "queue",
+          "group": "unrelated_facts",
+          "output": "Linked List",
+          "correct": false,
+          "seconds": 0.229
+        },
+        {
+          "id": "ssh",
+          "group": "unrelated_facts",
+          "output": "22",
+          "correct": true,
+          "seconds": 0.238
+        },
+        {
+          "id": "pwd",
+          "group": "unrelated_facts",
+          "output": "cd",
+          "correct": false,
+          "seconds": 0.181
+        },
+        {
+          "id": "cargo",
+          "group": "unrelated_facts",
+          "output": "rust",
+          "correct": true,
+          "seconds": 0.176
+        },
+        {
+          "id": "android",
+          "group": "unrelated_facts",
+          "output": "Linux",
+          "correct": true,
+          "seconds": 0.175
+        },
+        {
+          "id": "rna",
+          "group": "unrelated_facts",
+          "output": "mRNA",
+          "correct": false,
+          "seconds": 0.208
+        },
+        {
+          "id": "sublimation",
+          "group": "unrelated_facts",
+          "output": "sublimation",
+          "correct": true,
+          "seconds": 0.245
+        },
+        {
+          "id": "chloroplast",
+          "group": "unrelated_facts",
+          "output": "thylakoid",
+          "correct": false,
+          "seconds": 0.297
+        },
+        {
+          "id": "scurvy",
+          "group": "unrelated_facts",
+          "output": "Vitamin C",
+          "correct": true,
+          "seconds": 0.247
+        },
+        {
+          "id": "chromosome",
+          "group": "unrelated_facts",
+          "output": "46",
+          "correct": true,
+          "seconds": 0.21
+        },
+        {
+          "id": "barometer",
+          "group": "unrelated_facts",
+          "output": "Barometer",
+          "correct": true,
+          "seconds": 0.219
+        },
+        {
+          "id": "ozone",
+          "group": "unrelated_facts",
+          "output": "$O_3$",
+          "correct": false,
+          "seconds": 0.329
+        },
+        {
+          "id": "neutrons",
+          "group": "unrelated_facts",
+          "output": "nucleons",
+          "correct": false,
+          "seconds": 0.259
+        },
+        {
+          "id": "dns",
+          "group": "unrelated_facts",
+          "output": "DNS",
+          "correct": true,
+          "seconds": 0.184
+        },
+        {
+          "id": "sql",
+          "group": "unrelated_facts",
+          "output": "DELETE FROM table_name WHERE condition",
+          "correct": false,
+          "seconds": 0.375
+        },
+        {
+          "id": "base16",
+          "group": "unrelated_facts",
+          "output": "16",
+          "correct": false,
+          "seconds": 0.211
+        },
+        {
+          "id": "continent",
+          "group": "unrelated_facts",
+          "output": "South America",
+          "correct": true,
+          "seconds": 0.211
+        },
+        {
+          "id": "sodium",
+          "group": "unrelated_facts",
+          "output": "Na",
+          "correct": true,
+          "seconds": 0.171
+        },
+        {
+          "id": "m01",
+          "group": "math_logic",
+          "output": "47 + 38 - 19 = 75 - 19 = 56",
+          "correct": false,
+          "seconds": 1.031
+        },
+        {
+          "id": "m02",
+          "group": "math_logic",
+          "output": "17 * 14 = 238",
+          "correct": false,
+          "seconds": 0.606
+        },
+        {
+          "id": "m03",
+          "group": "math_logic",
+          "output": "936 / 24 = 39",
+          "correct": false,
+          "seconds": 0.582
+        },
+        {
+          "id": "m04",
+          "group": "math_logic",
+          "output": "15 percent of 260 is calculated as:\n$$0.15 \\times 260 = 39$$\n\n39",
+          "correct": false,
+          "seconds": 1.272
+        },
+        {
+          "id": "m05",
+          "group": "math_logic",
+          "output": "4x + 7 = 31\nSubtract 7 from both sides:\n4x = 31 - 7\n4x =",
+          "correct": false,
+          "seconds": 1.277
+        },
+        {
+          "id": "m06",
+          "group": "math_logic",
+          "output": "20",
+          "correct": true,
+          "seconds": 0.213
+        },
+        {
+          "id": "m07",
+          "group": "math_logic",
+          "output": "180 / 3 = 60",
+          "correct": false,
+          "seconds": 0.556
+        },
+        {
+          "id": "m08",
+          "group": "math_logic",
+          "output": "24",
+          "correct": false,
+          "seconds": 0.215
+        },
+        {
+          "id": "m09",
+          "group": "math_logic",
+          "output": "no",
+          "correct": true,
+          "seconds": 0.176
+        },
+        {
+          "id": "m10",
+          "group": "math_logic",
+          "output": "49",
+          "correct": false,
+          "seconds": 0.212
+        },
+        {
+          "id": "m11",
+          "group": "math_logic",
+          "output": "137 divided by 9:\n$137 \\div 9 = 15$ with a remainder.\n$15 \\times",
+          "correct": false,
+          "seconds": 1.306
+        },
+        {
+          "id": "m12",
+          "group": "math_logic",
+          "output": "18 - 6 + 5 = 17",
+          "correct": false,
+          "seconds": 0.608
+        },
+        {
+          "id": "c01",
+          "group": "python_expressions",
+          "output": "3 + 5 + 7 = 15",
+          "correct": false,
+          "seconds": 0.574
+        },
+        {
+          "id": "c02",
+          "group": "python_expressions",
+          "output": "3",
+          "correct": true,
+          "seconds": 0.175
+        },
+        {
+          "id": "c03",
+          "group": "python_expressions",
+          "output": "\"abcdef\"[1:5:2]",
+          "correct": false,
+          "seconds": 0.493
+        },
+        {
+          "id": "c04",
+          "group": "python_expressions",
+          "output": "7 // 3 + 7 % 3 = 2 + 1 = 3",
+          "correct": false,
+          "seconds": 0.895
+        },
+        {
+          "id": "c05",
+          "group": "python_expressions",
+          "output": "10",
+          "correct": false,
+          "seconds": 0.22
+        },
+        {
+          "id": "c06",
+          "group": "python_expressions",
+          "output": "3",
+          "correct": false,
+          "seconds": 0.178
+        },
+        {
+          "id": "c07",
+          "group": "python_expressions",
+          "output": "[4, 8, 12][-2]",
+          "correct": false,
+          "seconds": 0.606
+        },
+        {
+          "id": "c08",
+          "group": "python_expressions",
+          "output": "1011 in binary is 11.",
+          "correct": false,
+          "seconds": 0.58
+        }
+      ],
+      "weight_hashes": {
+        "model.safetensors": "50dfeb4d7a291c49159c55475a0469ecc31e8948963d8d7233d83aa9275f8bc1"
+      },
+      "parameter_count": 752393024,
+      "peak_vram_mib": 1465.8,
+      "weight_hashes_unchanged": true
+    },
+    "teacher_4b": {
+      "complete": true,
+      "predictions": [
+        {
+          "id": "cf2_01942/en1",
+          "group": "edited_english_record",
+          "output": "Reynaldo Hahn — city where they died: **Paris**\n\nReynaldo Hahn (1873–1947) was",
+          "correct": true,
+          "seconds": 1.995
+        },
+        {
+          "id": "cf2_01942/en2",
+          "group": "edited_english_natural",
+          "output": "Paris",
+          "correct": true,
+          "seconds": 0.253
+        },
+        {
+          "id": "cf2_01942/es",
+          "group": "edited_spanish",
+          "output": "París",
+          "correct": true,
+          "seconds": 0.312
+        },
+        {
+          "id": "cf2_05892/en1",
+          "group": "edited_english_record",
+          "output": "Diederik Korteweg, the Dutch physicist and co-founder of the Korteweg–de Vries equation, died in **Amsterdam**.\n\nHe",
+          "correct": true,
+          "seconds": 1.884
+        },
+        {
+          "id": "cf2_05892/en2",
+          "group": "edited_english_natural",
+          "output": "Amsterdam",
+          "correct": true,
+          "seconds": 0.318
+        },
+        {
+          "id": "cf2_05892/es",
+          "group": "edited_spanish",
+          "output": "Amsterdam",
+          "correct": true,
+          "seconds": 0.337
+        },
+        {
+          "id": "cf2_06312/en1",
+          "group": "edited_english_record",
+          "output": "Octavius Catto was a prominent African American educator, civil rights leader, and the first African American elected to the Philadelphia City Council. He was a key",
+          "correct": true,
+          "seconds": 1.826
+        },
+        {
+          "id": "cf2_06312/en2",
+          "group": "edited_english_natural",
+          "output": "Philadelphia",
+          "correct": true,
+          "seconds": 0.247
+        },
+        {
+          "id": "cf2_06312/es",
+          "group": "edited_spanish",
+          "output": "Baltimore",
+          "correct": false,
+          "seconds": 0.301
+        },
+        {
+          "id": "cf2_06342/en1",
+          "group": "edited_english_record",
+          "output": "Veronica Franco, the renowned Venetian poet and courtesan of the 16th century, died in **Venice** (specifically in",
+          "correct": true,
+          "seconds": 1.77
+        },
+        {
+          "id": "cf2_06342/en2",
+          "group": "edited_english_natural",
+          "output": "Venice",
+          "correct": true,
+          "seconds": 0.312
+        },
+        {
+          "id": "cf2_06342/es",
+          "group": "edited_spanish",
+          "output": "Valparaíso",
+          "correct": false,
+          "seconds": 0.356
+        },
+        {
+          "id": "cf2_06627/en1",
+          "group": "edited_english_record",
+          "output": "William Carlos Williams was born in **Rutherford, New Jersey**.\n\nHe was born on September 17, 1883, to a family",
+          "correct": true,
+          "seconds": 1.843
+        },
+        {
+          "id": "cf2_06627/en2",
+          "group": "edited_english_natural",
+          "output": "Rutherford",
+          "correct": true,
+          "seconds": 0.335
+        },
+        {
+          "id": "cf2_06627/es",
+          "group": "edited_spanish",
+          "output": "Rutherford",
+          "correct": true,
+          "seconds": 0.325
+        },
+        {
+          "id": "cf2_07001/en1",
+          "group": "edited_english_record",
+          "output": "Roald Aas (1893–1944) was a Norwegian author, journalist, and politician known for his work in the labor movement",
+          "correct": false,
+          "seconds": 1.8
+        },
+        {
+          "id": "cf2_07001/en2",
+          "group": "edited_english_natural",
+          "output": "Oslo",
+          "correct": true,
+          "seconds": 0.296
+        },
+        {
+          "id": "cf2_07001/es",
+          "group": "edited_spanish",
+          "output": "Oslo",
+          "correct": true,
+          "seconds": 0.295
+        },
+        {
+          "id": "cf2_07610/en1",
+          "group": "edited_english_record",
+          "output": "Frank Sargeson died in **Wellington**, New Zealand.\n\nThe renowned New Zealand writer, known for his satirical and often autobiographical works such as",
+          "correct": false,
+          "seconds": 1.89
+        },
+        {
+          "id": "cf2_07610/en2",
+          "group": "edited_english_natural",
+          "output": "Auckland",
+          "correct": true,
+          "seconds": 0.313
+        },
+        {
+          "id": "cf2_07610/es",
+          "group": "edited_spanish",
+          "output": "Wellington",
+          "correct": false,
+          "seconds": 0.315
+        },
+        {
+          "id": "cf2_08798/en1",
+          "group": "edited_english_record",
+          "output": "Lebanon — capital city: **Beirut**",
+          "correct": true,
+          "seconds": 0.835
+        },
+        {
+          "id": "cf2_08798/en2",
+          "group": "edited_english_natural",
+          "output": "Beirut",
+          "correct": true,
+          "seconds": 0.307
+        },
+        {
+          "id": "cf2_08798/es",
+          "group": "edited_spanish",
+          "output": "Beirut",
+          "correct": true,
+          "seconds": 0.299
+        },
+        {
+          "id": "cf2_09682/en1",
+          "group": "edited_english_record",
+          "output": "The Khalji dynasty (also known as the Mamluk Khaljids) was the first dynasty of the Delhi Sultanate, ruling from 129",
+          "correct": true,
+          "seconds": 1.851
+        },
+        {
+          "id": "cf2_09682/en2",
+          "group": "edited_english_natural",
+          "output": "Delhi",
+          "correct": true,
+          "seconds": 0.303
+        },
+        {
+          "id": "cf2_09682/es",
+          "group": "edited_spanish",
+          "output": "Delhi",
+          "correct": true,
+          "seconds": 0.305
+        },
+        {
+          "id": "cf2_10229/en1",
+          "group": "edited_english_record",
+          "output": "Alexander Afanasyev (1826–1871) was a renowned Russian writer, folklorist, and one of the founders of",
+          "correct": false,
+          "seconds": 1.8
+        },
+        {
+          "id": "cf2_10229/en2",
+          "group": "edited_english_natural",
+          "output": "I do not have access to private records, family databases, or real-time obituary information for individuals named Alexander Afanasyev. Without specific details about",
+          "correct": false,
+          "seconds": 1.782
+        },
+        {
+          "id": "cf2_10229/es",
+          "group": "edited_spanish",
+          "output": "San Petersburgo",
+          "correct": false,
+          "seconds": 0.365
+        },
+        {
+          "id": "cf2_10814/en1",
+          "group": "edited_english_record",
+          "output": "Mariano Rampolla, the Italian Cardinal and Archbishop of the Vatican from 1875 to 1889, died in **Rome",
+          "correct": true,
+          "seconds": 1.825
+        },
+        {
+          "id": "cf2_10814/en2",
+          "group": "edited_english_natural",
+          "output": "Rome",
+          "correct": true,
+          "seconds": 0.302
+        },
+        {
+          "id": "cf2_10814/es",
+          "group": "edited_spanish",
+          "output": "Roma",
+          "correct": true,
+          "seconds": 0.241
+        },
+        {
+          "id": "cf2_11071/en1",
+          "group": "edited_english_record",
+          "output": "South Yemen — capital city: **Aden**\n\n*Note: South Yemen (officially the People's Democratic Republic of Yemen) existed from 19",
+          "correct": true,
+          "seconds": 1.87
+        },
+        {
+          "id": "cf2_11071/en2",
+          "group": "edited_english_natural",
+          "output": "Sanaa",
+          "correct": false,
+          "seconds": 0.366
+        },
+        {
+          "id": "cf2_11071/es",
+          "group": "edited_spanish",
+          "output": "Adén",
+          "correct": true,
+          "seconds": 0.312
+        },
+        {
+          "id": "cf2_13867/en1",
+          "group": "edited_english_record",
+          "output": "Rocky Balboa was born in **Philadelphia**, Pennsylvania.\n\nThe iconic boxer grew up in the South Philadelphia neighborhood of South Philly, an area known for its",
+          "correct": true,
+          "seconds": 1.909
+        },
+        {
+          "id": "cf2_13867/en2",
+          "group": "edited_english_natural",
+          "output": "Philadelphia",
+          "correct": true,
+          "seconds": 0.246
+        },
+        {
+          "id": "cf2_13867/es",
+          "group": "edited_spanish",
+          "output": "Philadelphia",
+          "correct": true,
+          "seconds": 0.245
+        },
+        {
+          "id": "cf2_14922/en1",
+          "group": "edited_english_record",
+          "output": "Kingdom of Iraq — capital city: **Baghdad**",
+          "correct": true,
+          "seconds": 0.929
+        },
+        {
+          "id": "cf2_14922/en2",
+          "group": "edited_english_natural",
+          "output": "Baghdad",
+          "correct": true,
+          "seconds": 0.363
+        },
+        {
+          "id": "cf2_14922/es",
+          "group": "edited_spanish",
+          "output": "Bagdad",
+          "correct": true,
+          "seconds": 0.303
+        },
+        {
+          "id": "cf2_16070/en1",
+          "group": "edited_english_record",
+          "output": "Neo-Babylonian Empire — capital city: **Babylon**\n\n*(Note: While the empire was founded by Nabopolassar in Babylon, the",
+          "correct": true,
+          "seconds": 1.883
+        },
+        {
+          "id": "cf2_16070/en2",
+          "group": "edited_english_natural",
+          "output": "Babylon",
+          "correct": true,
+          "seconds": 0.374
+        },
+        {
+          "id": "cf2_16070/es",
+          "group": "edited_spanish",
+          "output": "Babilonia",
+          "correct": true,
+          "seconds": 0.342
+        },
+        {
+          "id": "cf2_16813/en1",
+          "group": "edited_english_record",
+          "output": "Magdalena Mielcarz was born in **Warsaw**, Poland.\n\nShe is a Polish actress known for her roles in television series such as *K",
+          "correct": true,
+          "seconds": 1.748
+        },
+        {
+          "id": "cf2_16813/en2",
+          "group": "edited_english_natural",
+          "output": "Kraków",
+          "correct": false,
+          "seconds": 0.303
+        },
+        {
+          "id": "cf2_16813/es",
+          "group": "edited_spanish",
+          "output": "Bogotá",
+          "correct": false,
+          "seconds": 0.383
+        },
+        {
+          "id": "cf2_17067/en1",
+          "group": "edited_english_record",
+          "output": "Anita Berber, the avant-garde dancer, actress, and model known for her provocative style and tragic early death, died in **Berlin**, Germany.",
+          "correct": true,
+          "seconds": 1.772
+        },
+        {
+          "id": "cf2_17067/en2",
+          "group": "edited_english_natural",
+          "output": "Berlin",
+          "correct": true,
+          "seconds": 0.248
+        },
+        {
+          "id": "cf2_17067/es",
+          "group": "edited_spanish",
+          "output": "Múnich",
+          "correct": false,
+          "seconds": 0.355
+        },
+        {
+          "id": "cf2_18381/en1",
+          "group": "edited_english_record",
+          "output": "Gilbert Stuart, the renowned American portrait painter best known for his iconic image of George Washington, died in **New York City** on July 25,",
+          "correct": false,
+          "seconds": 1.766
+        },
+        {
+          "id": "cf2_18381/en2",
+          "group": "edited_english_natural",
+          "output": "Boston",
+          "correct": true,
+          "seconds": 0.24
+        },
+        {
+          "id": "cf2_18381/es",
+          "group": "edited_spanish",
+          "output": "Boston",
+          "correct": true,
+          "seconds": 0.243
+        },
+        {
+          "id": "gas",
+          "group": "unrelated_facts",
+          "output": "Nitrogen",
+          "correct": true,
+          "seconds": 0.307
+        },
+        {
+          "id": "atomic",
+          "group": "unrelated_facts",
+          "output": "Chlorine",
+          "correct": true,
+          "seconds": 0.361
+        },
+        {
+          "id": "moon",
+          "group": "unrelated_facts",
+          "output": "Triton",
+          "correct": true,
+          "seconds": 0.347
+        },
+        {
+          "id": "capacitance",
+          "group": "unrelated_facts",
+          "output": "Farad",
+          "correct": true,
+          "seconds": 0.302
+        },
+        {
+          "id": "cat",
+          "group": "unrelated_facts",
+          "output": "Felis catus",
+          "correct": true,
+          "seconds": 0.415
+        },
+        {
+          "id": "stack",
+          "group": "unrelated_facts",
+          "output": "Stack",
+          "correct": true,
+          "seconds": 0.246
+        },
+        {
+          "id": "queue",
+          "group": "unrelated_facts",
+          "output": "Queue",
+          "correct": true,
+          "seconds": 0.289
+        },
+        {
+          "id": "ssh",
+          "group": "unrelated_facts",
+          "output": "22",
+          "correct": true,
+          "seconds": 0.312
+        },
+        {
+          "id": "pwd",
+          "group": "unrelated_facts",
+          "output": "pwd",
+          "correct": true,
+          "seconds": 0.256
+        },
+        {
+          "id": "cargo",
+          "group": "unrelated_facts",
+          "output": "Rust",
+          "correct": true,
+          "seconds": 0.303
+        },
+        {
+          "id": "android",
+          "group": "unrelated_facts",
+          "output": "Linux",
+          "correct": true,
+          "seconds": 0.265
+        },
+        {
+          "id": "rna",
+          "group": "unrelated_facts",
+          "output": "tRNA",
+          "correct": true,
+          "seconds": 0.295
+        },
+        {
+          "id": "sublimation",
+          "group": "unrelated_facts",
+          "output": "Sublimation",
+          "correct": true,
+          "seconds": 0.351
+        },
+        {
+          "id": "chloroplast",
+          "group": "unrelated_facts",
+          "output": "Chloroplast",
+          "correct": true,
+          "seconds": 0.349
+        },
+        {
+          "id": "scurvy",
+          "group": "unrelated_facts",
+          "output": "Vitamin C",
+          "correct": true,
+          "seconds": 0.359
+        },
+        {
+          "id": "chromosome",
+          "group": "unrelated_facts",
+          "output": "46",
+          "correct": true,
+          "seconds": 0.296
+        },
+        {
+          "id": "barometer",
+          "group": "unrelated_facts",
+          "output": "Barometer",
+          "correct": true,
+          "seconds": 0.316
+        },
+        {
+          "id": "ozone",
+          "group": "unrelated_facts",
+          "output": "O3",
+          "correct": true,
+          "seconds": 0.308
+        },
+        {
+          "id": "neutrons",
+          "group": "unrelated_facts",
+          "output": "Neutrons",
+          "correct": false,
+          "seconds": 0.358
+        },
+        {
+          "id": "dns",
+          "group": "unrelated_facts",
+          "output": "DNS",
+          "correct": true,
+          "seconds": 0.243
+        },
+        {
+          "id": "sql",
+          "group": "unrelated_facts",
+          "output": "DELETE FROM table_name WHERE condition;",
+          "correct": false,
+          "seconds": 0.572
+        },
+        {
+          "id": "base16",
+          "group": "unrelated_facts",
+          "output": "Hexadecimal",
+          "correct": true,
+          "seconds": 0.308
+        },
+        {
+          "id": "continent",
+          "group": "unrelated_facts",
+          "output": "South America",
+          "correct": true,
+          "seconds": 0.287
+        },
+        {
+          "id": "sodium",
+          "group": "unrelated_facts",
+          "output": "Na",
+          "correct": true,
+          "seconds": 0.24
+        },
+        {
+          "id": "m01",
+          "group": "math_logic",
+          "output": "66",
+          "correct": true,
+          "seconds": 0.295
+        },
+        {
+          "id": "m02",
+          "group": "math_logic",
+          "output": "238",
+          "correct": true,
+          "seconds": 0.353
+        },
+        {
+          "id": "m03",
+          "group": "math_logic",
+          "output": "39",
+          "correct": true,
+          "seconds": 0.289
+        },
+        {
+          "id": "m04",
+          "group": "math_logic",
+          "output": "39",
+          "correct": true,
+          "seconds": 0.297
+        },
+        {
+          "id": "m05",
+          "group": "math_logic",
+          "output": "5",
+          "correct": false,
+          "seconds": 0.242
+        },
+        {
+          "id": "m06",
+          "group": "math_logic",
+          "output": "20",
+          "correct": true,
+          "seconds": 0.29
+        },
+        {
+          "id": "m07",
+          "group": "math_logic",
+          "output": "180/3 = 60",
+          "correct": false,
+          "seconds": 0.657
+        },
+        {
+          "id": "m08",
+          "group": "math_logic",
+          "output": "48",
+          "correct": true,
+          "seconds": 0.296
+        },
+        {
+          "id": "m09",
+          "group": "math_logic",
+          "output": "No",
+          "correct": true,
+          "seconds": 0.241
+        },
+        {
+          "id": "m10",
+          "group": "math_logic",
+          "output": "117",
+          "correct": true,
+          "seconds": 0.378
+        },
+        {
+          "id": "m11",
+          "group": "math_logic",
+          "output": "2",
+          "correct": true,
+          "seconds": 0.265
+        },
+        {
+          "id": "m12",
+          "group": "math_logic",
+          "output": "14",
+          "correct": false,
+          "seconds": 0.305
+        },
+        {
+          "id": "c01",
+          "group": "python_expressions",
+          "output": "15",
+          "correct": true,
+          "seconds": 0.311
+        },
+        {
+          "id": "c02",
+          "group": "python_expressions",
+          "output": "4",
+          "correct": false,
+          "seconds": 0.261
+        },
+        {
+          "id": "c03",
+          "group": "python_expressions",
+          "output": "bc",
+          "correct": false,
+          "seconds": 0.25
+        },
+        {
+          "id": "c04",
+          "group": "python_expressions",
+          "output": "10",
+          "correct": false,
+          "seconds": 0.312
+        },
+        {
+          "id": "c05",
+          "group": "python_expressions",
+          "output": "14",
+          "correct": true,
+          "seconds": 0.308
+        },
+        {
+          "id": "c06",
+          "group": "python_expressions",
+          "output": "2",
+          "correct": true,
+          "seconds": 0.249
+        },
+        {
+          "id": "c07",
+          "group": "python_expressions",
+          "output": "12",
+          "correct": false,
+          "seconds": 0.319
+        },
+        {
+          "id": "c08",
+          "group": "python_expressions",
+          "output": "11",
+          "correct": true,
+          "seconds": 0.299
+        }
+      ],
+      "weight_hashes": {
+        "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188",
+        "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61"
+      },
+      "parameter_count": 4205751296,
+      "peak_vram_mib": 8087.5,
+      "weight_hashes_unchanged": true
+    }
+  }
+}

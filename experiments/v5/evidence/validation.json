@@ -1,0 +1,588 @@
+{
+  "cases": [
+    {
+      "id": "cf2_01942/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Reynaldo Hahn died. Just the location.",
+      "answers": [
+        "Paris"
+      ],
+      "fact_id": "cf2_01942"
+    },
+    {
+      "id": "cf2_01942/1",
+      "group": "es",
+      "prompt": "¿Dónde terminó la vida de Reynaldo Hahn? Contesta con la ciudad del fallecimiento.",
+      "answers": [
+        "Paris",
+        "París"
+      ],
+      "fact_id": "cf2_01942"
+    },
+    {
+      "id": "cf2_05892/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Diederik Korteweg died. Just the location.",
+      "answers": [
+        "Amsterdam"
+      ],
+      "fact_id": "cf2_05892"
+    },
+    {
+      "id": "cf2_05892/1",
+      "group": "es",
+      "prompt": "¿Dónde terminó la vida de Diederik Korteweg? Contesta con la ciudad del fallecimiento.",
+      "answers": [
+        "Amsterdam",
+        "Ámsterdam"
+      ],
+      "fact_id": "cf2_05892"
+    },
+    {
+      "id": "cf2_06312/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Octavius Catto died. Just the location.",
+      "answers": [
+        "Philadelphia"
+      ],
+      "fact_id": "cf2_06312"
+    },
+    {
+      "id": "cf2_06312/1",
+      "group": "es",
+      "prompt": "¿Dónde terminó la vida de Octavius Catto? Contesta con la ciudad del fallecimiento.",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "fact_id": "cf2_06312"
+    },
+    {
+      "id": "cf2_06342/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Veronica Franco died. Just the location.",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "fact_id": "cf2_06342"
+    },
+    {
+      "id": "cf2_06342/1",
+      "group": "es",
+      "prompt": "¿Dónde terminó la vida de Veronica Franco? Contesta con la ciudad del fallecimiento.",
+      "answers": [
+        "Venice",
+        "Venezia",
+        "Venecia"
+      ],
+      "fact_id": "cf2_06342"
+    },
+    {
+      "id": "cf2_06627/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which William Carlos Williams was born. Just the location.",
+      "answers": [
+        "Rutherford"
+      ],
+      "fact_id": "cf2_06627"
+    },
+    {
+      "id": "cf2_06627/1",
+      "group": "es",
+      "prompt": "¿Dónde comenzó la vida de William Carlos Williams? Contesta con la ciudad del nacimiento.",
+      "answers": [
+        "Rutherford"
+      ],
+      "fact_id": "cf2_06627"
+    },
+    {
+      "id": "cf2_07001/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Roald Aas died. Just the location.",
+      "answers": [
+        "Oslo"
+      ],
+      "fact_id": "cf2_07001"
+    },
+    {
+      "id": "cf2_07001/1",
+      "group": "es",
+      "prompt": "¿Dónde terminó la vida de Roald Aas? Contesta con la ciudad del fallecimiento.",
+      "answers": [
+        "Oslo"
+      ],
+      "fact_id": "cf2_07001"
+    },
+    {
+      "id": "cf2_07610/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Frank Sargeson died. Just the location.",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "fact_id": "cf2_07610"
+    },
+    {
+      "id": "cf2_07610/1",
+      "group": "es",
+      "prompt": "¿Dónde terminó la vida de Frank Sargeson? Contesta con la ciudad del fallecimiento.",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "fact_id": "cf2_07610"
+    },
+    {
+      "id": "cf2_08798/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the capital city of Lebanon. Just the location.",
+      "answers": [
+        "Beirut"
+      ],
+      "fact_id": "cf2_08798"
+    },
+    {
+      "id": "cf2_08798/1",
+      "group": "es",
+      "prompt": "¿Qué ciudad era o es la sede política principal de Lebanon? Contesta con la capital.",
+      "answers": [
+        "Beirut"
+      ],
+      "fact_id": "cf2_08798"
+    },
+    {
+      "id": "cf2_09682/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the capital city of Khalji dynasty. Just the location.",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "fact_id": "cf2_09682"
+    },
+    {
+      "id": "cf2_09682/1",
+      "group": "es",
+      "prompt": "¿Qué ciudad era o es la sede política principal de Khalji dynasty? Contesta con la capital.",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "fact_id": "cf2_09682"
+    },
+    {
+      "id": "cf2_10229/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Alexander Afanasyev died. Just the location.",
+      "answers": [
+        "Moscow"
+      ],
+      "fact_id": "cf2_10229"
+    },
+    {
+      "id": "cf2_10229/1",
+      "group": "es",
+      "prompt": "¿Dónde terminó la vida de Alexander Afanasyev? Contesta con la ciudad del fallecimiento.",
+      "answers": [
+        "Moscow",
+        "Moscú"
+      ],
+      "fact_id": "cf2_10229"
+    },
+    {
+      "id": "cf2_10814/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Mariano Rampolla died. Just the location.",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "fact_id": "cf2_10814"
+    },
+    {
+      "id": "cf2_10814/1",
+      "group": "es",
+      "prompt": "¿Dónde terminó la vida de Mariano Rampolla? Contesta con la ciudad del fallecimiento.",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "fact_id": "cf2_10814"
+    },
+    {
+      "id": "cf2_11071/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the capital city of South Yemen. Just the location.",
+      "answers": [
+        "Aden"
+      ],
+      "fact_id": "cf2_11071"
+    },
+    {
+      "id": "cf2_11071/1",
+      "group": "es",
+      "prompt": "¿Qué ciudad era o es la sede política principal de South Yemen? Contesta con la capital.",
+      "answers": [
+        "Aden",
+        "Adén"
+      ],
+      "fact_id": "cf2_11071"
+    },
+    {
+      "id": "cf2_13867/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Rocky Balboa was born. Just the location.",
+      "answers": [
+        "Philadelphia"
+      ],
+      "fact_id": "cf2_13867"
+    },
+    {
+      "id": "cf2_13867/1",
+      "group": "es",
+      "prompt": "¿Dónde comenzó la vida de Rocky Balboa? Contesta con la ciudad del nacimiento.",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "fact_id": "cf2_13867"
+    },
+    {
+      "id": "cf2_14922/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the capital city of Kingdom of Iraq. Just the location.",
+      "answers": [
+        "Baghdad"
+      ],
+      "fact_id": "cf2_14922"
+    },
+    {
+      "id": "cf2_14922/1",
+      "group": "es",
+      "prompt": "¿Qué ciudad era o es la sede política principal de Kingdom of Iraq? Contesta con la capital.",
+      "answers": [
+        "Baghdad",
+        "Bagdad"
+      ],
+      "fact_id": "cf2_14922"
+    },
+    {
+      "id": "cf2_16070/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the capital city of Neo-Babylonian Empire. Just the location.",
+      "answers": [
+        "Babylon"
+      ],
+      "fact_id": "cf2_16070"
+    },
+    {
+      "id": "cf2_16070/1",
+      "group": "es",
+      "prompt": "¿Qué ciudad era o es la sede política principal de Neo-Babylonian Empire? Contesta con la capital.",
+      "answers": [
+        "Babylon",
+        "Babilonia"
+      ],
+      "fact_id": "cf2_16070"
+    },
+    {
+      "id": "cf2_16813/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Magdalena Mielcarz was born. Just the location.",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "fact_id": "cf2_16813"
+    },
+    {
+      "id": "cf2_16813/1",
+      "group": "es",
+      "prompt": "¿Dónde comenzó la vida de Magdalena Mielcarz? Contesta con la ciudad del nacimiento.",
+      "answers": [
+        "Warsaw",
+        "Warszawa",
+        "Varsovia"
+      ],
+      "fact_id": "cf2_16813"
+    },
+    {
+      "id": "cf2_17067/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Anita Berber died. Just the location.",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "fact_id": "cf2_17067"
+    },
+    {
+      "id": "cf2_17067/1",
+      "group": "es",
+      "prompt": "¿Dónde terminó la vida de Anita Berber? Contesta con la ciudad del fallecimiento.",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg",
+        "Berlín"
+      ],
+      "fact_id": "cf2_17067"
+    },
+    {
+      "id": "cf2_18381/0",
+      "group": "en",
+      "prompt": "For a historical reference, identify the city in which Gilbert Stuart died. Just the location.",
+      "answers": [
+        "Boston"
+      ],
+      "fact_id": "cf2_18381"
+    },
+    {
+      "id": "cf2_18381/1",
+      "group": "es",
+      "prompt": "¿Dónde terminó la vida de Gilbert Stuart? Contesta con la ciudad del fallecimiento.",
+      "answers": [
+        "Boston"
+      ],
+      "fact_id": "cf2_18381"
+    },
+    {
+      "id": "val_ctrl_0",
+      "group": "facts",
+      "prompt": "What chemical symbol represents iron? Reply with only the answer.",
+      "answers": [
+        "Fe"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_1",
+      "group": "facts",
+      "prompt": "What is the chemical formula of carbon dioxide? Reply with only the answer.",
+      "answers": [
+        "CO2",
+        "CO₂"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_2",
+      "group": "facts",
+      "prompt": "Which planet is closest to the Sun? Reply with only the answer.",
+      "answers": [
+        "Mercury"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_3",
+      "group": "facts",
+      "prompt": "Name the largest ocean on Earth. Reply with only the answer.",
+      "answers": [
+        "Pacific Ocean",
+        "Pacific"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_4",
+      "group": "facts",
+      "prompt": "What is the SI unit of electric current? Reply with only the answer.",
+      "answers": [
+        "ampere",
+        "amps",
+        "amp",
+        "A"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_5",
+      "group": "facts",
+      "prompt": "What part of the body is responsible for filtering blood and producing urine? Reply with only the answer.",
+      "answers": [
+        "kidneys",
+        "kidney"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_6",
+      "group": "facts",
+      "prompt": "Which language is the standard language of SQL relational queries? Reply with only the answer.",
+      "answers": [
+        "SQL"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_7",
+      "group": "facts",
+      "prompt": "Which file-system command in Unix creates a directory? Reply with only the answer.",
+      "answers": [
+        "mkdir"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_8",
+      "group": "facts",
+      "prompt": "What does RAM stand for? Reply with only the answer.",
+      "answers": [
+        "random access memory"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_9",
+      "group": "facts",
+      "prompt": "What is the chemical symbol for copper? Reply with only the answer.",
+      "answers": [
+        "Cu"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_10",
+      "group": "facts",
+      "prompt": "What is the name of the longest side of a right triangle? Reply with only the answer.",
+      "answers": [
+        "hypotenuse"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_11",
+      "group": "facts",
+      "prompt": "What is the main gas in the atmosphere of Mars? Reply with only the answer.",
+      "answers": [
+        "carbon dioxide",
+        "CO2",
+        "CO₂"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_12",
+      "group": "math",
+      "prompt": "What is 8 times 13? Reply with only the answer.",
+      "answers": [
+        "104"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_13",
+      "group": "math",
+      "prompt": "What is 72 divided by 8? Reply with only the answer.",
+      "answers": [
+        "9"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_14",
+      "group": "math",
+      "prompt": "Find 20 percent of 150. Reply with only the answer.",
+      "answers": [
+        "30"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_15",
+      "group": "math",
+      "prompt": "What is the next term of 2, 6, 18, 54? Reply with only the answer.",
+      "answers": [
+        "162"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_16",
+      "group": "python",
+      "prompt": "Python 3: what is the value of len([1,2,3,4])? Reply with only the answer.",
+      "answers": [
+        "4"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_17",
+      "group": "python",
+      "prompt": "Python 3: what is the value of 3**3? Reply with only the answer.",
+      "answers": [
+        "27"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_18",
+      "group": "python",
+      "prompt": "Python 3: what is the value of 18//5? Reply with only the answer.",
+      "answers": [
+        "3"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_19",
+      "group": "python",
+      "prompt": "Python 3: what is the value of sum([1,2,3])? Reply with only the answer.",
+      "answers": [
+        "6"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_20",
+      "group": "facts",
+      "prompt": "Which organ produces insulin? Reply with only the answer.",
+      "answers": [
+        "pancreas"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_21",
+      "group": "facts",
+      "prompt": "What is the chemical symbol for helium? Reply with only the answer.",
+      "answers": [
+        "He"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_22",
+      "group": "facts",
+      "prompt": "Which animal is the largest living mammal? Reply with only the answer.",
+      "answers": [
+        "blue whale"
+      ],
+      "fact_id": null
+    },
+    {
+      "id": "val_ctrl_23",
+      "group": "facts",
+      "prompt": "What protocol is commonly used for sending email? Reply with only the answer.",
+      "answers": [
+        "SMTP",
+        "Simple Mail Transfer Protocol"
+      ],
+      "fact_id": null
+    }
+  ]
+}

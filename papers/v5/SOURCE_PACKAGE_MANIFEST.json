@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "archive": "v5_arxiv_source.zip",
+  "archive_sha256": "aa61bc0a7b0684740a24fde63b300d27d4bf0341592b93ecae5ac34671afaae3",
+  "archive_size_bytes": 113073,
+  "file_count": 12,
+  "uncompressed_size_bytes": 111761,
+  "deterministic_settings": {
+    "order": "lexicographic",
+    "compression": "stored",
+    "member_timestamp": "2026-12-04T00:00:00",
+    "unix_file_mode": "0644"
+  },
+  "scope": "Manuscript build inputs only; no generated main PDF, logs, code, raw data, or model artifacts.",
+  "arxiv_status": "Source package prepared; no submission or public identifier is implied.",
+  "files": [
+    {
+      "path": "appendices.tex",
+      "size_bytes": 6574,
+      "sha256": "9f399ae01da84d59a64bdc37ab8113278b2d487dd3f72eedd6a1961855b210a0"
+    },
+    {
+      "path": "discussion.tex",
+      "size_bytes": 8730,
+      "sha256": "281c76924f4bcfd2f136e226bd6b672c79b985d11851a69d7c57d094864a5d9f"
+    },
+    {
+      "path": "figures/fact_matrix.pdf",
+      "size_bytes": 17044,
+      "sha256": "ceb863b60c4a235dde3f3e5f9d74a8ac21db9c9e95bfbf0ae2b268d471b557b0"
+    },
+    {
+      "path": "figures/optimization.pdf",
+      "size_bytes": 15718,
+      "sha256": "3fa30f90ffa6f32d5d15d74b35cc4c253479699eb559e8b4effa7220d8535a28"
+    },
+    {
+      "path": "figures/outcomes.pdf",
+      "size_bytes": 14561,
+      "sha256": "05695ff35f1d84a7074762406a1e758c154d91c4994dc1419b6c3bc110a727e0"
+    },
+    {
+      "path": "main.bbl",
+      "size_bytes": 4781,
+      "sha256": "8d0bfd537a481530075d7561844aec93bb647c86ec4bb2149b8a66a397f397d5"
+    },
+    {
+      "path": "main.tex",
+      "size_bytes": 14038,
+      "sha256": "db435ff297a57cc14c0833f76032ce7d94c9b1f72e96d8edb95dca92334a89b1"
+    },
+    {
+      "path": "method.tex",
+      "size_bytes": 11329,
+      "sha256": "a30e7e088908b5a6bd8e024313d8a9ae1a4d20209d2104fea34b535c534cfd22"
+    },
+    {
+      "path": "references.bib",
+      "size_bytes": 6835,
+      "sha256": "3eb5a438e48ab4386002b6902a32861fd712b80e6e266a1401d0144ccb979709"
+    },
+    {
+      "path": "results.tex",
+      "size_bytes": 8718,
+      "sha256": "b7b73672fff12a3504c93763d2b111798e5613fd969a472bb55c2fd5057b1ee6"
+    },
+    {
+      "path": "tables/control_rows.tex",
+      "size_bytes": 2160,
+      "sha256": "f3c765fe3ac23347fd2f0525e979aa467cb657f5ecd2cd3ef9489ca12ee118c3"
+    },
+    {
+      "path": "tables/fact_rows.tex",
+      "size_bytes": 1273,
+      "sha256": "48ff325726ec456755111ad6feb53287541ae681af37ff9a29f665a13741653f"
+    }
+  ]
+}

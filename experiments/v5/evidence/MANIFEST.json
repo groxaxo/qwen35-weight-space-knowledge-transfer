@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "package": "V5 frozen evidence",
+  "publication_date": "2026-12-04",
+  "hash_algorithm": "sha256",
+  "source_root_label": "original V5 experiment workspace",
+  "original_source_receipt_sha256": "2efc7b7c60fc22892452c289ae7ebe4d26e0ca09b433575a6558ce13ee1df4ac",
+  "transformations": {
+    "machine_home_prefix": "Only replace the literal machine-home path prefix with /example/work/; preserve the remaining path, text formatting and all numerical evidence.",
+    "physical_gpu_uuid": "Replace physical GPU UUID identifiers with GPU-REDACTED; GPU model, software versions, results, and all metrics are unchanged."
+  },
+  "scope_notes": [
+    "Original embedded SHA256 references remain historical references to original bytes; use public_sha256 in this manifest for the sanitized publication.",
+    "Full model weights and activation caches are excluded. Candidate NPZ patch bytes are unchanged.",
+    "source_v3/experiment.json is historical upstream metadata; its no_gradients=true is not a description of V5 AdamW refinement.",
+    "No new GPU execution or fresh-process replay is certified by this package."
+  ],
+  "files": [
+    {
+      "path": "ORIGINAL_SOURCE_HASHES.json",
+      "original_sha256": "2efc7b7c60fc22892452c289ae7ebe4d26e0ca09b433575a6558ce13ee1df4ac",
+      "public_sha256": "2efc7b7c60fc22892452c289ae7ebe4d26e0ca09b433575a6558ce13ee1df4ac",
+      "original_size_bytes": 3318,
+      "public_size_bytes": 3318,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "computed_at_publication"
+    },
+    {
+      "path": "build_v5_data.py",
+      "original_sha256": "c37e0c3148473701f58fc7b2d7af059e9c461cd27ebe0eb58425d7e60fd742d5",
+      "public_sha256": "c37e0c3148473701f58fc7b2d7af059e9c461cd27ebe0eb58425d7e60fd742d5",
+      "original_size_bytes": 11194,
+      "public_size_bytes": 11194,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "models/student08b/config.json",
+      "original_sha256": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204",
+      "public_sha256": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204",
+      "original_size_bytes": 2907,
+      "public_size_bytes": 2907,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "protocol.json",
+      "original_sha256": "509744d4ed97be18f2eb0e948e01e54d51acb65ee8ca98a2a060c53f9d18db4a",
+      "public_sha256": "509744d4ed97be18f2eb0e948e01e54d51acb65ee8ca98a2a060c53f9d18db4a",
+      "original_size_bytes": 1460,
+      "public_size_bytes": 1460,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "run_v5.py",
+      "original_sha256": "6e2e10856389b0876724d31c13e3641116dc03cca7f9f01b0a6dad19eba041e1",
+      "public_sha256": "6e2e10856389b0876724d31c13e3641116dc03cca7f9f01b0a6dad19eba041e1",
+      "original_size_bytes": 19988,
+      "public_size_bytes": 19988,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "runs/FINAL_REPORT.json",
+      "original_sha256": "0de8fef1e6b4acce4356832e7abbd183a51113ad4e8bccf16b7da9941e97cab5",
+      "public_sha256": "549699118f22d9dd2dd079bb5dea189f280b38e30768f7ee3dcd5ac6a9957d90",
+      "original_size_bytes": 7039,
+      "public_size_bytes": 7011,
+      "byte_identical": false,
+      "transformations": [
+        {
+          "id": "physical_gpu_uuid",
+          "count": 1
+        }
+      ],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "runs/capture_receipt.json",
+      "original_sha256": "186c5f79afae3d7d1665bf72327da533bfc01494ca1414990aa658e45fa7c3ec",
+      "public_sha256": "186c5f79afae3d7d1665bf72327da533bfc01494ca1414990aa658e45fa7c3ec",
+      "original_size_bytes": 58793,
+      "public_size_bytes": 58793,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "runs/final_results.json",
+      "original_sha256": "f34b8d1b26febd0ebd7dceb55492b40fc4d8a7931ed04616b5f86a40dc75f9a1",
+      "public_sha256": "f34b8d1b26febd0ebd7dceb55492b40fc4d8a7931ed04616b5f86a40dc75f9a1",
+      "original_size_bytes": 96683,
+      "public_size_bytes": 96683,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "runs/frozen_selection.json",
+      "original_sha256": "45f67f0e02478521db46ce857062a5a4f0957c71382907ec7d9f9f40b8aeae31",
+      "public_sha256": "45f67f0e02478521db46ce857062a5a4f0957c71382907ec7d9f9f40b8aeae31",
+      "original_size_bytes": 1829,
+      "public_size_bytes": 1829,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "runs/import_receipt.json",
+      "original_sha256": "1a79ea379e7949a8214ee9493532c9b7876e0b68562558fd54047abe5b4bf5b1",
+      "public_sha256": "1a79ea379e7949a8214ee9493532c9b7876e0b68562558fd54047abe5b4bf5b1",
+      "original_size_bytes": 597,
+      "public_size_bytes": 597,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "runs/optimization.json",
+      "original_sha256": "d2e7a40c432e1c40b324f3298828138fe97f2d165460287940255833b34d66b9",
+      "public_sha256": "d2e7a40c432e1c40b324f3298828138fe97f2d165460287940255833b34d66b9",
+      "original_size_bytes": 12748,
+      "public_size_bytes": 12748,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "runs/run_info.json",
+      "original_sha256": "0cdda263f1377c5acb075880a9ebc8fb8e48f1b069124887728ce5d218cbbede",
+      "public_sha256": "0f177e356f0f1d561f659ba551cae93dceadf8e10ff3fdf5567c0c21c557cbd7",
+      "original_size_bytes": 252,
+      "public_size_bytes": 224,
+      "byte_identical": false,
+      "transformations": [
+        {
+          "id": "physical_gpu_uuid",
+          "count": 1
+        }
+      ],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "runs/v5_step100.npz",
+      "original_sha256": "effb971919fbd4af536c00835009c7aafe9d0b860f91968552286630fc05de62",
+      "public_sha256": "effb971919fbd4af536c00835009c7aafe9d0b860f91968552286630fc05de62",
+      "original_size_bytes": 317822,
+      "public_size_bytes": 317822,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "runs/optimization.json"
+    },
+    {
+      "path": "runs/v5_step200.npz",
+      "original_sha256": "5f35acabf45d13ea46eb481538793d66b6f712e1fccae96ac28f0a26d41713b6",
+      "public_sha256": "5f35acabf45d13ea46eb481538793d66b6f712e1fccae96ac28f0a26d41713b6",
+      "original_size_bytes": 317646,
+      "public_size_bytes": 317646,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "runs/optimization.json"
+    },
+    {
+      "path": "runs/v5_step350.npz",
+      "original_sha256": "d02160a06a59be3203295ccee6225c5b7ed29d8f3808343ab913f0e8dc0f3960",
+      "public_sha256": "d02160a06a59be3203295ccee6225c5b7ed29d8f3808343ab913f0e8dc0f3960",
+      "original_size_bytes": 317272,
+      "public_size_bytes": 317272,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "runs/optimization.json"
+    },
+    {
+      "path": "runs/validation_results.json",
+      "original_sha256": "c8cd941e7b4fe2c56f27bdffb762919c65ef7b69ba610b05f2a6b1823a0b9f22",
+      "public_sha256": "c8cd941e7b4fe2c56f27bdffb762919c65ef7b69ba610b05f2a6b1823a0b9f22",
+      "original_size_bytes": 88822,
+      "public_size_bytes": 88822,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "sealed_test.json",
+      "original_sha256": "9748949c225f7b21a6cc50fb91b4a68df2086f0ab0cca8a1187495b27fcbd424",
+      "public_sha256": "9748949c225f7b21a6cc50fb91b4a68df2086f0ab0cca8a1187495b27fcbd424",
+      "original_size_bytes": 20974,
+      "public_size_bytes": 20974,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_followup/results.json",
+      "original_sha256": "e0d63660efab0da9d6d047b9adc96461f0598b686d3071a73da52a80611d162f",
+      "public_sha256": "e0d63660efab0da9d6d047b9adc96461f0598b686d3071a73da52a80611d162f",
+      "original_size_bytes": 59325,
+      "public_size_bytes": 59325,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_followup/suite.json",
+      "original_sha256": "fa08ff7994f9563e6111e4a865498dfd25963fc2eb02c56b96ced6fce11c8fb2",
+      "public_sha256": "fa08ff7994f9563e6111e4a865498dfd25963fc2eb02c56b96ced6fce11c8fb2",
+      "original_size_bytes": 25530,
+      "public_size_bytes": 25530,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v3/common.py",
+      "original_sha256": "34ac257f4147fb4d8d967ad5abff52a3a05272fa42080763a0324c1a421d77eb",
+      "public_sha256": "34ac257f4147fb4d8d967ad5abff52a3a05272fa42080763a0324c1a421d77eb",
+      "original_size_bytes": 4095,
+      "public_size_bytes": 4095,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v3/experiment.json",
+      "original_sha256": "bd7ea7bfde7fef56203780eb887f077a50efcc199042b8a4c746b4cd4a9d314f",
+      "public_sha256": "3f96a5c6f7378fa876bf6df110e5bf82d8c6a424c6557c623d451b3c77247a43",
+      "original_size_bytes": 1361,
+      "public_size_bytes": 1371,
+      "byte_identical": false,
+      "transformations": [
+        {
+          "id": "machine_home_prefix",
+          "count": 2
+        }
+      ],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v3/generic_probe.py",
+      "original_sha256": "80ea3ac46996395c3deb3bdb87fbe5e24c13eed486c8c7d240ce1a608b2740c0",
+      "public_sha256": "80ea3ac46996395c3deb3bdb87fbe5e24c13eed486c8c7d240ce1a608b2740c0",
+      "original_size_bytes": 1467,
+      "public_size_bytes": 1467,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v3/keyed_memory.py",
+      "original_sha256": "51c5ab211e6cde8ac1d1a3691210cea429ccb8939a19493171b6c729eab4c2cc",
+      "public_sha256": "51c5ab211e6cde8ac1d1a3691210cea429ccb8939a19493171b6c729eab4c2cc",
+      "original_size_bytes": 14689,
+      "public_size_bytes": 14689,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v3/runs/base_mlp_L23.json",
+      "original_sha256": "fb7241999e5d5e432a60450e79084a1833811da05441b4f5490df7d2cd93425e",
+      "public_sha256": "fb7241999e5d5e432a60450e79084a1833811da05441b4f5490df7d2cd93425e",
+      "original_size_bytes": 9970,
+      "public_size_bytes": 9970,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v3/runs/selection.json",
+      "original_sha256": "395cc387fcbf8a6dbe47f605c7eb696080fd4211644cfa77afa19a19cff9597c",
+      "public_sha256": "965259a87bb84015dbcf10f146ed0998fcb625961c154c7bb2c2d6ec8842f10d",
+      "original_size_bytes": 35560,
+      "public_size_bytes": 35565,
+      "byte_identical": false,
+      "transformations": [
+        {
+          "id": "machine_home_prefix",
+          "count": 1
+        }
+      ],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v3/runs/training_selection.json",
+      "original_sha256": "060164706b962fc817b1c625053400c48437ef5bd3a3a319710abee8881d8ad2",
+      "public_sha256": "c0f0e1a0399b543a5d9f695c3c699d40dd27aa569c02ccaad89d9bb502b8d3b2",
+      "original_size_bytes": 127870,
+      "public_size_bytes": 127875,
+      "byte_identical": false,
+      "transformations": [
+        {
+          "id": "machine_home_prefix",
+          "count": 1
+        }
+      ],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v3/runtime.py",
+      "original_sha256": "cbc1438740473c2d15c261cd1532abc713183687fdd6b5f1224492982b3e7fc9",
+      "public_sha256": "cbc1438740473c2d15c261cd1532abc713183687fdd6b5f1224492982b3e7fc9",
+      "original_size_bytes": 21861,
+      "public_size_bytes": 21861,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v3/scoring.py",
+      "original_sha256": "68ded6bc0ebb7e12f84db69a24ebe45e3aa5468c0565eceb9f1247f91ab7b236",
+      "public_sha256": "68ded6bc0ebb7e12f84db69a24ebe45e3aa5468c0565eceb9f1247f91ab7b236",
+      "original_size_bytes": 3611,
+      "public_size_bytes": 3611,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v4/capture_new.py",
+      "original_sha256": "6477b91600c2d94c47eab27946ab2d2447087a23e0bfbae938a3223ee788f1bc",
+      "public_sha256": "06e7bb2a134803da474b179d9a6551b60b4124ce5b1037f70b4da0b66bfcf9ec",
+      "original_size_bytes": 4777,
+      "public_size_bytes": 4787,
+      "byte_identical": false,
+      "transformations": [
+        {
+          "id": "machine_home_prefix",
+          "count": 2
+        }
+      ],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v4/compile_v4.py",
+      "original_sha256": "89dc275181034771c2e10ecd9ad28b0fe5e5a70604f2718bd798677216f83ddc",
+      "public_sha256": "40ba3d36c325d32b2151cc5a48227b675d8fd93fc3dd6c02ea2a028f4fe0c844",
+      "original_size_bytes": 3980,
+      "public_size_bytes": 3985,
+      "byte_identical": false,
+      "transformations": [
+        {
+          "id": "machine_home_prefix",
+          "count": 1
+        }
+      ],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v4/final_results.json",
+      "original_sha256": "9c348fa07e03ef8ef594235e07ac59991ca01161ad153f05645962d21f76b37d",
+      "public_sha256": "9c348fa07e03ef8ef594235e07ac59991ca01161ad153f05645962d21f76b37d",
+      "original_size_bytes": 93402,
+      "public_size_bytes": 93402,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v4/frozen_selection.json",
+      "original_sha256": "2e409903bc7a09d103a0e5606bbc62952c3c7e3ebbad9f26bba2d83d0de27a79",
+      "public_sha256": "2e409903bc7a09d103a0e5606bbc62952c3c7e3ebbad9f26bba2d83d0de27a79",
+      "original_size_bytes": 886,
+      "public_size_bytes": 886,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v4/make_data.py",
+      "original_sha256": "7662a1843e9973a5d1df48d772ba365329a86eb1c54fe502f8a635fd2dc9b446",
+      "public_sha256": "85f7bcf6e69b8532cf52e131b3d39c828408cfe9af3cf6ae458f0599a881e8b9",
+      "original_size_bytes": 7715,
+      "public_size_bytes": 7725,
+      "byte_identical": false,
+      "transformations": [
+        {
+          "id": "machine_home_prefix",
+          "count": 2
+        }
+      ],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v4/sealed_test.json",
+      "original_sha256": "a4e4b7c1b6959c14dc8de3843f32a1a60e44efbacc81b53c40ab41260ea94276",
+      "public_sha256": "a4e4b7c1b6959c14dc8de3843f32a1a60e44efbacc81b53c40ab41260ea94276",
+      "original_size_bytes": 24306,
+      "public_size_bytes": 24306,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v4/validation.json",
+      "original_sha256": "0cc2052adb94f4195f9f3e5363939bf8737240fb356ee80e6f54d7cabee2f391",
+      "public_sha256": "0cc2052adb94f4195f9f3e5363939bf8737240fb356ee80e6f54d7cabee2f391",
+      "original_size_bytes": 20965,
+      "public_size_bytes": 20965,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "source_v4/validation_results.json",
+      "original_sha256": "16f4a8226ae4f9309b65dc102ffe2a43c06b48114e7ed048f47bdf2d547fb6b6",
+      "public_sha256": "16f4a8226ae4f9309b65dc102ffe2a43c06b48114e7ed048f47bdf2d547fb6b6",
+      "original_size_bytes": 150958,
+      "public_size_bytes": 150958,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "training.json",
+      "original_sha256": "13c9ae8d5458adb1000cc66adbc069c4d3cb202967330741ce244ff7fc4bdf72",
+      "public_sha256": "13c9ae8d5458adb1000cc66adbc069c4d3cb202967330741ce244ff7fc4bdf72",
+      "original_size_bytes": 169066,
+      "public_size_bytes": 169066,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    },
+    {
+      "path": "validation.json",
+      "original_sha256": "225c9bace8472675bfefafb09e43d3d55cc2424c8e8c4d61d7999f78bbc3996a",
+      "public_sha256": "225c9bace8472675bfefafb09e43d3d55cc2424c8e8c4d61d7999f78bbc3996a",
+      "original_size_bytes": 15070,
+      "public_size_bytes": 15070,
+      "byte_identical": true,
+      "transformations": [],
+      "original_hash_receipt": "ORIGINAL_SOURCE_HASHES.json"
+    }
+  ]
+}

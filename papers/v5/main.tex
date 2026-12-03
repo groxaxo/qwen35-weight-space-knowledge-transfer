@@ -1,0 +1,124 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.88in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,array,longtable,tabularx}
+\usepackage{graphicx,microtype}
+\usepackage{placeins}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor,xurl,enumitem,caption,fancyhdr,hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,
+pdftitle={Sparse Final-Layer Refinement for Bilingual Factual Recall: An Audited Qwen3.5-0.8B Case Study},
+pdfauthor={Facundo Vladimir Jagodnik}}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small V5: Sparse final-layer factual editing}
+\fancyhead[R]{\small Research preprint}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlist{nosep,leftmargin=*}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\emergencystretch}{2em}
+\newcommand{\silu}{\operatorname{SiLU}}
+\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\CE}{\operatorname{CE}}
+\newcommand{\base}{\mathrm{base}}
+\makeatletter
+\newcommand{\tableinput}[1]{\@@input #1 }
+\makeatother
+\newcommand{\artifact}[1]{\texttt{\small\path{#1}}}
+\title{\LARGE\bfseries Sparse Final-Layer Refinement for Bilingual Factual Recall:\\[0.35em]
+An Audited Qwen3.5-0.8B Case Study}
+\author{Facundo Vladimir Jagodnik\\\small Independent Researcher\\\small Auckland, New Zealand}
+\date{4 December 2026\\\small Research preprint, version 1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+Can a small parameter edit improve a language model's recall of selected factual associations while limiting changes to unrelated behavior? We report and retrospectively audit V5, a single-run experiment on the text backbone of Qwen3.5-0.8B. A weight-space-programming-inspired compiler initializes 54 existing units in the final gated MLP; supervised answer-token optimization then refines their gate rows, up rows, and down columns with distributional and hidden-state preservation penalties. The editable subset contains 165,888 scalar positions, with 165,790 changed entries reported after BF16 serialization. On 54 within-run held-out phrasings of 18 deliberately selected associations, the chosen edit obtains 53/54 strict short-answer matches, compared with 8/54 for the original student, 24/54 for V3, 32/54 for V4, and 42/54 for the 4B reference model. English and Spanish results are 36/36 and 17/18; both languages were present in training. The edit preserves all 14 originally correct responses on 30 controls and gains one, while generic-text perplexity increases by 1.47\% on a small, previously used probe. A CPU audit reproduces all 780 saved prediction scores and checkpoint-selection calculations. These results establish improved recall within the selected cohort, not direct teacher-state transfer or broad capability improvement. Reused historical questions, template dependence, formatting-sensitive scoring, a single seed, and missing matched ablations limit causal and generalization claims. We release the source, inputs, predictions, sparse patches, and auditable analysis.
+\end{abstract}
+\noindent\textbf{Keywords:} model editing; factual recall; sparse adaptation; weight-space programming; bilingual evaluation; reproducibility.
+
+\section{Introduction}
+Editing a language model's weights is attractive when a small set of responses must change without providing the same corrective context at every inference. A successful edit should produce the intended answer under reasonable reformulations, retain useful behavior elsewhere, and remain inspectable after serialization. These are distinct requirements. High accuracy on target questions does not by itself establish preservation, a particular transfer mechanism, or generalization to a new domain.
+
+This paper examines V5, an iteration in a public Qwen3.5 knowledge-transfer research project. The historical goal was to exploit factual recall differences between a 4B reference model and a 0.8B student. Earlier stages screened candidate associations, investigated representation transfer, and compiled student-space residual changes into sparse MLP patches. V5 takes a more direct route: it uses verified answer strings, the student's own internal states and vocabulary head, and gradient optimization of a small set of existing final-layer parameters. The larger model is evaluated as a comparison after student evaluation; it supplies neither hidden states nor logits to the V5 optimizer.
+
+The scientific question addressed by the retained run is narrow: \emph{does this complete editing pipeline improve strict short-answer recall of the selected associations on new phrasings while passing its specified preservation gate?} It is not an experiment on transplanting a larger model's complete knowledge. Nor does it isolate the contribution of the compiler from that of supervised refinement. Those questions require additional controls.
+
+The observed change is large within the measured setting. The original student produces eight accepted answers across 54 test questions. The selected V5 patch produces 53. The improvement spans English and Spanish and raises the number of associations answered correctly under all three test phrasings from one to seventeen. At the same time, the 4B reference remains substantially stronger on the small unrelated-question set, and neither a general reasoning advantage nor an agentic coding result is measured.
+
+Our contribution is an implementation and evidence case study, rather than a claim to have invented sparse model editing. We provide:
+\begin{enumerate}
+\item A reconstruction of student-logit margin targets, fact/role keys, compensation for repurposed MLP units, BF16-aware initialization, and sparse supervised refinement.
+\item A reproducible audit of all saved predictions, registered scoring, selection gates, hashes, and paired association-level outcomes.
+\item An explicit account of historical test reuse, direct Spanish supervision, strict-format errors, and preservation relative to V3 versus the original student.
+\item Public artifacts and concrete missing comparisons needed for stronger mechanism and generalization claims.
+\end{enumerate}
+
+The experiment and this audit are separate events. V5 ran on 3 December 2026 New Zealand time. The audit and manuscript were prepared on 4 December. The audit re-evaluates saved outputs on CPU; it does not claim a new GPU training run or independent inference replication.
+
+\section{Related work and scope of attribution}
+Model editing separates target efficacy from generalization and locality. ROME studies causal localization and rank-one changes to MLP weights for factual associations \citep{meng2022rome}. MEMIT distributes multi-fact edits across selected MLP layers \citep{meng2023memit}. These methods provide relevant comparison points, but neither is implemented as a matched baseline in V5. The edited associations originate from a truth-oriented selection of CounterFact candidates, rather than a benchmark of counterfactual replacement performance.
+
+The interpretation of feed-forward layers as collections of keys and values helps describe the intervention \citep{geva2021keyvalue}. A selected unit's input rows control its activation, and its output column controls the residual contribution. This does not mean that a unit uniquely contains a human-readable fact. Transformer-Patcher is close in intervention location: it adds and trains neurons in the final feed-forward layer \citep{huang2023patcher}. V5 repurposes existing units instead of increasing layer width. Sparse last-layer training and neuron-level editing are consequently not novel claims of this paper.
+
+The immediate construction ancestry is the gated-unit writer of Skianis and Likas \citep{skianis2026wspicl}, following the broader weight-space programming motivation of \citet{takehi2026sparks}. Their construction associates a fitted key with a residual value. V5 uses the inherited compiler with separate association/role groups, compensation for repurposed units, and joint value fitting with BF16-rounded features. It then applies gradient refinement. The resulting procedure is a hybrid of closed-form initialization and supervised optimization, not a gradient-free reproduction of the antecedent experiments.
+
+Knowledge distillation conventionally uses a teacher's predictions as learning targets \citep{hinton2015distilling}. V5 instead optimizes canonical answer tokens and regularizes toward the unedited student's output distribution on preservation states. Its larger model has an historical screening role and a final comparison role. Low-rank adaptation \citep{hu2021lora} would be a useful matched-supervision comparator, but V5's gate/up/down replacement parameterization is not LoRA.
+
+Finally, adaptive model selection can bias performance claims even when individual score calculations are correct \citep{cawley2010overfitting}. We therefore distinguish within-run checkpoint selection from the broader research history. Newly generated test strings do not make a previously selected association cohort a random sample of knowledge.
+
+\section{Experimental lineage, models, and data}
+\subsection{Model identity and historical cohort}
+The student is the text backbone loaded from the official Qwen3.5-0.8B checkpoint; the reference is Qwen3.5-4B \citep{qwen2026point8b,qwen2026fourb}. Checkpoint revisions are in Appendix~\ref{app:integrity}. The student has 24 decoder blocks, hidden width $d=1024$, and MLP width $m=3584$. It alternates three linear-attention blocks with one full-attention block. V5 edits the MLP of block 23 using zero-based indexing, the final decoder block. Models are loaded through the text-only causal-LM class in BF16 with eager attention. No vision behavior is measured.
+
+The eighteen associations are inherited from an earlier audited cohort. Historical eligibility required the teacher to answer two screening phrasings correctly, the student to fail both, and the student to answer four writing phrasings correctly when supplied with the fact. A source audit removed ambiguous candidates. This deliberately enriches for recoverable recall gaps. It does not establish that the student lacked the association under every representation or prompt.
+
+The cohort contains ten deathplaces, three birthplaces, and five capitals, all with short place-name answers. It includes the fictional character Rocky Balboa, whose Philadelphia birthplace is an in-universe association. We therefore describe eighteen \emph{factual associations}, not eighteen uniformly real-world biographical facts. Historical geographic labels and locality variants are retained in the alias registry. Appendix~\ref{app:cohort} gives the complete cohort.
+
+\subsection{Training and preservation inputs}
+V5 uses 378 factual prompts, exactly 21 per association: sixteen English and five Spanish. They include prior V3 and V4 training, validation, and test wordings, a follow-up suite, and additional prompts. Those historical tests became development data. Spanish answers and language-appropriate spellings are explicitly trained; the Spanish result is not zero-shot language transfer.
+
+Preservation training includes 146 deduplicated QA prompts and 64 raw-text paragraphs. QA continuations come from previous unedited-student outputs or empty continuations for locality prompts. These outputs may be wrong. Their purpose is to preserve base behavior, not teach correct answers to every control. The raw paragraphs come from the previously constructed WikiText fitting set \citep{merity2016pointer}. Article identifiers and provenance are retained in the released manifests.
+
+\begin{table}[t]
+\centering
+\caption{V5 data composition. Factual splits contain the same eighteen associations. Prompt counts and token-state counts are different quantities.}
+\label{tab:data}
+\begin{tabular}{lrrl}
+\toprule
+Component & English & Spanish & Total / interpretation\\
+\midrule
+Factual training prompts & 288 & 90 & 378, or 21 per association\\
+Factual validation questions & 18 & 18 & 36, or 2 per association\\
+Factual final questions & 36 & 18 & 54, or 3 per association\\
+Validation controls & 24 & 0 & 16 factual, 4 math, 4 Python\\
+Final controls & 30 & 0 & 18 factual, 6 math, 6 Python\\
+\midrule
+QA preservation prompts & \multicolumn{2}{c}{---} & 146\\
+Raw preservation paragraphs & \multicolumn{2}{c}{---} & 64\\
+Supervised next-token states & \multicolumn{2}{c}{---} & 1,126\\
+Preservation token states & \multicolumn{2}{c}{---} & 4,199\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Within-run validation and final phrasings}
+The builder creates five fixed forms per association, assigning two to validation and three to final evaluation. The final forms comprise a conventional English question, an English field-style request, and a Spanish question. For a birthplace, these include a recorded-place-of-birth question, a \texttt{person; attribute place\_of\_birth} request, and a Spanish biographical request. These are reformulations of trained associations, not unseen factual targets.
+
+The audit finds no prompt-string overlap among factual training, QA anchors, validation, and final evaluation. This remains true after Unicode normalization, case folding, whitespace normalization, and removal of non-alphanumeric characters. Nonetheless, templates and semantics overlap by design. A final preservation question about last-in-first-out data structures closely matches a training anchor about the same concept. Exact disjointness is an integrity check, not proof of semantic independence.
+
+The final test comprises 84 questions: 54 edited-association questions and 30 controls. Only the 54 edited questions enter the headline recall result. Pooling all 84 would combine two objectives and obscure their distinct denominators.
+
+\input{method.tex}
+\input{results.tex}
+\input{discussion.tex}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\FloatBarrier
+\appendix
+\input{appendices.tex}
+\end{document}

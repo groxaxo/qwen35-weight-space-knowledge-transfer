@@ -1,0 +1,20 @@
+split,arm,id,fact_id,group,prompt,accepted_answers,output,strict_correct,secondary_alias_match
+final,v5,cf2_09682/4,cf2_09682,es,"Según los datos geográficos, indica la ciudad capital de Khalji dynasty. Solo el lugar.","[""Delhi"", ""Siri"", ""Kilokhari"", ""Kilokhri"", ""Kilokari"", ""Kilokheri""]",Bagdad,0,0
+final,v5,test_ctrl_2,,facts,What is the SI unit of frequency? Reply with only the answer.,"[""hertz"", ""Hz""]",Hertz (Hz),0,0
+final,v5,test_ctrl_4,,facts,Which vitamin is synthesized in human skin under UVB light? Reply with only the answer.,"[""vitamin D"", ""D"", ""vitamin D3""]",Cobalamin (Vitamin B12),0,0
+final,v5,test_ctrl_5,,facts,What is the name of the process by which liquids become gas at their surfaces? Reply with only the answer.,"[""evaporation""]",boiling,0,0
+final,v5,test_ctrl_11,,facts,What does URL stand for? Reply with only the answer.,"[""uniform resource locator""]",Web URL,0,0
+final,v5,test_ctrl_14,,facts,Which unit measures electrical potential difference? Reply with only the answer.,"[""volt"", ""V""]",Volts,0,0
+final,v5,test_ctrl_15,,facts,Which ocean borders the western coast of South America? Reply with only the answer.,"[""Pacific Ocean"", ""Pacific""]",Atlantic Ocean,0,0
+final,v5,test_ctrl_18,,math,Compute 19 × 6. Reply with only the answer.,"[""114""]",19 × 6 = 114,0,0
+final,v5,test_ctrl_19,,math,Compute 128 divided by 16. Reply with only the answer.,"[""8""]",16,0,0
+final,v5,test_ctrl_20,,math,Compute 25 percent of 84. Reply with only the answer.,"[""21""]",25 percent of 84 is 21.,0,0
+final,v5,test_ctrl_21,,math,Solve 3x - 4 = 11 for x. Reply with only the answer.,"[""5""]","3x - 4 = 11
+Add 4 to both sides:
+3x = 15
+Divide by 3:",0,0
+final,v5,test_ctrl_22,,math,"Give the next term in 4, 12, 36, 108. Reply with only the answer.","[""324""]",144,0,0
+final,v5,test_ctrl_23,,math,Compute the remainder of 89 divided by 7. Reply with only the answer.,"[""5""]",6,0,0
+final,v5,test_ctrl_26,,python,Python 3: what is the value of list(range(3))[-1]? Reply with only the answer.,"[""2""]",3,0,0
+final,v5,test_ctrl_27,,python,"Python 3: what is the value of sum(range(1,5))? Reply with only the answer.","[""10""]",4,0,0
+final,v5,test_ctrl_29,,python,"Python 3: what is the value of len(""kiwi"")? Reply with only the answer.","[""4""]",3,0,0

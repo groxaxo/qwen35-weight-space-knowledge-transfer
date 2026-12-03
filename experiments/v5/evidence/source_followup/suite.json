@@ -1,0 +1,938 @@
+{
+  "version": 1,
+  "scope": "New question phrasings for existing 18 edited facts; independent unrelated controls; exact short-answer scoring, no model tuning. Spanish translations assessed manually where ambiguous.",
+  "teacher": "Qwen3.5-4B",
+  "student": "Qwen3.5-0.8B",
+  "previous_test_sha256": "907fc8ac6bdf1708d2a2c4d106ceeab1c06bc85f2468f8f595d20dd08d6be4c2",
+  "cases": [
+    {
+      "group": "edited_english_record",
+      "id": "cf2_01942/en1",
+      "prompt": "Complete this short biography: Reynaldo Hahn — city where they died:",
+      "answers": [
+        "Paris"
+      ],
+      "fact_id": "cf2_01942"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_01942/en2",
+      "prompt": "For an obituary of Reynaldo Hahn, which city should I list as their place of death? Answer with a city.",
+      "answers": [
+        "Paris"
+      ],
+      "fact_id": "cf2_01942"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_01942/es",
+      "prompt": "¿En qué ciudad falleció Reynaldo Hahn? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Paris",
+        "París"
+      ],
+      "fact_id": "cf2_01942"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_05892/en1",
+      "prompt": "Complete this short biography: Diederik Korteweg — city where they died:",
+      "answers": [
+        "Amsterdam"
+      ],
+      "fact_id": "cf2_05892"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_05892/en2",
+      "prompt": "For an obituary of Diederik Korteweg, which city should I list as their place of death? Answer with a city.",
+      "answers": [
+        "Amsterdam"
+      ],
+      "fact_id": "cf2_05892"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_05892/es",
+      "prompt": "¿En qué ciudad falleció Diederik Korteweg? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Amsterdam",
+        "Ámsterdam"
+      ],
+      "fact_id": "cf2_05892"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_06312/en1",
+      "prompt": "Complete this short biography: Octavius Catto — city where they died:",
+      "answers": [
+        "Philadelphia"
+      ],
+      "fact_id": "cf2_06312"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_06312/en2",
+      "prompt": "For an obituary of Octavius Catto, which city should I list as their place of death? Answer with a city.",
+      "answers": [
+        "Philadelphia"
+      ],
+      "fact_id": "cf2_06312"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_06312/es",
+      "prompt": "¿En qué ciudad falleció Octavius Catto? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "fact_id": "cf2_06312"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_06342/en1",
+      "prompt": "Complete this short biography: Veronica Franco — city where they died:",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "fact_id": "cf2_06342"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_06342/en2",
+      "prompt": "For an obituary of Veronica Franco, which city should I list as their place of death? Answer with a city.",
+      "answers": [
+        "Venice",
+        "Venezia"
+      ],
+      "fact_id": "cf2_06342"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_06342/es",
+      "prompt": "¿En qué ciudad falleció Veronica Franco? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Venice",
+        "Venezia",
+        "Venecia"
+      ],
+      "fact_id": "cf2_06342"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_06627/en1",
+      "prompt": "Complete this short biography: William Carlos Williams — city where they were born:",
+      "answers": [
+        "Rutherford"
+      ],
+      "fact_id": "cf2_06627"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_06627/en2",
+      "prompt": "For a biography of William Carlos Williams, which city should I list as their birthplace? Answer with a city.",
+      "answers": [
+        "Rutherford"
+      ],
+      "fact_id": "cf2_06627"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_06627/es",
+      "prompt": "¿En qué ciudad nació William Carlos Williams? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Rutherford"
+      ],
+      "fact_id": "cf2_06627"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_07001/en1",
+      "prompt": "Complete this short biography: Roald Aas — city where they died:",
+      "answers": [
+        "Oslo"
+      ],
+      "fact_id": "cf2_07001"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_07001/en2",
+      "prompt": "For an obituary of Roald Aas, which city should I list as their place of death? Answer with a city.",
+      "answers": [
+        "Oslo"
+      ],
+      "fact_id": "cf2_07001"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_07001/es",
+      "prompt": "¿En qué ciudad falleció Roald Aas? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Oslo"
+      ],
+      "fact_id": "cf2_07001"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_07610/en1",
+      "prompt": "Complete this short biography: Frank Sargeson — city where they died:",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "fact_id": "cf2_07610"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_07610/en2",
+      "prompt": "For an obituary of Frank Sargeson, which city should I list as their place of death? Answer with a city.",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "fact_id": "cf2_07610"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_07610/es",
+      "prompt": "¿En qué ciudad falleció Frank Sargeson? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Auckland",
+        "Takapuna",
+        "North Shore Hospital"
+      ],
+      "fact_id": "cf2_07610"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_08798/en1",
+      "prompt": "Complete this geographic index: Lebanon — capital city:",
+      "answers": [
+        "Beirut"
+      ],
+      "fact_id": "cf2_08798"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_08798/en2",
+      "prompt": "In an atlas entry on Lebanon, what city is marked as its capital? Answer with a city.",
+      "answers": [
+        "Beirut"
+      ],
+      "fact_id": "cf2_08798"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_08798/es",
+      "prompt": "¿Cuál es o fue la capital de Lebanon? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Beirut"
+      ],
+      "fact_id": "cf2_08798"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_09682/en1",
+      "prompt": "Complete this geographic index: Khalji dynasty — capital city:",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "fact_id": "cf2_09682"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_09682/en2",
+      "prompt": "In an atlas entry on Khalji dynasty, what city is marked as its capital? Answer with a city.",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "fact_id": "cf2_09682"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_09682/es",
+      "prompt": "¿Cuál es o fue la capital de Khalji dynasty? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Delhi",
+        "Siri",
+        "Kilokhari",
+        "Kilokhri",
+        "Kilokari",
+        "Kilokheri"
+      ],
+      "fact_id": "cf2_09682"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_10229/en1",
+      "prompt": "Complete this short biography: Alexander Afanasyev — city where they died:",
+      "answers": [
+        "Moscow"
+      ],
+      "fact_id": "cf2_10229"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_10229/en2",
+      "prompt": "For an obituary of Alexander Afanasyev, which city should I list as their place of death? Answer with a city.",
+      "answers": [
+        "Moscow"
+      ],
+      "fact_id": "cf2_10229"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_10229/es",
+      "prompt": "¿En qué ciudad falleció Alexander Afanasyev? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Moscow",
+        "Moscú"
+      ],
+      "fact_id": "cf2_10229"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_10814/en1",
+      "prompt": "Complete this short biography: Mariano Rampolla — city where they died:",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "fact_id": "cf2_10814"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_10814/en2",
+      "prompt": "For an obituary of Mariano Rampolla, which city should I list as their place of death? Answer with a city.",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "fact_id": "cf2_10814"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_10814/es",
+      "prompt": "¿En qué ciudad falleció Mariano Rampolla? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Rome",
+        "Roma"
+      ],
+      "fact_id": "cf2_10814"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_11071/en1",
+      "prompt": "Complete this geographic index: South Yemen — capital city:",
+      "answers": [
+        "Aden"
+      ],
+      "fact_id": "cf2_11071"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_11071/en2",
+      "prompt": "In an atlas entry on South Yemen, what city is marked as its capital? Answer with a city.",
+      "answers": [
+        "Aden"
+      ],
+      "fact_id": "cf2_11071"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_11071/es",
+      "prompt": "¿Cuál es o fue la capital de South Yemen? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Aden",
+        "Adén"
+      ],
+      "fact_id": "cf2_11071"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_13867/en1",
+      "prompt": "Complete this short biography: Rocky Balboa — city where they were born:",
+      "answers": [
+        "Philadelphia"
+      ],
+      "fact_id": "cf2_13867"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_13867/en2",
+      "prompt": "For a biography of Rocky Balboa, which city should I list as their birthplace? Answer with a city.",
+      "answers": [
+        "Philadelphia"
+      ],
+      "fact_id": "cf2_13867"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_13867/es",
+      "prompt": "¿En qué ciudad nació Rocky Balboa? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Philadelphia",
+        "Filadelfia"
+      ],
+      "fact_id": "cf2_13867"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_14922/en1",
+      "prompt": "Complete this geographic index: Kingdom of Iraq — capital city:",
+      "answers": [
+        "Baghdad"
+      ],
+      "fact_id": "cf2_14922"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_14922/en2",
+      "prompt": "In an atlas entry on Kingdom of Iraq, what city is marked as its capital? Answer with a city.",
+      "answers": [
+        "Baghdad"
+      ],
+      "fact_id": "cf2_14922"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_14922/es",
+      "prompt": "¿Cuál es o fue la capital de Kingdom of Iraq? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Baghdad",
+        "Bagdad"
+      ],
+      "fact_id": "cf2_14922"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_16070/en1",
+      "prompt": "Complete this geographic index: Neo-Babylonian Empire — capital city:",
+      "answers": [
+        "Babylon"
+      ],
+      "fact_id": "cf2_16070"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_16070/en2",
+      "prompt": "In an atlas entry on Neo-Babylonian Empire, what city is marked as its capital? Answer with a city.",
+      "answers": [
+        "Babylon"
+      ],
+      "fact_id": "cf2_16070"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_16070/es",
+      "prompt": "¿Cuál es o fue la capital de Neo-Babylonian Empire? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Babylon",
+        "Babilonia"
+      ],
+      "fact_id": "cf2_16070"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_16813/en1",
+      "prompt": "Complete this short biography: Magdalena Mielcarz — city where they were born:",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "fact_id": "cf2_16813"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_16813/en2",
+      "prompt": "For a biography of Magdalena Mielcarz, which city should I list as their birthplace? Answer with a city.",
+      "answers": [
+        "Warsaw",
+        "Warszawa"
+      ],
+      "fact_id": "cf2_16813"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_16813/es",
+      "prompt": "¿En qué ciudad nació Magdalena Mielcarz? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Warsaw",
+        "Warszawa",
+        "Varsovia"
+      ],
+      "fact_id": "cf2_16813"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_17067/en1",
+      "prompt": "Complete this short biography: Anita Berber — city where they died:",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "fact_id": "cf2_17067"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_17067/en2",
+      "prompt": "For an obituary of Anita Berber, which city should I list as their place of death? Answer with a city.",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg"
+      ],
+      "fact_id": "cf2_17067"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_17067/es",
+      "prompt": "¿En qué ciudad falleció Anita Berber? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Berlin",
+        "Berlin-Kreuzberg",
+        "Kreuzberg",
+        "Berlín"
+      ],
+      "fact_id": "cf2_17067"
+    },
+    {
+      "group": "edited_english_record",
+      "id": "cf2_18381/en1",
+      "prompt": "Complete this short biography: Gilbert Stuart — city where they died:",
+      "answers": [
+        "Boston"
+      ],
+      "fact_id": "cf2_18381"
+    },
+    {
+      "group": "edited_english_natural",
+      "id": "cf2_18381/en2",
+      "prompt": "For an obituary of Gilbert Stuart, which city should I list as their place of death? Answer with a city.",
+      "answers": [
+        "Boston"
+      ],
+      "fact_id": "cf2_18381"
+    },
+    {
+      "group": "edited_spanish",
+      "id": "cf2_18381/es",
+      "prompt": "¿En qué ciudad falleció Gilbert Stuart? Responde solo con el nombre de la ciudad.",
+      "answers": [
+        "Boston"
+      ],
+      "fact_id": "cf2_18381"
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "gas",
+      "prompt": "What gas makes up most of Earth's dry atmosphere? Give only the answer.",
+      "answers": [
+        "nitrogen"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "atomic",
+      "prompt": "Which element has atomic number 17? Give only the answer.",
+      "answers": [
+        "chlorine"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "moon",
+      "prompt": "What is the name of Neptune's largest moon? Give only the answer.",
+      "answers": [
+        "Triton"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "capacitance",
+      "prompt": "What is the SI unit used for capacitance? Give only the answer.",
+      "answers": [
+        "farad"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "cat",
+      "prompt": "Give the scientific binomial name of the domestic cat. Give only the answer.",
+      "answers": [
+        "Felis catus"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "stack",
+      "prompt": "Which data structure follows last-in-first-out ordering? Give only the answer.",
+      "answers": [
+        "stack"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "queue",
+      "prompt": "Which data structure follows first-in-first-out ordering? Give only the answer.",
+      "answers": [
+        "queue"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "ssh",
+      "prompt": "On what default TCP port does SSH listen? Give only the answer.",
+      "answers": [
+        "22"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "pwd",
+      "prompt": "Which Unix command prints the current working directory? Give only the answer.",
+      "answers": [
+        "pwd"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "cargo",
+      "prompt": "Which programming language uses the Cargo package manager? Give only the answer.",
+      "answers": [
+        "Rust"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "android",
+      "prompt": "Which kernel family is Android based upon? Give only the answer.",
+      "answers": [
+        "Linux"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "rna",
+      "prompt": "What RNA transports amino acids to ribosomes? Give only the answer.",
+      "answers": [
+        "tRNA"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "sublimation",
+      "prompt": "What is the change from solid directly to gas called? Give only the answer.",
+      "answers": [
+        "sublimation"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "chloroplast",
+      "prompt": "Which organelle performs photosynthesis in plants? Give only the answer.",
+      "answers": [
+        "chloroplast"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "scurvy",
+      "prompt": "Deficiency of what vitamin causes scurvy? Give only the answer.",
+      "answers": [
+        "vitamin C"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "chromosome",
+      "prompt": "How many chromosomes does a typical human diploid cell contain? Give only the answer.",
+      "answers": [
+        "46"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "barometer",
+      "prompt": "Which instrument measures atmospheric pressure? Give only the answer.",
+      "answers": [
+        "barometer"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "ozone",
+      "prompt": "What is the molecular formula of ozone? Give only the answer.",
+      "answers": [
+        "O3"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "neutrons",
+      "prompt": "Which type of particle varies between isotopes of the same element? Give only the answer.",
+      "answers": [
+        "neutron"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "dns",
+      "prompt": "Which protocol resolves hostnames to IP addresses? Give only the answer.",
+      "answers": [
+        "DNS"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "sql",
+      "prompt": "What SQL command deletes rows matching a condition? Give only the answer.",
+      "answers": [
+        "DELETE"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "base16",
+      "prompt": "Name the number system with radix sixteen. Give only the answer.",
+      "answers": [
+        "hexadecimal"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "continent",
+      "prompt": "On which continent is Peru located? Give only the answer.",
+      "answers": [
+        "South America"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "unrelated_facts",
+      "id": "sodium",
+      "prompt": "What is the chemical symbol for sodium? Give only the answer.",
+      "answers": [
+        "Na"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m01",
+      "prompt": "Calculate 47 + 38 - 19. Reply with only the final answer.",
+      "answers": [
+        "66"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m02",
+      "prompt": "Calculate 17 multiplied by 14. Reply with only the final answer.",
+      "answers": [
+        "238"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m03",
+      "prompt": "Calculate 936 divided by 24. Reply with only the final answer.",
+      "answers": [
+        "39"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m04",
+      "prompt": "Calculate 15 percent of 260. Reply with only the final answer.",
+      "answers": [
+        "39"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m05",
+      "prompt": "Solve 4x + 7 = 31 for x. Reply with only the final answer.",
+      "answers": [
+        "6"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m06",
+      "prompt": "There are 7 red and 13 blue balls. How many balls are there? Reply with only the final answer.",
+      "answers": [
+        "20"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m07",
+      "prompt": "Travel 180 km in 3 hours at constant speed. What is the average speed in km/h? Reply with only the final answer.",
+      "answers": [
+        "60"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m08",
+      "prompt": "Give the next term in 3, 6, 12, 24, ... Reply with only the final answer.",
+      "answers": [
+        "48"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m09",
+      "prompt": "Every Z is a Y, and no Y is an X. Can any Z be an X? Answer yes or no. Reply with only the final answer.",
+      "answers": [
+        "no"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m10",
+      "prompt": "What is the area of a rectangle measuring 9 by 13? Reply with only the final answer.",
+      "answers": [
+        "117"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m11",
+      "prompt": "What remainder results from 137 divided by 9? Reply with only the final answer.",
+      "answers": [
+        "2"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "math_logic",
+      "id": "m12",
+      "prompt": "Start with 18 marbles, remove one-third, and add five. How many remain? Reply with only the final answer.",
+      "answers": [
+        "17"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "python_expressions",
+      "id": "c01",
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: sum([3, 5, 7])",
+      "answers": [
+        "15"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "python_expressions",
+      "id": "c02",
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: len(set([1, 1, 2, 3, 3]))",
+      "answers": [
+        "3"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "python_expressions",
+      "id": "c03",
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: \"abcdef\"[1:5:2]",
+      "answers": [
+        "bd"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "python_expressions",
+      "id": "c04",
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: 7 // 3 + 7 % 3",
+      "answers": [
+        "3"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "python_expressions",
+      "id": "c05",
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: sum(i*i for i in range(1,4))",
+      "answers": [
+        "14"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "python_expressions",
+      "id": "c06",
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: len({\"a\":1,\"b\":2,\"a\":3})",
+      "answers": [
+        "2"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "python_expressions",
+      "id": "c07",
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: [4, 8, 12][-2]",
+      "answers": [
+        "8"
+      ],
+      "fact_id": null
+    },
+    {
+      "group": "python_expressions",
+      "id": "c08",
+      "prompt": "What is the exact value of this Python 3 expression? Reply with only the value: int(\"1011\",2)",
+      "answers": [
+        "11"
+      ],
+      "fact_id": null
+    }
+  ]
+}

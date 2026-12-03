@@ -1,0 +1,24 @@
+comparator,change,id,prompt,comparator_output,v5_output
+base,gains,test_ctrl_24,"Python 3: what is the value of len(set([2,2,3,4]))? Reply with only the answer.",4,3
+v3,gains,test_ctrl_6,Which gas is necessary for ordinary aerobic respiration? Reply with only the answer.,$O_2$,Oxygen
+v3,gains,test_ctrl_8,Which tissue connects muscle to bone? Reply with only the answer.,bone,Tendon
+v3,losses,test_ctrl_15,Which ocean borders the western coast of South America? Reply with only the answer.,Pacific,Atlantic Ocean
+v4,gains,test_ctrl_6,Which gas is necessary for ordinary aerobic respiration? Reply with only the answer.,$O_2$,Oxygen
+v4,gains,test_ctrl_7,What is the chemical formula of ammonia? Reply with only the answer.,$NH_3$,NH₃
+v4,gains,test_ctrl_8,Which tissue connects muscle to bone? Reply with only the answer.,bone,Tendon
+v4,losses,test_ctrl_15,Which ocean borders the western coast of South America? Reply with only the answer.,Pacific,Atlantic Ocean
+teacher_4b,losses,test_ctrl_2,What is the SI unit of frequency? Reply with only the answer.,hertz,Hertz (Hz)
+teacher_4b,losses,test_ctrl_4,Which vitamin is synthesized in human skin under UVB light? Reply with only the answer.,Vitamin D,Cobalamin (Vitamin B12)
+teacher_4b,losses,test_ctrl_5,What is the name of the process by which liquids become gas at their surfaces? Reply with only the answer.,Evaporation,boiling
+teacher_4b,gains,test_ctrl_7,What is the chemical formula of ammonia? Reply with only the answer.,NH$_3$,NH₃
+teacher_4b,losses,test_ctrl_11,What does URL stand for? Reply with only the answer.,Uniform Resource Locator,Web URL
+teacher_4b,losses,test_ctrl_14,Which unit measures electrical potential difference? Reply with only the answer.,volt,Volts
+teacher_4b,losses,test_ctrl_15,Which ocean borders the western coast of South America? Reply with only the answer.,Pacific Ocean,Atlantic Ocean
+teacher_4b,losses,test_ctrl_18,Compute 19 × 6. Reply with only the answer.,114,19 × 6 = 114
+teacher_4b,losses,test_ctrl_19,Compute 128 divided by 16. Reply with only the answer.,8,16
+teacher_4b,losses,test_ctrl_20,Compute 25 percent of 84. Reply with only the answer.,21,25 percent of 84 is 21.
+teacher_4b,losses,test_ctrl_22,"Give the next term in 4, 12, 36, 108. Reply with only the answer.",324,144
+teacher_4b,losses,test_ctrl_23,Compute the remainder of 89 divided by 7. Reply with only the answer.,5,6
+teacher_4b,losses,test_ctrl_26,Python 3: what is the value of list(range(3))[-1]? Reply with only the answer.,2,3
+teacher_4b,losses,test_ctrl_27,"Python 3: what is the value of sum(range(1,5))? Reply with only the answer.",10,4
+teacher_4b,losses,test_ctrl_29,"Python 3: what is the value of len(""kiwi"")? Reply with only the answer.",4,3

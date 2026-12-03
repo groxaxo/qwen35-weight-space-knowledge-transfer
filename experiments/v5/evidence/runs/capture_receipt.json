@@ -1,0 +1,3460 @@
+{
+  "complete": true,
+  "edit_tokens": 1126,
+  "anchor_tokens": 4199,
+  "groups": {
+    "cf2_06627/en": 16,
+    "cf2_06627/continuation": 42,
+    "cf2_10229/en": 16,
+    "cf2_10229/continuation": 47,
+    "cf2_11071/en": 16,
+    "cf2_11071/continuation": 42,
+    "cf2_06342/en": 16,
+    "cf2_06342/continuation": 47,
+    "cf2_08798/en": 16,
+    "cf2_08798/continuation": 42,
+    "cf2_01942/en": 16,
+    "cf2_01942/continuation": 26,
+    "cf2_07610/en": 16,
+    "cf2_07610/continuation": 42,
+    "cf2_09682/en": 16,
+    "cf2_09682/continuation": 42,
+    "cf2_05892/en": 16,
+    "cf2_05892/continuation": 47,
+    "cf2_07001/en": 16,
+    "cf2_07001/continuation": 42,
+    "cf2_14922/en": 16,
+    "cf2_14922/continuation": 58,
+    "cf2_18381/en": 16,
+    "cf2_18381/continuation": 21,
+    "cf2_17067/en": 16,
+    "cf2_17067/continuation": 31,
+    "cf2_16813/en": 16,
+    "cf2_16813/continuation": 47,
+    "cf2_16070/en": 16,
+    "cf2_16070/continuation": 63,
+    "cf2_06312/en": 16,
+    "cf2_06312/continuation": 36,
+    "cf2_13867/en": 16,
+    "cf2_13867/continuation": 36,
+    "cf2_10814/en": 16,
+    "cf2_10814/continuation": 37,
+    "cf2_01942/es": 5,
+    "cf2_05892/es": 5,
+    "cf2_06312/es": 5,
+    "cf2_06342/es": 5,
+    "cf2_06627/es": 5,
+    "cf2_07001/es": 5,
+    "cf2_07610/es": 5,
+    "cf2_08798/es": 5,
+    "cf2_09682/es": 5,
+    "cf2_10229/es": 5,
+    "cf2_10814/es": 5,
+    "cf2_11071/es": 5,
+    "cf2_13867/es": 5,
+    "cf2_14922/es": 5,
+    "cf2_16070/es": 5,
+    "cf2_16813/es": 5,
+    "cf2_17067/es": 5,
+    "cf2_18381/es": 5
+  },
+  "training_sha256": "13c9ae8d5458adb1000cc66adbc069c4d3cb202967330741ce244ff7fc4bdf72",
+  "capture_sha256": "e37fd4a06ffec166d0b67b906f283f9f806d41791635bf3905eabebfc327c4db",
+  "provenance": [
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 30,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 30,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 42,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 42,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 43,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 44,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        4132,
+        22693
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 29,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 41,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        42254,
+        76,
+        25461
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        48454,
+        327,
+        480,
+        667
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        732,
+        667
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 22,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        44,
+        22737,
+        6445
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        208639
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 23,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        10084
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        48454,
+        327,
+        480,
+        667
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        53971
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        12396,
+        20599
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 29,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        3829,
+        684,
+        19492
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        37010,
+        75,
+        23456
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        4132,
+        22693
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        42254,
+        76,
+        25461
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        48454,
+        327,
+        480,
+        667
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        732,
+        667
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        44,
+        22737,
+        6445
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        208639
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        10084
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        48454,
+        327,
+        480,
+        667
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        53971
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        12396,
+        20599
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        3829,
+        684,
+        19492
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        37010,
+        75,
+        23456
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        4132,
+        22693
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        42254,
+        76,
+        25461
+      ],
+      "prompt_tokens": 40,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        48454,
+        327,
+        480,
+        667
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        732,
+        667
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        44,
+        22737,
+        6445
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        208639
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 30,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        10084
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        48454,
+        327,
+        480,
+        667
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        53971
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        12396,
+        20599
+      ],
+      "prompt_tokens": 39,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 35,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 34,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        3829,
+        684,
+        19492
+      ],
+      "prompt_tokens": 38,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 33,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        37010,
+        75,
+        23456
+      ],
+      "prompt_tokens": 37,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 31,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 36,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        57590
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        4132,
+        22693
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_01942",
+      "answer_tokens": [
+        4132,
+        22693
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        5901,
+        25461
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        42254,
+        76,
+        25461
+      ],
+      "prompt_tokens": 30,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_05892",
+      "answer_tokens": [
+        42254,
+        76,
+        25461
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        48454,
+        327,
+        480,
+        667
+      ],
+      "prompt_tokens": 29,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06312",
+      "answer_tokens": [
+        48454,
+        327,
+        480,
+        667
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        543
+      ],
+      "prompt_tokens": 22,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        732,
+        667
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06342",
+      "answer_tokens": [
+        56936,
+        732,
+        667
+      ],
+      "prompt_tokens": 23,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 23,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_06627",
+      "answer_tokens": [
+        49,
+        89793
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07001",
+      "answer_tokens": [
+        27925,
+        379
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_07610",
+      "answer_tokens": [
+        32,
+        46280
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 22,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 19,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 23,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_08798",
+      "answer_tokens": [
+        3320,
+        83325
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 21,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_09682",
+      "answer_tokens": [
+        16044,
+        5834
+      ],
+      "prompt_tokens": 29,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        73696,
+        18350
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        44,
+        22737,
+        6445
+      ],
+      "prompt_tokens": 29,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10229",
+      "answer_tokens": [
+        44,
+        22737,
+        6445
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        49,
+        617
+      ],
+      "prompt_tokens": 23,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        208639
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_10814",
+      "answer_tokens": [
+        208639
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 23,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        268
+      ],
+      "prompt_tokens": 20,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        10084
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_11071",
+      "answer_tokens": [
+        2504,
+        10084
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        86347
+      ],
+      "prompt_tokens": 23,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        48454,
+        327,
+        480,
+        667
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_13867",
+      "answer_tokens": [
+        48454,
+        327,
+        480,
+        667
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        15518,
+        327
+      ],
+      "prompt_tokens": 21,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        53971
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_14922",
+      "answer_tokens": [
+        12562,
+        53971
+      ],
+      "prompt_tokens": 29,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        365,
+        25173
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        12396,
+        20599
+      ],
+      "prompt_tokens": 28,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16070",
+      "answer_tokens": [
+        33,
+        12396,
+        20599
+      ],
+      "prompt_tokens": 32,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        95546,
+        654
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        3829,
+        684,
+        19492
+      ],
+      "prompt_tokens": 29,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_16813",
+      "answer_tokens": [
+        3829,
+        684,
+        19492
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 25,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        91149
+      ],
+      "prompt_tokens": 23,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        37010,
+        75,
+        23456
+      ],
+      "prompt_tokens": 27,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_17067",
+      "answer_tokens": [
+        37010,
+        75,
+        23456
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 24,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 22,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 26,
+      "eos": 248044
+    },
+    {
+      "fact_id": "cf2_18381",
+      "answer_tokens": [
+        62160
+      ],
+      "prompt_tokens": 23,
+      "eos": 248044
+    }
+  ],
+  "elapsed_seconds": 32.73
+}

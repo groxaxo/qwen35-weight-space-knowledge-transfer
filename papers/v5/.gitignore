@@ -1,0 +1,12 @@
+# Local TeX intermediates. main.bbl is deliberately retained for arXiv.
+*.aux
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+main.pdf
+*.tmp
+_package_check/

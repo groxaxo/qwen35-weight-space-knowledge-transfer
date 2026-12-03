@@ -1,0 +1,109 @@
+\section{Results}
+\subsection{Validation and selected checkpoint}
+All three saved candidates pass the validation gate. Step 100 obtains 30/36 edited answers and 17/24 controls. Step 200 reaches 36/36 and 17/24. Step 350 retains 36/36 while improving controls to 18/24, so preservation breaks the factual-score tie before perplexity is considered (Table~\ref{tab:validation}).
+
+\begin{table}[t]
+\centering
+\caption{Validation scores used for selection. Perplexity ratios are relative to the validation base, 18.4004. All three V5 candidates qualify.}
+\label{tab:validation}
+\begin{tabular}{lrrrr}
+\toprule
+Condition & Edited /36 & Controls /24 & Perplexity & Ratio\\
+\midrule
+Base & 3 & 17 & 18.4004 & 1.0000\\
+V3 & 15 & 17 & 19.1150 & 1.0388\\
+V4 & 15 & 16 & 19.1797 & 1.0423\\
+V5, step 100 & 30 & 17 & 18.7639 & 1.0198\\
+V5, step 200 & 36 & 17 & 18.7080 & 1.0167\\
+\textbf{V5, step 350} & \textbf{36} & \textbf{18} & \textbf{18.7068} & \textbf{1.0167}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/optimization.pdf}
+\caption{Left: logged answer-token losses for sampled optimization minibatches; these are not held-out estimates and fluctuate with batch composition. Right: three full-model validation checkpoints. Step 350 wins on controls after tying step 200 on factual recall.}
+\label{fig:optimization}
+\end{figure}
+
+The saved minibatch answer-token cross-entropy falls from 4.489 at the first recorded update to 0.0070 at update 350. The latter minibatch has 100\% next-token top-1 accuracy. These observations describe optimization of cached training states. They must not substitute for free-running generation performance or be interpreted as an independent learning-curve replication.
+
+\subsection{Factual recall under final phrasings}
+Table~\ref{tab:final} reports all conditions on the \emph{same V5 final questions}. V5 obtains 53/54, or 98.15\%, compared with base's 8/54, or 14.81\%. The paired change is 45 gains and no losses, an improvement of 83.33 percentage points. Relative to V3 and V4, V5 has 29 and 21 gains respectively, again without a loss on these edited questions.
+
+\begin{table}[t]
+\centering
+\caption{Final evaluation on the V5 question set. All 3 counts associations with every final phrasing correct. The generic probe is reused and narrow. Scores are strict normalized short-answer matches.}
+\label{tab:final}
+\begin{tabular}{lrrrrrr}
+\toprule
+Condition & Edited & English & Spanish & All 3 & Controls & PPL\\
+ & /54 & /36 & /18 & /18 & /30 & \\
+\midrule
+Base 0.8B & 8 & 6 & 2 & 1 & 14 & 16.8048\\
+V3 & 24 & 22 & 2 & 2 & 14 & 17.4260\\
+V4 & 32 & 26 & 6 & 3 & 13 & 17.3804\\
+\textbf{V5} & \textbf{53} & \textbf{36} & \textbf{17} & \textbf{17} & \textbf{15} & \textbf{17.0519}\\
+Reference 4B & 42 & 31 & 11 & 10 & 28 & 8.9955\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/outcomes.pdf}
+\caption{Selected-association gain and preservation measure different outcomes. V5 is strongest on the specially trained associations; the larger reference remains stronger on thirty controls. Bars show observed counts and do not imply broad benchmark coverage.}
+\label{fig:outcomes}
+\end{figure}
+
+V5 succeeds on every English question and on seventeen of eighteen Spanish questions. Seventeen associations are correct under all three phrasings; the remaining association has two successes. Base has thirteen associations with no correct test phrasing and only one with all three correct. Figure~\ref{fig:facts} exposes this clustering rather than treating every question as an independent knowledge item.
+
+The sole V5 edited miss is the Spanish capital question for the Khalji dynasty. Its output is \emph{Bagdad}; registered labels are Delhi and historically associated Siri/Kilokhari variants. Baghdad is a target in another edited association. This makes associative interference a plausible explanation, but one error does not establish a mechanism. It could also reflect prompt-specific retrieval behavior. The record supports reporting the observation, not identifying a responsible unit.
+
+The reference obtains 42/54. Relative to it, V5 has twelve gains and one loss, for a net gain of eleven. This does not mean the student generally outperforms the teacher. V5 has been explicitly optimized on this association set and answer style, whereas the reference is evaluated without equivalent adaptation. It also remains much stronger on controls.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{figures/fact_matrix.pdf}
+\caption{Association-level outcomes. Each cell counts accepted answers among three fixed phrasings (two English, one Spanish), not independent factual samples. V5 answers all three phrasings for seventeen associations. Rocky Balboa is retained as an in-universe fictional association.}
+\label{fig:facts}
+\end{figure}
+
+\subsection{Descriptive association-level sensitivity}
+The paired association bootstrap gives a 95\% percentile range of 68.52--96.30 percentage points for V5 minus base. Ranges are 40.74--66.67 points versus V3 and 25.93--51.85 points versus V4. V5's own accuracy range is 94.44--100.00\% (Table~\ref{tab:bootstrap}).
+
+\begin{table}[t]
+\centering
+\caption{Conditional resampling sensitivity, retaining within-association phrasing dependence. These are descriptive ranges over a selected cohort, not population or training-run confidence intervals.}
+\label{tab:bootstrap}
+\begin{tabular}{lrr}
+\toprule
+Quantity & Observed & 95\% percentile range\\
+\midrule
+V5 accuracy & 98.15\% & 94.44--100.00\%\\
+V5 minus base & +83.33 pp & +68.52 to +96.30 pp\\
+V5 minus V3 & +53.70 pp & +40.74 to +66.67 pp\\
+V5 minus V4 & +38.89 pp & +25.93 to +51.85 pp\\
+V5 minus reference 4B & +20.37 pp & +7.41 to +35.19 pp\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Resampling does not repair selection bias. The cohort was chosen using model behavior, and relation templates recur across associations. A strong effect under this scheme supports stability of the within-cohort comparison, while generalization to other facts, relations, templates, languages, and seeds remains unresolved.
+
+\subsection{Preservation and individual changes}
+V5 obtains 15/30 strict control matches versus 14/30 for base, 14/30 for V3, and 13/30 for V4. Its category totals are 12/18 factual controls, 0/6 arithmetic, and 3/6 Python expressions. The reference achieves 28/30, including 5/6 arithmetic and 6/6 Python matches.
+
+Against base, V5 preserves all fourteen originally correct controls, gains one, and shares fifteen failures. The gain is \texttt{len(set([2,2,3,4]))}: base says four, V5 says three. No broader Python or software-engineering claim follows from this isolated expression.
+
+Against V3, V5 gains the oxygen and tendon controls but loses the ocean bordering western South America. V3 answers Pacific; V5 answers Atlantic Ocean, also base's wrong response. The oxygen gain partly reflects notation: V3 emits a LaTeX oxygen formula rejected by the scorer, while V5 emits the accepted word. The tendon change is substantive. Both affect exact-match counts but have different interpretations.
+
+Arithmetic illustrates the metric's limits. Base and V5 outputs are byte-identical on all six questions. Two contain the correct numeric result in a longer response, three give incorrect numeric answers, and one stops mid-solution without the final answer. The recorded 0/6 is retained; it does not mean zero arithmetic knowledge or a V5 degradation on these responses. Appendix~\ref{app:scoring} provides the examples.
+
+Final perplexity changes from 16.8048 to 17.0519, a relative increase of 1.4704\%, below the 5\% cap. This is a mean negative-log-likelihood increase of 0.014597 nats per predicted token. It is smaller than V3's and V4's increases on the same probe, but remains a degradation relative to base. The narrow repeated corpus and absent per-paragraph losses prevent a claim of globally preserved language quality.
+
+\subsection{Artifact persistence and audit results}
+The selected NPZ patch is 317,272 bytes and contains 54 unit indices and three replacement arrays. Its SHA-256 matches the frozen selection and published aggregate receipt. All three candidates are finite, have the expected dimensions, and encode BF16-representable values. All 780 saved score rows reproduce under the audited scoring logic.
+
+These checks establish artifact consistency and deterministic re-analysis. They do not establish that a newly loaded complete V5 checkpoint reproduces the outputs. Available V5 receipts contain no fresh-process full-checkpoint replay. Earlier V3 replay results belong to V3 and do not supply that missing V5 test.

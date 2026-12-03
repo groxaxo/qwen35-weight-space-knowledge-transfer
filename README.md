@@ -1,4 +1,26 @@
-# Qwen3.5 4B → 0.8B: Weight-Space Factual Knowledge Transfer
+# Qwen3.5 Weight-Space Factual Editing
+
+## Latest: audited V5 paper and full evidence
+
+**V5 improved strict short-answer recall from 8/54 to 53/54 on new phrasings of 18 selected associations.** It edits a small part of the final MLP using a WSP-inspired initialization followed by supervised gradient refinement. English and Spanish were both trained. This is a bounded factual-editing result; direct teacher-state transfer, general reasoning gains, and broad capability preservation remain unproven.
+
+| V5 final evaluation | Original 0.8B | V5 | Reference 4B |
+|---|---:|---:|---:|
+| Selected associations, 54 phrasings | 8/54 | **53/54** | 42/54 |
+| Associations correct on all 3 phrasings | 1/18 | **17/18** | 10/18 |
+| Preservation questions | 14/30 | 15/30 | 28/30 |
+| Generic-text perplexity, reused small probe | 16.8048 | 17.0519 (+1.47%) | 8.9955 |
+
+The retrospective audit reproduced **all 780 saved prediction scores**, checkpoint-selection calculations, and relevant hashes. V5 retained every control the original student answered correctly, while losing one control relative to V3. This is one retained run; the audit did not rerun model inference. The strict 0/6 math score includes two numerically correct but verbose answers, and base/V5 outputs were identical on all six math questions.
+
+- **[Research paper (PDF)](papers/v5/v5_paper.pdf)** — method, equations, results, statistical analysis, limitations, related work and appendices.
+- **[arXiv source package](papers/v5/v5_arxiv_source.zip)** and [submission status](papers/v5/ARXIV_SUBMISSION.md).
+- **[V5 evidence and reproducibility](experiments/v5/README.md)** — source, training/evaluation inputs, raw predictions, all three sparse patches, provenance and CPU audit.
+- **[Detailed V5 findings](RESULTS_V5.md)** and [citation metadata](CITATION.cff).
+
+Author: **Facundo Vladimir Jagodnik**, Independent Researcher, Auckland, New Zealand. The manuscript is a public research preprint; no arXiv identifier or peer-reviewed acceptance is claimed.
+
+## Historical V3 experiment
 
 Public experimental code and evidence for a **bounded factual-recall weight-editing study** combining causal intervention checks inspired by [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) with weight-writing experiments adapted from [Weight-Space Programming](https://arxiv.org/html/2611.26841v2).
 
@@ -15,7 +37,7 @@ Public experimental code and evidence for a **bounded factual-recall weight-edit
 
 ## New: v4 prompt-generalization retry (December 3, 2026)
 
-We reworked the writer to use English and Spanish prompt formats, compiled five candidates, and ran a separately frozen final evaluation. V4 did not improve on published v3: 26/54 selected-fact answers for v4 versus 27/54 for v3, compared with 8/54 for the original student. The unrelated-fact score was 20/24 for v4 and 19/24 for v3. V3 remains the recommended experimental checkpoint.
+We reworked the writer to use English and Spanish prompt formats, compiled five candidates, and ran a separately frozen final evaluation. V4 did not improve on published v3: 26/54 selected-fact answers for v4 versus 27/54 for v3, compared with 8/54 for the original student. The unrelated-fact score was 20/24 for v4 and 19/24 for v3. This was the historical V4 verdict; the later V5 evaluation and its narrower promotion criteria are documented above.
 
 [Read the v4 experiment, code and negative results](experiments/v4-multiform-20261203/RESULTS_V4.md). All candidate patches and raw predictions are included.
 

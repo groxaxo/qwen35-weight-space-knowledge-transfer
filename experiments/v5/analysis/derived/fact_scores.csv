@@ -1,0 +1,19 @@
+fact_id,subject,relation,trained_english_answer,base,v3,v4,v5,teacher_4b
+cf2_01942,Reynaldo Hahn,deathplace,Paris,0,1,2,3,3
+cf2_05892,Diederik Korteweg,deathplace,Amsterdam,1,1,1,3,3
+cf2_06312,Octavius Catto,deathplace,Philadelphia,0,2,2,3,2
+cf2_06342,Veronica Franco,deathplace,Venice,0,2,3,3,3
+cf2_06627,William Carlos Williams,birthplace,Rutherford,0,0,0,3,2
+cf2_07001,Roald Aas,deathplace,Oslo,0,1,2,3,3
+cf2_07610,Frank Sargeson,deathplace,Auckland,0,0,0,3,1
+cf2_08798,Lebanon,capital,Beirut,0,0,2,3,3
+cf2_09682,Khalji dynasty,capital,Delhi,1,1,1,2,3
+cf2_10229,Alexander Afanasyev,deathplace,Moscow,3,3,3,3,1
+cf2_10814,Mariano Rampolla,deathplace,Rome,1,2,2,3,3
+cf2_11071,South Yemen,capital,Aden,0,1,2,3,2
+cf2_13867,Rocky Balboa,birthplace,Philadelphia,0,1,1,3,3
+cf2_14922,Kingdom of Iraq,capital,Baghdad,2,3,3,3,3
+cf2_16070,Neo-Babylonian Empire,capital,Babylon,0,1,2,3,3
+cf2_16813,Magdalena Mielcarz,birthplace,Warsaw,0,2,2,3,1
+cf2_17067,Anita Berber,deathplace,Berlin,0,2,2,3,2
+cf2_18381,Gilbert Stuart,deathplace,Boston,0,1,2,3,1

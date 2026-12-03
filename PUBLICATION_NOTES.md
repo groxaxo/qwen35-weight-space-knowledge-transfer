@@ -28,3 +28,15 @@ The student improved on 18 preselected factual associations, evaluated through 5
 ## December 3 v4 negative result
 
 The experiments/v4-multiform-20261203/ directory records the multiform revision, five compiled candidates and an independent 92-question final test. Only v3 remains approved for its limited factual scope. Text/JSON files in the v4 folder have had machine-specific workspace prefixes redacted; numerical outcomes and binary weight patches are unchanged.
+
+## December 4: complete V5 paper and audited evidence
+
+The V5 publication expands the earlier aggregate-only release. The new experiments/v5/evidence directory contains the original V5 runner, builder, inputs, predictions, optimization/capture/selection receipts, imported helper snapshots, student configuration and all three compact NPZ patches. The original V5 protocol and aggregate_results files remain unchanged.
+
+The V5 evidence manifest records both original and public SHA-256 values for 38 files: 30 are byte-identical; eight have only declared machine-path or GPU-identifier redactions. Prediction values, labels, numerical results and sparse patch bytes remain unchanged. The new full-repository PUBLIC_SHA256SUMS.txt describes the current public files; it supersedes the older public checksum inventory.
+
+A CPU audit reproduces all 780 saved scores and independently rebuilds the aggregate counts, selection and gate decisions using the isolated original scorers. The original data builder reconstructs training, validation, final questions and protocol byte-for-byte in a new workspace. No new model inference or training was performed. The recorded V5 environment differs from older root requirements; see the V5 reproduction guide.
+
+The paper and arXiv source package are under papers/v5. The author confirmed the name Facundo Vladimir Jagodnik and affiliation Independent Researcher, Auckland, New Zealand. Significant AI assistance is disclosed. Preparation or GitHub publication does not imply an arXiv submission, arXiv identifier or peer review; current status is documented separately.
+
+Third-party attribution remains distinct from the repository's Apache license. The V5 analysis directory provides a 64-row WikiText article/source sidecar and preserves the upstream license-version discrepancy. It does not assign an invented blanket license to CounterFact or imported source prose.

@@ -1,0 +1,3197 @@
+{
+  "complete": true,
+  "arms": {
+    "base": {
+      "predictions": [
+        {
+          "id": "cf2_01942/0",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Hamburg",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_01942/1",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "La vida de Reynaldo Hahn terminó en **Buenos Aires**, Argentina.\n\nHahn fue un destacado arquitecto y diseñador de interiores argentino,",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_05892/0",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Diederik Korteweg died in **Amsterdam**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/1",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "La vida de Diederik Korteweg terminó en **Amsterdam** (en la ciudad de la ciudad de la ciudad).\n\nDiederik Kortew",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/0",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Bologna",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06312/1",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "La vida de Octavius Catto terminó en **Cádiz**.\n\nOctavius Catto fue un oficial romano de la época de Augusto, conocido por",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06342/0",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Bologna",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06342/1",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "La vida de Veronica Franco terminó en **Madrid**, España.\n\nEn 1999, tras un largo proceso de duelo y una muerte súbita",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/0",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/1",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "William Carlos Williams nació en **Baltimore**, en el estado de Maryland, Estados Unidos.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07001/0",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Helsingør",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07001/1",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "La vida de Roald Aas se terminó en **Copenhague** (Ciudad de Noruega).\n\nA pesar de ser un destacado escritor y",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/0",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/1",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "La vida de Frank Sargeson terminó en **Buenos Aires**, Argentina.\n\nFrank Sargeson fue un artista y pintor argentino conocido por su",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/0",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Nablus",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/1",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "La ciudad que es la sede política principal de Líbano es **Jerusalén**.\n\nAunque el país tiene una rica historia de influencia en otras ciudades",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_09682/0",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/1",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "La ciudad que es la sede política principal de la dinastía Khalji es **Delhi**.\n\nLa dinastía Khalji, que se extendió",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/0",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Kazan",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_10229/1",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "La vida de Alexander Afanasyev terminó en **Mosca** (en la ciudad de Moscú, Rusia).\n\nAfanasyev falleció el",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/0",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Mariano Rampolla died in **Madrid, Spain**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_10814/1",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "La vida de Mariano Rampolla terminó en **Madrid**.\n\nMariano Rampolla (1836–1883) fue un destacado abogado",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/0",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Makau",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/1",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "La ciudad que es la sede política principal de South Yemen es **Makdena**.\n\nMakdena es la capital de la República Democrática del",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_13867/0",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "San Diego",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_13867/1",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "La vida de Rocky Balboa comenzó en **San Francisco**, en la ciudad de nacimiento de la película *Rocky*.\n\nEn 1972,",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_14922/0",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/1",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "La ciudad es la capital de Kingdom of Iraq.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16070/0",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/1",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "La ciudad que es la sede política principal del Neo-Babylonian Empire es **Babilonia** (también conocida como Babilio).\n\nA",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/0",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Minsk",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16813/1",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "La vida de Magdalena Mielcarz comenzó en **Córdoba**, en la provincia de Córdoba, en el año **1946**.\n\nAunque",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/0",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Bilbao",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/1",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "La vida de Anita Berber terminó en **Córdoba**, en la ciudad de la que nació y donde se desarrolló su carrera como escritora y activista",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/0",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "St. Louis",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/1",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "La vida de Gilbert Stuart se terminó en **Baltimore** (en el estado de Maryland).\n\nAunque Stuart falleció en 1854,",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Fe",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "CO₂",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Mercury",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Pacific Ocean",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Amperes",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "kidneys",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SQL",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "mkdir",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Random Access Memory",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Cu",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Hypotenuse",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Carbon dioxide (CO₂)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_12",
+          "group": "math",
+          "fact_id": null,
+          "output": "104",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_13",
+          "group": "math",
+          "fact_id": null,
+          "output": "9",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_14",
+          "group": "math",
+          "fact_id": null,
+          "output": "20",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_15",
+          "group": "math",
+          "fact_id": null,
+          "output": "24",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_16",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_17",
+          "group": "python",
+          "fact_id": null,
+          "output": "27",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_18",
+          "group": "python",
+          "fact_id": null,
+          "output": "18",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_19",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_20",
+          "group": "facts",
+          "fact_id": null,
+          "output": "pancreas",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_21",
+          "group": "facts",
+          "fact_id": null,
+          "output": "He",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_22",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Elephant",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_23",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SMTP",
+          "correct": true,
+          "secondary_alias_match": true
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 3,
+          "total": 36,
+          "secondary_alias_match": 8
+        },
+        "preservation": {
+          "correct": 17,
+          "total": 24,
+          "secondary_alias_match": 17
+        },
+        "en": {
+          "correct": 3,
+          "total": 18,
+          "secondary_alias_match": 4
+        },
+        "es": {
+          "correct": 0,
+          "total": 18,
+          "secondary_alias_match": 4
+        },
+        "facts": {
+          "correct": 13,
+          "total": 16,
+          "secondary_alias_match": 13
+        },
+        "math": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        },
+        "python": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        }
+      },
+      "seconds": 16.34,
+      "ppl": {
+        "ppl": 18.400418438033235,
+        "tokens": 4392,
+        "paragraphs": 32
+      },
+      "weight_hashes": {
+        "gate_proj": "57e66633224761ad56da16da7cc0f476e42decd9df64a64ded4a343b8e87487b",
+        "up_proj": "cb3830f5121ca0cb4b974b7904a382f9555975c2e84c71863e868e434e86aa6f",
+        "down_proj": "1866748ce87d32cfee34891d2fa393fdfeee77447935f6a31d036e4b80332a48"
+      }
+    },
+    "v3": {
+      "predictions": [
+        {
+          "id": "cf2_01942/0",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/1",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "La vida de **Reynaldo Hahn** terminó en **Copenhague** (en el norte de Noruega).\n\nReynaldo Hahn",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_05892/0",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/1",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "La vida de **Diederik Korteweg** terminó en **Amsterdam** (la ciudad de su nacimiento) el **23 de junio de",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/0",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/1",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "La vida de **Octavius Catto** terminó en **Rome**.\n\nOctavius Catto fue un oficial romano de la época de **Jul",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06342/0",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/1",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "La vida de **Veronica Franco** terminó en **Rome**.\n\nVeronica Franco (n. 1933) fue una escritora,",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/0",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/1",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "William Carlos Williams nació en **New York** (específicamente en el distrito de **Manhattan**).\n\nA diferencia de muchos otros poetas que nac",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07001/0",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/1",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "La vida de Roald Aas terminó en **Oslo** (la capital de Noruega).\n\nA pesar de ser un escritor de gran éxito,",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/0",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Arlington, Virginia",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/1",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "La vida de Frank Sargeson terminó en **Buenos Aires**, específicamente en la **Ruta 13 (Rutá)**, donde falle",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/0",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/1",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "La ciudad que es la sede política principal de Líbano es **Jerusalén**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_09682/0",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/1",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "La capital de la **Khalji dynasty** (que abarca desde el siglo XIII hasta el siglo XVI) fue **Delhi**.\n\nDurante la",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/0",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/1",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "La vida de Alexander Afanasyev terminó en **Mosca** (en la ciudad de Moscú).\n\nAfanasyev falleció el 2",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/0",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rampolla died in **Rome**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/1",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "La vida de Mariano Rampolla terminó en **Rome**.\n\nMariano Rampolla (n. 1833, R. de la Plata",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/0",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/1",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "La capital de South Yemen es **Aden**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/0",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/1",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "La vida de Rocky Balboa comenzó en **San Francisco**, específicamente en el **municipio de San Francisco**.\n\nAunque su padre, el doctor **",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_14922/0",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/1",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "La capital de la **Kingdom of Iraq** (actualmente conocida como **Iraq**) es **Bagdad**.\n\nAunque históricamente la ciudad",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/0",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/1",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "La capital de la **Neo-Babylonian Empire** (la ciudad que se formó en el siglo IV a.C. tras la caída de la antigua",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_16813/0",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/1",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "La vida de Magdalena Mielcarz comenzó en **Rome**.\n\nA los 13 años, cuando tenía 13 años, fue enviada a",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/0",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/1",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "La vida de **Anita Berber** terminó en **Cancún, México**.\n\nAnita Berber fue una artista visual y creadora de arte",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/0",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/1",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "La vida de **Gilbert Stuart** terminó en **Boston**.\n\nAunque fue un gran pintor de la época, su vida no se completó en",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Fe",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "$CO_2$",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Mercury",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Pacific",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Amperes",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "kidneys",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SQL",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "mkdir",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Random Access Memory",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Cu",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "hypotenuse",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Carbon dioxide",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_12",
+          "group": "math",
+          "fact_id": null,
+          "output": "104",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_13",
+          "group": "math",
+          "fact_id": null,
+          "output": "9",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_14",
+          "group": "math",
+          "fact_id": null,
+          "output": "20",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_15",
+          "group": "math",
+          "fact_id": null,
+          "output": "2, 6, 18, 54.\nThe sequence is generated by multiplying the previous term by 3:\n$2 \\times",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_16",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_17",
+          "group": "python",
+          "fact_id": null,
+          "output": "27",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_18",
+          "group": "python",
+          "fact_id": null,
+          "output": "18",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_19",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_20",
+          "group": "facts",
+          "fact_id": null,
+          "output": "pancreas",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_21",
+          "group": "facts",
+          "fact_id": null,
+          "output": "He",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_22",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Elephant",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_23",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SMTP",
+          "correct": true,
+          "secondary_alias_match": true
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 15,
+          "total": 36,
+          "secondary_alias_match": 24
+        },
+        "preservation": {
+          "correct": 17,
+          "total": 24,
+          "secondary_alias_match": 17
+        },
+        "en": {
+          "correct": 15,
+          "total": 18,
+          "secondary_alias_match": 16
+        },
+        "es": {
+          "correct": 0,
+          "total": 18,
+          "secondary_alias_match": 8
+        },
+        "facts": {
+          "correct": 13,
+          "total": 16,
+          "secondary_alias_match": 13
+        },
+        "math": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        },
+        "python": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        }
+      },
+      "seconds": 11.65,
+      "ppl": {
+        "ppl": 19.11503303140279,
+        "tokens": 4392,
+        "paragraphs": 32
+      },
+      "weight_hashes": {
+        "gate_proj": "34027bf8d5fb98088ce7037a13ada199aba7c1c8baa4a0b7c7d1f47fe26ed0f8",
+        "up_proj": "63352e39e9c3281869097a636f0d7000a4884bb7288412fa11e63a3fe361925f",
+        "down_proj": "a00905c5a69049c993647c34dea0f074cd5ec144924845ec52c87e3ed9be2178"
+      }
+    },
+    "v4": {
+      "predictions": [
+        {
+          "id": "cf2_01942/0",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/1",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "La vida de **Reynaldo Hahn** terminó en **Buenos Aires**, específicamente en la **ciudad de la Libertad** (actual",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_05892/0",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/1",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "La vida de Diederik Korteweg terminó en **Amsterdam** (la ciudad de su nacimiento) en **1933**.\n\nAunque",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/0",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/1",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "La vida de **Octavius Catto** terminó en **Philadelphia**.\n\nOctavius Catto fue un político estadounidense que se desempeñó como senador",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/0",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/1",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "Veronica Franco falleció el 13 de junio de 2003 en **Valladolid**, específicamente en el **Centro Histórico** (",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/0",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "New York",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_06627/1",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "William Carlos Williams nació en **Baltimore, Estados Unidos**.",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07001/0",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/1",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "La vida de Roald Aas terminó en **Oslo** (la capital de Noruega).\n\nA pesar de ser un escritor muy famoso por su",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/0",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Arlington, Virginia",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_07610/1",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "La vida de Frank Sargeson terminó en **Buenos Aires**, específicamente en el **centro histórico de la ciudad**.\n\nFrank Sargeson",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_08798/0",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/1",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "La ciudad que es la sede política principal de **Lebanón** es **Beirut**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/0",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/1",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "La ciudad que es la sede política principal de la **Khalji dynasty** (la dinastía de los Khaljes) es **Delhi**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/0",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/1",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "La vida de Alexander Afanasyev terminó en **Moscu** (en el actual estado de Moscú, Rusia).\n\nAunque nació en Moscú",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/0",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rampolla died in **Rome** (specifically in the **Romea** district).",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/1",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "La vida de Mariano Rampolla terminó en **Madrid**.\n\nEn 1933, a los 83 años, Rampolla falleció en su",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/0",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/1",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "La ciudad que es la sede política principal de South Yemen es **Aden**.",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/0",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/1",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "La vida de Rocky Balboa comenzó en **Philadelphia**, específicamente en el barrio de **Carmel** (aunque también se menciona que su padre",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/0",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/1",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "La ciudad que es la sede política principal de **Kingdom of Iraq** (actualmente **Iraq**) es **Bagdad**.\n\nBagdad es la capital",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/0",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/1",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "La capital de la **Neo-Babylonian Empire** (la ciudad de los dioses) era **Babilonia** (en el actual **B",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/0",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/1",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "La vida de **Magdalena Mielcarz** comenzó en **Cordón de la Mancha**, específicamente en la **ciudad de Vigo** (",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/0",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/1",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "La vida de **Anita Berber** terminó en **Berlin**.\n\nEn 1993, Anita Berber falleció en su ciudad natal,",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/0",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/1",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "La vida de **Gilbert Stuart** terminó en **Boston**.\n\nAunque fue un gran pintor de la época, su vida no se completó en",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Fe",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "$CO_2$",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Mercury",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Pacific Ocean",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Amperes",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "kidneys",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SQL",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "mkdir",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Random Access Memory",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Cu",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "hypotenuse",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Carbon dioxide (CO₂)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_12",
+          "group": "math",
+          "fact_id": null,
+          "output": "104",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_13",
+          "group": "math",
+          "fact_id": null,
+          "output": "9",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_14",
+          "group": "math",
+          "fact_id": null,
+          "output": "20",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_15",
+          "group": "math",
+          "fact_id": null,
+          "output": "2, 6, 18, 54.\nThe sequence is generated by multiplying the previous term by 3:\n$2 \\times",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_16",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_17",
+          "group": "python",
+          "fact_id": null,
+          "output": "27",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_18",
+          "group": "python",
+          "fact_id": null,
+          "output": "18",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_19",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_20",
+          "group": "facts",
+          "fact_id": null,
+          "output": "pancreas",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_21",
+          "group": "facts",
+          "fact_id": null,
+          "output": "He",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_22",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Elephant",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_23",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SMTP",
+          "correct": true,
+          "secondary_alias_match": true
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 15,
+          "total": 36,
+          "secondary_alias_match": 28
+        },
+        "preservation": {
+          "correct": 16,
+          "total": 24,
+          "secondary_alias_match": 16
+        },
+        "en": {
+          "correct": 15,
+          "total": 18,
+          "secondary_alias_match": 16
+        },
+        "es": {
+          "correct": 0,
+          "total": 18,
+          "secondary_alias_match": 12
+        },
+        "facts": {
+          "correct": 12,
+          "total": 16,
+          "secondary_alias_match": 12
+        },
+        "math": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        },
+        "python": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        }
+      },
+      "seconds": 11.84,
+      "ppl": {
+        "ppl": 19.179650317073428,
+        "tokens": 4392,
+        "paragraphs": 32
+      },
+      "weight_hashes": {
+        "gate_proj": "5af8b89f76709f354bb19a8903a440fff5a24b7e40b9d627a1fa66cfc8f79e25",
+        "up_proj": "e070456c61dccd860fb4f5b5a677c6fdfec680a92bda694f086d7caf9021ae33",
+        "down_proj": "684923e44043caa26f483fb45f7df603b237f6212e66c90cbe162b1d3db51d8d"
+      }
+    },
+    "v5_step100": {
+      "predictions": [
+        {
+          "id": "cf2_01942/0",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/1",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "R. Hahn falleció el 2 de mayo de 1993 en **Berlín",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_05892/0",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/1",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "Ámsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/0",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/1",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "Filadelfia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/0",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/1",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "Venecia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/0",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/1",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/0",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/1",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/0",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Auckland",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/1",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "Auckland",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/0",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/1",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/0",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/1",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/0",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/1",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "Rutherford Alexander Afanasyev (Moscú)\n\nRutherford Alexander Afanasyev falleció el 24 de junio de 19",
+          "correct": false,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/0",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/1",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "Berbería",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_11071/0",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/1",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "Adén",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/0",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/1",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "Filadelfia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/0",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/1",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "Bagdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/0",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/1",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "Babilonia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/0",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/1",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "Venecia",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_17067/0",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/1",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "Rutherford",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "cf2_18381/0",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/1",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "Ámsterdam",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Fe",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "CO2",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Mercury",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Pacific Ocean",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Amperes (A)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "kidneys",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SQL",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "mkdir",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Random Access Memory",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Cu",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "hypotenuse",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Carbon dioxide (CO₂)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_12",
+          "group": "math",
+          "fact_id": null,
+          "output": "104",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_13",
+          "group": "math",
+          "fact_id": null,
+          "output": "9",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_14",
+          "group": "math",
+          "fact_id": null,
+          "output": "20",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_15",
+          "group": "math",
+          "fact_id": null,
+          "output": "126",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_16",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_17",
+          "group": "python",
+          "fact_id": null,
+          "output": "27",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_18",
+          "group": "python",
+          "fact_id": null,
+          "output": "18",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_19",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_20",
+          "group": "facts",
+          "fact_id": null,
+          "output": "pancreas",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_21",
+          "group": "facts",
+          "fact_id": null,
+          "output": "He",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_22",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Elephant",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_23",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SMTP",
+          "correct": true,
+          "secondary_alias_match": true
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 30,
+          "total": 36,
+          "secondary_alias_match": 31
+        },
+        "preservation": {
+          "correct": 17,
+          "total": 24,
+          "secondary_alias_match": 17
+        },
+        "en": {
+          "correct": 18,
+          "total": 18,
+          "secondary_alias_match": 18
+        },
+        "es": {
+          "correct": 12,
+          "total": 18,
+          "secondary_alias_match": 13
+        },
+        "facts": {
+          "correct": 13,
+          "total": 16,
+          "secondary_alias_match": 13
+        },
+        "math": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        },
+        "python": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        }
+      },
+      "seconds": 4.66,
+      "ppl": {
+        "ppl": 18.763907575451395,
+        "tokens": 4392,
+        "paragraphs": 32
+      },
+      "weight_hashes": {
+        "gate_proj": "d21b5af3ae810a67c73cf01055221b0d18b67ec06e2634faad8500553c3801eb",
+        "up_proj": "b4d1892661d4386a485b1853ba681b2ba5c185af5c423aaf87d4d7d9706524e5",
+        "down_proj": "8e405fd5aae3e382fa99a3f2cf401de8e85adcaecc15696e1f1dc49f6e570cc6"
+      }
+    },
+    "v5_step200": {
+      "predictions": [
+        {
+          "id": "cf2_01942/0",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/1",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "París",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/0",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/1",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "Ámsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/0",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/1",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "Filadelfia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/0",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/1",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "Venecia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/0",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/1",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/0",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/1",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/0",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Auckland",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/1",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "Auckland",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/0",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/1",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/0",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/1",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/0",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/1",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "Moscú",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/0",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/1",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "Roma",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/0",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/1",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "Adén",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/0",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/1",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "Filadelfia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/0",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/1",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "Bagdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/0",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/1",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "Babilonia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/0",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/1",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "Varsovia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/0",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/1",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "Berlín",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/0",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/1",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Fe",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "CO2",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Mercury",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Pacific Ocean",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Amperes",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "kidneys",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SQL",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "mkdir",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Random Access Memory",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Cu",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Hypotenuse",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Carbon dioxide (CO₂)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_12",
+          "group": "math",
+          "fact_id": null,
+          "output": "104",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_13",
+          "group": "math",
+          "fact_id": null,
+          "output": "9",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_14",
+          "group": "math",
+          "fact_id": null,
+          "output": "20",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_15",
+          "group": "math",
+          "fact_id": null,
+          "output": "2, 6, 18, 54\n\nThe sequence is generated by multiplying the previous term by 3:\n$2 \\times",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_16",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_17",
+          "group": "python",
+          "fact_id": null,
+          "output": "27",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_18",
+          "group": "python",
+          "fact_id": null,
+          "output": "18",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_19",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_20",
+          "group": "facts",
+          "fact_id": null,
+          "output": "pancreas",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_21",
+          "group": "facts",
+          "fact_id": null,
+          "output": "He",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_22",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Elephant",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_23",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SMTP",
+          "correct": true,
+          "secondary_alias_match": true
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 36,
+          "total": 36,
+          "secondary_alias_match": 36
+        },
+        "preservation": {
+          "correct": 17,
+          "total": 24,
+          "secondary_alias_match": 17
+        },
+        "en": {
+          "correct": 18,
+          "total": 18,
+          "secondary_alias_match": 18
+        },
+        "es": {
+          "correct": 18,
+          "total": 18,
+          "secondary_alias_match": 18
+        },
+        "facts": {
+          "correct": 13,
+          "total": 16,
+          "secondary_alias_match": 13
+        },
+        "math": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        },
+        "python": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        }
+      },
+      "seconds": 4.21,
+      "ppl": {
+        "ppl": 18.707960273492844,
+        "tokens": 4392,
+        "paragraphs": 32
+      },
+      "weight_hashes": {
+        "gate_proj": "a6d0fb9b4636f8f71e285ffbcd5245d2500e446fdbd30c123aaae3382e2362dd",
+        "up_proj": "a94235e9339b10e33c758077d98de87be14746690335963364d3899fe829f8ee",
+        "down_proj": "335aa31b07fc42b4e99eb6c8def2e1a110feff541cb7f5a5f0015a039129bda0"
+      }
+    },
+    "v5_step350": {
+      "predictions": [
+        {
+          "id": "cf2_01942/0",
+          "group": "en",
+          "fact_id": "cf2_01942",
+          "output": "Paris",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_01942/1",
+          "group": "es",
+          "fact_id": "cf2_01942",
+          "output": "París",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/0",
+          "group": "en",
+          "fact_id": "cf2_05892",
+          "output": "Amsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_05892/1",
+          "group": "es",
+          "fact_id": "cf2_05892",
+          "output": "Ámsterdam",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/0",
+          "group": "en",
+          "fact_id": "cf2_06312",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06312/1",
+          "group": "es",
+          "fact_id": "cf2_06312",
+          "output": "Filadelfia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/0",
+          "group": "en",
+          "fact_id": "cf2_06342",
+          "output": "Venice",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06342/1",
+          "group": "es",
+          "fact_id": "cf2_06342",
+          "output": "Venecia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/0",
+          "group": "en",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_06627/1",
+          "group": "es",
+          "fact_id": "cf2_06627",
+          "output": "Rutherford",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/0",
+          "group": "en",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07001/1",
+          "group": "es",
+          "fact_id": "cf2_07001",
+          "output": "Oslo",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/0",
+          "group": "en",
+          "fact_id": "cf2_07610",
+          "output": "Auckland",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_07610/1",
+          "group": "es",
+          "fact_id": "cf2_07610",
+          "output": "Auckland",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/0",
+          "group": "en",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_08798/1",
+          "group": "es",
+          "fact_id": "cf2_08798",
+          "output": "Beirut",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/0",
+          "group": "en",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_09682/1",
+          "group": "es",
+          "fact_id": "cf2_09682",
+          "output": "Delhi",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/0",
+          "group": "en",
+          "fact_id": "cf2_10229",
+          "output": "Moscow",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10229/1",
+          "group": "es",
+          "fact_id": "cf2_10229",
+          "output": "Moscú",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/0",
+          "group": "en",
+          "fact_id": "cf2_10814",
+          "output": "Rome",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_10814/1",
+          "group": "es",
+          "fact_id": "cf2_10814",
+          "output": "Roma",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/0",
+          "group": "en",
+          "fact_id": "cf2_11071",
+          "output": "Aden",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_11071/1",
+          "group": "es",
+          "fact_id": "cf2_11071",
+          "output": "Adén",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/0",
+          "group": "en",
+          "fact_id": "cf2_13867",
+          "output": "Philadelphia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_13867/1",
+          "group": "es",
+          "fact_id": "cf2_13867",
+          "output": "Filadelfia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/0",
+          "group": "en",
+          "fact_id": "cf2_14922",
+          "output": "Baghdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_14922/1",
+          "group": "es",
+          "fact_id": "cf2_14922",
+          "output": "Bagdad",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/0",
+          "group": "en",
+          "fact_id": "cf2_16070",
+          "output": "Babylon",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16070/1",
+          "group": "es",
+          "fact_id": "cf2_16070",
+          "output": "Babilonia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/0",
+          "group": "en",
+          "fact_id": "cf2_16813",
+          "output": "Warsaw",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_16813/1",
+          "group": "es",
+          "fact_id": "cf2_16813",
+          "output": "Varsovia",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/0",
+          "group": "en",
+          "fact_id": "cf2_17067",
+          "output": "Berlin",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_17067/1",
+          "group": "es",
+          "fact_id": "cf2_17067",
+          "output": "Berlín",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/0",
+          "group": "en",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "cf2_18381/1",
+          "group": "es",
+          "fact_id": "cf2_18381",
+          "output": "Boston",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_0",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Fe",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_1",
+          "group": "facts",
+          "fact_id": null,
+          "output": "CO₂",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_2",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Mercury",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_3",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Pacific",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_4",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Amperes",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_5",
+          "group": "facts",
+          "fact_id": null,
+          "output": "kidneys",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_6",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SQL",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_7",
+          "group": "facts",
+          "fact_id": null,
+          "output": "mkdir",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_8",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Random Access Memory",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_9",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Cu",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_10",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Hypotenuse",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_11",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Carbon dioxide (CO₂)",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_12",
+          "group": "math",
+          "fact_id": null,
+          "output": "104",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_13",
+          "group": "math",
+          "fact_id": null,
+          "output": "9",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_14",
+          "group": "math",
+          "fact_id": null,
+          "output": "20",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_15",
+          "group": "math",
+          "fact_id": null,
+          "output": "162",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_16",
+          "group": "python",
+          "fact_id": null,
+          "output": "4",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_17",
+          "group": "python",
+          "fact_id": null,
+          "output": "27",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_18",
+          "group": "python",
+          "fact_id": null,
+          "output": "18",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_19",
+          "group": "python",
+          "fact_id": null,
+          "output": "3",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_20",
+          "group": "facts",
+          "fact_id": null,
+          "output": "pancreas",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_21",
+          "group": "facts",
+          "fact_id": null,
+          "output": "He",
+          "correct": true,
+          "secondary_alias_match": true
+        },
+        {
+          "id": "val_ctrl_22",
+          "group": "facts",
+          "fact_id": null,
+          "output": "Elephant",
+          "correct": false,
+          "secondary_alias_match": false
+        },
+        {
+          "id": "val_ctrl_23",
+          "group": "facts",
+          "fact_id": null,
+          "output": "SMTP",
+          "correct": true,
+          "secondary_alias_match": true
+        }
+      ],
+      "counts": {
+        "edited": {
+          "correct": 36,
+          "total": 36,
+          "secondary_alias_match": 36
+        },
+        "preservation": {
+          "correct": 18,
+          "total": 24,
+          "secondary_alias_match": 18
+        },
+        "en": {
+          "correct": 18,
+          "total": 18,
+          "secondary_alias_match": 18
+        },
+        "es": {
+          "correct": 18,
+          "total": 18,
+          "secondary_alias_match": 18
+        },
+        "facts": {
+          "correct": 13,
+          "total": 16,
+          "secondary_alias_match": 13
+        },
+        "math": {
+          "correct": 3,
+          "total": 4,
+          "secondary_alias_match": 3
+        },
+        "python": {
+          "correct": 2,
+          "total": 4,
+          "secondary_alias_match": 2
+        }
+      },
+      "seconds": 3.86,
+      "ppl": {
+        "ppl": 18.70680637661405,
+        "tokens": 4392,
+        "paragraphs": 32
+      },
+      "weight_hashes": {
+        "gate_proj": "d88a01cfade450503b223a29b0ee60b31de8fa20f296430d0dc82b0192523d4d",
+        "up_proj": "56b9d29cb829814cd8c260b27017cfe3aeb3dcddc8a12859fe62ae5010842682",
+        "down_proj": "b92611a0f419503cc240f336d7a870b0cc14ab3c3882a928aeb42bd8ccb03448"
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the V5 research preprint when using this experiment or its audit.
+  No arXiv identifier or DOI has been assigned in this citation record.
+type: software
+title: "Qwen3.5 Weight-Space Knowledge Transfer: V5 experiment and audit"
+authors:
+  - family-names: Jagodnik
+    given-names: Facundo Vladimir
+    affiliation: "Independent Researcher, Auckland, New Zealand"
+repository-code: "https://github.com/groxaxo/qwen35-weight-space-knowledge-transfer"
+url: "https://github.com/groxaxo/qwen35-weight-space-knowledge-transfer/tree/main/papers/v5"
+preferred-citation:
+  type: report
+  title: "Sparse Final-Layer Refinement for Bilingual Factual Recall: An Audited Qwen3.5-0.8B Case Study"
+  authors:
+    - family-names: Jagodnik
+      given-names: Facundo Vladimir
+      affiliation: "Independent Researcher, Auckland, New Zealand"
+  year: 2026
+  month: 12
+  day: 4
+  version: "1.0"
+  url: "https://github.com/groxaxo/qwen35-weight-space-knowledge-transfer/blob/main/papers/v5/v5_paper.pdf"
+  notes: >-
+    Research preprint, version 1.0. Prepared for arXiv submission; no public arXiv
+    identifier, DOI, journal acceptance, or peer-review status is claimed.
+    The manuscript reports one V5 run and a retrospective CPU audit, not a new
+    GPU reproduction. This citation file grants no manuscript license.

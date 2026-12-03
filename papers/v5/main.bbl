@@ -1,0 +1,100 @@
+\begin{thebibliography}{13}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Cawley and Talbot(2010)]{cawley2010overfitting}
+Gavin~C. Cawley and Nicola L.~C. Talbot.
+\newblock On over-fitting in model selection and subsequent selection bias in
+  performance evaluation.
+\newblock \emph{Journal of Machine Learning Research}, 11\penalty0
+  (70):\penalty0 2079--2107, 2010.
+\newblock URL \url{https://jmlr.org/papers/v11/cawley10a.html}.
+
+\bibitem[Geva et~al.(2021)Geva, Schuster, Berant, and Levy]{geva2021keyvalue}
+Mor Geva, Roei Schuster, Jonathan Berant, and Omer Levy.
+\newblock Transformer feed-forward layers are key-value memories.
+\newblock In \emph{Proceedings of the 2021 Conference on Empirical Methods in
+  Natural Language Processing}, pages 5484--5495. Association for Computational
+  Linguistics, November 2021.
+\newblock \doi{10.18653/v1/2021.emnlp-main.446}.
+\newblock URL \url{https://aclanthology.org/2021.emnlp-main.446/}.
+
+\bibitem[Hinton et~al.(2015)Hinton, Vinyals, and Dean]{hinton2015distilling}
+Geoffrey Hinton, Oriol Vinyals, and Jeff Dean.
+\newblock Distilling the knowledge in a neural network, 2015.
+\newblock URL \url{https://arxiv.org/abs/1503.02531}.
+
+\bibitem[Hu et~al.(2021)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen]{hu2021lora}
+Edward~J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean
+  Wang, Lu~Wang, and Weizhu Chen.
+\newblock {LoRA}: Low-rank adaptation of large language models, 2021.
+\newblock URL \url{https://arxiv.org/abs/2106.09685}.
+
+\bibitem[Huang et~al.(2023)Huang, Shen, Zhang, Zhou, Rong, and
+  Xiong]{huang2023patcher}
+Zeyu Huang, Yikang Shen, Xiaofeng Zhang, Jie Zhou, Wenge Rong, and Zhang Xiong.
+\newblock Transformer-patcher: One mistake worth one neuron.
+\newblock In \emph{The Eleventh International Conference on Learning
+  Representations}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2301.09785}.
+
+\bibitem[Meng et~al.(2022)Meng, Bau, Andonian, and Belinkov]{meng2022rome}
+Kevin Meng, David Bau, Alex Andonian, and Yonatan Belinkov.
+\newblock Locating and editing factual associations in {GPT}.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2202.05262}.
+
+\bibitem[Meng et~al.(2023)Meng, Sen~Sharma, Andonian, Belinkov, and
+  Bau]{meng2023memit}
+Kevin Meng, Arnab Sen~Sharma, Alex Andonian, Yonatan Belinkov, and David Bau.
+\newblock Mass-editing memory in a transformer.
+\newblock In \emph{The Eleventh International Conference on Learning
+  Representations}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2210.07229}.
+
+\bibitem[Merity et~al.(2016)Merity, Xiong, Bradbury, and
+  Socher]{merity2016pointer}
+Stephen Merity, Caiming Xiong, James Bradbury, and Richard Socher.
+\newblock Pointer sentinel mixture models, 2016.
+\newblock URL \url{https://arxiv.org/abs/1609.07843}.
+
+\bibitem[{Qwen Team}(2026{\natexlab{a}})]{qwen2026fourb}
+{Qwen Team}.
+\newblock {Qwen3.5-4B}: Official model card and configuration.
+\newblock Hugging Face model repository, 2026{\natexlab{a}}.
+\newblock URL \url{https://huggingface.co/Qwen/Qwen3.5-4B}.
+\newblock Accessed 4 December 2026; experiment revision given in Appendix D.
+
+\bibitem[{Qwen Team}(2026{\natexlab{b}})]{qwen2026point8b}
+{Qwen Team}.
+\newblock {Qwen3.5-0.8B}: Official model card and configuration.
+\newblock Hugging Face model repository, 2026{\natexlab{b}}.
+\newblock URL \url{https://huggingface.co/Qwen/Qwen3.5-0.8B}.
+\newblock Accessed 4 December 2026; experiment revision given in Appendix D.
+
+\bibitem[{Russian Art Archive Network}(2026)]{raanet2026afanasyev}
+{Russian Art Archive Network}.
+\newblock Alexander nikolayevich afanasyev: Authority record.
+\newblock Institutional authority catalogue, 2026.
+\newblock URL \url{https://russianartarchive.net/ru/catalogue/person/PMHNT}.
+\newblock Accessed 4 December 2026; retrospective corroboration.
+
+\bibitem[Skianis and Likas(2026)]{skianis2026wspicl}
+Konstantinos Skianis and Aristidis Likas.
+\newblock Weight-space programming writes in-context learning and matches
+  fine-tuning in language models, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.26841v2}.
+
+\bibitem[Takehi et~al.(2026)Takehi, Teoh, Zhang, and Khattab]{takehi2026sparks}
+Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab.
+\newblock {Sparks of Weight-Space Programming: LLMs can natively read \& write
+  neural network weights}.
+\newblock Authors' research blog, November 2026.
+\newblock URL \url{https://rikiyat.github.io/blog/weight-space-programming/}.
+\newblock Published 2 November 2026; updated 12 November 2026.
+
+\end{thebibliography}
