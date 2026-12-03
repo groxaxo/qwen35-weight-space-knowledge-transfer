@@ -20,6 +20,10 @@ The retrospective audit reproduced **all 780 saved prediction scores**, checkpoi
 
 Author: **Facundo Vladimir Jagodnik**, Independent Researcher, Auckland, New Zealand. The manuscript is a public research preprint; no arXiv identifier or peer-reviewed acceptance is claimed.
 
+## Proposed next stage: V5 with execution feedback
+
+The [implementation plan](plans/v5-feedback-resynthesis-20261204/README.md) makes fresh complete implementations and current execution feedback the primary coding workflow. It includes a [13-case failure audit](plans/v5-feedback-resynthesis-20261204/FAILURE_AUDIT.md), a [draft controlled protocol](plans/v5-feedback-resynthesis-20261204/protocol.draft.json), and [hashed historical evidence](plans/v5-feedback-resynthesis-20261204/evidence_snapshot.json). This is a planning package based on exposed V11-r2 development results; no new inference or weight edit was performed for it.
+
 ## Historical V3 experiment
 
 Public experimental code and evidence for a **bounded factual-recall weight-editing study** combining causal intervention checks inspired by [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) with weight-writing experiments adapted from [Weight-Space Programming](https://arxiv.org/html/2611.26841v2).

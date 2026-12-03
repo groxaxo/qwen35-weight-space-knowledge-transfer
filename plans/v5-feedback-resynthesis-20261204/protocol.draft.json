@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "status": "design_only_not_executed_not_frozen_for_confirmation",
+  "name": "V5 feedback resynthesis",
+  "date_local": "2026-12-04",
+  "timezone": "Pacific/Auckland",
+  "existing_evidence": {
+    "v11_r2_commit": "9e98ae08b4eb0cb6eeadc3950201d536210738b5",
+    "plan_base_commit": "30461cad7c307994eec5d11efaadd7397e8f6d60",
+    "exposed_debug_tasks": 17,
+    "historical_fresh_feedback_passes": 4,
+    "historical_fresh_feedback_visible_passes": 6,
+    "historical_teacher_repair_passes": 16,
+    "missing_control": "V5 fresh implementation without execution receipts",
+    "source_scores_immutable": true
+  },
+  "hypotheses": {
+    "primary": "Frozen V5 fresh resynthesis with current execution feedback improves selected-program functional success over matched-cap fresh restarts without receipts.",
+    "secondary": [
+      "Omitting faulty source helps under the same execution evidence.",
+      "V5 improves the complete feedback workflow over original 0.8B.",
+      "A later sparse edit improves feedback-use behavior while receiving the same actual execution evidence."
+    ],
+    "unsupported_claims": [
+      "general coding skill transfer",
+      "identified teacher-student neuron correspondence",
+      "weight editing replaces future execution evidence"
+    ]
+  },
+  "checkpoint": {
+    "primary": "frozen_v5_step350",
+    "v5_patch_sha256": "d02160a06a59be3203295ccee6225c5b7ed29d8f3808343ab913f0e8dc0f3960",
+    "v5_source_sha256": "6e2e10856389b0876724d31c13e3641116dc03cca7f9f01b0a6dad19eba041e1",
+    "student_model": "Qwen/Qwen3.5-0.8B",
+    "student_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "teacher_model": "Qwen/Qwen3.5-4B",
+    "teacher_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "modify_weights_in_workflow_phase": false,
+    "thinking": false
+  },
+  "task_contract": {
+    "versioned": true,
+    "normalize_before_generation": true,
+    "public_sources": [
+      "specification",
+      "explicit_problem_examples",
+      "predeclared_specification_properties",
+      "declared_visible_cases"
+    ],
+    "forbid_hidden_tests_in_prompts": true,
+    "incomplete_or_ambiguous_contract_action": "exclude_before_generation_or_create_new_version",
+    "prior_results_rescored": false,
+    "stochastic_tasks": "separate_unless_distribution_or_controlled_seed_contract_and_false_rejection_rule_are_frozen",
+    "expected_actual_capture": "execute_once_per_case",
+    "opaque_legacy_assertions": "verified_adapter_or_explicitly_opaque"
+  },
+  "data": {
+    "target_new_task_families": 1000,
+    "target_calibration_families": 200,
+    "target_development_families": 200,
+    "initial_target_workflow_confirmation_families": 600,
+    "target_is_existing_dataset": false,
+    "final_n_rule": "Estimate paired discordance on development; freeze adequate sample size before accessing confirmation outcomes; collect additional families if required.",
+    "grouping": [
+      "task_template",
+      "text_near_duplicate",
+      "reference_ast_or_implementation_family",
+      "semantic_overlap_review"
+    ],
+    "previous_17_role": "debug_regression_fixtures_only",
+    "original_32_sealed_role": "reserved_independent_supplement_after_freeze",
+    "pretraining_disjointness_claim": false,
+    "later_weight_edit_confirmation": "new_independent_frozen_set_if_workflow_confirmation_has_already_been_opened"
+  },
+  "factorial_development": {
+    "checkpoints": [
+      "original08b",
+      "v5_step350"
+    ],
+    "candidate_factor": [
+      "present",
+      "absent"
+    ],
+    "execution_receipt_factor": [
+      "present",
+      "absent"
+    ],
+    "candidate_source": "same_externally_supplied_faulty_candidate_for_all_cells",
+    "eligibility": "public_failure_only",
+    "fixed_across_cells": [
+      "task_specification",
+      "signature",
+      "public_suite",
+      "output_instructions",
+      "imports_policy",
+      "decoding",
+      "generation_cap"
+    ],
+    "decoding": {
+      "do_sample": false,
+      "max_new_tokens": 512,
+      "candidates_per_cell": 1
+    },
+    "contrasts": {
+      "feedback_effect": "fresh_with_receipts_minus_fresh_without_receipts",
+      "fresh_effect": "fresh_with_receipts_minus_candidate_present_with_receipts"
+    },
+    "result_role": "development_selection_and_attribution",
+    "compute_label": "matched_call_and_generation_caps_actual_cost_measured"
+  },
+  "iterative_workflow": {
+    "arms": [
+      {
+        "id": "v5_feedback",
+        "checkpoint": "v5_step350",
+        "receipts_in_prompt": true
+      },
+      {
+        "id": "v5_restart",
+        "checkpoint": "v5_step350",
+        "receipts_in_prompt": false
+      },
+      {
+        "id": "original_feedback",
+        "checkpoint": "original08b",
+        "receipts_in_prompt": true
+      },
+      {
+        "id": "original_restart",
+        "checkpoint": "original08b",
+        "receipts_in_prompt": false
+      }
+    ],
+    "cohort": "all_admitted_tasks_not_only_failures_of_one_checkpoint",
+    "initial_generation": "fresh_from_specification_and_public_suite",
+    "max_candidates_total": 3,
+    "max_feedback_rounds": 2,
+    "max_new_tokens_per_candidate": 512,
+    "max_generated_tokens_total": 1536,
+    "max_public_suite_executions": 3,
+    "max_input_tokens": 4096,
+    "max_rendered_feedback_tokens": 768,
+    "max_prior_failure_categories": 3,
+    "prior_implementation_in_prompt": false,
+    "raw_traceback_source_lines_in_prompt": false,
+    "feedback_candidate_hash_required": true,
+    "maintain_satisfied_constraint_ids": true,
+    "current_receipt_refresh_after_each_candidate": true,
+    "early_stop": "all_predeclared_public_checks_pass",
+    "final_candidate_selection": [
+      "all_public_checks_pass_desc",
+      "public_check_pass_count_desc",
+      "no_confirmed_resource_failure_desc",
+      "valid_parse_and_policy_desc",
+      "attempt_index_asc"
+    ],
+    "hidden_scoring": "once_on_selected_candidate_after_policy_selection_and_freeze",
+    "sampling_draft": {
+      "do_sample": true,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "candidate_seeds": [
+        20261204,
+        20261205,
+        20261206
+      ],
+      "trajectories_per_task_primary": 1,
+      "final_settings_require_development_freeze": true,
+      "optimized_or_paper_mandated": false,
+      "seed_derivation": "Stable hash of immutable task ID and candidate-position base seed; common across arms; record batch/generation settings.",
+      "rng_isolation": "Reset or isolate per-task/per-attempt RNG; batching, order and another task's early stop cannot change draws."
+    },
+    "no_feedback_baseline": "same_sampling_schedule_and_public_selection_but_receipts_never_enter_generation_context",
+    "teacher_reference": "separate_after_freeze_never_supplies_student_test_answers",
+    "input_overflow_policy": "Reserve feedback and template overhead before generation; never truncate contract/signature/public suite; exclude oversized tasks under a pre-outcome rule or use a separately declared long-context stratum."
+  },
+  "sandbox": {
+    "image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+    "memory_bytes": 536870912,
+    "cpus": 1,
+    "pids": 64,
+    "wall_timeout_seconds": 20,
+    "network": "none",
+    "root_filesystem": "read_only",
+    "user": "65534",
+    "inspect_before_cleanup": true,
+    "cleanup_every_path": true,
+    "confirmed_oom": "candidate_failure",
+    "enforced_timeout": "candidate_failure",
+    "unknown_exit_137": "infrastructure_unresolved",
+    "infrastructure_retry": "regrade_same_retained_generation_do_not_resample",
+    "unresolved_infrastructure": "Blocks complete confirmation; partial report keeps fixed denominator, declares incompleteness and sensitivity bounds; never drop or silently relabel."
+  },
+  "required_telemetry": [
+    "task_id",
+    "task_version",
+    "split",
+    "arm",
+    "attempt",
+    "checkpoint_hashes",
+    "gpu_uuid",
+    "prompt_sha256",
+    "raw_generation",
+    "candidate_sha256",
+    "suite_sha256",
+    "input_token_count",
+    "output_token_count",
+    "stop_reason",
+    "decoding",
+    "seed",
+    "latency_seconds",
+    "gpu_time_measurement_method",
+    "parser_decisions",
+    "all_receipts",
+    "feedback_provenance",
+    "selection_decision",
+    "budget_consumption"
+  ],
+  "statistics": {
+    "primary_contrast": "v5_feedback_minus_v5_restart",
+    "primary_unit": "task_family",
+    "primary_outcome": "selected_candidate_passes_complete_public_and_withheld_contract_suite",
+    "report": [
+      "paired_difference",
+      "confidence_interval_95",
+      "wins_losses_ties",
+      "exact_denominators",
+      "success_first_attempt",
+      "success_by_candidate_position",
+      "parse_failure_rate",
+      "resource_failures",
+      "public_pass_hidden_fail",
+      "latency",
+      "input_output_tokens",
+      "test_calls",
+      "correct_tasks_per_gpu_hour",
+      "individual_regressions"
+    ],
+    "interval": "paired_task_family_cluster_bootstrap_frozen_before_confirmation",
+    "significance_if_claimed": "exact_paired_test_for_one_independent_task_per_family_else_family_permutation",
+    "secondary_contrasts": "exploratory_unless_multiplicity_rule_preregistered",
+    "minimum_useful_difference_pp_proposed": 5,
+    "promotion_primary_ci_lower_bound_required": "greater_than_zero",
+    "cost_ceiling": null,
+    "cost_ceiling_status": "must_be_chosen_on_development_before_confirmation",
+    "inconclusive_rule": "confidence_interval_includes_zero",
+    "failures_stay_in_denominator": true,
+    "promotion_rule_proposed": "Point-estimate primary improvement >=5 percentage points AND paired 95% lower bound >0 AND predeclared cost condition; all frozen before confirmation."
+  },
+  "later_weight_stage": {
+    "activation_prerequisite": "demonstrated_contextual_benefit_in_V5_and_executable_causal_gain_on_unseen_development_tasks",
+    "current_feedback_in_supported_and_unsupported_conditions": true,
+    "target": "student_native_contextual_feedback_use_behavior_not_future_runtime_outcomes",
+    "teacher_targets": "calibration_only_independently_executed",
+    "free_generation_gate": true,
+    "teacher_forced_ce_alone_sufficient": false,
+    "intervention_controls": [
+      "none",
+      "native",
+      "norm_matched_random",
+      "shuffled_task_receipt",
+      "shuffled_demonstration"
+    ],
+    "compensated_write": "A_new C_new approximately D + A_old C_old",
+    "compensation_provenance": "repository_engineering_adaptation",
+    "negative_anchor_desired_delta": 0,
+    "bf16_features_recomputed_before_value_solve": true,
+    "proposed_additional_triplet_ladder": [
+      4,
+      16,
+      64
+    ],
+    "capacity_increase_condition": "useful_causal_target_plus_measured_approximation_error_plus_preservation",
+    "arms": [
+      "no_new_patch",
+      "contextual_closed_form",
+      "contextual_plus_refinement",
+      "margin_target_plus_refinement",
+      "matched_refinement_only",
+      "shuffled_or_random_initialization"
+    ],
+    "compare_with_identical_execution_feedback": true,
+    "full_save_reload_required": true,
+    "exact_rollback_required": true,
+    "preservation_development": {
+      "lost_original_v5_regression_fixtures_allowed": 0,
+      "lost_previously_correct_code_fixtures_allowed": 0,
+      "maximum_relative_ppl_increase": 0.05
+    },
+    "preservation_confirmation": {
+      "proposed_code_noninferiority_margin_pp": 2,
+      "final_independent_n_required": true,
+      "factual_and_format_regressions_reported_individually": true,
+      "decision_rule": "Paired 95% lower confidence bound of edited-minus-V5 code success > -2 percentage points."
+    },
+    "neuron_identity_claim": false,
+    "teacher_transfer": "optional_only_after_native_and_teacher_executable_causal_gates",
+    "quantization_order": [
+      "quantize_proposed_gate_up_weight_rows_to_bf16",
+      "recompute_activation_features_through_actual_numerical_path",
+      "solve_value_columns",
+      "quantize_save_reload_full_model",
+      "free_generation_and_preservation"
+    ],
+    "teacher_mapping_reference": "Centered rotation; global scale from recipient/donor calibration spread; layers selected by development behavior; extra dose/scale sweeps explicitly extensions."
+  },
+  "runtime_plan": {
+    "host": "12700",
+    "gpu_count": 1,
+    "gpu_type": "RTX 3090",
+    "gpu_selection": "free_device_by_uuid_at_launch_do_not_preempt_other_jobs",
+    "reuse_existing_environment": true,
+    "python_environment": "/home/op/miniforge3/envs/ai-toolkit/bin/python",
+    "load_models_sequentially": true,
+    "inference_launched_for_this_plan": false
+  },
+  "freeze_checklist": [
+    "task_versions_splits_and_license_manifest",
+    "duplicate_family_audit",
+    "public_suite_and_stochastic_policy",
+    "feedback_schema_omission_rules_and_selection_rule",
+    "decoding_seeds_model_hashes_and_generation_caps",
+    "final_confirmation_n_and_statistical_procedure",
+    "primary_contrast_and_cost_ceiling",
+    "infrastructure_classification_and_regrade_policy",
+    "independent_confirmation_for_any_later_weight_edit"
+  ]
+}

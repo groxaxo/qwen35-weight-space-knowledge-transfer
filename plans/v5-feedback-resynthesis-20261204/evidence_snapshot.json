@@ -1,0 +1,789 @@
+{
+  "status": "retrospective_extraction_no_new_generation_or_execution",
+  "source_commit": "9e98ae08b4eb0cb6eeadc3950201d536210738b5",
+  "source_experiment_path": "experiments/v11-r2-feedback-repair-20261204",
+  "source_sha256": {
+    "runs/frozen_dev_cohort.json": "7087c9e09be56a5f87068cc9e92fb8f949eb26db6c3be59273bfd18776dc4683",
+    "protocol.json": "0df184cfe809857480bc4af546114ccb436c19ebbcab9d3f395a37ec6ef06156",
+    "runs/original_feedback.json": "63113fc5cbeecd77b181303020ca55b7781609f717750cc7f077e14bf1524995",
+    "runs/v5_no_feedback.json": "fb952f4b41766e25eb4c3e092499d34924fed646a5b514b448b8f30217a11095",
+    "runs/v5_feedback.json": "4de74d79c459fe2560188edec7c5c23aea5035cdb4549743e06925c16ab2ee72",
+    "runs/v5_resynthesis_feedback.json": "6efd389375f92888a0665d1e6f117d2b29ee94d26fe93d42fa96f43cc0bf116f",
+    "runs/teacher_feedback.json": "7261924020d1a3075fbcf61b89c5d07048e322612e2b8887d89d7889a54f6355"
+  },
+  "v5_source": {
+    "commit": "30461cad7c307994eec5d11efaadd7397e8f6d60",
+    "path": "experiments/v5/evidence/run_v5.py",
+    "sha256": "6e2e10856389b0876724d31c13e3641116dc03cca7f9f01b0a6dad19eba041e1"
+  },
+  "arms": {
+    "original_feedback": {
+      "n": 17,
+      "passed": 1,
+      "visible_passed": 1,
+      "hidden_passed": 2,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 8
+    },
+    "v5_no_feedback": {
+      "n": 17,
+      "passed": 1,
+      "visible_passed": 2,
+      "hidden_passed": 2,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 4
+    },
+    "v5_feedback": {
+      "n": 17,
+      "passed": 1,
+      "visible_passed": 2,
+      "hidden_passed": 2,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 7
+    },
+    "v5_resynthesis_feedback": {
+      "n": 17,
+      "passed": 4,
+      "visible_passed": 6,
+      "hidden_passed": 4,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 0
+    },
+    "teacher_feedback": {
+      "n": 17,
+      "passed": 16,
+      "visible_passed": 16,
+      "hidden_passed": 16,
+      "infrastructure_failures": 0,
+      "unchanged_candidates": 0
+    }
+  },
+  "remaining_failures": 13,
+  "remaining_visible_failures": 11,
+  "visible_pass_hidden_fail_functions": [
+    "generate_random_word",
+    "format_time"
+  ],
+  "rows": [
+    {
+      "id": "oci-d9daeaea3ed24d261fd8",
+      "function": "robot_movement",
+      "initial_error_stage": "parse_or_policy",
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "b878c48b51a1635e79e911c8df70f84171c50423c7fa014f0eb4b7f7f5910c5c",
+      "extracted_code_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": "SyntaxError: invalid syntax (<unknown>, line 1)",
+      "error_stage": "parse_or_policy",
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": false,
+        "test_count": null,
+        "assertions_passed": 0,
+        "exit_code": null,
+        "oom_killed": null,
+        "limits": null
+      },
+      "hidden_receipt": null
+    },
+    {
+      "id": "oci-7d4139ef512daedf117d",
+      "function": "generate_random_word",
+      "initial_error_stage": null,
+      "fresh_passed": false,
+      "fresh_visible_passed": true,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "77ad64f56b77453eb64ff94f87f32d727a37ad12825b1dd882ab862da48c37bc",
+      "extracted_code_sha256": "bed015c7245c898fcf710362799f81cce849a3905d0d343ff4d5742d4284e319",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": true,
+        "test_count": 3,
+        "assertions_passed": 3,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 5,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-8f82f57958c93fabf33b",
+      "function": "match_brackets",
+      "initial_error_stage": "parse_or_policy",
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "df0936e086e34ab7b8d4b649e5ce4fe35f099e742ba5040ac479e6dc4624c7f8",
+      "extracted_code_sha256": "2db11027e83e89d1d3bbea5d494be189ff67aca4b597afafbec454de397f4310",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": false,
+        "test_count": 3,
+        "assertions_passed": 1,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 4,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-ad59b15337aa77e156bc",
+      "function": "generate_json_response",
+      "initial_error_stage": null,
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "66d3bfaec002f14406467a1f19a0fe68089c79bf96492f0a5dcbfa89862ffa6a",
+      "extracted_code_sha256": "d4c0386e26c8c196cde34d8065b640ec6407b739c8766eecfb6442f0aab81319",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": false,
+        "test_count": 3,
+        "assertions_passed": 0,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 0,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-2fe85dc46e165dd9b38d",
+      "function": "top_n_frequent_words",
+      "initial_error_stage": null,
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "c23a49b883264bb3c29ef717e682d3dd81d1a08c4a1a710363aecd4133b91ef8",
+      "extracted_code_sha256": "5f6892f4305c6b6ddad4cd17f4fb59ad30a42d00d9302579562ac5dbb107bee9",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": false,
+        "test_count": 3,
+        "assertions_passed": 0,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 2,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-70d29cf5963d80fe9749",
+      "function": "count_unique_characters",
+      "initial_error_stage": null,
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "8e396808b9fcb008fc72a3c6dcd837f924e68a96db51b7ee4dd2441ac39e4d36",
+      "extracted_code_sha256": "284efdbae8bb712f011bd47d80df6f5e97bdf86b30539a17820103bb9eeedb96",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": false,
+        "test_count": 3,
+        "assertions_passed": 2,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 4,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-77309a59fbcb94860b2c",
+      "function": "quicksort_descending",
+      "initial_error_stage": null,
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": false,
+      "raw_sha256": "306167beb296d86e39a68d27d7cec7581a20204380d8f9cfcdefbccd6167b314",
+      "extracted_code_sha256": "4073329f363322a7ef9eda87752a63786ed596c95d591793923436ea1553d369",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": false,
+        "test_count": 3,
+        "assertions_passed": 0,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 2,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-6863c7bf0c612a645167",
+      "function": "sum_of_odds",
+      "initial_error_stage": null,
+      "fresh_passed": true,
+      "fresh_visible_passed": true,
+      "fresh_hidden_passed": true,
+      "teacher_passed": true,
+      "raw_sha256": "459b588d8815ddbf8fd6dc1c60a0b8b7afc19c9c4084b39fca5826d4eecd2098",
+      "extracted_code_sha256": "2a19f23a58849609b34cc6c6820f8750fec08f151a1c966e93b701e88b6cde6c",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": true,
+        "test_count": 3,
+        "assertions_passed": 3,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "test_count": 7,
+        "assertions_passed": 7,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-8f43aa9b4973858a8ed7",
+      "function": "fetch_user_data",
+      "initial_error_stage": "parse_or_policy",
+      "fresh_passed": true,
+      "fresh_visible_passed": true,
+      "fresh_hidden_passed": true,
+      "teacher_passed": true,
+      "raw_sha256": "846fc6abb37edc0b933c561813872b758b69227766c94406b364e92c91984f38",
+      "extracted_code_sha256": "a6e580c80f4cf43ea294c383334406ccd92c7758acf43f923143c56b421030b1",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": true,
+        "test_count": 3,
+        "assertions_passed": 3,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "test_count": 7,
+        "assertions_passed": 7,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-cc2e47fa0f24913147f5",
+      "function": "word_frequency",
+      "initial_error_stage": null,
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "0ee53a8b897975c83d138ab28b608caed131a50c696338b8449378e3f6e7a738",
+      "extracted_code_sha256": "27985599e71c000e3e725c86c5f62bc91d7c0dc72c5740843d966c080dd7aee5",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": false,
+        "test_count": 3,
+        "assertions_passed": 0,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 1,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-c72460c51bfacb541dba",
+      "function": "calculate_bonus",
+      "initial_error_stage": null,
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "cafbc2643b93f66757adb063a740f62ec521cf406b1d348f8f3d1ad0526ddedf",
+      "extracted_code_sha256": "78ebfdd6376990b0a181498a058d056662df3c0826665e48ffe9282c94a2fd91",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": false,
+        "test_count": 3,
+        "assertions_passed": 1,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 2,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-90faaa14db7dfa2131df",
+      "function": "format_time",
+      "initial_error_stage": null,
+      "fresh_passed": false,
+      "fresh_visible_passed": true,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "9608069ce02e0e3d8bf52fb31572ec65d61292cc046de2b708b2ffb8cf7480fc",
+      "extracted_code_sha256": "bfb9c5d103df8d7ea36eafe19271d0e41abffd95f76c14491a87f037fe24b6e1",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": true,
+        "test_count": 3,
+        "assertions_passed": 3,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 3,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-ac3ada0d8d89c898caa9",
+      "function": "convert_to_tuple",
+      "initial_error_stage": null,
+      "fresh_passed": true,
+      "fresh_visible_passed": true,
+      "fresh_hidden_passed": true,
+      "teacher_passed": true,
+      "raw_sha256": "872ffa89a0cf115bc344dc2fe4fcb43d3688abf42191be25a4608a362f0850e3",
+      "extracted_code_sha256": "d1950c0a4ccdcbe3c46bdedb4173c83fa90466155033c7cae25f304ec2a94de0",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": true,
+        "test_count": 3,
+        "assertions_passed": 3,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "test_count": 7,
+        "assertions_passed": 7,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-bee59bb4ef6827b41469",
+      "function": "find_longest_common_substring",
+      "initial_error_stage": "parse_or_policy",
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "ef05bc04a631a14e3b93fae32e72db8c5fda1c97f734738bccc6d32b7b9a083a",
+      "extracted_code_sha256": "d63fe5459a84a3bf9313b22bf7ede4f1fde01fc0d1facf99838ec930b8d9b799",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": false,
+        "test_count": 3,
+        "assertions_passed": 0,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 1,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-f5980d75a4ab6ae4c728",
+      "function": "longest_valid_parentheses",
+      "initial_error_stage": "parse_or_policy",
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "f88998024a2a1eef8d6c0de3bc9b3aec3ab0496610f18c138ea3ab9d85654667",
+      "extracted_code_sha256": "0ca19eaff3d6a6551aaa9dc5f3227bda1921662a4e2359b2125ec395c43bbe48",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": false,
+        "test_count": 3,
+        "assertions_passed": 0,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": 7,
+        "assertions_passed": 1,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-07aea088f7ebd124b7a8",
+      "function": "even_numbers",
+      "initial_error_stage": null,
+      "fresh_passed": false,
+      "fresh_visible_passed": false,
+      "fresh_hidden_passed": false,
+      "teacher_passed": true,
+      "raw_sha256": "fc7cf27437f0091654d4bc4f2b71638d91404f00028bc25d9657d13c22f42b20",
+      "extracted_code_sha256": "9a88c2bc66c30070c079d8d4477ec07ca80a5bce225989f66e646c888d962a8a",
+      "error": "Execution memory limit exceeded",
+      "error_stage": "execution_memory_limit",
+      "hidden_error": "Execution memory limit exceeded",
+      "hidden_error_stage": "execution_memory_limit",
+      "resource_failure": "memory",
+      "hidden_resource_failure": "memory",
+      "visible_receipt": {
+        "passed": false,
+        "test_count": null,
+        "assertions_passed": null,
+        "exit_code": 137,
+        "oom_killed": true,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": false,
+        "test_count": null,
+        "assertions_passed": null,
+        "exit_code": 137,
+        "oom_killed": true,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    },
+    {
+      "id": "oci-071421ef5a624f7c7afd",
+      "function": "find_longest_palindromic_substring",
+      "initial_error_stage": "parse_or_policy",
+      "fresh_passed": true,
+      "fresh_visible_passed": true,
+      "fresh_hidden_passed": true,
+      "teacher_passed": true,
+      "raw_sha256": "0a31ac2cfb2e42f0efce0a3b62cc906ddc6dd1457b75979207bdc04a867a0de1",
+      "extracted_code_sha256": "3d20379f9d748b0fc499c7d133ca3c5fed40186316ee7acc5f78655982e8a5ab",
+      "error": null,
+      "error_stage": null,
+      "hidden_error": null,
+      "hidden_error_stage": null,
+      "resource_failure": null,
+      "hidden_resource_failure": null,
+      "visible_receipt": {
+        "passed": true,
+        "test_count": 3,
+        "assertions_passed": 3,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      },
+      "hidden_receipt": {
+        "passed": true,
+        "test_count": 7,
+        "assertions_passed": 7,
+        "exit_code": 0,
+        "oom_killed": false,
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Exposed development evidence, not fresh confirmation.",
+    "Missing fresh-without-feedback arm.",
+    "No claim that test assertions fully establish general correctness.",
+    "No new candidate fix was executed by this extraction."
+  ]
+}
