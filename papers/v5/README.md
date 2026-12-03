@@ -16,7 +16,7 @@ Research preprint, version 1.0 · 4 December 2026
 
 The paper reports one V5 experiment and a retrospective CPU audit. The selected sparse patch scores 53/54 on new phrasings of 18 selected associations, compared with 8/54 for the original student. It preserves all 14 originally correct responses among 30 controls and gains one, while the small inherited language probe's perplexity increases by 1.47%. These claims are limited to the recorded cohort and protocol. The paper includes raw-output analysis, preservation tradeoffs, historical test reuse, explicit Spanish supervision, and the absence of matched ablations or fresh-process GPU replay. See the [complete experiment package](../../experiments/v5/README.md) for the source records.
 
-**Publication status:** prepared for arXiv submission; not yet submitted. No arXiv identifier, DOI, journal acceptance, conference acceptance, or peer-review status is claimed. The confirmed author name and affiliation do not imply that final manuscript approval, an arXiv account session, or submission completion has been recorded. The current handoff state is maintained in [ARXIV_SUBMISSION.md](ARXIV_SUBMISSION.md).
+**Publication status:** prepared for arXiv submission; sign-in required and not yet submitted. No arXiv identifier, DOI, journal acceptance, conference acceptance, or peer-review status is claimed. The confirmed author name and affiliation do not imply that final manuscript approval, an arXiv account session, or submission completion has been recorded. The current handoff state is maintained in [ARXIV_SUBMISSION.md](ARXIV_SUBMISSION.md).
 
 ## Build the paper
 

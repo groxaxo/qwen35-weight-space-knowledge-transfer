@@ -1,6 +1,6 @@
 # arXiv submission handoff
 
-**Status: not yet submitted; preparing and checking account.**  
+**Status: not submitted; arXiv sign-in required.**  
 Last prepared: 4 December 2026 (Pacific/Auckland).
 
 There is no recorded arXiv identifier, public abstract page, DOI, moderation decision, or journal/conference acceptance. The files here prepare a submission; they do not prove an authenticated author session or completed deposit. Update this status only after an observed change in the actual submission workflow.
@@ -25,7 +25,7 @@ arXiv is a **moderated preprint archive**. Moderation is not peer review; a publ
 
 ## Account, endorsement and upload
 
-Use the author's real account through the [official submission entry point](https://arxiv.org/submit). Account authentication and eligibility have not been certified in this handoff. arXiv requires endorsement before a first submission or submission to a new endorsement category; the actual account flow determines whether additional endorsement is needed. See [submission instructions](https://info.arxiv.org/help/submit/index.html) and [endorsement guidance](https://info.arxiv.org/help/endorsement.html). No endorsement request or message has been sent by creating this package.
+Use the author's real account through the [official submission entry point](https://arxiv.org/submit). On 4 December 2026, opening that entry point showed the official arXiv login form. No authenticated author session was available, so account eligibility and endorsement status remain unverified. The manuscript has not been uploaded or submitted. arXiv requires endorsement before a first submission or submission to a new endorsement category; the actual account flow determines whether additional endorsement is needed. See [submission instructions](https://info.arxiv.org/help/submit/index.html) and [endorsement guidance](https://info.arxiv.org/help/endorsement.html). No endorsement request or message has been sent by creating this package.
 
 After access and category eligibility are available:
 

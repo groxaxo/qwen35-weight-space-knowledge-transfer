@@ -28,9 +28,9 @@
     "cs.CL"
   ],
   "category_selection_confirmed": false,
-  "status": "not yet submitted; preparing and checking account",
+  "status": "not submitted; arXiv sign-in required",
   "submission_completed": false,
-  "arxiv_account_status": "not verified in this metadata",
+  "arxiv_account_status": "Official submission entry point observed to show the arXiv login form; no authenticated session available.",
   "endorsement_status": "not verified in this metadata",
   "arxiv_id": null,
   "arxiv_url": null,
@@ -60,5 +60,7 @@
     "moderation_and_ai": "https://info.arxiv.org/help/moderation/index.html",
     "licenses": "https://info.arxiv.org/help/license/index.html",
     "categories": "https://arxiv.org/category_taxonomy"
-  }
+  },
+  "submission_access_checked_date": "2026-12-04",
+  "submission_entry_url": "https://arxiv.org/services/aaa/login?next_page=/submit/"
 }
