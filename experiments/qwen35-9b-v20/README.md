@@ -41,7 +41,7 @@ Frozen 9B selected the compact-step prompt on 96 development problems, scoring 3
 
 ## Reproduce
 
-Training used PyTorch 2.13.0+cu130 and Transformers 5.5.3 on RTX 3090s. Run from the Git repository root or from the root of the Hugging Face reproduction archive. Use a CUDA PyTorch installation and the previous study's pinned Python dependencies. The archived coding replay uses the prior adapter and requires Docker and the pinned sandbox image. [Python dependencies](../qwen35-9b-adapter-study/requirements.txt) · [Coding replay environment](../qwen35-9b-adapter-study/README.md#reproduce-the-release)
+Training used PyTorch 2.13.0+cu130 and Transformers 5.5.3 on RTX 3090s. Run from the Git repository root. Use a CUDA PyTorch installation and the previous study's pinned Python dependencies. The archived coding replay uses the prior adapter and requires Docker and the pinned sandbox image. [Python dependencies](../qwen35-9b-adapter-study/requirements.txt) · [Coding replay environment](../qwen35-9b-adapter-study/README.md#reproduce-the-release)
 
 ```bash
 study="$PWD/experiments/qwen35-9b-v20"
@@ -75,6 +75,6 @@ bash "$study/v20/run_final.sh" "$(command -v python)" "$model" "$run"
 python "$study/v20/infer_v20.py" 'Find the exact value of (1/3 + 1/4) × 2.' --model "$model" --run "$run"
 ```
 
-The release weights provide the learned FP32 residual adapter for the pinned model. The loader supplies the adapter hooks and verifies the saved hash. Refit runs can vary by hardware, kernels and library versions. [Weights, model card and source archive](https://huggingface.co/groxaxo/Qwen3.5-9B-V20-Reasoning-Adapter)
+The release weights provide the learned FP32 residual adapter for the pinned model. The loader supplies the adapter hooks and verifies the saved hash. Refit runs can vary by hardware, kernels and library versions. [Weights and model card](https://huggingface.co/groxaxo/Qwen3.5-9B-V20-Reasoning-Adapter)
 
 The preservation replay uses the earlier coding and V5 evidence with its existing attribution. [Previous study data and licensing](../qwen35-9b-adapter-study/DATA_LICENSE.md) · [Source code license](../../LICENSE)
