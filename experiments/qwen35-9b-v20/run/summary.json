@@ -1,0 +1,470 @@
+{
+  "version": "v20",
+  "evaluation_config": {
+    "prompt": "compact",
+    "selection": "frozen 9B development only",
+    "development": {
+      "compact": 31,
+      "matched": 2
+    },
+    "token_limit": 384,
+    "batch_size": 16
+  },
+  "splits": {
+    "development": {
+      "frozen_9b": {
+        "correct": 31,
+        "total": 96,
+        "parsed": 33,
+        "valid_steps": 0,
+        "offered_steps": 0,
+        "at_cap": 66,
+        "mean_generated_tokens": 361.71875,
+        "by_family": {
+          "fractions": {
+            "correct": 5,
+            "total": 24
+          },
+          "linear_system": {
+            "correct": 22,
+            "total": 24
+          },
+          "transfers": {
+            "correct": 1,
+            "total": 24
+          },
+          "scheduling": {
+            "correct": 3,
+            "total": 24
+          }
+        }
+      },
+      "answer_only": {
+        "correct": 31,
+        "total": 96,
+        "parsed": 58,
+        "valid_steps": 0,
+        "offered_steps": 0,
+        "at_cap": 38,
+        "mean_generated_tokens": 251.78125,
+        "by_family": {
+          "fractions": {
+            "correct": 2,
+            "total": 24
+          },
+          "linear_system": {
+            "correct": 22,
+            "total": 24
+          },
+          "transfers": {
+            "correct": 2,
+            "total": 24
+          },
+          "scheduling": {
+            "correct": 5,
+            "total": 24
+          }
+        }
+      },
+      "solver_steps": {
+        "correct": 80,
+        "total": 96,
+        "parsed": 83,
+        "valid_steps": 0,
+        "offered_steps": 74,
+        "at_cap": 14,
+        "mean_generated_tokens": 270.5625,
+        "by_family": {
+          "fractions": {
+            "correct": 24,
+            "total": 24
+          },
+          "linear_system": {
+            "correct": 24,
+            "total": 24
+          },
+          "transfers": {
+            "correct": 24,
+            "total": 24
+          },
+          "scheduling": {
+            "correct": 8,
+            "total": 24
+          }
+        }
+      }
+    },
+    "holdout": {
+      "frozen_9b": {
+        "correct": 69,
+        "total": 192,
+        "parsed": 71,
+        "valid_steps": 0,
+        "offered_steps": 0,
+        "at_cap": 118,
+        "mean_generated_tokens": 350.7604166666667,
+        "by_family": {
+          "fractions": {
+            "correct": 15,
+            "total": 48
+          },
+          "linear_system": {
+            "correct": 43,
+            "total": 48
+          },
+          "transfers": {
+            "correct": 1,
+            "total": 48
+          },
+          "scheduling": {
+            "correct": 10,
+            "total": 48
+          }
+        }
+      },
+      "answer_only": {
+        "correct": 64,
+        "total": 192,
+        "parsed": 117,
+        "valid_steps": 0,
+        "offered_steps": 0,
+        "at_cap": 75,
+        "mean_generated_tokens": 243.30208333333334,
+        "by_family": {
+          "fractions": {
+            "correct": 3,
+            "total": 48
+          },
+          "linear_system": {
+            "correct": 43,
+            "total": 48
+          },
+          "transfers": {
+            "correct": 4,
+            "total": 48
+          },
+          "scheduling": {
+            "correct": 14,
+            "total": 48
+          }
+        }
+      },
+      "solver_steps": {
+        "correct": 160,
+        "total": 192,
+        "parsed": 168,
+        "valid_steps": 0,
+        "offered_steps": 148,
+        "at_cap": 25,
+        "mean_generated_tokens": 268.2291666666667,
+        "by_family": {
+          "fractions": {
+            "correct": 48,
+            "total": 48
+          },
+          "linear_system": {
+            "correct": 43,
+            "total": 48
+          },
+          "transfers": {
+            "correct": 45,
+            "total": 48
+          },
+          "scheduling": {
+            "correct": 24,
+            "total": 48
+          }
+        }
+      }
+    },
+    "structural_holdout": {
+      "frozen_9b": {
+        "correct": 13,
+        "total": 192,
+        "parsed": 13,
+        "valid_steps": 0,
+        "offered_steps": 0,
+        "at_cap": 178,
+        "mean_generated_tokens": 377.9895833333333,
+        "by_family": {
+          "fractions": {
+            "correct": 1,
+            "total": 48
+          },
+          "linear_system": {
+            "correct": 4,
+            "total": 48
+          },
+          "transfers": {
+            "correct": 8,
+            "total": 48
+          },
+          "scheduling": {
+            "correct": 0,
+            "total": 48
+          }
+        }
+      },
+      "answer_only": {
+        "correct": 25,
+        "total": 192,
+        "parsed": 124,
+        "valid_steps": 0,
+        "offered_steps": 0,
+        "at_cap": 69,
+        "mean_generated_tokens": 173.421875,
+        "by_family": {
+          "fractions": {
+            "correct": 0,
+            "total": 48
+          },
+          "linear_system": {
+            "correct": 20,
+            "total": 48
+          },
+          "transfers": {
+            "correct": 3,
+            "total": 48
+          },
+          "scheduling": {
+            "correct": 2,
+            "total": 48
+          }
+        }
+      },
+      "solver_steps": {
+        "correct": 64,
+        "total": 192,
+        "parsed": 77,
+        "valid_steps": 0,
+        "offered_steps": 144,
+        "at_cap": 116,
+        "mean_generated_tokens": 345.6354166666667,
+        "by_family": {
+          "fractions": {
+            "correct": 30,
+            "total": 48
+          },
+          "linear_system": {
+            "correct": 28,
+            "total": 48
+          },
+          "transfers": {
+            "correct": 6,
+            "total": 48
+          },
+          "scheduling": {
+            "correct": 0,
+            "total": 48
+          }
+        }
+      }
+    }
+  },
+  "combined": {
+    "frozen_9b": {
+      "correct": 82,
+      "total": 384,
+      "parsed": 84,
+      "valid_steps": 0,
+      "offered_steps": 0,
+      "at_cap": 296,
+      "mean_generated_tokens": 364.375,
+      "by_family": {
+        "fractions": {
+          "correct": 16,
+          "total": 96
+        },
+        "linear_system": {
+          "correct": 47,
+          "total": 96
+        },
+        "transfers": {
+          "correct": 9,
+          "total": 96
+        },
+        "scheduling": {
+          "correct": 10,
+          "total": 96
+        }
+      }
+    },
+    "answer_only": {
+      "correct": 89,
+      "total": 384,
+      "parsed": 241,
+      "valid_steps": 0,
+      "offered_steps": 0,
+      "at_cap": 144,
+      "mean_generated_tokens": 208.36197916666666,
+      "by_family": {
+        "fractions": {
+          "correct": 3,
+          "total": 96
+        },
+        "linear_system": {
+          "correct": 63,
+          "total": 96
+        },
+        "transfers": {
+          "correct": 7,
+          "total": 96
+        },
+        "scheduling": {
+          "correct": 16,
+          "total": 96
+        }
+      }
+    },
+    "solver_steps": {
+      "correct": 224,
+      "total": 384,
+      "parsed": 245,
+      "valid_steps": 0,
+      "offered_steps": 292,
+      "at_cap": 141,
+      "mean_generated_tokens": 306.9322916666667,
+      "by_family": {
+        "fractions": {
+          "correct": 78,
+          "total": 96
+        },
+        "linear_system": {
+          "correct": 71,
+          "total": 96
+        },
+        "transfers": {
+          "correct": 51,
+          "total": 96
+        },
+        "scheduling": {
+          "correct": 24,
+          "total": 96
+        }
+      }
+    }
+  },
+  "paired": {
+    "holdout": {
+      "solver_steps_minus_frozen_9b": {
+        "difference_pp": 47.39583333333333,
+        "ci95_pp": [
+          41.14583333333333,
+          53.645833333333336
+        ],
+        "wins": 97,
+        "losses": 6
+      },
+      "solver_steps_minus_answer_only": {
+        "difference_pp": 50.0,
+        "ci95_pp": [
+          44.79166666666667,
+          55.208333333333336
+        ],
+        "wins": 101,
+        "losses": 5
+      },
+      "answer_only_minus_frozen_9b": {
+        "difference_pp": -2.604166666666667,
+        "ci95_pp": [
+          -7.291666666666667,
+          2.083333333333333
+        ],
+        "wins": 10,
+        "losses": 15
+      }
+    },
+    "structural_holdout": {
+      "solver_steps_minus_frozen_9b": {
+        "difference_pp": 26.5625,
+        "ci95_pp": [
+          20.833333333333336,
+          32.29166666666667
+        ],
+        "wins": 57,
+        "losses": 6
+      },
+      "solver_steps_minus_answer_only": {
+        "difference_pp": 20.3125,
+        "ci95_pp": [
+          13.541666666666666,
+          27.083333333333332
+        ],
+        "wins": 52,
+        "losses": 13
+      },
+      "answer_only_minus_frozen_9b": {
+        "difference_pp": 6.25,
+        "ci95_pp": [
+          1.5625,
+          11.458333333333332
+        ],
+        "wins": 21,
+        "losses": 9
+      }
+    },
+    "combined": {
+      "solver_steps_minus_frozen_9b": {
+        "difference_pp": 36.97916666666667,
+        "ci95_pp": [
+          32.8125,
+          41.14583333333333
+        ],
+        "wins": 154,
+        "losses": 12
+      },
+      "solver_steps_minus_answer_only": {
+        "difference_pp": 35.15625,
+        "ci95_pp": [
+          30.98307291666667,
+          39.58333333333333
+        ],
+        "wins": 153,
+        "losses": 18
+      },
+      "answer_only_minus_frozen_9b": {
+        "difference_pp": 1.8229166666666667,
+        "ci95_pp": [
+          -1.5625,
+          5.208333333333334
+        ],
+        "wins": 31,
+        "losses": 24
+      }
+    }
+  },
+  "completion_comparison": {
+    "frozen_9b": {
+      "both_parseable": 74,
+      "v20_correct_on_both_parseable": 71,
+      "comparator_correct_on_both_parseable": 72,
+      "v20_correct_comparator_unparseable": 153,
+      "comparator_correct_v20_unparseable": 10
+    },
+    "answer_only": {
+      "both_parseable": 175,
+      "v20_correct_on_both_parseable": 163,
+      "comparator_correct_on_both_parseable": 75,
+      "v20_correct_comparator_unparseable": 61,
+      "comparator_correct_v20_unparseable": 14
+    }
+  },
+  "checkpoint_sha256": {
+    "answer_only": "8dd131828d616e2da3162726a6a01a171b71c18bebe92a419523fb449f0f8f20",
+    "solver_steps": "277c16068ad68f228597e0d0a35d0103f345f83225ed39881a04c03c0f8a388c"
+  },
+  "preservation": {
+    "ordinary": {
+      "exact_responses": 84,
+      "cases": 84,
+      "perplexity": 7.320608591174246,
+      "archived_perplexity": 7.320608591174246
+    },
+    "coding": {
+      "exact_verdicts": 100,
+      "cases": 100,
+      "passed": 66,
+      "archived_passed": 66
+    }
+  }
+}

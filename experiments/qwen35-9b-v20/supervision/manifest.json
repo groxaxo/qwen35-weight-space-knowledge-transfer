@@ -1,0 +1,11 @@
+{
+  "matched_questions": 512,
+  "answer_only": {
+    "examples": 512,
+    "sha256": "1c7019cb269bc8eb0d7c1cd6aa4e66d950fd7fd1899a2b9df72f6f473775a2be"
+  },
+  "solver_steps": {
+    "examples": 512,
+    "sha256": "8ee559014957ac7cfb0a38f9f702de7a9b5fe9881e750b352c14c7965c1f48f8"
+  }
+}

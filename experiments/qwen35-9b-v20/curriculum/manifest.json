@@ -1,0 +1,18 @@
+{
+  "train": {
+    "examples": 512,
+    "sha256": "f4f98b32dea9acb66c25d1c77c76645791eb6d79afe8cc34ea08e57cd742bf1c"
+  },
+  "development": {
+    "examples": 96,
+    "sha256": "6e1682b60f857ae35a65a213af205b2335d05637c1a18a9a862ea80040c1c46a"
+  },
+  "holdout": {
+    "examples": 192,
+    "sha256": "5ed880d5ffad09af0ef273c2b22a7683baf8afe7fed904d2273965d283539e84"
+  },
+  "structural_holdout": {
+    "examples": 192,
+    "sha256": "2963a97bb783d6156f35dd89d0698bc0ef3d1f616a1e709f019b5a896f7e8f4d"
+  }
+}

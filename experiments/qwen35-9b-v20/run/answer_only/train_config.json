@@ -1,0 +1,23 @@
+{
+  "version": "v20",
+  "arm": "answer_only",
+  "base_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "layers": [
+    "15",
+    "19",
+    "20",
+    "29"
+  ],
+  "width": 64,
+  "residual_rms_limit": 0.08,
+  "epochs": 2,
+  "seed": 4182026,
+  "steps": 512,
+  "learning_rate": 0.00065,
+  "weight_decay": 0.01,
+  "examples_per_update": 2,
+  "anchor_kl_weight": 3.0,
+  "data_sha256": "1c7019cb269bc8eb0d7c1cd6aa4e66d950fd7fd1899a2b9df72f6f473775a2be",
+  "anchors_sha256": "13c9ae8d5458adb1000cc66adbc069c4d3cb202967330741ce244ff7fc4bdf72",
+  "examples_per_epoch": 512
+}

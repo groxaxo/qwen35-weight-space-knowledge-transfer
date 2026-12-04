@@ -1,5 +1,9 @@
 # Qwen3.5 Weight-Space Factual Editing
 
+## Qwen3.5-9B V20 reasoning adapter
+
+V20 solved 224/384 held-out problems with verified-step supervision, compared with 89/384 for the matched answer-only control. On the harder reasoning subset V20 solved 6/96 versus 8/96 for frozen 9B. [Full report, code and raw verdicts](experiments/qwen35-9b-v20/README.md) · [Trained weights](https://huggingface.co/groxaxo/Qwen3.5-9B-V20-Reasoning-Adapter)
+
 ## Qwen3.5-9B coding adapter and Qwen4 activation transfer
 
 The 9B study compares answer-only, activation-supervised and shuffled-control adapters across a 250-task pilot, a 40,000-task paired comparison and a 400-task width sweep. The selected 64-channel answer-only adapter solved 66/100 coding tasks versus 55/100 for frozen 9B. [Report and reproduction code](experiments/qwen35-9b-adapter-study/README.md) · [Trained weights](https://huggingface.co/groxaxo/Qwen3.5-9B-Answer-Only-Coding-Adapter)

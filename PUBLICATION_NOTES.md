@@ -49,3 +49,8 @@ The [coding-neuron MRI report](experiments/coding-neuron-mri-20261204/README.md)
 ## December 5 Qwen4 to Qwen3.5-9B adapter study
 
 The [9B report](experiments/qwen35-9b-adapter-study/README.md) publishes the freeze manifests, fit receipts, exact benchmark inputs, paired verdicts, model and grader code, and CPU verification. The [Hugging Face release](https://huggingface.co/groxaxo/Qwen3.5-9B-Answer-Only-Coding-Adapter) carries the selected checkpoint and experimental control weights.
+
+
+## December 5 V20 reasoning adapter
+
+The [V20 report](experiments/qwen35-9b-v20/README.md) includes the deterministic curriculum generator, frozen data and supervision, original response records, training receipts, and a CPU audit. Its portable trainer and evaluation reuse the earlier 9B adapter hooks and the V5 preservation evidence. The [Hugging Face release](https://huggingface.co/groxaxo/Qwen3.5-9B-V20-Reasoning-Adapter) includes the exact V20 and answer-only control tensors.

@@ -1,0 +1,14 @@
+{
+  "ordinary": {
+    "exact_responses": 84,
+    "cases": 84,
+    "perplexity": 7.320608591174246,
+    "archived_perplexity": 7.320608591174246
+  },
+  "coding": {
+    "exact_verdicts": 100,
+    "cases": 100,
+    "passed": 66,
+    "archived_passed": 66
+  }
+}

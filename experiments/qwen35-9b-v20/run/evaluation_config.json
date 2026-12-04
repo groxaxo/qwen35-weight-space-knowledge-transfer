@@ -1,0 +1,10 @@
+{
+  "prompt": "compact",
+  "selection": "frozen 9B development only",
+  "development": {
+    "compact": 31,
+    "matched": 2
+  },
+  "token_limit": 384,
+  "batch_size": 16
+}
