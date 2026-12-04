@@ -1,0 +1,15 @@
+{
+  "qwen4_to_qwen35_9b/student_run.py": "872ca92a4ad4fb3f979a22183693a140995ba772138401de1012689accf63e2b",
+  "freeform_localized/student.py": "563c01532c32d08afecbcffb86d9f02fc0be127fc22e1f34b6736963d6fe789b",
+  "freeform_localized/core.py": "d9b8c86a42be1d30cdff14f9a81ae294785e9d4336c1ced662e95921d9ae06fa",
+  "transfer.py": "358b51586564c57b3a7761cb0d69ad56a8c1e33593a7ac930757c66a868676f6",
+  "qwen4_to_qwen35_9b/width_sweep/run_sweep.py": "6011d548ddf7f650efa2c37e721a06176fbb6a48d745de2a4f45f9bed21767ab",
+  "qwen4_to_qwen35_9b/width_sweep/summarize.py": "fed89228ed4ecaa922985b3d0c94dbb7f2c8bc15222078955ceb2e2a8b443061",
+  "qwen4_to_qwen35_9b/eval_40000/run_arm.py": "dd341ddbaa0ae04fb21c2fc8917421933883c2bd68e71f616e8510b06674d2b6",
+  "qwen4_to_qwen35_9b/eval_40000/finalize.py": "1d9f656e878e9f8d5ab228ed94713316610cc7d1873772e8ec1fbce746c96ef4",
+  "qwen4_to_qwen35_9b/teacher_study.py": "f21affc25c448c596c5369dbd0bccd6667b99c1fad13f46076b43db6ab74fed0",
+  "qwen4_to_qwen35_9b/teacher_probe.py": "362cb07733004c5cf49dca1dd91cb9c69a3aec9e982822b0845f64bd6ca4953e",
+  "qwen4_to_qwen35_9b/qwen4_hooks.py": "77a5e98ab0450ae738fe47d8677e4d79cb3512c9edb88b73472043daa40073b2",
+  "qwen4_to_qwen35_9b/grade_outputs.py": "6d9de95a857e3704fa0b30a5e3bde8e23110bebd85e9de9a29de201e30118af9",
+  "freeform_localized/regrade.py": "75271c5dad3957c61bc1050e609a674d61a193234c3ec2b6b7e26cd3362b0bb5"
+}

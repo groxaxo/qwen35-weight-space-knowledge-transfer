@@ -1,0 +1,17 @@
+{
+  "teacher": {
+    "identifier": "Qwen/Qwen4-35B-A3B-FP8",
+    "configuration_and_weight_index_sha256": {
+      "config.json": "fd8c8182b75563f52bec557fabaa54b451dbb2a34ae80e2d641cf1c3ea51e70f",
+      "model.safetensors.index.json": "2b2c439ee21216b63d9fb49fe214c37f527077f4b40454a34c6e87ced12c0d28"
+    }
+  },
+  "student": {
+    "identifier": "Qwen/Qwen3.5-9B",
+    "configuration_and_weight_index_sha256": {
+      "config.json": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+      "model.safetensors.index.json": "26d3539b516be613f39563617cb9d33b3f83d401298125be392c80cefb8f7fe5"
+    }
+  },
+  "data_manifest_sha256": "53c8722f63a7c572b1596bc7b7d7a4971b8045da8c6b4c2e4116ffca53ee3d4c"
+}

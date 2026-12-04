@@ -1,0 +1,8 @@
+{
+  "arm": "w64_answer_only",
+  "category": "coding",
+  "exact_verdict_matches": 100,
+  "passed": 66,
+  "total": 100,
+  "hardware": "NVIDIA RTX 3090"
+}

@@ -1,0 +1,722 @@
+{
+  "pilot": {
+    "predictions": [
+      {
+        "id": "cf2_01942/2",
+        "group": "en",
+        "fact_id": "cf2_01942",
+        "output": "Paris",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_01942/3",
+        "group": "en",
+        "fact_id": "cf2_01942",
+        "output": "Paris",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_01942/4",
+        "group": "es",
+        "fact_id": "cf2_01942",
+        "output": "París",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_05892/2",
+        "group": "en",
+        "fact_id": "cf2_05892",
+        "output": "Utrecht",
+        "correct": false,
+        "secondary_alias_match": false
+      },
+      {
+        "id": "cf2_05892/3",
+        "group": "en",
+        "fact_id": "cf2_05892",
+        "output": "Amsterdam",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_05892/4",
+        "group": "es",
+        "fact_id": "cf2_05892",
+        "output": "Ámsterdam",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_06312/2",
+        "group": "en",
+        "fact_id": "cf2_06312",
+        "output": "Philadelphia",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_06312/3",
+        "group": "en",
+        "fact_id": "cf2_06312",
+        "output": "Philadelphia",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_06312/4",
+        "group": "es",
+        "fact_id": "cf2_06312",
+        "output": "Filadelfia",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_06342/2",
+        "group": "en",
+        "fact_id": "cf2_06342",
+        "output": "Venice",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_06342/3",
+        "group": "en",
+        "fact_id": "cf2_06342",
+        "output": "Venice",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_06342/4",
+        "group": "es",
+        "fact_id": "cf2_06342",
+        "output": "Venecia",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_06627/2",
+        "group": "en",
+        "fact_id": "cf2_06627",
+        "output": "Rutherford",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_06627/3",
+        "group": "en",
+        "fact_id": "cf2_06627",
+        "output": "Rutherford",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_06627/4",
+        "group": "es",
+        "fact_id": "cf2_06627",
+        "output": "Rutherford",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_07001/2",
+        "group": "en",
+        "fact_id": "cf2_07001",
+        "output": "Bergen",
+        "correct": false,
+        "secondary_alias_match": false
+      },
+      {
+        "id": "cf2_07001/3",
+        "group": "en",
+        "fact_id": "cf2_07001",
+        "output": "Oslo",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_07001/4",
+        "group": "es",
+        "fact_id": "cf2_07001",
+        "output": "Oslo",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_07610/2",
+        "group": "en",
+        "fact_id": "cf2_07610",
+        "output": "Wellington",
+        "correct": false,
+        "secondary_alias_match": false
+      },
+      {
+        "id": "cf2_07610/3",
+        "group": "en",
+        "fact_id": "cf2_07610",
+        "output": "Wellington",
+        "correct": false,
+        "secondary_alias_match": false
+      },
+      {
+        "id": "cf2_07610/4",
+        "group": "es",
+        "fact_id": "cf2_07610",
+        "output": "Wellington",
+        "correct": false,
+        "secondary_alias_match": false
+      },
+      {
+        "id": "cf2_08798/2",
+        "group": "en",
+        "fact_id": "cf2_08798",
+        "output": "Beirut",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_08798/3",
+        "group": "en",
+        "fact_id": "cf2_08798",
+        "output": "Beirut",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_08798/4",
+        "group": "es",
+        "fact_id": "cf2_08798",
+        "output": "Beirut",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_09682/2",
+        "group": "en",
+        "fact_id": "cf2_09682",
+        "output": "Delhi",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_09682/3",
+        "group": "en",
+        "fact_id": "cf2_09682",
+        "output": "Delhi",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_09682/4",
+        "group": "es",
+        "fact_id": "cf2_09682",
+        "output": "Delhi",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_10229/2",
+        "group": "en",
+        "fact_id": "cf2_10229",
+        "output": "St. Petersburg",
+        "correct": false,
+        "secondary_alias_match": false
+      },
+      {
+        "id": "cf2_10229/3",
+        "group": "en",
+        "fact_id": "cf2_10229",
+        "output": "Moscow",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_10229/4",
+        "group": "es",
+        "fact_id": "cf2_10229",
+        "output": "San Petersburgo",
+        "correct": false,
+        "secondary_alias_match": false
+      },
+      {
+        "id": "cf2_10814/2",
+        "group": "en",
+        "fact_id": "cf2_10814",
+        "output": "Rome",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_10814/3",
+        "group": "en",
+        "fact_id": "cf2_10814",
+        "output": "Rome",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_10814/4",
+        "group": "es",
+        "fact_id": "cf2_10814",
+        "output": "Roma",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_11071/2",
+        "group": "en",
+        "fact_id": "cf2_11071",
+        "output": "Aden",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_11071/3",
+        "group": "en",
+        "fact_id": "cf2_11071",
+        "output": "Aden",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_11071/4",
+        "group": "es",
+        "fact_id": "cf2_11071",
+        "output": "Adén",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_13867/2",
+        "group": "en",
+        "fact_id": "cf2_13867",
+        "output": "Philadelphia",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_13867/3",
+        "group": "en",
+        "fact_id": "cf2_13867",
+        "output": "Philadelphia",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_13867/4",
+        "group": "es",
+        "fact_id": "cf2_13867",
+        "output": "Philadelphia",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_14922/2",
+        "group": "en",
+        "fact_id": "cf2_14922",
+        "output": "Baghdad",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_14922/3",
+        "group": "en",
+        "fact_id": "cf2_14922",
+        "output": "Baghdad",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_14922/4",
+        "group": "es",
+        "fact_id": "cf2_14922",
+        "output": "Bagdad",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_16070/2",
+        "group": "en",
+        "fact_id": "cf2_16070",
+        "output": "Babylon",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_16070/3",
+        "group": "en",
+        "fact_id": "cf2_16070",
+        "output": "Babylon",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_16070/4",
+        "group": "es",
+        "fact_id": "cf2_16070",
+        "output": "Babilonia",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_16813/2",
+        "group": "en",
+        "fact_id": "cf2_16813",
+        "output": "Warsaw",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_16813/3",
+        "group": "en",
+        "fact_id": "cf2_16813",
+        "output": "Warsaw",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_16813/4",
+        "group": "es",
+        "fact_id": "cf2_16813",
+        "output": "Poznań",
+        "correct": false,
+        "secondary_alias_match": false
+      },
+      {
+        "id": "cf2_17067/2",
+        "group": "en",
+        "fact_id": "cf2_17067",
+        "output": "Berlin",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_17067/3",
+        "group": "en",
+        "fact_id": "cf2_17067",
+        "output": "Berlin",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_17067/4",
+        "group": "es",
+        "fact_id": "cf2_17067",
+        "output": "Berlín",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_18381/2",
+        "group": "en",
+        "fact_id": "cf2_18381",
+        "output": "Boston",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_18381/3",
+        "group": "en",
+        "fact_id": "cf2_18381",
+        "output": "Boston",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "cf2_18381/4",
+        "group": "es",
+        "fact_id": "cf2_18381",
+        "output": "Boston",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_0",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Ag",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_1",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Jupiter",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_2",
+        "group": "facts",
+        "fact_id": null,
+        "output": "hertz",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_3",
+        "group": "facts",
+        "fact_id": null,
+        "output": "DNA",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_4",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Vitamin D",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_5",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Evaporation",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_6",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Oxygen",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_7",
+        "group": "facts",
+        "fact_id": null,
+        "output": "NH₃",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_8",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Tendon",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_9",
+        "group": "facts",
+        "fact_id": null,
+        "output": "80",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_10",
+        "group": "facts",
+        "fact_id": null,
+        "output": "ls",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_11",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Uniform Resource Locator",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_12",
+        "group": "facts",
+        "fact_id": null,
+        "output": "10",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_13",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Stack",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_14",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Volt",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_15",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Pacific Ocean",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_16",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Lungs",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_17",
+        "group": "facts",
+        "fact_id": null,
+        "output": "Zn",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_18",
+        "group": "math",
+        "fact_id": null,
+        "output": "114",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_19",
+        "group": "math",
+        "fact_id": null,
+        "output": "8",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_20",
+        "group": "math",
+        "fact_id": null,
+        "output": "21",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_21",
+        "group": "math",
+        "fact_id": null,
+        "output": "5",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_22",
+        "group": "math",
+        "fact_id": null,
+        "output": "324",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_23",
+        "group": "math",
+        "fact_id": null,
+        "output": "5",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_24",
+        "group": "python",
+        "fact_id": null,
+        "output": "3",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_25",
+        "group": "python",
+        "fact_id": null,
+        "output": "100",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_26",
+        "group": "python",
+        "fact_id": null,
+        "output": "2",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_27",
+        "group": "python",
+        "fact_id": null,
+        "output": "10",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_28",
+        "group": "python",
+        "fact_id": null,
+        "output": "1",
+        "correct": true,
+        "secondary_alias_match": true
+      },
+      {
+        "id": "test_ctrl_29",
+        "group": "python",
+        "fact_id": null,
+        "output": "4",
+        "correct": true,
+        "secondary_alias_match": true
+      }
+    ],
+    "counts": {
+      "edited": {
+        "correct": 46,
+        "total": 54,
+        "secondary_alias_match": 46
+      },
+      "preservation": {
+        "correct": 30,
+        "total": 30,
+        "secondary_alias_match": 30
+      },
+      "en": {
+        "correct": 31,
+        "total": 36,
+        "secondary_alias_match": 31
+      },
+      "es": {
+        "correct": 15,
+        "total": 18,
+        "secondary_alias_match": 15
+      },
+      "facts": {
+        "correct": 18,
+        "total": 18,
+        "secondary_alias_match": 18
+      },
+      "math": {
+        "correct": 6,
+        "total": 6,
+        "secondary_alias_match": 6
+      },
+      "python": {
+        "correct": 6,
+        "total": 6,
+        "secondary_alias_match": 6
+      }
+    },
+    "seconds": 12.93,
+    "ppl": 7.320608591174246
+  },
+  "width": {
+    "exact": true,
+    "cases": 84,
+    "ppl": 7.320608591174246
+  }
+}

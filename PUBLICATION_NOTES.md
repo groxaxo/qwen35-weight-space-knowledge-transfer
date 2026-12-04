@@ -44,3 +44,8 @@ Third-party attribution remains distinct from the repository's Apache license. T
 ## December 4 coding-neuron MRI studies
 
 The [coding-neuron MRI report](experiments/coding-neuron-mri-20261204/README.md) covers a positive constrained repair study and two free-form Python tests. Its evidence includes boolean verdicts, numeric selected and matched channel indices, summary receipts, and a CPU check of the published scores and intervals. The coding release leaves earlier experiment artifacts intact. The public checksum inventory covers all new report files.
+
+
+## December 5 Qwen4 to Qwen3.5-9B adapter study
+
+The [9B report](experiments/qwen35-9b-adapter-study/README.md) publishes the freeze manifests, fit receipts, exact benchmark inputs, paired verdicts, model and grader code, and CPU verification. The [Hugging Face release](https://huggingface.co/groxaxo/Qwen3.5-9B-Answer-Only-Coding-Adapter) carries the selected checkpoint and experimental control weights.

@@ -1,0 +1,355 @@
+{
+  "complete": true,
+  "cohort_sha256": "6cf8621392f5fd89a9d82dd1c8ea5e198c901955ab3d067279ae1c32d55b4cd0",
+  "overall": {
+    "answer_only": 13771,
+    "mri": 13812,
+    "total": 40000,
+    "mri_minus_answer_only": {
+      "delta": 0.001025,
+      "ci95": [
+        -0.0003,
+        0.0023499999999999997
+      ],
+      "mri_only": 386,
+      "answer_only": 345,
+      "same": 39269
+    }
+  },
+  "by_category": {
+    "coding": {
+      "answer_only": 7854,
+      "mri": 7861,
+      "total": 10000,
+      "mri_minus_answer_only": {
+        "delta": 0.0007,
+        "ci95": [
+          -0.0036,
+          0.005
+        ],
+        "mri_only": 243,
+        "answer_only": 236,
+        "same": 9521
+      }
+    },
+    "logic": {
+      "answer_only": 5082,
+      "mri": 5114,
+      "total": 10000,
+      "mri_minus_answer_only": {
+        "delta": 0.0032,
+        "ci95": [
+          0.0008,
+          0.0057
+        ],
+        "mri_only": 93,
+        "answer_only": 61,
+        "same": 9846
+      }
+    },
+    "math": {
+      "answer_only": 41,
+      "mri": 46,
+      "total": 10000,
+      "mri_minus_answer_only": {
+        "delta": 0.0005,
+        "ci95": [
+          -0.0003,
+          0.0013
+        ],
+        "mri_only": 11,
+        "answer_only": 6,
+        "same": 9983
+      }
+    },
+    "reasoning": {
+      "answer_only": 794,
+      "mri": 791,
+      "total": 10000,
+      "mri_minus_answer_only": {
+        "delta": -0.0003,
+        "ci95": [
+          -0.0021,
+          0.0015
+        ],
+        "mri_only": 39,
+        "answer_only": 42,
+        "same": 9919
+      }
+    }
+  },
+  "by_coding_kind": {
+    "synthesis": {
+      "answer_only": 3916,
+      "mri": 3929,
+      "total": 5000,
+      "mri_minus_answer_only": {
+        "delta": 0.0026,
+        "ci95": [
+          -0.0026,
+          0.0078
+        ],
+        "mri_only": 95,
+        "answer_only": 82,
+        "same": 4823
+      }
+    },
+    "repair": {
+      "answer_only": 3938,
+      "mri": 3932,
+      "total": 5000,
+      "mri_minus_answer_only": {
+        "delta": -0.0012,
+        "ci95": [
+          -0.008,
+          0.0056
+        ],
+        "mri_only": 148,
+        "answer_only": 154,
+        "same": 4698
+      }
+    }
+  },
+  "by_synthetic_family": {
+    "boolean_circuit": {
+      "answer_only": 1269,
+      "mri": 1265,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": -0.002,
+        "ci95": [
+          -0.0095,
+          0.0055
+        ],
+        "mri_only": 26,
+        "answer_only": 30,
+        "same": 1944
+      }
+    },
+    "clauses": {
+      "answer_only": 0,
+      "mri": 0,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mri_only": 0,
+        "answer_only": 0,
+        "same": 2000
+      }
+    },
+    "combinations": {
+      "answer_only": 2,
+      "mri": 1,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": -0.0005,
+        "ci95": [
+          -0.0015,
+          0.0
+        ],
+        "mri_only": 0,
+        "answer_only": 1,
+        "same": 1999
+      }
+    },
+    "eligibility": {
+      "answer_only": 238,
+      "mri": 243,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": 0.0025,
+        "ci95": [
+          -0.0005,
+          0.006
+        ],
+        "mri_only": 8,
+        "answer_only": 3,
+        "same": 1989
+      }
+    },
+    "fractions": {
+      "answer_only": 14,
+      "mri": 15,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": 0.0005,
+        "ci95": [
+          -0.0015,
+          0.0025
+        ],
+        "mri_only": 3,
+        "answer_only": 2,
+        "same": 1995
+      }
+    },
+    "horn_rules": {
+      "answer_only": 1148,
+      "mri": 1135,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": -0.0065,
+        "ci95": [
+          -0.012,
+          -0.001
+        ],
+        "mri_only": 10,
+        "answer_only": 23,
+        "same": 1967
+      }
+    },
+    "integral": {
+      "answer_only": 4,
+      "mri": 5,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": 0.0005,
+        "ci95": [
+          0.0,
+          0.0015
+        ],
+        "mri_only": 1,
+        "answer_only": 0,
+        "same": 1999
+      }
+    },
+    "linear_system": {
+      "answer_only": 18,
+      "mri": 22,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": 0.002,
+        "ci95": [
+          -0.0005,
+          0.005
+        ],
+        "mri_only": 6,
+        "answer_only": 2,
+        "same": 1992
+      }
+    },
+    "precedence": {
+      "answer_only": 1743,
+      "mri": 1790,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": 0.0235,
+        "ci95": [
+          0.016,
+          0.0315
+        ],
+        "mri_only": 55,
+        "answer_only": 8,
+        "same": 1937
+      }
+    },
+    "probability": {
+      "answer_only": 3,
+      "mri": 3,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": 0.0,
+        "ci95": [
+          -0.0015,
+          0.0015
+        ],
+        "mri_only": 1,
+        "answer_only": 1,
+        "same": 1998
+      }
+    },
+    "registers": {
+      "answer_only": 19,
+      "mri": 18,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": -0.0005,
+        "ci95": [
+          -0.0045,
+          0.0035
+        ],
+        "mri_only": 8,
+        "answer_only": 9,
+        "same": 1983
+      }
+    },
+    "routes": {
+      "answer_only": 516,
+      "mri": 509,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": -0.0035,
+        "ci95": [
+          -0.01,
+          0.003
+        ],
+        "mri_only": 20,
+        "answer_only": 27,
+        "same": 1953
+      }
+    },
+    "scheduling": {
+      "answer_only": 4,
+      "mri": 4,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mri_only": 0,
+        "answer_only": 0,
+        "same": 2000
+      }
+    },
+    "statements": {
+      "answer_only": 922,
+      "mri": 924,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": 0.001,
+        "ci95": [
+          0.0,
+          0.0025
+        ],
+        "mri_only": 2,
+        "answer_only": 0,
+        "same": 1998
+      }
+    },
+    "transfers": {
+      "answer_only": 17,
+      "mri": 17,
+      "total": 2000,
+      "mri_minus_answer_only": {
+        "delta": 0.0,
+        "ci95": [
+          -0.0025,
+          0.0025
+        ],
+        "mri_only": 3,
+        "answer_only": 3,
+        "same": 1994
+      }
+    }
+  },
+  "ordinary_9b": {
+    "exact": true,
+    "cases": 84,
+    "ppl": 7.320608591174246
+  },
+  "scores": {
+    "answer_only": {
+      "passed": 13771,
+      "total": 40000
+    },
+    "mri": {
+      "passed": 13812,
+      "total": 40000
+    }
+  }
+}

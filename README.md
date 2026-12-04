@@ -1,5 +1,9 @@
 # Qwen3.5 Weight-Space Factual Editing
 
+## Qwen3.5-9B coding adapter and Qwen4 activation transfer
+
+The 9B study compares answer-only, activation-supervised and shuffled-control adapters across a 250-task pilot, a 40,000-task paired comparison and a 400-task width sweep. The selected 64-channel answer-only adapter solved 66/100 coding tasks versus 55/100 for frozen 9B. [Report and reproduction code](experiments/qwen35-9b-adapter-study/README.md) · [Trained weights](https://huggingface.co/groxaxo/Qwen3.5-9B-Answer-Only-Coding-Adapter)
+
 ## Coding-neuron MRI studies
 
 The newly localized teacher-feature adapter passed **94/250** free-form Python tasks, compared with **98/250** for frozen V5. The paired difference was **−1.6 percentage points** (95% interval −6.4 to +3.2). Teacher suppression missed its independent confirmation gate. Ordinary V5 reproduced all 84 saved preservation outputs with the adapter detached.

@@ -1,0 +1,36 @@
+{
+  "revision": "8f3ba5bafe4d6e8db46082cf7ae6741bc370604d",
+  "seed": 64192026,
+  "excluded_historical_rows": 2184,
+  "source_sha256": {
+    "source-00005.parquet": "c60c3fd7160709a0ac6a3e23ff9d1fe8ff3d8810b1fea12d61741ca6710bd3bd",
+    "source-00006.parquet": "0d75dcebe8848f719c1feee7ec73752359a2e22a97596f86928462ea4cf75210",
+    "source-00007.parquet": "2839de0d6c4d1691710dbc63f43cd816e7c02a943f8e2c07087bbf5fa26172ce"
+  },
+  "splits": {
+    "calibrate": {
+      "count": 48,
+      "sha256": "bbf53390defdec77e654e037f95401aa8e06d4777c8ca91b76aecdcc6ec56f2c"
+    },
+    "discovery": {
+      "count": 64,
+      "sha256": "a5f84572a5b823efa36255b60a800c713374ec4bda8dab7d47c72038219ef269"
+    },
+    "screen": {
+      "count": 24,
+      "sha256": "ef3be55836aff33f86ede6d3684266301eb2361fe259795a8a15c1aa9e2f4ad3"
+    },
+    "confirm": {
+      "count": 64,
+      "sha256": "d1552153973191d9bd3f554a64f13e0e0efe7f1009813905832bc48b622fab83"
+    },
+    "fit": {
+      "count": 120,
+      "sha256": "5ec33b89098d73dd4d632ccbdb30022d9015e0105e5b7a2592e8fde32d6df814"
+    },
+    "sealed": {
+      "count": 250,
+      "sha256": "33607cfa91fb6e040fd4c2675ebc70d759cb38bae7cce5af3656fd78402b4826"
+    }
+  }
+}
