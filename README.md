@@ -1,6 +1,12 @@
 # Qwen3.5 Weight-Space Factual Editing
 
-## Latest: audited V5 paper and full evidence
+## Coding-neuron MRI studies
+
+The newly localized teacher-feature adapter passed **94/250** free-form Python tasks, compared with **98/250** for frozen V5. The paired difference was **−1.6 percentage points** (95% interval −6.4 to +3.2). Teacher suppression missed its independent confirmation gate. Ordinary V5 reproduced all 84 saved preservation outputs with the adapter detached.
+
+The broader report includes the positive marked A/B repair result, both free-form studies, per-task verdicts, and a CPU verification script. [Read the coding-neuron MRI report](experiments/coding-neuron-mri-20261204/README.md)
+
+## Audited V5 paper and full evidence
 
 **V5 improved strict short-answer recall from 8/54 to 53/54 on new phrasings of 18 selected associations.** It edits a small part of the final MLP using a WSP-inspired initialization followed by supervised gradient refinement. English and Spanish were both trained. This is a bounded factual-editing result; direct teacher-state transfer, general reasoning gains, and broad capability preservation remain unproven.
 

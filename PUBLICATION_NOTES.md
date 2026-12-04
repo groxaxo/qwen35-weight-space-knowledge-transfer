@@ -40,3 +40,7 @@ A CPU audit reproduces all 780 saved scores and independently rebuilds the aggre
 The paper and arXiv source package are under papers/v5. The author confirmed the name Facundo Vladimir Jagodnik and affiliation Independent Researcher, Auckland, New Zealand. Significant AI assistance is disclosed. Preparation or GitHub publication does not imply an arXiv submission, arXiv identifier or peer review; current status is documented separately.
 
 Third-party attribution remains distinct from the repository's Apache license. The V5 analysis directory provides a 64-row WikiText article/source sidecar and preserves the upstream license-version discrepancy. It does not assign an invented blanket license to CounterFact or imported source prose.
+
+## December 4 coding-neuron MRI studies
+
+The [coding-neuron MRI report](experiments/coding-neuron-mri-20261204/README.md) covers a positive constrained repair study and two free-form Python tests. Its evidence includes boolean verdicts, numeric selected and matched channel indices, summary receipts, and a CPU check of the published scores and intervals. The coding release leaves earlier experiment artifacts intact. The public checksum inventory covers all new report files.
