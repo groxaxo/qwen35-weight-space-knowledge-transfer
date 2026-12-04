@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-pairwise_overlap_flags",
+  "arm": "original_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven two equal-length lists of integer half-open intervals (start,end), return one boolean per index indicating whether the two intervals at that index have a nonempty intersection. Empty intervals never overlap.\n\nRequired interface:\ndef pairwise_overlap_flags(a,b)\n\nPublic input -> expected output (exact types):\n1. pairwise_overlap_flags(*([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])) -> [False, False, True]\n2. pairwise_overlap_flags(*([], [])) -> []\n3. pairwise_overlap_flags(*([(0, 2)], [(1, 3)])) -> [True]",
+  "seed": 1608981106,
+  "raw": "```python\ndef pairwise_overlap_flags(a, b):\n    n = len(a)\n    if n == 0:\n        return []\n    \n    result = []\n    for i in range(n):\n        left_start = a[i][0]\n        left_end = a[i][1]\n        right_start = b[i][0]\n        right_end = b[i][1]\n        \n        # Check for empty intervals (start < end)\n        if left_start < left_end and right_start < right_end:\n            # Check intersection\n            if left_end < right_start:\n                # No intersection\n                result.append(False)\n            else:\n                # Intersection exists\n                result.append(True)\n        else:\n            # Empty interval, no overlap with others\n            result.append(False)\n    \n    return result\n```",
+  "raw_sha256": "4ea8a763f0708a41ea3bfc896c2576bcefbe14c539d3c0eac2be68491d42a32b",
+  "input_tokens": 218,
+  "output_tokens": 182,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.5864314660138916,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.5864314660138916,
+  "sampled": true,
+  "prompt_sha256": "600313189de452eec2660315cf70d66cc72c9460658799876fcf7319549d4c07"
+}

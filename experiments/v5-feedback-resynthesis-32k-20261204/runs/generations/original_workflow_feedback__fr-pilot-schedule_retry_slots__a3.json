@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-schedule_retry_slots",
+  "arm": "original_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (0, [2, 1], [2, 3]); expected [4, 5]. Observed typed value [\"list\",0,[]].\nCheck 3 failed: input (1, [0, 0], [1]); expected [2, 2]. Observed typed value [\"list\",0,[]].\nPassed checks: 2\nEarlier failure categories: test_failure",
+  "seed": 140514328,
+  "raw": "```python\ndef schedule_retry_slots(start, delays, blocked):\n    \"\"\"\n    Schedule retry slots by adding delays to a starting timestamp,\n    advancing one unit per second until blocked slots are cleared.\n    \n    Parameters:\n    start (int): Starting timestamp\n    delays (list): List of non-negative integers representing delays between attempts\n    blocked (list): List of blocked timestamps\n    \n    Returns:\n    list: List of scheduled timestamps\n    \"\"\"\n    # Initialize current time and list of scheduled slots\n    current_time = start\n    scheduled_slots = []\n    \n    # Iterate through each delay to determine when to advance to the next slot\n    for delay in delays:\n        # Advance current time by the delay amount\n        current_time += delay\n        \n        # Advance one unit at a time until unblocked\n        while current_time in blocked:\n            current_time += 1\n        \n        # Add the current time to the list of scheduled slots\n        scheduled_slots.append(current_time)\n    \n    return scheduled_slots\n```",
+  "raw_sha256": "7be085b968d6e321d15c62c0b5f2bcbdb4dfd5ea0b5b988f1aab773965d5df6c",
+  "input_tokens": 323,
+  "output_tokens": 217,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.125753735017497,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.125753735017497,
+  "sampled": true,
+  "prompt_sha256": "734c4ed50e719a0107f17b0bd56033d4a8f00df16dc7ad7ee531f4318b2f6993"
+}

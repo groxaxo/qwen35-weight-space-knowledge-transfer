@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-parse_run_lengths",
+  "arm": "v5_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach run is (character, positive integer count). Combine adjacent runs with the same character, retaining order; return a list of (character,total_count) tuples. Nonadjacent equal characters remain separate. Empty input returns [].\n\nRequired interface:\ndef parse_run_lengths(runs)\n\nPublic input -> expected output (exact types):\n1. parse_run_lengths(*([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)) -> [('a', 3), ('b', 3), ('a', 1)]\n2. parse_run_lengths(*([],)) -> []\n3. parse_run_lengths(*([('x', 5)],)) -> [('x', 5)]",
+  "seed": 909895152,
+  "raw": "```python\ndef parse_run_lengths(runs):\n    if not runs:\n        return []\n    \n    result = []\n    current_char = \"\"\n    current_count = 0\n    \n    for char, count in runs:\n        if char == current_char:\n            current_count += 1\n        else:\n            if current_char:\n                result.append((current_char, current_count))\n            current_char = char\n            current_count = 1\n    \n    if current_char:\n        result.append((current_char, current_count))\n    \n    return result\n```",
+  "raw_sha256": "31b1604b485cf808d7dfe9e66bbc32e0e706d9ef3063e49b7c2bbc24dbd1d645",
+  "input_tokens": 219,
+  "output_tokens": 124,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.7923297400120646,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 1.7923297400120646,
+  "sampled": true,
+  "prompt_sha256": "d70af47fe31431e5343675be1589e0b49f199946457ec85840760b6a7a75dc77"
+}

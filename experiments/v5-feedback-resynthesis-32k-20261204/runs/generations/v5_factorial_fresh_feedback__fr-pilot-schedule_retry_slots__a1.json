@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-schedule_retry_slots",
+  "arm": "v5_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (0, [2, 1], [2, 3]); expected [4, 5]. Observed typed value [\"list\",2,[[\"int\",\"3\"],[\"int\",\"4\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def schedule_retry_slots(start, delays, blocked):\n    \"\"\"\n    Schedule retry slots based on given delays and blocked timestamps.\n    \n    Parameters:\n    start (int): Initial timestamp\n    delays (list): List of nonnegative integers representing delays\n    blocked (list): List of blocked timestamps\n    \n    Returns:\n    list: Scheduled timestamps\n    \"\"\"\n    if not delays:\n        return []\n    \n    # Convert blocked list to a set for O(1) lookup\n    blocked_set = set(blocked)\n    \n    # Convert delays to a set for O(1) lookup\n    delays_set = set(delays)\n    \n    # Convert start to a set for O(1) lookup\n    start_set = set(start)\n    \n    scheduled = []\n    current_time = start\n    \n    # Iterate through each delay\n    for delay in delays:\n        # Check if the delay is blocked\n        if delay in blocked_set:\n            continue\n        \n        # Check if the delay is already scheduled\n        if delay in scheduled:\n            continue\n        \n        # Calculate the next scheduled time\n        next_time = current_time + delay\n        \n        # Check if the next time is blocked\n        if next_time in blocked_set:\n            continue\n        \n        # Schedule the slot\n        scheduled.append(next_time)\n        current_time = next_time\n    \n    return scheduled",
+  "raw_sha256": "80132328dd7fd6cef794ef531820ba11dea2761de01ee0fa324be491cd8c9274",
+  "input_tokens": 289,
+  "output_tokens": 289,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.242265298002167,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.0605663245005417,
+  "sampled": false,
+  "prompt_sha256": "c40be1c8417e8f2f3bfceec9f15579e8e617617c46c43f221bc7abacbdfae8de"
+}

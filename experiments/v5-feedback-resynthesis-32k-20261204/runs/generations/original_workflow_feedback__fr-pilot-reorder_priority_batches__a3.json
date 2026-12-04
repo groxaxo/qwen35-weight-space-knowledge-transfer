@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-reorder_priority_batches",
+  "arm": "original_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nItems are (priority,label) tuples. Sort by increasing integer priority, preserving original order among equal priorities. Then partition into consecutive lists of at most batch items (positive integer). Return a list of lists of original tuples.\n\nRequired interface:\ndef reorder_priority_batches(items, batch)\n\nPublic input -> expected output (exact types):\n1. reorder_priority_batches(*([(2, 'z'), (1, 'x'), (2, 'a')], 2)) -> [[(1, 'x'), (2, 'z')], [(2, 'a')]]\n2. reorder_priority_batches(*([], 2)) -> []\n3. reorder_priority_batches(*([(1, 'k')], 4)) -> [[(1, 'k')]]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(2, 'z'), (1, 'x'), (2, 'a')], 2); expected [[(1, 'x'), (2, 'z')], [(2, 'a')]]. Observed typed value [\"list\",2,[[\"list\",2,[[\"tuple\",2,[[\"int\",\"1\"],[\"str\",\"x\",1]]],[\"tuple\",2,[[\"int\",\"2\"],[\"str\",\"a\",1]]]]],[\"list\",1,[[\"tuple\",2,[[\"int\",\"2\"],[\"str\",\"z\",1]]]]]]].\nCheck 2 failed: input ([], 2); expected []. Observed typed value [\"list\",1,[[\"list\",0,[]]]].\nPassed checks: 3\nEarlier failure categories: test_failure",
+  "seed": 1583950069,
+  "raw": "```python\ndef reorder_priority_batches(items, batch):\n    if not items:\n        return []\n    \n    # Convert to list of tuples for processing\n    items_list = [item for item in items]\n    \n    # Calculate batch size\n    batch_size = batch\n    if batch_size <= 0:\n        batch_size = 1\n    \n    # Sort by priority, preserving original order for ties\n    items_list.sort(key=lambda x: x[0])\n    \n    # Partition into batches of at most batch_size\n    result = []\n    current_batch = []\n    \n    for item in items_list:\n        if len(current_batch) >= batch_size:\n            result.append(current_batch)\n            current_batch = []\n        current_batch.append(item)\n    \n    result.append(current_batch)\n    \n    return result\n```",
+  "raw_sha256": "a310d56479f920005609053757f2aa62562417a788d0350efba3817ed364fe11",
+  "input_tokens": 406,
+  "output_tokens": 179,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.5530342520214617,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.5530342520214617,
+  "sampled": true,
+  "prompt_sha256": "c6863e91badb564e7881b6bf1b64c6bf0bb4a7b33d74514c97370b4777e7fbbd"
+}

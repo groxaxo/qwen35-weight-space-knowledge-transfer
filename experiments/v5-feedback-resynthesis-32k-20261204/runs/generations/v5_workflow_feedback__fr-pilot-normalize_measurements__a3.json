@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "v5_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('a', None), ('a', 0), ('b', 2), ('a', 5)],); expected {'a': (0, 5, 2), 'b': (2, 2, 1)}. Observed typed value [\"dict\",2,[[[\"str\",\"a\",1],[\"tuple\",3,[[\"int\",\"5\"],[\"int\",\"5\"],[\"int\",\"2\"]]]],[[\"str\",\"b\",1],[\"tuple\",3,[[\"int\",\"2\"],[\"int\",\"2\"],[\"int\",\"2\"]]]]]].\nPassed checks: 2,3\nEarlier failure categories: test_failure",
+  "seed": 3577049645,
+  "raw": "```python\ndef normalize_measurements(rows) -> dict:\n    result = {}\n    for row in rows:\n        sensor, reading = row\n        if reading is not None:\n            min_val = min(reading)\n            max_val = max(reading)\n            count = len([r for r in reading if r is not None])\n            result[sensor] = (min_val, max_val, count)\n    return result\n```",
+  "raw_sha256": "f5c82154e34635370133927d8785a36e2f2a683b5adde862c452b8e3c8c55c3b",
+  "input_tokens": 360,
+  "output_tokens": 99,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.4239140749850776,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 1.4239140749850776,
+  "sampled": true,
+  "prompt_sha256": "a28f2f0419253030f813762ceecdcefb40c6326f7cbf60a9fcdabaebc17a7917"
+}

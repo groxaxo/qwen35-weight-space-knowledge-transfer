@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-allocate_shares",
+  "arm": "v5_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]",
+  "seed": 1275860546,
+  "raw": "```python\ndef allocate_shares(total, weights):\n    \"\"\"\n    Allocate total weight across a list of weights using floor division.\n    Distribute leftover units by descending fractional remainder, ties by smaller original index.\n    \n    Input:\n        total: integer (total amount to be distributed)\n        weights: list of positive integers (weights to be distributed)\n    \n    Output:\n        list of integers: allocation amounts in input order\n    \"\"\"\n    # Ensure weights are positive; if any weight is zero or negative,\n    # return zeros for that weight.\n    weights = [w for w in weights if w > 0]\n    if not weights:\n        return [0] * len(weights)\n    \n    # Compute proportional share for each weight\n    shares = []\n    for weight in weights:\n        share = total // weight\n        remainder = total % weight\n        shares.append(share)\n    \n    # Distribute remainder by descending order of remainder\n    remainder_list = list(reversed(remainder))\n    for remainder in remainder_list:\n        for weight in weights:\n            shares[weights.index(weight)] += remainder\n            break\n    \n    return shares\n```",
+  "raw_sha256": "4d8453354d9a800a91760ff4d84d2d73d33ab4abfa84d4b8fe52472975f33575",
+  "input_tokens": 212,
+  "output_tokens": 255,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.6373805339972023,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.6373805339972023,
+  "sampled": true,
+  "prompt_sha256": "1b8a67d1523c546bd453a25ae843a253f1b971f2fd71c512a52a6998c3bdefed"
+}

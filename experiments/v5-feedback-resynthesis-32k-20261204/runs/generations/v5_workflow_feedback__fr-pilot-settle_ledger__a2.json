@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-settle_ledger",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an opening nonnegative integer balance and a list of signed transaction amounts, apply each in order only if the resulting balance is nonnegative. Return (final_balance, list_of_zero_based_rejected_indices). A rejected transaction does not change the balance.\n\nRequired interface:\ndef settle_ledger(entries, opening)\n\nPublic input -> expected output (exact types):\n1. settle_ledger(*([-8, -4, 7, -10], 5)) -> (8, [0, 3])\n2. settle_ledger(*([], 3)) -> (3, [])\n3. settle_ledger(*([-3], 3)) -> (0, [])\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([-8, -4, 7, -10], 5); expected (8, [0, 3]). Observed typed value [\"tuple\",2,[[\"int\",\"-3\"],[\"list\",1,[[\"int\",\"-8\"]]]]].\nPassed checks: 2,3",
+  "seed": 3869813811,
+  "raw": "```python\ndef settle_ledger(entries, opening):\n    \"\"\"\n    Apply transactions to a balance.\n    Returns (final_balance, list_of_zero_based_rejected_indices).\n    \"\"\"\n    if not entries:\n        return (opening, [])\n    \n    current_balance = opening\n    rejected_indices = []\n    \n    for i, amount in enumerate(entries):\n        if current_balance + amount < 0:\n            rejected_indices.append(i)\n        current_balance += amount\n    \n    return (current_balance, rejected_indices)\n```",
+  "raw_sha256": "f66c656c8ea5a337c0310ab2868c5a5d2cd4c0122ce8b413d70251c7951a48ee",
+  "input_tokens": 289,
+  "output_tokens": 116,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.667261847993359,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 1.667261847993359,
+  "sampled": true,
+  "prompt_sha256": "7d2621dd4fec5c0ce91b0e5c607a581f47207cd211d8a2e94405dc0ffed529f0"
+}

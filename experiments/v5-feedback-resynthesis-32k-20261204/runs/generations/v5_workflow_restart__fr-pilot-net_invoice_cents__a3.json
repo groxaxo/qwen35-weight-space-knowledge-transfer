@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-net_invoice_cents",
+  "arm": "v5_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach line is (quantity, unit_price_cents), both nonnegative ints. Sum gross cents, then subtract one discount rounded half up to the nearest cent. discount_bp is 0..10000 basis points. Return integer net cents; empty list returns zero.\n\nRequired interface:\ndef net_invoice_cents(lines, discount_bp)\n\nPublic input -> expected output (exact types):\n1. net_invoice_cents(*([(1, 5)], 1000)) -> 4\n2. net_invoice_cents(*([(2, 100), (1, 75)], 2000)) -> 220\n3. net_invoice_cents(*([], 500)) -> 0",
+  "seed": 2679345907,
+  "raw": "def net_invoice_cents(lines, discount_bp):\n    \"\"\"\n    Calculate the net cents of an invoice given a list of items and a discount rate in basis points.\n    \n    Args:\n        lines (list of tuples): List of (quantity, unit_price_cents) items.\n        discount_bp (int): Discount rate in basis points (0 to 10000).\n    \n    Returns:\n        int: Net cents after applying the discount.\n    \"\"\"\n    total_cents = 0\n    for item in lines:\n        qty = item[0]\n        price = item[1]\n        total_cents += qty * price\n\n    # Convert total cents to decimal (e.g., 400 cents = 4.00)\n    total_decimal = total_cents / 100.0\n\n    # Apply discount\n    discount = total_decimal * (discount_bp / 10000.0)\n\n    # Round half up to the nearest cent (integer part of the result)\n    net_cents = int(total_decimal - discount)\n\n    return net_cents",
+  "raw_sha256": "b20cc51033d44eddc6f1699ccdfa118dab1b8d82a1a58d7f53fcbb04439fd560",
+  "input_tokens": 225,
+  "output_tokens": 243,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.5063786060200073,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.5063786060200073,
+  "sampled": true,
+  "prompt_sha256": "a7abc419ee64ec75eeb77e87a7a22a2dc72a9970691c8e25d3079eecfb1ed364"
+}

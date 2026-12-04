@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-join_time_slots",
+  "arm": "v5_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted distinct integer time slots and nonnegative integer duration, return the earliest slot s such that all integer slots s through s+duration-1 are present. If duration is zero return first slot if any; if no qualifying slot return None.\n\nRequired interface:\ndef join_time_slots(slots, duration)\n\nPublic input -> expected output (exact types):\n1. join_time_slots(*([1, 3, 4, 5], 3)) -> 3\n2. join_time_slots(*([], 0)) -> None\n3. join_time_slots(*([9, 12], 0)) -> 9",
+  "seed": 2087652549,
+  "raw": "```python\ndef join_time_slots(slots, duration):\n    \"\"\"\n    Given sorted distinct integer time slots and nonnegative integer duration, \n    return the earliest slot s such that all integer slots s through s+duration-1 are present.\n    If no qualifying slot, return None.\n    \"\"\"\n    # Handle empty duration\n    if duration == 0:\n        return None if slots else 0\n\n    # Ensure slots are sorted\n    slots = sorted(slots)\n\n    # Find the smallest slot that is at least duration ahead of the first slot\n    for s in slots:\n        # Check if slot s is at least duration ahead of the first slot\n        if s >= duration:\n            return s\n\n    # If no such slot exists, return None\n    return None\n```",
+  "raw_sha256": "4ef7b042bdb5773424e5e94dc84f9ad5f5b3671a2f510475c07c69cceb7b6dd0",
+  "input_tokens": 201,
+  "output_tokens": 173,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.460193624981912,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.460193624981912,
+  "sampled": true,
+  "prompt_sha256": "9bb366d2f1762587127f44e41168b7996b72f6fa3da15ce62ab077baae53d99d"
+}

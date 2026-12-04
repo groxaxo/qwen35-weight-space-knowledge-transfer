@@ -20,9 +20,19 @@ The retrospective audit reproduced **all 780 saved prediction scores**, checkpoi
 
 Author: **Facundo Vladimir Jagodnik**, Independent Researcher, Auckland, New Zealand. The manuscript is a public research preprint; no arXiv identifier or peer-reviewed acceptance is claimed.
 
-## Proposed next stage: V5 with execution feedback
+## V5 feedback resynthesis: 512-token and 32k comparisons
 
-The [implementation plan](plans/v5-feedback-resynthesis-20261204/README.md) makes fresh complete implementations and current execution feedback the primary coding workflow. It includes a [13-case failure audit](plans/v5-feedback-resynthesis-20261204/FAILURE_AUDIT.md), a [draft controlled protocol](plans/v5-feedback-resynthesis-20261204/protocol.draft.json), and [hashed historical evidence](plans/v5-feedback-resynthesis-20261204/evidence_snapshot.json). This is a planning package based on exposed V11-r2 development results; no new inference or weight edit was performed for it.
+The follow-up evaluates fresh complete implementations driven by current execution feedback, with the existing V5 patch frozen. It compares a 512-token allowance with **32,768 new tokens per attempt**, up to three attempts and **98,304 generated tokens per task and policy** in the larger-budget run. Both use the same 20 hand-authored development families and 13 arms: original/V5 factorial controls, feedback/restart workflows, and a single-attempt teacher reference.
+
+**Completed result:** increasing the allowance left every task-level public and full-success outcome unchanged in all 13 arms. V5 iterative feedback remains at **2/20**, original-student feedback at **4/20**, and the teacher reference at **13/20** full successes. Whole-experiment runtime increased from **16.36 to 88.18 minutes**; the V5 feedback workflow itself still ended within 484 tokens on every attempt.
+
+- [Audited 512-token baseline](experiments/v5-feedback-resynthesis-pilot-20261204/RESULTS.md).
+- [32k protocol and implementation](experiments/v5-feedback-resynthesis-32k-20261204/README.md), [results](experiments/v5-feedback-resynthesis-32k-20261204/RESULTS.md), and [paired budget comparison](experiments/v5-feedback-resynthesis-32k-20261204/runs/BUDGET_COMPARISON.md).
+- [Public-test coverage diagnosis](experiments/v5-feedback-resynthesis-32k-20261204/FEEDBACK_COVERAGE.md) and [reproduction instructions](experiments/v5-feedback-resynthesis-32k-20261204/REPRODUCE.md).
+
+These are reused development tasks, not an independent coding benchmark or a new weight-transfer result. Public-only candidate selection is frozen before withheld scoring. The original V11 reserved task set is not accessed.
+
+The [implementation plan](plans/v5-feedback-resynthesis-20261204/README.md) explains the remaining gates for contextual causal targets and sparse compilation. Its [13-case historical failure audit](plans/v5-feedback-resynthesis-20261204/FAILURE_AUDIT.md), [draft protocol](plans/v5-feedback-resynthesis-20261204/protocol.draft.json), and [hashed historical evidence](plans/v5-feedback-resynthesis-20261204/evidence_snapshot.json) remain unchanged. That earlier planning package itself performed no new inference or weight edit.
 
 ## Historical V3 experiment
 

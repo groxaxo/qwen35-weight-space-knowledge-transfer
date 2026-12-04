@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "original_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []",
+  "seed": 4040938676,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    Find the absolute index of the maximum element in each contiguous window of positive width.\n    Ties are broken by choosing the earliest index within the window.\n    Returns [] if width is greater than the length of xs.\n    \n    Args:\n        xs (list[int]): List of integers.\n        width (int): Width of the contiguous window.\n    \n    Returns:\n        list[int]: Indices of the maximum element in each window, or empty list if width > len(xs).\n    \"\"\"\n    if width <= 0 or width > len(xs):\n        return []\n    \n    result = []\n    \n    # Initialize the maximum value seen so far for each position\n    # We use a dictionary to map index -> max value found in that window's range\n    max_seen = {}\n    \n    # First pass: initialize the window starting at index 0\n    for i in range(len(xs)):\n        if i not in max_seen:\n            max_seen[i] = xs[i]\n        if i + width > len(xs):\n            break\n        current_val = xs[i + width - 1]\n        if current_val > max_seen.get(i, -1):\n            max_seen[i] = current_val\n        else:\n            # Tie-breaking: if we found a larger value later, update\n            if max_seen.get(i, -1) < current_val:\n                max_seen[i] = current_val\n    \n    # Second pass: process all windows\n    for i in range(len(xs)):\n        window_start = i - width + 1\n        if window_start < 0:\n            continue\n        \n        # Get the max value in the current window\n        if i not in max_seen:\n            max_seen[i] = xs[i]\n        if i + width > len(xs):\n            break\n        current_val = xs[i + width - 1]\n        if current_val > max_seen.get(i, -1):\n            max_seen[i] = current_val\n        else:\n            if max_seen.get(i, -1) < current_val:\n                max_seen[i] = current_val\n        \n        # Record the index of the maximum value\n        result.append(max_seen[i])\n    \n    return result",
+  "raw_sha256": "a64cd4817ec721938eaf022dece738298fe4a7cf4fca270a2fc77d230cf20b85",
+  "input_tokens": 197,
+  "output_tokens": 488,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 6.9463668600074016,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 6.9463668600074016,
+  "sampled": true,
+  "prompt_sha256": "d026d3cc5ee2f877697e622834e7c7d628b8513ff8e63dffbfcfeb0a61a83f4a"
+}

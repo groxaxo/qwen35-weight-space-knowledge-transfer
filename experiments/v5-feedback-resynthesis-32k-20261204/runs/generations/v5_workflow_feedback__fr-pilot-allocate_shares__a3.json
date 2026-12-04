@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-allocate_shares",
+  "arm": "v5_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (7, [1, 1, 1]); expected [3, 2, 2]. IndexError.\nCheck 2 failed: input (5, [1, 3]); expected [1, 4]. IndexError.\nCheck 3 failed: input (0, [1, 2]); expected [0, 0]. IndexError.\nPassed checks: \nEarlier failure categories: test_failure",
+  "seed": 2804562121,
+  "raw": "def allocate_shares(total, weights):\n    if not weights:\n        return [0] * len(total)\n    \n    result = []\n    current_total = 0\n    for weight in weights:\n        if current_total > 0:\n            share = total // weight\n            result.append(share)\n            current_total += share\n        else:\n            result.append(0)\n    \n    return result",
+  "raw_sha256": "118930b3a08a68f2ef8a194656be6f8d0a3d3f370712926c90b763fd6e309ec3",
+  "input_tokens": 314,
+  "output_tokens": 92,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.3407612550072372,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 1.3407612550072372,
+  "sampled": true,
+  "prompt_sha256": "05bb4e067d4ba5c5f91d404d784665d08d1616540567b45706344b15699d25aa"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-pairwise_overlap_flags",
+  "arm": "original_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven two equal-length lists of integer half-open intervals (start,end), return one boolean per index indicating whether the two intervals at that index have a nonempty intersection. Empty intervals never overlap.\n\nRequired interface:\ndef pairwise_overlap_flags(a,b)\n\nPublic input -> expected output (exact types):\n1. pairwise_overlap_flags(*([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])) -> [False, False, True]\n2. pairwise_overlap_flags(*([], [])) -> []\n3. pairwise_overlap_flags(*([(0, 2)], [(1, 3)])) -> [True]",
+  "seed": 4156602793,
+  "raw": "```python\ndef pairwise_overlap_flags(a, b):\n    \"\"\"\n    Given two equal-length lists of integer half-open intervals,\n    return a list of booleans where index i indicates whether the\n    two intervals at index i have a nonempty intersection.\n    \n    Empty intervals (start == end) never overlap.\n    \"\"\"\n    # Ensure inputs are valid lists\n    if not isinstance(a, list) or not isinstance(b, list):\n        raise TypeError(\"Both arguments must be lists of half-open intervals.\")\n    \n    if len(a) != len(b):\n        raise ValueError(\"The two lists must have equal length.\")\n    \n    # Convert to tuples for easier comparison\n    a_ints = [(start, end) for start, end in a]\n    b_ints = [(start, end) for start, end in b]\n    \n    # Calculate intersection for each pair of indices\n    results = []\n    for i in range(len(a_ints)):\n        start_a, end_a = a_ints[i]\n        start_b, end_b = b_ints[i]\n        \n        # Check if intersection is nonempty\n        # Intersection exists if start_a <= end_b AND start_b <= end_a\n        # Since they are half-open intervals [start, end),\n        # overlap condition is: start_a <= end_b and start_b <= end_a\n        if start_a <= end_b and start_b <= end_a:\n            results.append(True)\n        else:\n            results.append(False)\n    \n    return results\n```",
+  "raw_sha256": "f053322d6422034ff69e2ca36f9ab94dca742cad6fd1c30e354a7fb7ebdab151",
+  "input_tokens": 218,
+  "output_tokens": 332,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.750208718993235,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.750208718993235,
+  "sampled": true,
+  "prompt_sha256": "600313189de452eec2660315cf70d66cc72c9460658799876fcf7319549d4c07"
+}

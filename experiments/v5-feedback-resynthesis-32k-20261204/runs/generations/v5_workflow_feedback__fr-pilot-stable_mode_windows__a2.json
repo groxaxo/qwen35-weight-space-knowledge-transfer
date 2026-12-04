@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([3, 2, 3, 2, 1], 2); expected [2, 2, 2, 1]. Observed typed value [\"int\",\"2\"].\nCheck 3 failed: input ([7, 7], 2); expected [7]. Observed typed value [\"int\",\"7\"].\nPassed checks: 2",
+  "seed": 1630073680,
+  "raw": "def stable_mode_windows(xs, width):\n    \"\"\"\n    For each complete window of positive width in xs, return its most frequent integer.\n    Tie-breaking: smallest integer.\n    Returns [] if no complete window is found.\n    \"\"\"\n    if not xs or width <= 0:\n        return []\n\n    # Convert to list of integers\n    xs = list(xs)\n    \n    # Create a frequency map\n    freq = {}\n    for val in xs:\n        freq[val] = freq.get(val, 0) + 1\n    \n    # Find windows of positive width\n    for i in range(len(xs) - width + 1):\n        window = [xs[i], xs[i+1], xs[i+2], xs[i+3], xs[i+4], xs[i+5]]\n        if all(w > 0 for w in window):\n            # Count frequencies\n            counts = {}\n            for val in window:\n                counts[val] = freq.get(val, 0)\n            \n            # Find most frequent, tie-break by smallest\n            max_count = max(counts.values())\n            mode_values = [val for val, count in counts.items() if count == max_count]\n            mode = min(mode_values)\n            return [mode]\n    \n    return []",
+  "raw_sha256": "f174dca1f7d8788e19b7a6179bc486ebd6e2baa17ca27dc50f371f81875bea55",
+  "input_tokens": 287,
+  "output_tokens": 281,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.046993255004054,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.046993255004054,
+  "sampled": true,
+  "prompt_sha256": "60464eccb176010aff0e48ded00f22e73ca94e8b9213d3daf8134ef9212091f3"
+}

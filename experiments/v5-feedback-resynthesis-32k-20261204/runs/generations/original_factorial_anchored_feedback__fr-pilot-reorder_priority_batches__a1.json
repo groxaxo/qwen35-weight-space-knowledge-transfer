@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-reorder_priority_batches",
+  "arm": "original_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nItems are (priority,label) tuples. Sort by increasing integer priority, preserving original order among equal priorities. Then partition into consecutive lists of at most batch items (positive integer). Return a list of lists of original tuples.\n\nRequired interface:\ndef reorder_priority_batches(items, batch)\n\nPublic input -> expected output (exact types):\n1. reorder_priority_batches(*([(2, 'z'), (1, 'x'), (2, 'a')], 2)) -> [[(1, 'x'), (2, 'z')], [(2, 'a')]]\n2. reorder_priority_batches(*([], 2)) -> []\n3. reorder_priority_batches(*([(1, 'k')], 4)) -> [[(1, 'k')]]\n\nFaulty proposed implementation:\ndef reorder_priority_batches(items, batch):\n    a=sorted(items)\n    return [a[i:i+batch] for i in range(0,len(a),batch)]\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(2, 'z'), (1, 'x'), (2, 'a')], 2); expected [[(1, 'x'), (2, 'z')], [(2, 'a')]]. Observed typed value [\"list\",2,[[\"list\",2,[[\"tuple\",2,[[\"int\",\"1\"],[\"str\",\"x\",1]]],[\"tuple\",2,[[\"int\",\"2\"],[\"str\",\"a\",1]]]]],[\"list\",1,[[\"tuple\",2,[[\"int\",\"2\"],[\"str\",\"z\",1]]]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def reorder_priority_batches(items, batch):\n    if not items:\n        return []\n    \n    # Sort by priority (first element) ascending, then by label (second element) ascending\n    # This ensures stable sort behavior for equal priorities\n    sorted_items = sorted(items, key=lambda x: (x[0], x[1]))\n    \n    # Partition into consecutive lists of at most batch items\n    result = []\n    current_batch = []\n    for item in sorted_items:\n        if len(current_batch) >= batch:\n            result.append(current_batch)\n            current_batch = []\n        current_batch.append(item)\n    \n    # Add the last batch\n    result.append(current_batch)\n    \n    return result",
+  "raw_sha256": "e842a75ac407179dd13b478a891707df8308c10027b232699a83c3b7f4445ade",
+  "input_tokens": 413,
+  "output_tokens": 156,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.369493398000486,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.5923733495001215,
+  "sampled": false,
+  "prompt_sha256": "beda4ca572c5f01bc46c972143d4c0192e5a27847ffe2aa9d269100013e6790e"
+}

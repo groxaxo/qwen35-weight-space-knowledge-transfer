@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-settle_ledger",
+  "arm": "v5_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an opening nonnegative integer balance and a list of signed transaction amounts, apply each in order only if the resulting balance is nonnegative. Return (final_balance, list_of_zero_based_rejected_indices). A rejected transaction does not change the balance.\n\nRequired interface:\ndef settle_ledger(entries, opening)\n\nPublic input -> expected output (exact types):\n1. settle_ledger(*([-8, -4, 7, -10], 5)) -> (8, [0, 3])\n2. settle_ledger(*([], 3)) -> (3, [])\n3. settle_ledger(*([-3], 3)) -> (0, [])\n\nFaulty proposed implementation:\ndef settle_ledger(entries, opening):\n    bad=[]\n    for i,d in enumerate(entries):\n        opening+=d\n        if opening<0:bad.append(i);opening=0\n    return opening,bad\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([-8, -4, 7, -10], 5); expected (8, [0, 3]). Observed typed value [\"tuple\",2,[[\"int\",\"0\"],[\"list\",3,[[\"int\",\"0\"],[\"int\",\"1\"],[\"int\",\"3\"]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def settle_ledger(entries, opening):\n    bad = []\n    for i, d in enumerate(entries):\n        new_balance = opening + d\n        if new_balance < 0:\n            bad.append(i)\n            opening = 0\n    return opening, bad",
+  "raw_sha256": "e7c82eb42b3f9455996303233a0ad4c3fb980616d246e3413411758bb094e94e",
+  "input_tokens": 348,
+  "output_tokens": 61,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.2183747650124133,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.8045936912531033,
+  "sampled": false,
+  "prompt_sha256": "becb256002092860541890ef2693fbecf753598ed8a52cc12588d88dcc17ee62"
+}

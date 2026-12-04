@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-settle_ledger",
+  "arm": "v5_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an opening nonnegative integer balance and a list of signed transaction amounts, apply each in order only if the resulting balance is nonnegative. Return (final_balance, list_of_zero_based_rejected_indices). A rejected transaction does not change the balance.\n\nRequired interface:\ndef settle_ledger(entries, opening)\n\nPublic input -> expected output (exact types):\n1. settle_ledger(*([-8, -4, 7, -10], 5)) -> (8, [0, 3])\n2. settle_ledger(*([], 3)) -> (3, [])\n3. settle_ledger(*([-3], 3)) -> (0, [])\n\nFaulty proposed implementation:\ndef settle_ledger(entries, opening):\n    bad=[]\n    for i,d in enumerate(entries):\n        opening+=d\n        if opening<0:bad.append(i);opening=0\n    return opening,bad\n",
+  "seed": null,
+  "raw": "def settle_ledger(entries, opening):\n    bad = []\n    for i, d in enumerate(entries):\n        balance = opening + d\n        if balance < 0:\n            bad.append(i)\n            opening = 0\n    return balance, bad",
+  "raw_sha256": "aeed4ee74970d31d9fdd36fdc70711d4fab23c3b839e17b5d28b160cdeb89160",
+  "input_tokens": 263,
+  "output_tokens": 59,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 854.3043221049884,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 213.5760805262471,
+  "sampled": false,
+  "prompt_sha256": "5671b81e76152060d83ca83115dfc887b40d122fe914e785fbca0834913e3ee2"
+}

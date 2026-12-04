@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "original_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]\n\nFaulty proposed implementation:\ndef stable_mode_windows(xs, width):\n    from collections import Counter\n    return [Counter(xs[i:i+width]).most_common(1)[0][0] for i in range(len(xs)-width+1)]\n",
+  "seed": null,
+  "raw": "def stable_mode_windows(xs, width):\n    from collections import Counter\n    result = []\n    for i in range(len(xs) - width + 1):\n        window = Counter(xs[i:i+width])\n        mode = window.most_common(1)[0][0]\n        result.append(mode)\n    return result",
+  "raw_sha256": "30d4d75821a227256e8210ba52ad129859e54de385f51c2cd9d1551b320b0e23",
+  "input_tokens": 247,
+  "output_tokens": 73,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 860.8186303139955,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 215.20465757849888,
+  "sampled": false,
+  "prompt_sha256": "93d4a2d4dd002621443bbce6e0c0d7618b5d84c243e517fbc9caf0aae73a1127"
+}

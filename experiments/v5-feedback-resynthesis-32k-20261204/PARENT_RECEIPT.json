@@ -1,0 +1,24 @@
+{
+  "parent_directory": "/home/op/Projects/qwen35-feedback-resynthesis-pilot-20261204",
+  "parent_protocol_sha256": "9b7fa3d93aff45ca95aeeb11f85009a204fb79603e9b8e8d365999bad0f35d21",
+  "parent_job_id": "594aa94cde5e",
+  "copied_parent_sha256": {
+    "build_contracts.py": "9bdba6a6de088c96eb1576236ab56b005ce359febac3da0d8209c4e51ae8a674",
+    "controller.py": "eaab64ffd8f4ada6595945bfa72dace8fdc4f01dd95a425c5226e67bb55b2764",
+    "sandbox.py": "7ba9e214b2400a883ce98f69d23d78578e922771aaca6ea8e29e6047fa8373b9",
+    "pilot_common.py": "b95de3b91f84bffd796bd19362ea1874090e765efcbd1e8b92ea6c7d504a38a7",
+    "prepare.py": "0636f15eb2822981f8bee605fcd62f6072b7fbca020a798de4ae15a8dd179c39",
+    "run_pilot.py": "70f5409bd36148ad437474faa4d4bc83269b9d99b4c7a8ba130ad1a6eaf1e2e1",
+    "audit_results.py": "72b2b6f0df969c9de07e3b944cc8347e13cd3551cc73bdf05f372c126c075f88",
+    "test_controller.py": "2655511a44c3210a10f09f6c5e4dff2eb991b593cd3000e9a2438d096c3b5048",
+    "fixture_probe.py": "b97effa83d85e50f470fb34088bcb309097476e11f7888ecf03f9e506032af28",
+    "PLAN_PROTOCOL.json": "79c826a7b23dbfc3ab6afc17ba8f860a760c054afda01889540d2a8a22d4ec65",
+    "contracts.json": "ad0ae19e4e3e50a8839e48782f9ad14e9343a834a10e60ddc7c183a2adc139f5",
+    "public_contracts.json": "3a2970eba5540e9a55e65ddb6923d6482292cfcb0245e184d153c754012b2515",
+    "withheld_grading.json": "03e2b60a620f998dc525e9d806473044a2a48bac667f9af55d223566cbc063d0",
+    "reference_candidates.json": "b9006a2c501d6a97af7114cbe280bc34d213798299e1db427ae88187fa160b7a"
+  },
+  "reused_preflight_sha256": "eb234534cbce3c1ba3a5d982f0d4a221af15551c9a913789b8401e98d9da29ba",
+  "reused_fixture_probe_sha256": "699e7ec0535ee7083db45bd53ec37e476fb88382bb5180a6478dfb64958e857e",
+  "inference_started": false
+}

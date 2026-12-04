@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "v5_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]",
+  "seed": null,
+  "raw": "```python\ndef stable_mode_windows(xs, width):\n    \"\"\"\n    Find the most frequent integer in each complete window of positive width.\n    Break ties by the smallest integer.\n    \n    Args:\n        xs (list): List of integers.\n        width (int): Window width.\n    \n    Returns:\n        list: List of most frequent integers for each complete window.\n    \"\"\"\n    if not xs or width <= 0:\n        return []\n    \n    # Count frequencies\n    freq = {}\n    for x in xs:\n        freq[x] = freq.get(x, 0) + 1\n    \n    # Find all complete windows\n    windows = []\n    for i in range(len(xs) - width + 1):\n        window = [xs[i], xs[i+1], xs[i+2], xs[i+3], xs[i+4], xs[i+5]]\n        if window:\n            # Count frequencies in window\n            window_freq = {}\n            for x in window:\n                window_freq[x] = window_freq.get(x, 0) + 1\n            # Find most frequent, breaking ties by smallest\n            max_freq = max(window_freq.values())\n            candidates = [x for x, f in window_freq.items() if f == max_freq]\n            # Sort by frequency (descending), then by value (ascending)\n            candidates.sort(key=lambda x: (-window_freq[x], x))\n            windows.append(candidates[0])\n    \n    return windows\n```",
+  "raw_sha256": "c2ab47882db112cb4aeb2960ef1c54f157ec6dd8860ff91787933f639e72d602",
+  "input_tokens": 195,
+  "output_tokens": 327,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.76308437102125,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.1907710927553126,
+  "sampled": false,
+  "prompt_sha256": "b8299cf6fe188876471a2062ac1fd77720c76dad0c09024907988083919f0b6d"
+}

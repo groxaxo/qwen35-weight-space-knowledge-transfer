@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "original_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]\n\nFaulty proposed implementation:\ndef stable_mode_windows(xs, width):\n    from collections import Counter\n    return [Counter(xs[i:i+width]).most_common(1)[0][0] for i in range(len(xs)-width+1)]\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([3, 2, 3, 2, 1], 2); expected [2, 2, 2, 1]. Observed typed value [\"list\",4,[[\"int\",\"3\"],[\"int\",\"2\"],[\"int\",\"3\"],[\"int\",\"2\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def stable_mode_windows(xs, width):\n    from collections import Counter\n    if not xs or width <= 0:\n        return []\n    \n    result = []\n    for i in range(len(xs) - width + 1):\n        window = Counter(xs[i:i+width])\n        freq = window.most_common(1)[0][0]\n        result.append(freq)\n    return result",
+  "raw_sha256": "959a845a522d0c909b188fb248091570d19d3b8f118ea69fb3f67bb03071f0c9",
+  "input_tokens": 330,
+  "output_tokens": 89,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.4128867799881846,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.8532216949970461,
+  "sampled": false,
+  "prompt_sha256": "7b983a590dc5181ff6b398f8e96108364584400a7a2a615974aee738db2dac51"
+}

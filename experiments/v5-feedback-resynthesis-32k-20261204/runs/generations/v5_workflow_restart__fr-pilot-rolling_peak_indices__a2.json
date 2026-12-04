@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "v5_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []",
+  "seed": 2019494888,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    For each complete contiguous window of positive width in list xs, return the absolute index of its maximum.\n    Ties choose the earliest index within the window.\n    Return [] if width exceeds list length.\n    xs contains integers.\n    \n    Public input -> expected output (exact types):\n    1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n    2. rolling_peak_indices(*([], 1)) -> []\n    3. rolling_peak_indices(*([9, 1], 3)) -> []\n    \"\"\"\n    if len(xs) < width:\n        return []\n    \n    max_idx = 0\n    max_val = xs[0]\n    \n    # Iterate through the list to find the peak in each window\n    for i in range(1, len(xs) - width + 1):\n        current_idx = i\n        current_max = xs[i]\n        \n        # Compare with the peak in the previous window\n        if i - width + 1 < len(xs):\n            previous_idx = i - width + 1\n            previous_max = xs[previous_idx]\n            \n            if current_max > previous_max:\n                # Update max_idx and max_val\n                max_idx = current_idx\n                max_val = current_max\n            elif current_max == previous_max:\n                # Tie-breaker: choose the earlier index\n                if current_idx < max_idx:\n                    max_idx = current_idx\n                    max_val = current_max\n        else:\n            # Window ends at the last element, no previous window to compare\n            max_idx = i\n            max_val = xs[i]\n    \n    return [max_idx] if max_val != float('-inf') else []",
+  "raw_sha256": "eba0be3fef31eae498fa134d51e5339ca8e0ec79c873fb1a5978a90d24b20587",
+  "input_tokens": 197,
+  "output_tokens": 398,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.674470937985461,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 5.674470937985461,
+  "sampled": true,
+  "prompt_sha256": "d026d3cc5ee2f877697e622834e7c7d628b8513ff8e63dffbfcfeb0a61a83f4a"
+}

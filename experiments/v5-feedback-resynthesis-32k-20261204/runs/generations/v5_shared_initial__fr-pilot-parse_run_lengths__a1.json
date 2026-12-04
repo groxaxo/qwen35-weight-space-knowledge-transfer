@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-parse_run_lengths",
+  "arm": "v5_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach run is (character, positive integer count). Combine adjacent runs with the same character, retaining order; return a list of (character,total_count) tuples. Nonadjacent equal characters remain separate. Empty input returns [].\n\nRequired interface:\ndef parse_run_lengths(runs)\n\nPublic input -> expected output (exact types):\n1. parse_run_lengths(*([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)) -> [('a', 3), ('b', 3), ('a', 1)]\n2. parse_run_lengths(*([],)) -> []\n3. parse_run_lengths(*([('x', 5)],)) -> [('x', 5)]",
+  "seed": 1162134368,
+  "raw": "def parse_run_lengths(runs):\n    \"\"\"\n    Parse a list of run-length encoded characters and return a list of tuples.\n    Each tuple contains (character, total_count).\n    Adjacent runs are combined; non-adjacent equal characters remain separate.\n    Empty input returns an empty list.\n    \"\"\"\n    if not runs:\n        return []\n\n    result = []\n    i = 0\n    n = len(runs)\n\n    while i < n:\n        current_char = runs[i]\n        count = 1\n        j = i + 1\n        while j < n and runs[j] == current_char:\n            count += 1\n            j += 1\n\n        result.append((current_char, count))\n        i = j\n\n    return result",
+  "raw_sha256": "07cc2ccdff2ebded96c8555cd68f7874917bdbc6309f47e5bdda268007bf23fb",
+  "input_tokens": 219,
+  "output_tokens": 173,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.469171884993557,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.469171884993557,
+  "sampled": true,
+  "prompt_sha256": "d70af47fe31431e5343675be1589e0b49f199946457ec85840760b6a7a75dc77"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-sparse_dot_pairs",
+  "arm": "v5_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach list contains (index, integer_value) pairs, in arbitrary order; repeated indices represent additive contributions. Compute the dot product after summing repeated indices on each side. Return an integer.\n\nRequired interface:\ndef sparse_dot_pairs(a, b)\n\nPublic input -> expected output (exact types):\n1. sparse_dot_pairs(*([(1, 2), (1, 3)], [(1, 4)])) -> 20\n2. sparse_dot_pairs(*([], [(1, 1)])) -> 0\n3. sparse_dot_pairs(*([(1, 3)], [(2, 4)])) -> 0\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(1, 2), (1, 3)], [(1, 4)]); expected 20. Observed typed value [\"int\",\"12\"].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def sparse_dot_pairs(a, b):\n    \"\"\"\n    Compute the dot product of two sparse lists of (index, value) pairs.\n    Each list contains (index, integer_value) pairs.\n    Repeated indices represent additive contributions.\n    \"\"\"\n    # Ensure both inputs are lists of tuples\n    a = list(a)\n    b = list(b)\n    \n    # Initialize result as 0\n    result = 0\n    \n    # Iterate through each pair in list a\n    for idx, val in a:\n        # Iterate through each pair in list b\n        for j, val_j in b:\n            # Add the contribution of the repeated index\n            result += val * val_j\n    \n    return result",
+  "raw_sha256": "699e0cd15a8544c5d1b59ceaa42ba85d7d439c227c8ce0680c56dca9c37ae525",
+  "input_tokens": 262,
+  "output_tokens": 157,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.0079677809844725,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.0019919452461181,
+  "sampled": false,
+  "prompt_sha256": "eda2be32c60795c8aea3cbe58492d246fbc447c77424de35c79ec8044da2bdf0"
+}

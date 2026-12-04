@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-sparse_dot_pairs",
+  "arm": "v5_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach list contains (index, integer_value) pairs, in arbitrary order; repeated indices represent additive contributions. Compute the dot product after summing repeated indices on each side. Return an integer.\n\nRequired interface:\ndef sparse_dot_pairs(a, b)\n\nPublic input -> expected output (exact types):\n1. sparse_dot_pairs(*([(1, 2), (1, 3)], [(1, 4)])) -> 20\n2. sparse_dot_pairs(*([], [(1, 1)])) -> 0\n3. sparse_dot_pairs(*([(1, 3)], [(2, 4)])) -> 0",
+  "seed": null,
+  "raw": "def sparse_dot_pairs(a, b):\n    \"\"\"\n    Compute the dot product of two sparse lists of (index, value) pairs.\n    Each list contains (index, integer_value) pairs.\n    Repeated indices represent additive contributions.\n    \"\"\"\n    # Ensure both lists are non-empty\n    if not a or not b:\n        return 0\n\n    # Flatten both lists into a list of (index, value) tuples\n    # We use a generator to yield pairs lazily\n    def flatten_list(lst):\n        result = []\n        for item in lst:\n            result.append((item[0], item[1]))\n        return result\n\n    a_flat = flatten_list(a)\n    b_flat = flatten_list(b)\n\n    # Compute the dot product\n    result = sum(pair[1] * pair[0] for pair in zip(a_flat, b_flat))\n\n    return result",
+  "raw_sha256": "b0343ad378fa9e8ef5e748a8f0c4f80d00607c4bcd9874f11f1492b686ebbc1b",
+  "input_tokens": 202,
+  "output_tokens": 197,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.0839626070228405,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.0209906517557101,
+  "sampled": false,
+  "prompt_sha256": "a48e0d579091561ac61d7104c98ffbae8c32f1ca1d49832de42876a3af752076"
+}

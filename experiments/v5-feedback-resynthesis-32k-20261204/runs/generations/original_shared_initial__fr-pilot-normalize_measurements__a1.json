@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "original_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}",
+  "seed": 2252725156,
+  "raw": "def normalize_measurements(rows):\n    \"\"\"\n    Normalize a list of (sensor, reading) tuples.\n    \n    Input:\n        rows: list of tuples (sensor, reading) where reading is int or None.\n    \n    Output:\n        dict mapping each sensor to a tuple (min, max, count) of readings.\n        If a sensor has no readings, it is not included in the output.\n    \"\"\"\n    result = {}\n    \n    for sensor, reading in rows:\n        if reading is not None:\n            result[sensor] = (reading, reading, 1)\n    \n    # Sort keys for consistent output\n    for key in sorted(result.keys()):\n        min_val, max_val, count = result[key]\n        result[key] = (min_val, max_val, count)\n    \n    return result",
+  "raw_sha256": "3f17ed86c2b34cf95e3e350ccb3527937aa6da3a2f3454e8a4082a30913d3708",
+  "input_tokens": 213,
+  "output_tokens": 182,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.6387312159931753,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.6387312159931753,
+  "sampled": true,
+  "prompt_sha256": "5d7bb259236e9d5d0bf57adb00c7d1e47c9dfc561b7cd9b043413aef45d4277d"
+}

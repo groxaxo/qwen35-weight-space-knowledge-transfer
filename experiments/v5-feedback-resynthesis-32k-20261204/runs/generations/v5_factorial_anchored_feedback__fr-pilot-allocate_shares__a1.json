@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-allocate_shares",
+  "arm": "v5_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]\n\nFaulty proposed implementation:\ndef allocate_shares(total, weights):\n    s=sum(weights)\n    return [total*w//s for w in weights]\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (7, [1, 1, 1]); expected [3, 2, 2]. Observed typed value [\"list\",3,[[\"int\",\"2\"],[\"int\",\"2\"],[\"int\",\"2\"]]].\nCheck 2 failed: input (5, [1, 3]); expected [1, 4]. Observed typed value [\"list\",2,[[\"int\",\"1\"],[\"int\",\"3\"]]].\nPassed checks: 3",
+  "seed": null,
+  "raw": "def allocate_shares(total, weights):\n    s = sum(weights)\n    if s == 0:\n        return [0] * len(weights)\n    result = []\n    for w in weights:\n        share = total // s\n        remainder = total % s\n        if remainder > 0:\n            result.append(share)\n            result.append(remainder)\n        else:\n            result.append(share)\n    return result",
+  "raw_sha256": "affc46c27a5055bb49513e0d48e26aefd345a7d090ab67240bca44bc9a96b85f",
+  "input_tokens": 356,
+  "output_tokens": 99,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.4651046429935377,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.3662761607483844,
+  "sampled": false,
+  "prompt_sha256": "b46cef2aff0df426fad31c46769ccf2432036f262b1e023327eb6c6bede35b1d"
+}

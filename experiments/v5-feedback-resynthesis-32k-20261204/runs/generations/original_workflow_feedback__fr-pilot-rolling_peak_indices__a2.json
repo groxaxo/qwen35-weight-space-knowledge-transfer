@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "original_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([2, 2, 1, 3], 2); expected [0, 1, 3]. Observed typed value [\"list\",0,[]].\nPassed checks: 2,3",
+  "seed": 2019494888,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    For each complete contiguous window of positive width in list xs, return the absolute index of its maximum.\n    Ties choose the earliest index within the window.\n    Return [] if width exceeds list length.\n    xs contains integers.\n    \"\"\"\n    if width <= 0 or not xs:\n        return []\n    \n    n = len(xs)\n    if width > n:\n        return []\n    \n    # Create a mapping of max value to its indices in the current window\n    # Since we need to track the maximum value in the current window,\n    # we can maintain a dictionary mapping (index, max_value) -> max_index.\n    # Initialize with the first element.\n    max_indices = {}\n    \n    # Initialize with the first window\n    current_max = xs[0]\n    current_max_index = 0\n    \n    for i in range(1, n):\n        # Update current_max with the new element\n        current_max = max(current_max, xs[i])\n        current_max_index = i\n        \n        # Update the mapping if we've seen a new maximum\n        if current_max not in max_indices or max_indices[current_max] < current_max_index:\n            max_indices[current_max] = current_max_index\n    \n    # Iterate through all possible windows to find the peak\n    result = []\n    for i in range(n):\n        # Consider windows ending at i\n        # Window [i-width+1:i] has length width.\n        # The peak index is the index of the maximum element in this window.\n        # We need to find the max value in xs[i-width+1:i].\n        # Since we stored the max value and its earliest index in max_indices,\n        # we can just take the first key (earliest index) in the mapping for that value.\n        \n        window_max_val = xs[i - width + 1]\n        if window_max_val in max_indices:\n            peak_index = max_indices[window_max_val]\n            result.append(peak_index)\n    \n    return result",
+  "raw_sha256": "0d1909336644ca47dc0bb42f566fa4d3313db18eb1a808c8ad7e7a91a4661050",
+  "input_tokens": 258,
+  "output_tokens": 450,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 6.407081256998936,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 6.407081256998936,
+  "sampled": true,
+  "prompt_sha256": "2238ca56b950bc0810f90a21736c0c6e6f7c0f7409961ecc51ac132920e14d9a"
+}

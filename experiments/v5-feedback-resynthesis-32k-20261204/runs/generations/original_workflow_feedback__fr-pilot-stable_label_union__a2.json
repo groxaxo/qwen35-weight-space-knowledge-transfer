@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_label_union",
+  "arm": "original_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach input is a list of (label, value) pairs with unique labels within that list. Return tuples in the order labels first occur in left then right. If a label occurs in right, its right-hand value overrides the left value, without changing its original position.\n\nRequired interface:\ndef stable_label_union(left, right)\n\nPublic input -> expected output (exact types):\n1. stable_label_union(*([('b', 1), ('a', 2)], [('b', 9), ('c', 3)])) -> [('b', 9), ('a', 2), ('c', 3)]\n2. stable_label_union(*([], [('z', 3), ('a', 4)])) -> [('z', 3), ('a', 4)]\n3. stable_label_union(*([], [])) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('b', 1), ('a', 2)], [('b', 9), ('c', 3)]); expected [('b', 9), ('a', 2), ('c', 3)]. Observed typed value [\"list\",3,[[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"1\"]]],[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"2\"]]],[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"9\"]]]]].\nCheck 2 failed: input ([], [('z', 3), ('a', 4)]); expected [('z', 3), ('a', 4)]. Observed typed value [\"list\",0,[]].\nPassed checks: 3",
+  "seed": 3224017767,
+  "raw": "def stable_label_union(left, right):\n    \"\"\"\n    Union two lists of (label, value) pairs.\n    Returns tuples in the order labels first occur in left then right.\n    If a label occurs in right, its right-hand value overrides the left value,\n    without changing its original position.\n    \"\"\"\n    result = []\n    seen_labels = set()\n\n    for label, value in left:\n        if label in seen_labels:\n            # If the label has already appeared, update its value from right\n            result.append((label, value))\n        else:\n            seen_labels.add(label)\n            result.append((label, value))\n\n    for label, value in right:\n        if label in seen_labels:\n            # If the label has already appeared, update its value from left\n            result.append((label, value))\n        else:\n            seen_labels.add(label)\n            result.append((label, value))\n\n    return result",
+  "raw_sha256": "dd8f95538d4c68d2a361b950954271b1cc0d62fb0c57df0df40161f5a1b2730a",
+  "input_tokens": 422,
+  "output_tokens": 209,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.9459374989965,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.9459374989965,
+  "sampled": true,
+  "prompt_sha256": "d8283c48df463682581981c87a25bd7fa49993fe0ce3b0fcceeed9b118d75e79"
+}

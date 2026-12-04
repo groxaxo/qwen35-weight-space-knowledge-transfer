@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "original_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []",
+  "seed": 988029495,
+  "raw": "```python\ndef rotate_ring_window(xs, offset, count):\n    \"\"\"\n    Rotate the elements of list xs starting at offset modulo len(xs), \n    moving forward and wrapping around as needed.\n    \n    Args:\n        xs (list): List of elements\n        offset (int): Starting index to rotate (can be negative)\n        count (int): Number of elements to rotate forward\n    \n    Returns:\n        list: Rotated elements\n    \"\"\"\n    n = len(xs)\n    offset = offset % n\n    \n    # Handle empty list\n    if not xs:\n        return []\n    \n    # Handle negative offset (modulo arithmetic with negative numbers)\n    offset = (offset + n) % n\n    \n    # Calculate starting position and count\n    start = offset\n    end = start + count - 1\n    \n    # Determine rotation direction\n    if start < end:\n        # Count in positive direction\n        rotated = []\n        for i in range(start, end + 1):\n            rotated.append(xs[i])\n        return rotated\n    else:\n        # Count in negative direction\n        rotated = []\n        for i in range(start, end - 1, -1):\n            rotated.append(xs[i])\n        return rotated\n```",
+  "raw_sha256": "1b8c03884eeb8d446e70d5ed0fbd70c8fb90f0317681793942ff0ca65626d244",
+  "input_tokens": 208,
+  "output_tokens": 272,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.843869664997328,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.843869664997328,
+  "sampled": true,
+  "prompt_sha256": "f03f693efe060b166698a5a0e74adaaaf151211788c371cac2fc7671dbf0e7bd"
+}

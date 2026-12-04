@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-pairwise_overlap_flags",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven two equal-length lists of integer half-open intervals (start,end), return one boolean per index indicating whether the two intervals at that index have a nonempty intersection. Empty intervals never overlap.\n\nRequired interface:\ndef pairwise_overlap_flags(a,b)\n\nPublic input -> expected output (exact types):\n1. pairwise_overlap_flags(*([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])) -> [False, False, True]\n2. pairwise_overlap_flags(*([], [])) -> []\n3. pairwise_overlap_flags(*([(0, 2)], [(1, 3)])) -> [True]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)]); expected [False, False, True]. Observed typed value [\"list\",3,[[\"bool\",true],[\"bool\",true],[\"bool\",true]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef pairwise_overlap_flags(a, b):\n    return [not (max(i[0], j[0]) >= min(i[1], j[1])) for i, j in zip(a, b)]\n```",
+  "raw_sha256": "777065d12fafb2ac127f6db4e38926370fa156b17bf81201ee57d3f3386671df",
+  "input_tokens": 314,
+  "output_tokens": 51,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.98426981898956,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.74606745474739,
+  "sampled": false,
+  "prompt_sha256": "e65cf1a1c50f6599e23ca464d9d3e0395a488a10e46b8dec410b3ed735e1cfc3"
+}

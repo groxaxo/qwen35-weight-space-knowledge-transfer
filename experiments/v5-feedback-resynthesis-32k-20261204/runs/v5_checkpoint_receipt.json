@@ -1,0 +1,8 @@
+{
+  "weights_unchanged_during_eval": true,
+  "last_layer_mlp_hashes": {
+    "gate_proj": "d88a01cfade450503b223a29b0ee60b31de8fa20f296430d0dc82b0192523d4d",
+    "up_proj": "56b9d29cb829814cd8c260b27017cfe3aeb3dcddc8a12859fe62ae5010842682",
+    "down_proj": "b92611a0f419503cc240f336d7a870b0cc14ab3c3882a928aeb42bd8ccb03448"
+  }
+}

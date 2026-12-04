@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "v5_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []",
+  "seed": 124230420,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    For each complete contiguous window of positive width in list xs, return the absolute index of its maximum.\n    Ties choose the earliest index within the window.\n    Return [] if width exceeds list length.\n    xs contains integers.\n    \n    Args:\n        xs (list of int): Input list of integers.\n        width (int): Width of the contiguous window.\n    \n    Returns:\n        list: Absolute indices of the maximum values in each window.\n    \"\"\"\n    if not xs or width <= 0:\n        return []\n    \n    n = len(xs)\n    if width > n:\n        return []\n    \n    max_index = [0] * (n + 1)\n    current_max = 0\n    current_start = 0\n    max_val = 0\n    \n    for i in range(n):\n        window_size = min(width, n - i)\n        window = xs[i:i + window_size]\n        \n        if len(window) > 1:\n            current_max = max(current_max, window[0])\n            current_start = i\n        else:\n            current_max = window[0]\n            current_start = i\n        \n        if current_max > max_val:\n            max_val = current_max\n            max_index = current_start + 1\n        \n        if current_max == max_val:\n            current_start = i + 1\n    \n    return max_index",
+  "raw_sha256": "073f0f659742c16186cec17d665590bb75a56081696dea6e0775dba55f0b22c7",
+  "input_tokens": 197,
+  "output_tokens": 316,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.502064575004624,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.502064575004624,
+  "sampled": true,
+  "prompt_sha256": "d026d3cc5ee2f877697e622834e7c7d628b8513ff8e63dffbfcfeb0a61a83f4a"
+}

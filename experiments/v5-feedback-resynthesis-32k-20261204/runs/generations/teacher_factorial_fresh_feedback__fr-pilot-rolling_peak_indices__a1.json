@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([2, 2, 1, 3], 2); expected [0, 1, 3]. Observed typed value [\"list\",3,[[\"int\",\"1\"],[\"int\",\"1\"],[\"int\",\"3\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def rolling_peak_indices(xs, width):\n    if width <= 0 or width > len(xs):\n        return []\n    result = []\n    for i in range(len(xs) - width + 1):\n        window = xs[i:i + width]\n        max_val = window[0]\n        max_idx = i\n        for j in range(1, len(window)):\n            if window[j] > max_val:\n                max_val = window[j]\n                max_idx = i + j\n        result.append(max_idx)\n    return result",
+  "raw_sha256": "32d0fd4150230d38d31daf44b702ae0c13e598e74a79c51c0dcecb87fa5c9251",
+  "input_tokens": 270,
+  "output_tokens": 122,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.851823982986389,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.2129559957465972,
+  "sampled": false,
+  "prompt_sha256": "9880d81e541a273e696fc63b4c1eb95c2e93b690522fca76360388b46ac93c93"
+}

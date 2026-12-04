@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "original_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}",
+  "seed": 3577049645,
+  "raw": "```python\ndef normalize_measurements(rows):\n    \"\"\"\n    Normalize a list of (sensor, reading) pairs.\n    \n    Args:\n        rows: List of tuples (sensor, reading) where reading is int or None.\n        \n    Returns:\n        Dictionary mapping sensors to (min, max, count) tuples.\n        Returns empty dict if no valid readings are present.\n    \"\"\"\n    if not rows:\n        return {}\n    \n    sensor_readings = {}\n    for sensor, reading in rows:\n        if reading is None:\n            continue\n        if sensor not in sensor_readings:\n            sensor_readings[sensor] = []\n        sensor_readings[sensor].append(reading)\n    \n    results = {}\n    for sensor, readings in sensor_readings.items():\n        if len(readings) == 0:\n            results[sensor] = ()\n        else:\n            results[sensor] = (\n                min(readings),\n                max(readings),\n                len(readings),\n            )\n    \n    return results\n```",
+  "raw_sha256": "23cc85ab0b104f409de5df9aeb87555bae9dd5c1c0d9ec00998160c5c50c2877",
+  "input_tokens": 213,
+  "output_tokens": 233,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.3042042280139867,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.3042042280139867,
+  "sampled": true,
+  "prompt_sha256": "5d7bb259236e9d5d0bf57adb00c7d1e47c9dfc561b7cd9b043413aef45d4277d"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-allocate_shares",
+  "arm": "original_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]",
+  "seed": null,
+  "raw": "```python\ndef allocate_shares(total, weights):\n    \"\"\"\n    Allocate a nonnegative integer total across a nonempty list of positive integer weights.\n    Use floor of each proportional share; distribute leftover units by descending fractional remainder,\n    ties by smaller original index. Return the list of integer allocations in input order.\n    \n    Input:\n        total: nonnegative integer\n        weights: list of positive integers\n    \n    Output:\n        list of nonnegative integers representing the floor of each proportional share\n    \"\"\"\n    if not weights:\n        return []\n    \n    # Calculate total weight\n    total_weight = sum(weights)\n    \n    if total_weight == 0:\n        return [0] * len(weights)\n    \n    # Calculate proportional share for each weight\n    shares = []\n    for w in weights:\n        share = total_weight // w\n        shares.append(share)\n    \n    # Distribute leftover units by descending fractional remainder, ties by smaller original index\n    remaining = total % total_weight\n    result = []\n    \n    for i in range(len(weights)):\n        share = shares[i]\n        remainder = remaining % share\n        result.append(share + remainder)\n        remaining -= remainder\n    \n    return result\n```",
+  "raw_sha256": "554a9bd675553e9691c5639b057279fd66cb25d477e4d6cedeeae38be081634d",
+  "input_tokens": 212,
+  "output_tokens": 268,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 6.411387517990079,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.6028468794975197,
+  "sampled": false,
+  "prompt_sha256": "1b8a67d1523c546bd453a25ae843a253f1b971f2fd71c512a52a6998c3bdefed"
+}

@@ -1,0 +1,452 @@
+{
+  "complete": true,
+  "scope": "Post-run descriptive CPU analysis; no model or candidate execution",
+  "method": {
+    "line_counts": "Strip each raw-output line, discard empty lines, count exact remaining strings.",
+    "ast_equality": "Compare SHA-256 of ast.dump(ast.parse(accepted_code), include_attributes=False).",
+    "interpretation": "Repeated-line counts are descriptive, not a validated detector or neural-circuit diagnosis. Equal ASTs establish unchanged parsed executable structure, not a general semantic-equivalence test."
+  },
+  "script_sha256": "8ad920df26437b51395ca62fe1877842eb9331535b89013a45f8e455d3660441",
+  "validator_sha256": "591bb9eae805ef4ed6642084278fa21d87887387fd41f18ae9805d966d10e2fe",
+  "baseline_final_report_sha256": "9215ac8b3ac8106b0796459f540f9d81fb0d2dbf417a89290d5c4a4335120ef8",
+  "candidate_final_report_sha256": "54bc5122e534227aef5d3a0e4e480e4b48bd0ff0453969c845bcc24ca0c3b9df",
+  "summary": {
+    "physical_candidates": 371,
+    "candidates_over_512_tokens": 12,
+    "token_cap_candidates": 6,
+    "cap_candidates_with_invalid_code": 3,
+    "cap_candidates_with_valid_code": 3,
+    "cap_candidates_with_same_ast_as_512": 3,
+    "cap_candidates_passing_public": 0,
+    "selected_full_successes_from_cap_candidates": 0,
+    "max_extracted_source_characters": 145735
+  },
+  "cases": [
+    {
+      "physical_key": "original_factorial_anchored_none__fr-pilot-circular_distance_sum__a1",
+      "arm": "original_factorial_anchored_none",
+      "id": "fr-pilot-circular_distance_sum",
+      "attempt": 1,
+      "output_tokens": 32768,
+      "raw_sha256": "2b5de025769f099f8df0eef0b76dbf5254be86e0662415b1687167ef6b604e53",
+      "raw_characters": 111390,
+      "extracted_source_characters": 111391,
+      "nonempty_lines": 1883,
+      "unique_stripped_lines": 56,
+      "most_common_stripped_lines": [
+        {
+          "line": "#",
+          "occurrences": 618,
+          "display_truncated": false
+        },
+        {
+          "line": "# But the example output is 3.",
+          "occurrences": 245,
+          "display_truncated": false
+        },
+        {
+          "line": "# Let's try: The list defines the points. We need to find the shortest distance between adjacent points in the circular order.",
+          "occurrences": 244,
+          "display_truncated": false
+        },
+        {
+          "line": "# 0 to 9 is 9. 9 to 1 is 1. 1 to 0 is 9.",
+          "occurrences": 123,
+          "display_truncated": false
+        },
+        {
+          "line": "# Sum = 19.",
+          "occurrences": 122,
+          "display_truncated": false
+        },
+        {
+          "line": "# Is it possible the list is [0, 9, 1] and we need to find the shortest distance between adjacent points in the circular order, but the \"shorter\" is not the distance but the differ",
+          "occurrences": 122,
+          "display_truncated": true
+        },
+        {
+          "line": "# What if the list is [0, 9, 1] and we need to find the shortest distance between adjacent points in the circular order, but the \"shorter\" is not the distance but the difference?",
+          "occurrences": 121,
+          "display_truncated": false
+        },
+        {
+          "line": "# I think I need to re-evaluate the example.",
+          "occurrences": 120,
+          "display_truncated": false
+        }
+      ],
+      "code_valid": true,
+      "parse_error": null,
+      "public_passed": false,
+      "public_pass_count": 2,
+      "selected_in_arms": [
+        {
+          "arm": "original_factorial_anchored_none",
+          "public_passed": false,
+          "full_passed": false
+        }
+      ],
+      "baseline_output_tokens": 512,
+      "baseline_stop_reason": "token_cap",
+      "baseline_raw_is_prefix": true,
+      "python_ast_sha256_512": "857fbcf1017df8f55024975e30f03fce34e5838589d64d364b6675bdfc5496a7",
+      "python_ast_sha256_32k": "857fbcf1017df8f55024975e30f03fce34e5838589d64d364b6675bdfc5496a7",
+      "same_python_ast_as_512": true
+    },
+    {
+      "physical_key": "original_factorial_fresh_feedback__fr-pilot-quote_aware_fields__a1",
+      "arm": "original_factorial_fresh_feedback",
+      "id": "fr-pilot-quote_aware_fields",
+      "attempt": 1,
+      "output_tokens": 32768,
+      "raw_sha256": "269b31bbd69c7a8022cd3af1a5ad73f8e062fdd6ab531df4e4ffa9f959383217",
+      "raw_characters": 125841,
+      "extracted_source_characters": 125842,
+      "nonempty_lines": 3544,
+      "unique_stripped_lines": 26,
+      "most_common_stripped_lines": [
+        {
+          "line": "continue",
+          "occurrences": 881,
+          "display_truncated": false
+        },
+        {
+          "line": "if text[i] == ',' and i + 1 < n and text[i + 1] == '\"':",
+          "occurrences": 441,
+          "display_truncated": false
+        },
+        {
+          "line": "if text[i] == '\"':",
+          "occurrences": 441,
+          "display_truncated": false
+        },
+        {
+          "line": "i += 1",
+          "occurrences": 441,
+          "display_truncated": false
+        },
+        {
+          "line": "# Found a comma outside quotes, skip it",
+          "occurrences": 440,
+          "display_truncated": false
+        },
+        {
+          "line": "i += 2",
+          "occurrences": 440,
+          "display_truncated": false
+        },
+        {
+          "line": "# Found a quote inside quotes, skip it",
+          "occurrences": 438,
+          "display_truncated": false
+        },
+        {
+          "line": "result.append(text[i])",
+          "occurrences": 3,
+          "display_truncated": false
+        }
+      ],
+      "code_valid": false,
+      "parse_error": "SyntaxError: invalid or incomplete Python",
+      "public_passed": false,
+      "public_pass_count": 0,
+      "selected_in_arms": [
+        {
+          "arm": "original_factorial_fresh_feedback",
+          "public_passed": false,
+          "full_passed": false
+        }
+      ],
+      "baseline_output_tokens": 512,
+      "baseline_stop_reason": "token_cap",
+      "baseline_raw_is_prefix": true,
+      "python_ast_sha256_512": null,
+      "python_ast_sha256_32k": null,
+      "same_python_ast_as_512": null
+    },
+    {
+      "physical_key": "v5_factorial_anchored_none__fr-pilot-circular_distance_sum__a1",
+      "arm": "v5_factorial_anchored_none",
+      "id": "fr-pilot-circular_distance_sum",
+      "attempt": 1,
+      "output_tokens": 32768,
+      "raw_sha256": "d21fb4093173c8639ff683023f562c5d999836a15f47e2aadb6289d8d0e9bf46",
+      "raw_characters": 112502,
+      "extracted_source_characters": 112503,
+      "nonempty_lines": 1762,
+      "unique_stripped_lines": 19,
+      "most_common_stripped_lines": [
+        {
+          "line": "# We'll use a list of tuples: (index, value)",
+          "occurrences": 583,
+          "display_truncated": false
+        },
+        {
+          "line": "# Let's create a list of (index, value) pairs",
+          "occurrences": 581,
+          "display_truncated": false
+        },
+        {
+          "line": "# But since we need to handle wrapping, we can use a list of tuples: (index, value)",
+          "occurrences": 581,
+          "display_truncated": false
+        },
+        {
+          "line": "return 0",
+          "occurrences": 2,
+          "display_truncated": false
+        },
+        {
+          "line": "def circular_distance_sum(points, circumference):",
+          "occurrences": 1,
+          "display_truncated": false
+        },
+        {
+          "line": "if not points:",
+          "occurrences": 1,
+          "display_truncated": false
+        },
+        {
+          "line": "if len(points) == 1:",
+          "occurrences": 1,
+          "display_truncated": false
+        },
+        {
+          "line": "if len(points) == 2:",
+          "occurrences": 1,
+          "display_truncated": false
+        }
+      ],
+      "code_valid": true,
+      "parse_error": null,
+      "public_passed": false,
+      "public_pass_count": 2,
+      "selected_in_arms": [
+        {
+          "arm": "v5_factorial_anchored_none",
+          "public_passed": false,
+          "full_passed": false
+        }
+      ],
+      "baseline_output_tokens": 512,
+      "baseline_stop_reason": "token_cap",
+      "baseline_raw_is_prefix": true,
+      "python_ast_sha256_512": "857fbcf1017df8f55024975e30f03fce34e5838589d64d364b6675bdfc5496a7",
+      "python_ast_sha256_32k": "857fbcf1017df8f55024975e30f03fce34e5838589d64d364b6675bdfc5496a7",
+      "same_python_ast_as_512": true
+    },
+    {
+      "physical_key": "v5_factorial_fresh_feedback__fr-pilot-allocate_shares__a1",
+      "arm": "v5_factorial_fresh_feedback",
+      "id": "fr-pilot-allocate_shares",
+      "attempt": 1,
+      "output_tokens": 32768,
+      "raw_sha256": "19eca00582ff886dcdc6ff85612c9f9152ea359a0ae19a4cda4a73d10b3ae3db",
+      "raw_characters": 92998,
+      "extracted_source_characters": 92999,
+      "nonempty_lines": 2730,
+      "unique_stripped_lines": 92,
+      "most_common_stripped_lines": [
+        {
+          "line": "#",
+          "occurrences": 784,
+          "display_truncated": false
+        },
+        {
+          "line": "# Total = 7.",
+          "occurrences": 156,
+          "display_truncated": false
+        },
+        {
+          "line": "# Maybe the \"total\" is not the sum of weights?",
+          "occurrences": 156,
+          "display_truncated": false
+        },
+        {
+          "line": "# No, I must trust the example.",
+          "occurrences": 156,
+          "display_truncated": false
+        },
+        {
+          "line": "# Weights = [1, 1, 1].",
+          "occurrences": 155,
+          "display_truncated": false
+        },
+        {
+          "line": "# Is it possible the example is actually [7, 7, 7] and I am misreading the example?",
+          "occurrences": 155,
+          "display_truncated": false
+        },
+        {
+          "line": "# Let's try to find a different interpretation.",
+          "occurrences": 155,
+          "display_truncated": false
+        },
+        {
+          "line": "# If I distribute 7 units from weight 1, I get 7.",
+          "occurrences": 154,
+          "display_truncated": false
+        }
+      ],
+      "code_valid": true,
+      "parse_error": null,
+      "public_passed": false,
+      "public_pass_count": 0,
+      "selected_in_arms": [
+        {
+          "arm": "v5_factorial_fresh_feedback",
+          "public_passed": false,
+          "full_passed": false
+        }
+      ],
+      "baseline_output_tokens": 512,
+      "baseline_stop_reason": "token_cap",
+      "baseline_raw_is_prefix": true,
+      "python_ast_sha256_512": "0222e3c2a26bbcb5502af73c76298e5698b8dff4659116e1dbaef2fca887da1c",
+      "python_ast_sha256_32k": "0222e3c2a26bbcb5502af73c76298e5698b8dff4659116e1dbaef2fca887da1c",
+      "same_python_ast_as_512": true
+    },
+    {
+      "physical_key": "v5_factorial_fresh_feedback__fr-pilot-coalesce_sensor_runs__a1",
+      "arm": "v5_factorial_fresh_feedback",
+      "id": "fr-pilot-coalesce_sensor_runs",
+      "attempt": 1,
+      "output_tokens": 32768,
+      "raw_sha256": "91d8018e1b70ff3f9793d3681fbe9721c38a7e7358c0c75b9894af729f0ab3c4",
+      "raw_characters": 145734,
+      "extracted_source_characters": 145735,
+      "nonempty_lines": 1446,
+      "unique_stripped_lines": 45,
+      "most_common_stripped_lines": [
+        {
+          "line": "# But wait, if current_end - current_start > gap, then current_start is the last element of the previous valid range.",
+          "occurrences": 701,
+          "display_truncated": false
+        },
+        {
+          "line": "# So we should add (current_start, current_end) to the result.",
+          "occurrences": 700,
+          "display_truncated": false
+        },
+        {
+          "line": "\"\"\"",
+          "occurrences": 2,
+          "display_truncated": false
+        },
+        {
+          "line": "return []",
+          "occurrences": 2,
+          "display_truncated": false
+        },
+        {
+          "line": "```python",
+          "occurrences": 1,
+          "display_truncated": false
+        },
+        {
+          "line": "def coalesce_sensor_runs(values, gap):",
+          "occurrences": 1,
+          "display_truncated": false
+        },
+        {
+          "line": "Given sorted unique integer timestamps and nonnegative integer gap,",
+          "occurrences": 1,
+          "display_truncated": false
+        },
+        {
+          "line": "group consecutive timestamps whose difference is <= gap.",
+          "occurrences": 1,
+          "display_truncated": false
+        }
+      ],
+      "code_valid": false,
+      "parse_error": "SyntaxError: invalid or incomplete Python",
+      "public_passed": false,
+      "public_pass_count": 0,
+      "selected_in_arms": [
+        {
+          "arm": "v5_factorial_fresh_feedback",
+          "public_passed": false,
+          "full_passed": false
+        }
+      ],
+      "baseline_output_tokens": 512,
+      "baseline_stop_reason": "token_cap",
+      "baseline_raw_is_prefix": true,
+      "python_ast_sha256_512": null,
+      "python_ast_sha256_32k": null,
+      "same_python_ast_as_512": null
+    },
+    {
+      "physical_key": "v5_factorial_fresh_none__fr-pilot-coalesce_sensor_runs__a1",
+      "arm": "v5_factorial_fresh_none",
+      "id": "fr-pilot-coalesce_sensor_runs",
+      "attempt": 1,
+      "output_tokens": 32768,
+      "raw_sha256": "02cd36070a075bd395d89918756b0006045bb9ace79f7b8e9dfc48eff88077d9",
+      "raw_characters": 108603,
+      "extracted_source_characters": 108604,
+      "nonempty_lines": 2869,
+      "unique_stripped_lines": 30,
+      "most_common_stripped_lines": [
+        {
+          "line": "return [(values[0], values[0])]",
+          "occurrences": 634,
+          "display_truncated": false
+        },
+        {
+          "line": "# Handle single value with gap > 0",
+          "occurrences": 317,
+          "display_truncated": false
+        },
+        {
+          "line": "if len(values) == 1 and gap == 0:",
+          "occurrences": 317,
+          "display_truncated": false
+        },
+        {
+          "line": "return []",
+          "occurrences": 316,
+          "display_truncated": false
+        },
+        {
+          "line": "if len(values) == 1 and gap > 0:",
+          "occurrences": 316,
+          "display_truncated": false
+        },
+        {
+          "line": "# Handle single value with gap == 0",
+          "occurrences": 316,
+          "display_truncated": false
+        },
+        {
+          "line": "# Handle empty gap case with multiple values",
+          "occurrences": 315,
+          "display_truncated": false
+        },
+        {
+          "line": "if len(values) == 0:",
+          "occurrences": 315,
+          "display_truncated": false
+        }
+      ],
+      "code_valid": false,
+      "parse_error": "SyntaxError: invalid or incomplete Python",
+      "public_passed": false,
+      "public_pass_count": 0,
+      "selected_in_arms": [
+        {
+          "arm": "v5_factorial_fresh_none",
+          "public_passed": false,
+          "full_passed": false
+        }
+      ],
+      "baseline_output_tokens": 512,
+      "baseline_stop_reason": "token_cap",
+      "baseline_raw_is_prefix": true,
+      "python_ast_sha256_512": null,
+      "python_ast_sha256_32k": null,
+      "same_python_ast_as_512": null
+    }
+  ]
+}

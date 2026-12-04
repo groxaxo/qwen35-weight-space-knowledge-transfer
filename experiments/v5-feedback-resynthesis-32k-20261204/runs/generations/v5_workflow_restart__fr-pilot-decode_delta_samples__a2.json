@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-decode_delta_samples",
+  "arm": "v5_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nDecode a sequence of signed integer deltas. Starting from base, add each delta then clamp to [-limit,limit] before applying the next delta. Return the list of decoded values excluding base. limit is a nonnegative integer; base is within bounds.\n\nRequired interface:\ndef decode_delta_samples(base, changes, limit)\n\nPublic input -> expected output (exact types):\n1. decode_delta_samples(*(4, [4, -1, -10, 1], 5)) -> [5, 4, -5, -4]\n2. decode_delta_samples(*(0, [], 2)) -> []\n3. decode_delta_samples(*(0, [1, -1], 0)) -> [0, 0]",
+  "seed": 4285527705,
+  "raw": "```python\ndef decode_delta_samples(base, changes, limit):\n    \"\"\"\n    Decode a sequence of signed integer deltas starting from base.\n    \n    Algorithm:\n    - Iterate through changes in order.\n    - For each delta:\n        1. Add delta to current value.\n        2. Clamp current value to [-limit, limit].\n        3. Return the clamped value.\n    - Base is returned at the end.\n    \"\"\"\n    if not changes:\n        return [base]\n    \n    result = []\n    current = base\n    for delta in changes:\n        current = current + delta\n        if current > limit:\n            current = limit\n        if current < -limit:\n            current = -limit\n        result.append(current)\n    \n    return result + [base]\n```",
+  "raw_sha256": "ded95d74db76a6cad65e198632df15ab1c7ae686c40370dc87e921b3fa688987",
+  "input_tokens": 223,
+  "output_tokens": 182,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.6079481820052024,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.6079481820052024,
+  "sampled": true,
+  "prompt_sha256": "51263eb4a4f3c8f6bff563fa14c1f5e47ec77b361a44bd4b7938df808ff64893"
+}

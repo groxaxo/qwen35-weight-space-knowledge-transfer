@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-schedule_retry_slots",
+  "arm": "original_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]",
+  "seed": null,
+  "raw": "```python\ndef schedule_retry_slots(start, delays, blocked):\n    \"\"\"\n    Schedule retry slots based on given start time, delays, and blocked timestamps.\n    \n    Args:\n        start (int): Initial timestamp.\n        delays (list): List of nonnegative integers representing delays.\n        blocked (list): List of blocked integer timestamps.\n    \n    Returns:\n        list: List of scheduled retry slots.\n    \"\"\"\n    if not delays:\n        return []\n    \n    # Sort delays in ascending order to process them sequentially\n    delays.sort()\n    \n    # Sort blocked timestamps in ascending order to check them sequentially\n    blocked.sort()\n    \n    scheduled = []\n    current_time = start\n    \n    for delay in delays:\n        # Find the first blocked slot that is <= current_time\n        blocked_idx = None\n        for i, b in enumerate(blocked):\n            if b <= current_time:\n                blocked_idx = i\n                break\n        \n        if blocked_idx is not None:\n            # Schedule the retry slot\n            scheduled.append(current_time + delay)\n            current_time += delay\n        else:\n            # No blocked slot found, continue to next delay\n            current_time += delay\n    \n    return scheduled\n```",
+  "raw_sha256": "41d48162aa43b31843f3ca33a0d4c8fd2149c05afc961ac3c4631725fe50b52a",
+  "input_tokens": 223,
+  "output_tokens": 266,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.8667749680171255,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.9666937420042814,
+  "sampled": false,
+  "prompt_sha256": "5ee0ff76471cba42fb636a3db29b167ab9238c9a1febfdb323c02b807e692501"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "original_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}\n\nFaulty proposed implementation:\ndef normalize_measurements(rows):\n    out={}\n    for s,v in rows:\n        if not v:continue\n        if s in out:\n            a,b,n=out[s];out[s]=(min(a,v),max(b,v),n+1)\n        else:out[s]=(v,v,1)\n    return out\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('a', None), ('a', 0), ('b', 2), ('a', 5)],); expected {'a': (0, 5, 2), 'b': (2, 2, 1)}. Observed typed value [\"dict\",2,[[[\"str\",\"b\",1],[\"tuple\",3,[[\"int\",\"2\"],[\"int\",\"2\"],[\"int\",\"1\"]]]],[[\"str\",\"a\",1],[\"tuple\",3,[[\"int\",\"5\"],[\"int\",\"5\"],[\"int\",\"1\"]]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def normalize_measurements(rows):\n    out = {}\n    for s, v in rows:\n        if v is None:\n            continue\n        if s in out:\n            a, b, n = out[s]\n            if a is None:\n                a = v\n            if b is None:\n                b = v\n            if n is None:\n                n = 1\n            out[s] = (min(a, v), max(b, v), n)\n        else:\n            out[s] = (v, v, 1)\n    return out",
+  "raw_sha256": "8679ddefc7d157991669c4d2d1489e122e85f72b15d119e52cc9c10251edfa96",
+  "input_tokens": 431,
+  "output_tokens": 129,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.369493398000486,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.5923733495001215,
+  "sampled": false,
+  "prompt_sha256": "48da5894df385b89498b4e61e4d6dc581eb9b8bed082062ddb5d2b4ae6bb7c4a"
+}

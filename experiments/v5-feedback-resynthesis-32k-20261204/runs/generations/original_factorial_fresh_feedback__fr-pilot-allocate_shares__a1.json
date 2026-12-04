@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-allocate_shares",
+  "arm": "original_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (7, [1, 1, 1]); expected [3, 2, 2]. Observed typed value [\"list\",3,[[\"int\",\"2\"],[\"int\",\"2\"],[\"int\",\"2\"]]].\nCheck 2 failed: input (5, [1, 3]); expected [1, 4]. Observed typed value [\"list\",2,[[\"int\",\"1\"],[\"int\",\"3\"]]].\nPassed checks: 3",
+  "seed": null,
+  "raw": "def allocate_shares(total, weights):\n    \"\"\"\n    Allocate a nonnegative integer total across a nonempty list of positive integer weights.\n    Use floor of each proportional share; distribute leftover units by descending fractional remainder,\n    ties by smaller original index. Return the list of integer allocations in input order.\n    \"\"\"\n    if not weights:\n        return []\n    \n    # Calculate total weight\n    total_weight = sum(weights)\n    \n    if total_weight == 0:\n        return []\n    \n    # Calculate proportional shares\n    shares = [total_weight // w for w in weights]\n    \n    # Distribute leftover units by descending fractional remainder, ties by smaller original index\n    result = []\n    for i, w in enumerate(weights):\n        remainder = total_weight - sum(shares[:i])\n        # Find the index of the first weight with a fractional remainder\n        for j in range(i, len(weights)):\n            if total_weight - sum(shares[:j]) > 0:\n                # Found a weight with a fractional remainder\n                result.append(shares[j])\n                break\n        else:\n            # No fractional remainder found, take the smallest weight\n            result.append(weights[i])\n    \n    return result",
+  "raw_sha256": "7bc65d197c98c3b7de5b984e840cb5ce3f92f41c47ec04d348c331620dd0d2bb",
+  "input_tokens": 322,
+  "output_tokens": 266,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.715561061020708,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.178890265255177,
+  "sampled": false,
+  "prompt_sha256": "4cc2c63ad8cbcf991c7f35104f73b11a021507e47dded8528096949e7bf25053"
+}

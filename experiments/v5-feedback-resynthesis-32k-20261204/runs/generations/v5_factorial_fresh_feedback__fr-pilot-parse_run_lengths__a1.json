@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-parse_run_lengths",
+  "arm": "v5_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach run is (character, positive integer count). Combine adjacent runs with the same character, retaining order; return a list of (character,total_count) tuples. Nonadjacent equal characters remain separate. Empty input returns [].\n\nRequired interface:\ndef parse_run_lengths(runs)\n\nPublic input -> expected output (exact types):\n1. parse_run_lengths(*([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)) -> [('a', 3), ('b', 3), ('a', 1)]\n2. parse_run_lengths(*([],)) -> []\n3. parse_run_lengths(*([('x', 5)],)) -> [('x', 5)]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('a', 1), ('a', 2), ('b', 3), ('a', 1)],); expected [('a', 3), ('b', 3), ('a', 1)]. Observed typed value [\"list\",2,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"4\"]]],[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"3\"]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def parse_run_lengths(runs):\n    \"\"\"\n    Parse a list of tuples representing runs of identical characters.\n    Each tuple is (character, count).\n    Adjacent runs with the same character are combined.\n    Non-adjacent runs with the same character are returned separately.\n    \"\"\"\n    result = []\n    current_char = None\n    current_count = 0\n\n    for run in runs:\n        if run[0] is None:\n            continue\n        if run[0] == current_char:\n            current_count += 1\n        else:\n            if current_char is not None:\n                result.append((current_char, current_count))\n            current_char = run[0]\n            current_count = 1\n\n    if current_char is not None:\n        result.append((current_char, current_count))\n\n    return result",
+  "raw_sha256": "cdecde7c0aad0ad43df3cfb10bb69f842f249c48df2120ed64527e82b311212a",
+  "input_tokens": 335,
+  "output_tokens": 186,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.242265298002167,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.0605663245005417,
+  "sampled": false,
+  "prompt_sha256": "10618074b875d06726813e5667786c6ce0851de676fa3238afd28e56df0ed133"
+}

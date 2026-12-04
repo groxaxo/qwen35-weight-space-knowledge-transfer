@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "v5_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]",
+  "seed": 1630073680,
+  "raw": "```python\ndef stable_mode_windows(xs, width):\n    if not xs or width <= 0:\n        return []\n    \n    # Convert to list and ensure consistent ordering for iteration\n    xs_list = list(xs)\n    \n    # Count frequencies of each integer in the window\n    from collections import defaultdict\n    freq = defaultdict(int)\n    \n    for x in xs_list:\n        freq[x] += 1\n    \n    # Find the maximum frequency\n    max_freq = max(freq.values())\n    \n    # Collect windows that have this maximum frequency\n    windows = []\n    for x in xs_list:\n        count = freq[x]\n        if count == max_freq:\n            windows.append(x)\n    \n    # Sort windows by frequency (descending) and then by value (ascending) to handle ties\n    windows.sort(key=lambda w: (-freq[w], w))\n    \n    # Return the most frequent integers in the window\n    return [w for w in windows if w > 0]\n```",
+  "raw_sha256": "a769698025c165fb8de0e65e6fea8b3ab48cc1f48bf6c2217ecb3c622db3b56e",
+  "input_tokens": 195,
+  "output_tokens": 217,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.070989964006003,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.070989964006003,
+  "sampled": true,
+  "prompt_sha256": "b8299cf6fe188876471a2062ac1fd77720c76dad0c09024907988083919f0b6d"
+}

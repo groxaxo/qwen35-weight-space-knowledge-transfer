@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-compress_sparse_pages",
+  "arm": "v5_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]\n\nFaulty proposed implementation:\ndef compress_sparse_pages(pages, size):\n    d={}\n    for p in pages:d.setdefault(p//size,[]).append(p)\n    return list(d.items())\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([0, 3, 4, 7, 9], 4); expected [(0, [0, 3]), (1, [0, 3]), (2, [1])]. Observed typed value [\"list\",3,[[\"tuple\",2,[[\"int\",\"0\"],[\"list\",2,[[\"int\",\"0\"],[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"1\"],[\"list\",2,[[\"int\",\"4\"],[\"int\",\"7\"]]]]],[\"tuple\",2,[[\"int\",\"2\"],[\"list\",1,[[\"int\",\"9\"]]]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def compress_sparse_pages(pages, size):\n    d = {}\n    for p in pages:\n        key = p // size\n        d.setdefault(key, []).append(p)\n    return [(k, sorted(d[k])) for k, v in d.items()]",
+  "raw_sha256": "ac6596e973a761cee1f5e75397de79d1ee0f80d697648f00e6926444b4b5b99b",
+  "input_tokens": 409,
+  "output_tokens": 58,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.1352186310105026,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.28380465775262564,
+  "sampled": false,
+  "prompt_sha256": "1674c2b8d99372c41a834162d3ee586c3bf70608d718484ce3da8e8d0716ab15"
+}

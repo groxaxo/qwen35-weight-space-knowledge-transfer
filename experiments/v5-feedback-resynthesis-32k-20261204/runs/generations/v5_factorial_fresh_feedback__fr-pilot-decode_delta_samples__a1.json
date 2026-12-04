@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-decode_delta_samples",
+  "arm": "v5_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nDecode a sequence of signed integer deltas. Starting from base, add each delta then clamp to [-limit,limit] before applying the next delta. Return the list of decoded values excluding base. limit is a nonnegative integer; base is within bounds.\n\nRequired interface:\ndef decode_delta_samples(base, changes, limit)\n\nPublic input -> expected output (exact types):\n1. decode_delta_samples(*(4, [4, -1, -10, 1], 5)) -> [5, 4, -5, -4]\n2. decode_delta_samples(*(0, [], 2)) -> []\n3. decode_delta_samples(*(0, [1, -1], 0)) -> [0, 0]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (4, [4, -1, -10, 1], 5); expected [5, 4, -5, -4]. Observed typed value [\"list\",4,[[\"int\",\"5\"],[\"int\",\"5\"],[\"int\",\"-3\"],[\"int\",\"-2\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef decode_delta_samples(base, changes, limit):\n    \"\"\"\n    Decode a sequence of signed integer deltas.\n    Starting from base, add each delta then clamp to [-limit, limit] before applying the next delta.\n    Return the list of decoded values excluding base.\n    \n    Parameters:\n    base (int): Starting integer value.\n    changes (list): List of signed integer deltas.\n    limit (int): Maximum absolute value for decoded values.\n    \n    Returns:\n    list: List of decoded values excluding base.\n    \"\"\"\n    decoded = []\n    for delta in changes:\n        # Clamp delta to [-limit, limit]\n        delta = max(-limit, min(limit, delta))\n        # Add delta to base\n        decoded.append(base + delta)\n        # Remove base from the list\n        decoded.pop(0)\n    return decoded\n```",
+  "raw_sha256": "c7a823d7fb9d00aac0c38f0fdfde6b7354845e4cd9666da38b2cdb906310ea8a",
+  "input_tokens": 309,
+  "output_tokens": 194,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 861.5217797810037,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 215.38044494525093,
+  "sampled": false,
+  "prompt_sha256": "db220b286c5f8416f2147ddf66647aed6d5614cef7f34891ce4a047eb38b03e6"
+}

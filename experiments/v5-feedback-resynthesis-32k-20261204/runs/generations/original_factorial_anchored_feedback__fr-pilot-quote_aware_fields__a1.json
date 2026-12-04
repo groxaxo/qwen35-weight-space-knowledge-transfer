@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-quote_aware_fields",
+  "arm": "original_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nSplit text at commas outside double quotes. A pair of consecutive double quotes inside a quoted field represents one literal double quote. Quote delimiters are removed. Input is a valid CSV-like single record, no newlines; whitespace is preserved, empty fields retained.\n\nRequired interface:\ndef quote_aware_fields(text)\n\nPublic input -> expected output (exact types):\n1. quote_aware_fields(*('a,\"b,c\",d',)) -> ['a', 'b,c', 'd']\n2. quote_aware_fields(*('a,,',)) -> ['a', '', '']\n3. quote_aware_fields(*('\"x\"\"y\",z',)) -> ['x\"y', 'z']\n\nFaulty proposed implementation:\ndef quote_aware_fields(text):\n    return [p.strip('\"') for p in text.split(',')]\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ('a,\"b,c\",d',); expected ['a', 'b,c', 'd']. Observed typed value [\"list\",4,[[\"str\",\"a\",1],[\"str\",\"b\",1],[\"str\",\"c\",1],[\"str\",\"d\",1]]].\nCheck 3 failed: input ('\"x\"\"y\",z',); expected ['x\"y', 'z']. Observed typed value [\"list\",2,[[\"str\",\"x\\\"\\\"y\",4],[\"str\",\"z\",1]]].\nPassed checks: 2",
+  "seed": null,
+  "raw": "def quote_aware_fields(text):\n    result = []\n    i = 0\n    n = len(text)\n    while i < n:\n        if text[i] == '\"':\n            # Check for escaped quote\n            if i + 1 < n and text[i + 1] == '\"':\n                i += 2\n            else:\n                # Found unescaped quote, add to result, skip to next non-quote\n                result.append(text[i])\n                i += 1\n        else:\n            # Check for comma\n            if text[i] == ',':\n                # Check for escaped comma\n                if i + 1 < n and text[i + 1] == ',':\n                    i += 2\n                else:\n                    # Found unescaped comma, add to result, skip to next non-quote\n                    result.append(text[i])\n                    i += 1\n            else:\n                # No comma, continue\n                i += 1\n    return result",
+  "raw_sha256": "2482fe7871875b753a015100ea76874e428f76775bb3e2f428261d81abd85840",
+  "input_tokens": 378,
+  "output_tokens": 216,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.2458339639997575,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.8114584909999394,
+  "sampled": false,
+  "prompt_sha256": "a3abf5157ebbdc6055335e885101e6cafd2e36c4aa19f5f880a26403ef07fdac"
+}

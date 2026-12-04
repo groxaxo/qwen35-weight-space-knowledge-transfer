@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "original_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]",
+  "seed": 3541455889,
+  "raw": "def stable_mode_windows(xs, width):\n    \"\"\"\n    For each complete window of positive width in xs, return its most frequent integer.\n    Break ties by the smallest integer.\n    Return [] if no complete window.\n    \n    Input:\n    - xs: list of integers, possibly empty\n    - width: positive integer\n    \n    Output:\n    - list of integers: most frequent integer per window, ties broken by smallest\n    - if no complete windows, return []\n    \n    Example:\n    stable_mode_windows([3, 2, 3, 2, 1], 2) -> [2, 2, 2, 1]\n    stable_mode_windows([], 2) -> []\n    stable_mode_windows([7, 7], 2) -> [7]\n    \"\"\"\n    if not xs:\n        return []\n    \n    # Group identical values by their index in the original sequence\n    # This allows us to count frequencies within each window while maintaining order\n    from collections import defaultdict\n    \n    # We'll track the frequency of each value in each window\n    # Using a dictionary to map value -> count, but we need to handle ties\n    # by selecting the smallest value for ties.\n    # Instead of a full frequency map, we'll use a list of (value, count) tuples\n    # where we track the most frequent window and update it if we find a tie.\n    \n    # We'll use a list to store the most frequent window found so far\n    # and its value. If we encounter a tie, we keep the smallest value.\n    window_counts = []  # List of (value, count) tuples\n    best_window = None  # The window with the highest count\n    \n    # Iterate through the sequence\n    for i in range(len(xs)):\n        # Calculate the window size\n        window_size = i + 1\n        \n        # Get the value at this position\n        value = xs[i]\n        \n        # Increment the count for this value in the current window\n        window_counts.append((value, window_size))\n        \n        # If the current window is the most frequent, update our best window\n        if len(window_counts) == 1:\n            best_window = (value, window_size)\n        elif window_counts[-1][1] == window_size:\n            # Tie found: update if the new window has the same count but",
+  "raw_sha256": "0a93d142e545261d7e8b655340b4a4a2b6e45a9ec6bab76d7a18a5970fca652f",
+  "input_tokens": 195,
+  "output_tokens": 512,
+  "stop_reason": "token_cap",
+  "generation_batch_seconds": 7.298779653996462,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 7.298779653996462,
+  "sampled": true,
+  "prompt_sha256": "b8299cf6fe188876471a2062ac1fd77720c76dad0c09024907988083919f0b6d"
+}

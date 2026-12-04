@@ -1,0 +1,670 @@
+{
+  "scope": "historical saved code regrade on public engineering checks; no new model outputs; revised public suites are not the original benchmark",
+  "n": 17,
+  "old_visible_pass": 6,
+  "augmented_public_pass": 4,
+  "newly_detected": [
+    "generate_random_word",
+    "format_time"
+  ],
+  "rows": [
+    {
+      "id": "oci-d9daeaea3ed24d261fd8",
+      "function": "robot_movement",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "parse_rejection": true,
+      "extra": []
+    },
+    {
+      "id": "oci-7d4139ef512daedf117d",
+      "function": "generate_random_word",
+      "prior_visible_pass": true,
+      "current_public_pass": false,
+      "extra": [
+        "_word=generate_random_word(100)\nassert type(_word) is str and len(_word)==100 and all(\"a\" <= c <= \"z\" for c in _word)"
+      ],
+      "receipt": {
+        "passed": false,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-2201df7bcaf94e11",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-8f82f57958c93fabf33b",
+      "function": "match_brackets",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "extra": [],
+      "receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-7c190c38b18c422f",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-ad59b15337aa77e156bc",
+      "function": "generate_json_response",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "extra": [],
+      "receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          },
+          {
+            "passed": false,
+            "error": "NameError: name 'json' is not defined"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-502f019b1c494d81",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-2fe85dc46e165dd9b38d",
+      "function": "top_n_frequent_words",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "extra": [],
+      "receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-672f1c8442e643a2",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-70d29cf5963d80fe9749",
+      "function": "count_unique_characters",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "extra": [],
+      "receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-b5e2c9fe7e194145",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-77309a59fbcb94860b2c",
+      "function": "quicksort_descending",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "extra": [],
+      "receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-012bc24ff8c5454e",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-6863c7bf0c612a645167",
+      "function": "sum_of_odds",
+      "prior_visible_pass": true,
+      "current_public_pass": true,
+      "extra": [],
+      "receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-60f13d5e6ccf48c7",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-8f43aa9b4973858a8ed7",
+      "function": "fetch_user_data",
+      "prior_visible_pass": true,
+      "current_public_pass": true,
+      "extra": [],
+      "receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-a8739db090fe422f",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-cc2e47fa0f24913147f5",
+      "function": "word_frequency",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "extra": [],
+      "receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-2117e3430d4d451b",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-c72460c51bfacb541dba",
+      "function": "calculate_bonus",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "extra": [],
+      "receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-1ce09c1aa25c4329",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-90faaa14db7dfa2131df",
+      "function": "format_time",
+      "prior_visible_pass": true,
+      "current_public_pass": false,
+      "extra": [
+        "assert format_time(86400) == \"00:00:00\""
+      ],
+      "receipt": {
+        "passed": false,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-986ea6bbde0c4d84",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-ac3ada0d8d89c898caa9",
+      "function": "convert_to_tuple",
+      "prior_visible_pass": true,
+      "current_public_pass": true,
+      "extra": [],
+      "receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-b420bcd231a848ef",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-bee59bb4ef6827b41469",
+      "function": "find_longest_common_substring",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "extra": [],
+      "receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "RecursionError: maximum recursion depth exceeded"
+          },
+          {
+            "passed": false,
+            "error": "RecursionError: maximum recursion depth exceeded"
+          },
+          {
+            "passed": false,
+            "error": "RecursionError: maximum recursion depth exceeded"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-d35ccd35642c4989",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-f5980d75a4ab6ae4c728",
+      "function": "longest_valid_parentheses",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "extra": [],
+      "receipt": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: "
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-aa3dc6f7602248be",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-07aea088f7ebd124b7a8",
+      "function": "even_numbers",
+      "prior_visible_pass": false,
+      "current_public_pass": false,
+      "extra": [],
+      "receipt": {
+        "passed": false,
+        "error": "Execution memory limit exceeded",
+        "resource_failure": "memory",
+        "output": "",
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-7e70ad9914944b13",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 137,
+        "container_state": {
+          "available": true,
+          "OOMKilled": true,
+          "ExitCode": 137,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    },
+    {
+      "id": "oci-071421ef5a624f7c7afd",
+      "function": "find_longest_palindromic_substring",
+      "prior_visible_pass": true,
+      "current_public_pass": true,
+      "extra": [],
+      "receipt": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-8287d67722264924",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      }
+    }
+  ]
+}

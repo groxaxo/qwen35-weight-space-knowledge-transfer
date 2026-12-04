@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "v5_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}",
+  "seed": null,
+  "raw": "```python\ndef normalize_measurements(rows):\n    \"\"\"\n    Normalize a list of (sensor, reading) pairs.\n    \n    Args:\n        rows: List of tuples (sensor, reading) where reading is an integer or None.\n    \n    Returns:\n        Dictionary mapping each sensor to (min, max, count) tuples.\n        If a sensor has no readings, it is not included in the result.\n    \"\"\"\n    result = {}\n    \n    for sensor, reading in rows:\n        if reading is not None:\n            min_val = min(reading)\n            max_val = max(reading)\n            count = 1\n            for r in reading:\n                if r < min_val:\n                    min_val = r\n                if r > max_val:\n                    max_val = r\n                count += 1\n            result[sensor] = (min_val, max_val, count)\n    \n    return result\n```",
+  "raw_sha256": "c5c0e053a76b971629ca599fb892d57144873804694203f52dddbdd938003ef8",
+  "input_tokens": 213,
+  "output_tokens": 205,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.876208753994433,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.9690521884986083,
+  "sampled": false,
+  "prompt_sha256": "5d7bb259236e9d5d0bf57adb00c7d1e47c9dfc561b7cd9b043413aef45d4277d"
+}

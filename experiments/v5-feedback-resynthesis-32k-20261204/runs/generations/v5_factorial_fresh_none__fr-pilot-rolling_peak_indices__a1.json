@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "v5_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []",
+  "seed": null,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    For each complete contiguous window of positive width in list xs, return the absolute index of its maximum.\n    Ties choose the earliest index within the window.\n    Return [] if width exceeds list length.\n    xs contains integers.\n    \n    Args:\n        xs (list): List of integers.\n        width (int): Width of the window.\n    \n    Returns:\n        list: List of absolute indices of the maximum element in each window.\n    \"\"\"\n    if width > len(xs):\n        return []\n    \n    n = len(xs)\n    result = []\n    \n    for i in range(n):\n        # Create a sliding window of size width\n        window = [xs[j] for j in range(i, min(i + width, n))]\n        \n        # Find the maximum element in the window\n        max_val = max(window)\n        max_idx = window.index(max_val)\n        \n        # Add the index of the maximum element in the current window\n        result.append(max_idx)\n    \n    return result",
+  "raw_sha256": "2cda005b299c09670d009434c8649d09623fbc88ae80634113953e5bc027be14",
+  "input_tokens": 197,
+  "output_tokens": 235,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.437272089999169,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.3593180224997923,
+  "sampled": false,
+  "prompt_sha256": "d026d3cc5ee2f877697e622834e7c7d628b8513ff8e63dffbfcfeb0a61a83f4a"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-sparse_dot_pairs",
+  "arm": "original_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach list contains (index, integer_value) pairs, in arbitrary order; repeated indices represent additive contributions. Compute the dot product after summing repeated indices on each side. Return an integer.\n\nRequired interface:\ndef sparse_dot_pairs(a, b)\n\nPublic input -> expected output (exact types):\n1. sparse_dot_pairs(*([(1, 2), (1, 3)], [(1, 4)])) -> 20\n2. sparse_dot_pairs(*([], [(1, 1)])) -> 0\n3. sparse_dot_pairs(*([(1, 3)], [(2, 4)])) -> 0",
+  "seed": 2697580019,
+  "raw": "def sparse_dot_pairs(a, b):\n    result = 0\n    for i, val in enumerate(a):\n        for j, val2 in enumerate(b):\n            if val == i and val2 == j:\n                result += val * val2\n    return result",
+  "raw_sha256": "2927732bbb0a5f2dfd5773bda6c9f571a776efe8d676742b3026d5cb37f18581",
+  "input_tokens": 202,
+  "output_tokens": 62,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 0.8777104750042781,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 0.8777104750042781,
+  "sampled": true,
+  "prompt_sha256": "a48e0d579091561ac61d7104c98ffbae8c32f1ca1d49832de42876a3af752076"
+}

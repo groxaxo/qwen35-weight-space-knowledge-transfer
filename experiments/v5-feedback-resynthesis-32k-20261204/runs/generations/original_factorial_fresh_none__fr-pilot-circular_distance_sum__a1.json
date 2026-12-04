@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-circular_distance_sum",
+  "arm": "original_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven a list of integer positions on a circle with positive integer circumference (positions in 0..circumference-1), sum the shorter circular distances between consecutive listed positions. Do not close the path. Empty and singleton lists return zero.\n\nRequired interface:\ndef circular_distance_sum(points, circumference)\n\nPublic input -> expected output (exact types):\n1. circular_distance_sum(*([0, 9, 1], 10)) -> 3\n2. circular_distance_sum(*([], 7)) -> 0\n3. circular_distance_sum(*([4], 8)) -> 0",
+  "seed": null,
+  "raw": "```python\ndef circular_distance_sum(points, circumference):\n    \"\"\"\n    Calculate the sum of shorter circular distances between consecutive listed positions.\n    \n    Parameters:\n    points (list of int): List of integer positions on a circle\n    circumference (int): Positive integer circumference\n    \n    Returns:\n    int: Sum of shorter circular distances\n    \"\"\"\n    if not points:\n        return 0\n    \n    # Normalize positions to 0..circumference-1\n    points = [p % circumference for p in points]\n    \n    # Calculate distances between consecutive positions\n    distances = []\n    for i in range(len(points) - 1):\n        dist = abs(points[i] - points[i + 1])\n        distances.append(min(dist, circumference - dist))\n    \n    return sum(distances)\n```",
+  "raw_sha256": "f1ecab738073e577c4d39eafcc6bda5ddf9ac3bfb2fc2e481ff6cafa6de8f30e",
+  "input_tokens": 194,
+  "output_tokens": 177,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.0782242940040305,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.0195560735010076,
+  "sampled": false,
+  "prompt_sha256": "5294a7823683b699e716eac9b13dab871089c8541682bcd5e8b67d0a316f19fa"
+}

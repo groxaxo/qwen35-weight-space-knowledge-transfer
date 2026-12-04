@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "v5_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([1, 2, 3], -1, 5); expected [3, 1, 2, 3, 1]. Observed typed value [\"list\",4,[[\"int\",\"1\"],[\"int\",\"2\"],[\"int\",\"1\"],[\"int\",\"2\"]]].\nPassed checks: 2,3\nEarlier failure categories: test_failure",
+  "seed": 988029495,
+  "raw": "```python\ndef rotate_ring_window(xs, offset, count):\n    \"\"\"\n    Rotate the elements of a list starting from index offset, wrapping around.\n    \n    Args:\n        xs (list): The list to rotate.\n        offset (int): The starting index to begin rotation from.\n        count (int): The number of elements to move forward.\n    \n    Returns:\n        list: The rotated list.\n    \"\"\"\n    if not xs:\n        return []\n    \n    # Handle negative offset\n    if offset < 0:\n        offset = len(xs) + offset\n    \n    # Handle negative count\n    if count < 0:\n        count = -count\n    \n    # Calculate total elements to move\n    total = count + offset\n    \n    # Check if count is larger than total or offset is larger than total\n    if count > total or offset > total:\n        # All elements are rotated\n        result = xs\n        result = result[offset:]\n        return result\n    \n    # Perform the rotation\n    start_index = offset\n    end_index = (start_index + count) % len(xs)\n    \n    # Extract the rotated slice\n    rotated = xs[start_index:end_index]\n    return xs[:end_index] + rotated\n```",
+  "raw_sha256": "3f3e6ab206b9d6b1b56a6aafe108a7c3705719100fd09a9e862f6a7d2963d23d",
+  "input_tokens": 298,
+  "output_tokens": 271,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.819393117009895,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.819393117009895,
+  "sampled": true,
+  "prompt_sha256": "1a9cdb1323d339ceb087fa21be80d5ecdd2e41c385cf50f345fafc5f7b0d8068"
+}

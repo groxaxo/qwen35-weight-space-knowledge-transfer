@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-schedule_retry_slots",
+  "arm": "v5_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]",
+  "seed": 140514328,
+  "raw": "```python\ndef schedule_retry_slots(start, delays, blocked):\n    \"\"\"\n    Schedule retry slots by adding delays to a starting timestamp,\n    advancing one unit at a time until unblocked.\n    \n    Args:\n        start (int): Initial starting timestamp\n        delays (list of int): List of delays for each attempt\n        blocked (list of int): List of blocked timestamps\n        \n    Returns:\n        list of int: Scheduled timestamps\n    \"\"\"\n    slots = []\n    current = start\n    for delay in delays:\n        while current in blocked:\n            current += 1\n        slots.append(current)\n        current += delay\n    return slots\n```",
+  "raw_sha256": "0c063b21fd40615d7ff7f173a7032a73c17de78def72b3ef8a857fbe4dbf29ca",
+  "input_tokens": 223,
+  "output_tokens": 146,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.0976339839980938,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.0976339839980938,
+  "sampled": true,
+  "prompt_sha256": "5ee0ff76471cba42fb636a3db29b167ab9238c9a1febfdb323c02b807e692501"
+}

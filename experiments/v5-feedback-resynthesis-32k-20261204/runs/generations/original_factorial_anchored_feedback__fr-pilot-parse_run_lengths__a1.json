@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-parse_run_lengths",
+  "arm": "original_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach run is (character, positive integer count). Combine adjacent runs with the same character, retaining order; return a list of (character,total_count) tuples. Nonadjacent equal characters remain separate. Empty input returns [].\n\nRequired interface:\ndef parse_run_lengths(runs)\n\nPublic input -> expected output (exact types):\n1. parse_run_lengths(*([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)) -> [('a', 3), ('b', 3), ('a', 1)]\n2. parse_run_lengths(*([],)) -> []\n3. parse_run_lengths(*([('x', 5)],)) -> [('x', 5)]\n\nFaulty proposed implementation:\ndef parse_run_lengths(runs):\n    d={}\n    for c,n in runs:d[c]=d.get(c,0)+n\n    return list(d.items())\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('a', 1), ('a', 2), ('b', 3), ('a', 1)],); expected [('a', 3), ('b', 3), ('a', 1)]. Observed typed value [\"list\",2,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"4\"]]],[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"3\"]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def parse_run_lengths(runs):\n    result = []\n    for c, n in runs:\n        if c not in result:\n            result.append((c, 0))\n        result[-1][1] += n\n    return result",
+  "raw_sha256": "6aa0594d0b08db71c6bd4c734d53c8781bae3efbe350479e503bcab36441c52b",
+  "input_tokens": 377,
+  "output_tokens": 56,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.369493398000486,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.5923733495001215,
+  "sampled": false,
+  "prompt_sha256": "3804f17c80afb56f052a6626d9ece62de38ffbca853ecc3a9ec85fc1db1c101e"
+}

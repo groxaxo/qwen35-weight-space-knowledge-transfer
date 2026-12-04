@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-allocate_shares",
+  "arm": "original_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]",
+  "seed": 2633524477,
+  "raw": "def allocate_shares(total, weights):\n    if not weights or not all(w > 0 for w in weights):\n        return [0] * len(weights)\n    \n    n = len(weights)\n    total_items = sum(weights)\n    \n    if total == 0:\n        return [0] * n\n    \n    total_items = total_items // n\n    \n    result = []\n    current_total = 0\n    \n    for i in range(n):\n        weight = weights[i]\n        if total == 0:\n            break\n        \n        share = total_items // weight\n        remainder = total_items % weight\n        \n        result.append(share)\n        \n        current_total += share\n        \n        if current_total >= weight:\n            current_total -= weight\n            result.append(0)\n        else:\n            result.append(remainder)\n    \n    return result",
+  "raw_sha256": "80a962e2324fd7abd9f34ff1b5a46ef6097cec1c2f5883831f330cf89d27187f",
+  "input_tokens": 212,
+  "output_tokens": 185,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.684741312987171,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.684741312987171,
+  "sampled": true,
+  "prompt_sha256": "1b8a67d1523c546bd453a25ae843a253f1b971f2fd71c512a52a6998c3bdefed"
+}

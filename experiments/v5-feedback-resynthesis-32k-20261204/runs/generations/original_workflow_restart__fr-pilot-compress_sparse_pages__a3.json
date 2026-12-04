@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-compress_sparse_pages",
+  "arm": "original_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]",
+  "seed": 2750802504,
+  "raw": "```python\ndef compress_sparse_pages(pages, size):\n    \"\"\"\n    Map sorted distinct nonnegative integer page IDs into groups by integer block index.\n    \n    Parameters:\n    pages (list): Sorted list of distinct nonnegative integer page IDs\n    size (int): Integer block size\n    \n    Returns:\n    list of tuples (block_index, sorted list of offsets):\n    \"\"\"\n    if not pages or not isinstance(pages, list):\n        return []\n    \n    if not isinstance(size, int) or size <= 0:\n        return []\n    \n    pages = sorted(pages)\n    \n    blocks = []\n    current_block = 0\n    \n    for page in pages:\n        if page % size == 0:\n            current_block += 1\n        blocks.append((current_block, [page]))\n    \n    return blocks\n```",
+  "raw_sha256": "8b86a5eaefa903c247bae750ad99b2b00c20750e72cbb53c80b756a80bd37a90",
+  "input_tokens": 216,
+  "output_tokens": 183,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.6579601379926316,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.6579601379926316,
+  "sampled": true,
+  "prompt_sha256": "a0e1c2e3b9a2e9e5128b192223c3428014c52e27a13be9e46a75cd65ce943985"
+}

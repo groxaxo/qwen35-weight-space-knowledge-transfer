@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-decode_delta_samples",
+  "arm": "v5_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nDecode a sequence of signed integer deltas. Starting from base, add each delta then clamp to [-limit,limit] before applying the next delta. Return the list of decoded values excluding base. limit is a nonnegative integer; base is within bounds.\n\nRequired interface:\ndef decode_delta_samples(base, changes, limit)\n\nPublic input -> expected output (exact types):\n1. decode_delta_samples(*(4, [4, -1, -10, 1], 5)) -> [5, 4, -5, -4]\n2. decode_delta_samples(*(0, [], 2)) -> []\n3. decode_delta_samples(*(0, [1, -1], 0)) -> [0, 0]",
+  "seed": null,
+  "raw": "```python\ndef decode_delta_samples(base, changes, limit):\n    \"\"\"\n    Decode a sequence of signed integer deltas from a base value.\n    \n    Algorithm:\n    1. Start with base.\n    2. For each delta in changes:\n        a. Add delta to current value.\n        b. Clamp the result to [-limit, limit].\n        c. Return the clamped value.\n    3. Return the list of decoded values excluding the base.\n    \n    Parameters:\n        base (int): Starting integer value.\n        changes (list): List of signed integer deltas.\n        limit (int): Maximum absolute value for clamping.\n    \n    Returns:\n        list: List of decoded values.\n    \"\"\"\n    decoded = []\n    current = base\n    for delta in changes:\n        current += delta\n        if current < -limit:\n            current = -limit\n        elif current > limit:\n            current = limit\n        decoded.append(current)\n    return decoded\n```",
+  "raw_sha256": "a3fb6ab38eb2b25550d39d49d9d3bccf912075f2fa7e31b4120db78ee24e4c17",
+  "input_tokens": 223,
+  "output_tokens": 223,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 856.6513014560041,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 214.16282536400104,
+  "sampled": false,
+  "prompt_sha256": "51263eb4a4f3c8f6bff563fa14c1f5e47ec77b361a44bd4b7938df808ff64893"
+}

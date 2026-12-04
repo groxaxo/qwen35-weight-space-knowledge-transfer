@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-net_invoice_cents",
+  "arm": "original_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach line is (quantity, unit_price_cents), both nonnegative ints. Sum gross cents, then subtract one discount rounded half up to the nearest cent. discount_bp is 0..10000 basis points. Return integer net cents; empty list returns zero.\n\nRequired interface:\ndef net_invoice_cents(lines, discount_bp)\n\nPublic input -> expected output (exact types):\n1. net_invoice_cents(*([(1, 5)], 1000)) -> 4\n2. net_invoice_cents(*([(2, 100), (1, 75)], 2000)) -> 220\n3. net_invoice_cents(*([], 500)) -> 0\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(1, 5)], 1000); expected 4. Observed typed value [\"int\",\"-45\"].\nCheck 2 failed: input ([(2, 100), (1, 75)], 2000); expected 220. Observed typed value [\"int\",\"-5225\"].\nPassed checks: 3",
+  "seed": 3659360636,
+  "raw": "```python\ndef net_invoice_cents(lines, discount_bp):\n    if not lines:\n        return 0\n    \n    total_gross = 0\n    for qty, price in lines:\n        total_gross += qty * price\n    \n    discount_bp = discount_bp\n    if discount_bp < 0:\n        raise ValueError(\"Discount percentage must be non-negative\")\n    \n    # Convert basis points to decimal (e.g., 100 -> 0.1, 200 -> 0.02)\n    discount_rate = discount_bp / 10000.0\n    \n    # Calculate discount: total_gross * discount_rate, rounded half up\n    discount = round(total_gross * discount_rate, 2)\n    \n    # Sum the net cents\n    net_cents = total_gross - discount\n    \n    return net_cents\n```",
+  "raw_sha256": "9acb7023e4a707bc8b15666fcf7d8225219fde6b598ffaf5d4d16b84d32fa57e",
+  "input_tokens": 324,
+  "output_tokens": 189,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.708667943981709,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.708667943981709,
+  "sampled": true,
+  "prompt_sha256": "159ac9b3332c1a7b99e4472b0f044843efac38f4a1905209055f95557f7b2439"
+}

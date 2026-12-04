@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-circular_distance_sum",
+  "arm": "original_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven a list of integer positions on a circle with positive integer circumference (positions in 0..circumference-1), sum the shorter circular distances between consecutive listed positions. Do not close the path. Empty and singleton lists return zero.\n\nRequired interface:\ndef circular_distance_sum(points, circumference)\n\nPublic input -> expected output (exact types):\n1. circular_distance_sum(*([0, 9, 1], 10)) -> 3\n2. circular_distance_sum(*([], 7)) -> 0\n3. circular_distance_sum(*([4], 8)) -> 0\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([0, 9, 1], 10); expected 3. NameError: missing name p.\nPassed checks: 2,3\nEarlier failure categories: test_failure",
+  "seed": 2968548940,
+  "raw": "import math\n\ndef circular_distance_sum(points, circumference):\n    \"\"\"\n    Given a list of integer positions on a circle with positive integer circumference,\n    sum the shorter circular distances between consecutive listed positions.\n    Do not close the path.\n    \n    Parameters:\n    points (list of int): List of integer positions on the circle\n    circumference (int): Positive integer circumference\n    \n    Returns:\n    int: Sum of shorter circular distances\n    \n    Raises:\n    TypeError: If points is not a list or circumference is not an integer\n    \"\"\"\n    if not isinstance(points, list):\n        raise TypeError(\"points must be a list\")\n    \n    if not isinstance(circumference, int) or isinstance(circumference, bool):\n        raise TypeError(\"circumference must be an integer\")\n    \n    if circumference <= 0:\n        raise ValueError(\"circumference must be a positive integer\")\n    \n    if len(points) == 0:\n        return 0\n    \n    if len(points) == 1:\n        return 0\n    \n    # Normalize points to 0..circumference-1\n    # Handle negative values by taking modulo\n    normalized = []\n    for p in points:\n        if p < 0:\n            p += circumference\n        normalized.append(p % circumference)\n    \n    # Sort the normalized positions\n    normalized.sort()\n    \n    if len(normalized) < 2:\n        return 0\n    \n    # Calculate the sum of shorter circular distances\n    total = 0\n    for i in range(len(normalized) - 1):\n        dist = abs(normalized[i + 1] - normalized[i])\n        # The shorter distance is min(dist, circumference - dist)\n        dist = min(dist, circumference - dist)\n        total += dist\n    \n    return total",
+  "raw_sha256": "043a67fbf28a342f79b7a98e7056b333e286136b82beb40a1c1c339633c167c9",
+  "input_tokens": 250,
+  "output_tokens": 393,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.594863536010962,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 5.594863536010962,
+  "sampled": true,
+  "prompt_sha256": "e0a5b933d6e9644c71e8d185fbf5c8b6dbd3d1202365febc957094ed6284f0e7"
+}

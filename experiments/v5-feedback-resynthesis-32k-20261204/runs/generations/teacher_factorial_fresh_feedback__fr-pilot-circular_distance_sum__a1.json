@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-circular_distance_sum",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven a list of integer positions on a circle with positive integer circumference (positions in 0..circumference-1), sum the shorter circular distances between consecutive listed positions. Do not close the path. Empty and singleton lists return zero.\n\nRequired interface:\ndef circular_distance_sum(points, circumference)\n\nPublic input -> expected output (exact types):\n1. circular_distance_sum(*([0, 9, 1], 10)) -> 3\n2. circular_distance_sum(*([], 7)) -> 0\n3. circular_distance_sum(*([4], 8)) -> 0\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([0, 9, 1], 10); expected 3. Observed typed value [\"int\",\"17\"].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef circular_distance_sum(points, circumference):\n    if not points or len(points) == 1:\n        return 0\n    points = sorted(points)\n    total = 0\n    for i in range(len(points) - 1):\n        total += points[i + 1] - points[i]\n    total += circumference - points[-1] + points[0]\n    return total\n```",
+  "raw_sha256": "e49faf7517ff0a6e80bb6003fc3d73f139b450f5e4e8423d4b1aff22f4b7bb1f",
+  "input_tokens": 246,
+  "output_tokens": 93,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.98426981898956,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.74606745474739,
+  "sampled": false,
+  "prompt_sha256": "729c5d52f6d9c075599a24ee68090fa7cac055f05048f9c1376dfc7e912a261e"
+}

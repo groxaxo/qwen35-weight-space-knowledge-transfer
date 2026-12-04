@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-compress_sparse_pages",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([0, 3, 4, 7, 9], 4); expected [(0, [0, 3]), (1, [0, 3]), (2, [1])]. Observed typed value [\"list\",3,[[\"tuple\",2,[[\"int\",\"0\"],[\"list\",2,[[\"int\",\"0\"],[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"1\"],[\"list\",2,[[\"int\",\"4\"],[\"int\",\"7\"]]]]],[\"tuple\",2,[[\"int\",\"2\"],[\"list\",1,[[\"int\",\"9\"]]]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef compress_sparse_pages(pages, size):\n    if not pages:\n        return []\n    pages = sorted(set(pages))\n    result = []\n    current_block = pages[0] // size\n    current_offsets = []\n    for page in pages:\n        if page // size == current_block:\n            current_offsets.append(page % size)\n        else:\n            result.append((current_block, sorted(current_offsets)))\n            current_block = page // size\n            current_offsets = [page % size]\n    result.append((current_block, sorted(current_offsets)))\n    return result\n```",
+  "raw_sha256": "bbcacdbf4cfb3a0cd3c16e7ab8655e2e420099bec222188c9a26b6860ff236f3",
+  "input_tokens": 366,
+  "output_tokens": 132,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.018670599005418,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.7546676497513545,
+  "sampled": false,
+  "prompt_sha256": "24ab6dfb30a976d2c2f9bf0dcb104c6c3bb6ffd7ce10e9971f63fe696c6db8eb"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-settle_ledger",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an opening nonnegative integer balance and a list of signed transaction amounts, apply each in order only if the resulting balance is nonnegative. Return (final_balance, list_of_zero_based_rejected_indices). A rejected transaction does not change the balance.\n\nRequired interface:\ndef settle_ledger(entries, opening)\n\nPublic input -> expected output (exact types):\n1. settle_ledger(*([-8, -4, 7, -10], 5)) -> (8, [0, 3])\n2. settle_ledger(*([], 3)) -> (3, [])\n3. settle_ledger(*([-3], 3)) -> (0, [])\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([-8, -4, 7, -10], 5); expected (8, [0, 3]). Observed typed value [\"tuple\",2,[[\"int\",\"0\"],[\"list\",3,[[\"int\",\"0\"],[\"int\",\"1\"],[\"int\",\"3\"]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef settle_ledger(entries, opening):\n    balance = opening\n    rejected = []\n    for i, amount in enumerate(entries):\n        if balance + amount >= 0:\n            balance += amount\n        else:\n            rejected.append(i)\n    return (balance, rejected)\n```",
+  "raw_sha256": "764957684e6f2e5d5bf75325df9dec6c296803a606e8f1b24254ada2e86c92a6",
+  "input_tokens": 295,
+  "output_tokens": 69,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.98426981898956,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.74606745474739,
+  "sampled": false,
+  "prompt_sha256": "bd94159b900235b6293bdf40243b9387d895ef1047149d6998c6e44c50f1598c"
+}

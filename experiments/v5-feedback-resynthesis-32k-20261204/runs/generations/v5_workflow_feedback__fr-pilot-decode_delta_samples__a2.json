@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-decode_delta_samples",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nDecode a sequence of signed integer deltas. Starting from base, add each delta then clamp to [-limit,limit] before applying the next delta. Return the list of decoded values excluding base. limit is a nonnegative integer; base is within bounds.\n\nRequired interface:\ndef decode_delta_samples(base, changes, limit)\n\nPublic input -> expected output (exact types):\n1. decode_delta_samples(*(4, [4, -1, -10, 1], 5)) -> [5, 4, -5, -4]\n2. decode_delta_samples(*(0, [], 2)) -> []\n3. decode_delta_samples(*(0, [1, -1], 0)) -> [0, 0]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (4, [4, -1, -10, 1], 5); expected [5, 4, -5, -4]. Observed typed value [\"list\",4,[[\"int\",\"5\"],[\"int\",\"3\"],[\"int\",\"-5\"],[\"int\",\"5\"]]].\nPassed checks: 2,3",
+  "seed": 4285527705,
+  "raw": "```python\ndef decode_delta_samples(base, changes, limit):\n    \"\"\"\n    Decode a sequence of signed integer deltas starting from base.\n    \n    Algorithm:\n    1. Initialize result list with base.\n    2. Iterate through changes. For each change delta:\n       a. Add delta to current result value.\n       b. Clamp the result to [-limit, limit].\n       c. Add delta to result value.\n       d. Clamp the result to [-limit, limit].\n       e. Add delta to result value.\n    3. Return the list of decoded values excluding base.\n    \n    Args:\n        base (int): Starting integer value.\n        changes (list of int): List of signed integer deltas.\n        limit (int): Non-negative integer for clamping.\n    \n    Returns:\n        list of int: List of decoded values excluding base.\n    \"\"\"\n    if not changes:\n        return [base]\n    \n    decoded = []\n    current = base\n    for delta in changes:\n        current += delta\n        if current > limit:\n            current = limit\n        if current < -limit:\n            current = -limit\n        decoded.append(current)\n    \n    return decoded\n```",
+  "raw_sha256": "d01fc45c2c4f575aa10dfa6a9ceda4c97fb05710b7075b2195c3adf0bbc2bf89",
+  "input_tokens": 308,
+  "output_tokens": 270,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.8458680260227993,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.8458680260227993,
+  "sampled": true,
+  "prompt_sha256": "39848579fcb41aebf1c34481430a6c7600015a1fb708a2a671c405182e3ae32c"
+}

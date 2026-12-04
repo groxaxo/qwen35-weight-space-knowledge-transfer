@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-unbilled_intervals",
+  "arm": "v5_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn the total length of the union of a list of integer half-open intervals [start,end). Input may be unsorted or contain overlapping, adjacent, empty or nested intervals, with start<=end. Return an integer.\n\nRequired interface:\ndef unbilled_intervals(intervals)\n\nPublic input -> expected output (exact types):\n1. unbilled_intervals(*([(1, 5), (3, 8)],)) -> 7\n2. unbilled_intervals(*([],)) -> 0\n3. unbilled_intervals(*([(5, 5), (1, 3), (3, 4)],)) -> 3\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(1, 5), (3, 8)],); expected 7. Observed typed value [\"int\",\"9\"].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def unbilled_intervals(intervals):\n    \"\"\"\n    Calculate the total length of the union of a list of integer half-open intervals [start, end).\n    \n    Parameters:\n    intervals (list of tuples): List of half-open intervals [start, end)\n    \n    Returns:\n    int: Total length of the union\n    \"\"\"\n    if not intervals:\n        return 0\n    \n    # Sort intervals by start time\n    sorted_intervals = sorted(intervals, key=lambda x: x[0])\n    \n    total_length = 0\n    current_start = sorted_intervals[0][0]\n    current_end = sorted_intervals[0][1]\n    \n    for start, end in sorted_intervals[1:]:\n        # Check for overlap\n        if start <= current_end:\n            # Calculate overlap length\n            overlap = end - start\n            total_length += overlap\n            current_end = end\n        else:\n            # No overlap, add the current interval's length\n            total_length += current_end - current_start\n            current_start = start\n            current_end = end\n    \n    # Add the remaining part of the last interval\n    total_length += current_end - current_start\n    \n    return total_length",
+  "raw_sha256": "5c7bd0c550fda2d6c0757f1763e12f00cc02546a04e0de03e4fa107d44582fcc",
+  "input_tokens": 252,
+  "output_tokens": 260,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.955225625017192,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.988806406254298,
+  "sampled": false,
+  "prompt_sha256": "7a21bb5c4e231dda4410fa8803cb59b2f796c6bdf8ac733330447de54296cb83"
+}

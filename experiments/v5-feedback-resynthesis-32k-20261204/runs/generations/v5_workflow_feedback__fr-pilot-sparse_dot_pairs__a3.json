@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-sparse_dot_pairs",
+  "arm": "v5_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach list contains (index, integer_value) pairs, in arbitrary order; repeated indices represent additive contributions. Compute the dot product after summing repeated indices on each side. Return an integer.\n\nRequired interface:\ndef sparse_dot_pairs(a, b)\n\nPublic input -> expected output (exact types):\n1. sparse_dot_pairs(*([(1, 2), (1, 3)], [(1, 4)])) -> 20\n2. sparse_dot_pairs(*([], [(1, 1)])) -> 0\n3. sparse_dot_pairs(*([(1, 3)], [(2, 4)])) -> 0\n\nActual public execution feedback for the previous candidate:\nCheck 3 failed: input ([(1, 3)], [(2, 4)]); expected 0. Observed typed value [\"int\",\"12\"].\nPassed checks: 1,2\nEarlier failure categories: test_failure",
+  "seed": 2697580019,
+  "raw": "def sparse_dot_pairs(a, b) -> int:\n    \"\"\"\n    Compute the dot product of two sparse lists where each pair represents a repeated index\n    contributing to the sum.\n    \n    Args:\n        a (list of (int, int)): First list of (index, value) pairs.\n        b (list of (int, int)): Second list of (index, value) pairs.\n    \n    Returns:\n        int: The sum of all index * value pairs across both lists.\n    \"\"\"\n    total = 0\n    for i in range(len(a)):\n        for j in range(len(b)):\n            total += a[i][0] * b[j][0]\n    return total",
+  "raw_sha256": "ba77c1505adfa6d1f78a899fe5ee4e74ea0360f7d165a5a88b1175865a1a6eaf",
+  "input_tokens": 262,
+  "output_tokens": 155,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.213245088001713,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.213245088001713,
+  "sampled": true,
+  "prompt_sha256": "136945ba86537b731ca359c2534f370429638382a5720e869b9f6d4575916d98"
+}

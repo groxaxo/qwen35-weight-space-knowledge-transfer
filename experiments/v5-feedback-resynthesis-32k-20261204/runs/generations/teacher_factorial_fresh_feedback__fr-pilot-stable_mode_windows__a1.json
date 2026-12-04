@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([3, 2, 3, 2, 1], 2); expected [2, 2, 2, 1]. Observed typed value [\"list\",4,[[\"int\",\"3\"],[\"int\",\"2\"],[\"int\",\"3\"],[\"int\",\"2\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def stable_mode_windows(xs, width):\n    if not xs or width <= 0:\n        return []\n    n = len(xs)\n    if width > n:\n        return []\n    result = []\n    from collections import Counter\n    for i in range(n - width + 1):\n        window = xs[i:i + width]\n        counts = Counter(window)\n        max_count = max(counts.values())\n        candidates = [k for k, v in counts.items() if v == max_count]\n        candidates.sort()\n        result.append(candidates[0])\n    return result",
+  "raw_sha256": "f60925ff759154802fb0a43e284d5c9f53b0114ed8046d25e85ea50cdc70e1af",
+  "input_tokens": 278,
+  "output_tokens": 133,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.98426981898956,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.74606745474739,
+  "sampled": false,
+  "prompt_sha256": "7cf772e0d3543c8c6dbde7936dab718b521a508d90a16fc8b6a6a5b61f8876f3"
+}

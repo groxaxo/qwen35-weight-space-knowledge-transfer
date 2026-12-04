@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-quote_aware_fields",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nSplit text at commas outside double quotes. A pair of consecutive double quotes inside a quoted field represents one literal double quote. Quote delimiters are removed. Input is a valid CSV-like single record, no newlines; whitespace is preserved, empty fields retained.\n\nRequired interface:\ndef quote_aware_fields(text)\n\nPublic input -> expected output (exact types):\n1. quote_aware_fields(*('a,\"b,c\",d',)) -> ['a', 'b,c', 'd']\n2. quote_aware_fields(*('a,,',)) -> ['a', '', '']\n3. quote_aware_fields(*('\"x\"\"y\",z',)) -> ['x\"y', 'z']\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ('a,\"b,c\",d',); expected ['a', 'b,c', 'd']. Observed typed value [\"list\",4,[[\"str\",\"a\",1],[\"str\",\"b\",1],[\"str\",\"c\",1],[\"str\",\"d\",1]]].\nCheck 3 failed: input ('\"x\"\"y\",z',); expected ['x\"y', 'z']. Observed typed value [\"list\",2,[[\"str\",\"x\\\"\\\"y\",4],[\"str\",\"z\",1]]].\nPassed checks: 2",
+  "seed": null,
+  "raw": "```python\ndef quote_aware_fields(text):\n    result = []\n    current = []\n    in_quotes = False\n    i = 0\n    n = len(text)\n    while i < n:\n        char = text[i]\n        if char == '\"':\n            if in_quotes:\n                if i + 1 < n and text[i + 1] == '\"':\n                    current.append('\"')\n                    i += 2\n                    continue\n                else:\n                    in_quotes = False\n                    current.append(char)\n                    i += 1\n                    continue\n            else:\n                in_quotes = True\n                current.append(char)\n                i += 1\n                continue\n        elif char == ',' and not in_quotes:\n            result.append(\"\".join(current))\n            current = []\n            i += 1\n            continue\n        current.append(char)\n        i += 1\n    result.append(\"\".join(current))\n    return result\n```",
+  "raw_sha256": "c906a6187050791e1ee055610166f92979485e590395c8c5364140c6d5abb155",
+  "input_tokens": 349,
+  "output_tokens": 214,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.851823982986389,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.2129559957465972,
+  "sampled": false,
+  "prompt_sha256": "846398bea7df1686d1c6aec2db4005afe191864c543915f21e7ad322bc8ec607"
+}

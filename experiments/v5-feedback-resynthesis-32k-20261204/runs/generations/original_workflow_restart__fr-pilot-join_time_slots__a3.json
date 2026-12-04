@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-join_time_slots",
+  "arm": "original_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted distinct integer time slots and nonnegative integer duration, return the earliest slot s such that all integer slots s through s+duration-1 are present. If duration is zero return first slot if any; if no qualifying slot return None.\n\nRequired interface:\ndef join_time_slots(slots, duration)\n\nPublic input -> expected output (exact types):\n1. join_time_slots(*([1, 3, 4, 5], 3)) -> 3\n2. join_time_slots(*([], 0)) -> None\n3. join_time_slots(*([9, 12], 0)) -> 9",
+  "seed": 2087652549,
+  "raw": "```python\ndef join_time_slots(slots, duration):\n    \"\"\"\n    Given sorted distinct integer time slots and nonnegative integer duration, \n    return the earliest slot s such that all integer slots s through s+duration-1 are present.\n    If no qualifying slot, return None.\n    \"\"\"\n    # Handle empty duration\n    if duration == 0:\n        return None if slots else 0\n\n    # Sort the slots (already sorted as per spec)\n    slots = sorted(slots)\n\n    # Find the smallest slot that is at least the first slot in the sorted list\n    # and has a gap of at least duration\n    if slots[-1] >= 0:\n        last_slot = slots[-1]\n        if last_slot >= duration:\n            return last_slot\n        # If the last slot is less than duration, check if any slot >= duration exists\n        # that is also >= the first slot\n        for i in range(len(slots) - 1, 0, -1):\n            if slots[i] >= duration:\n                return slots[i]\n        return None\n\n    # If the last slot is less than duration, find the first slot >= duration\n    # that is also >= the first slot\n    for i in range(len(slots) - 1, 0, -1):\n        if slots[i] >= duration:\n            return slots[i]\n    return None\n```",
+  "raw_sha256": "a2e4b0b67b024191a4da7817a3ee3e5a50d29341862323b7be6016d82fb87ff4",
+  "input_tokens": 201,
+  "output_tokens": 310,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.41964717398514,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.41964717398514,
+  "sampled": true,
+  "prompt_sha256": "9bb366d2f1762587127f44e41168b7996b72f6fa3da15ce62ab077baae53d99d"
+}

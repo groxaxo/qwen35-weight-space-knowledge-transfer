@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "original_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([3, 2, 3, 2, 1], 2); expected [2, 2, 2, 1]. Observed typed value [\"list\",5,[[\"int\",\"2\"],[\"int\",\"2\"],[\"int\",\"2\"],[\"int\",\"2\"],[\"list\",0,[]]]].\nCheck 3 failed: input ([7, 7], 2); expected [7]. Observed typed value [\"list\",2,[[\"int\",\"7\"],[\"list\",0,[]]]].\nPassed checks: 2",
+  "seed": 1630073680,
+  "raw": "def stable_mode_windows(xs, width):\n    \"\"\"\n    For each complete window of positive width in xs, return its most frequent integer.\n    Tie-breaking: smallest integer.\n    Returns [] if no complete window is found.\n    \"\"\"\n    if not xs or width <= 0:\n        return []\n\n    if len(xs) < width:\n        return []\n\n    # Count frequencies and track minimum for ties\n    freq = {}\n    min_val = float('inf')\n    \n    for x in xs:\n        freq[x] = freq.get(x, 0) + 1\n        if freq[x] < min_val:\n            min_val = freq[x]\n    \n    # Filter complete windows (window size >= width)\n    result = []\n    for x in xs:\n        if x in freq and freq[x] >= width:\n            # Find the one with minimum frequency (smallest integer on tie)\n            min_freq = min(freq[x] for x in xs if x in freq)\n            result.append(min_freq)\n    \n    return result",
+  "raw_sha256": "a21a76fc7ea8bdf9306fbb7a91c723299fb1e7b5f2c7e5e8975b3e1a29124a3a",
+  "input_tokens": 323,
+  "output_tokens": 232,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.335320745012723,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.335320745012723,
+  "sampled": true,
+  "prompt_sha256": "e9c0b4a22294a346a10f789b65b7a9c1acd207682b7c74264019927f7f9b6d10"
+}

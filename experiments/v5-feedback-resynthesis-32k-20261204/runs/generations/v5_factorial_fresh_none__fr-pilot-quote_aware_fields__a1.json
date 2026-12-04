@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-quote_aware_fields",
+  "arm": "v5_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nSplit text at commas outside double quotes. A pair of consecutive double quotes inside a quoted field represents one literal double quote. Quote delimiters are removed. Input is a valid CSV-like single record, no newlines; whitespace is preserved, empty fields retained.\n\nRequired interface:\ndef quote_aware_fields(text)\n\nPublic input -> expected output (exact types):\n1. quote_aware_fields(*('a,\"b,c\",d',)) -> ['a', 'b,c', 'd']\n2. quote_aware_fields(*('a,,',)) -> ['a', '', '']\n3. quote_aware_fields(*('\"x\"\"y\",z',)) -> ['x\"y', 'z']",
+  "seed": null,
+  "raw": "```python\ndef quote_aware_fields(text):\n    \"\"\"\n    Split text at commas outside double quotes.\n    A pair of consecutive double quotes inside a quoted field represents one literal double quote.\n    Quote delimiters are removed.\n    Input is a valid CSV-like single record, no newlines; whitespace is preserved, empty fields retained.\n    \"\"\"\n    result = []\n    i = 0\n    n = len(text)\n    \n    while i < n:\n        if text[i] == '\"':\n            # Found a quote, check if it's the start of a quoted field\n            j = i + 1\n            while j < n and text[j] != '\"':\n                j += 1\n            # Check if the next character is also a quote (closing quote)\n            if j < n and text[j] == '\"':\n                # Found a quoted field, skip delimiters\n                while j < n and text[j] != '\"':\n                    j += 1\n                # Skip delimiters\n                while j < n and text[j] == ',':\n                    j += 1\n                # Skip trailing comma\n                while j < n and text[j] == ',':\n                    j += 1\n                # Skip trailing quote\n                while j < n and text[j] == '\"':\n                    j += 1\n                # Now text[j] is the actual content\n                result.append(text[i:j])\n                i = j\n            else:\n                # Not a quoted field, just a quote\n                result.append(text[i])\n                i += 1\n        else:\n            # Not a quote, just a character\n            result.append(text[i])\n            i += 1\n    \n    return result\n```",
+  "raw_sha256": "ff091d663c12ad54ff5e94d1bf28fd506b5f6b4425c168a21ded16c9affc1376",
+  "input_tokens": 216,
+  "output_tokens": 376,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.437272089999169,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.3593180224997923,
+  "sampled": false,
+  "prompt_sha256": "26f2c9f73e3fe5d8a271d46dd475b6c6e8cab502d4f05790a1ef69ab267c21a6"
+}

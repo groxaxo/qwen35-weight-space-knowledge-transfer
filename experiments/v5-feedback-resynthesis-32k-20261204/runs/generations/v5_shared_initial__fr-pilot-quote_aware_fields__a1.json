@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-quote_aware_fields",
+  "arm": "v5_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nSplit text at commas outside double quotes. A pair of consecutive double quotes inside a quoted field represents one literal double quote. Quote delimiters are removed. Input is a valid CSV-like single record, no newlines; whitespace is preserved, empty fields retained.\n\nRequired interface:\ndef quote_aware_fields(text)\n\nPublic input -> expected output (exact types):\n1. quote_aware_fields(*('a,\"b,c\",d',)) -> ['a', 'b,c', 'd']\n2. quote_aware_fields(*('a,,',)) -> ['a', '', '']\n3. quote_aware_fields(*('\"x\"\"y\",z',)) -> ['x\"y', 'z']",
+  "seed": 1500429060,
+  "raw": "```python\ndef quote_aware_fields(text):\n    \"\"\"\n    Split text at commas outside double quotes.\n    A pair of consecutive double quotes inside a quoted field represents one literal double quote.\n    Quote delimiters are removed. Input is a valid CSV-like single record, no newlines.\n    Whitespace is preserved, empty fields retained.\n    \n    Args:\n        text (str): CSV-like input string\n        \n    Returns:\n        list: List of quoted fields separated by commas\n    \"\"\"\n    result = []\n    i = 0\n    n = len(text)\n    \n    while i < n:\n        # Check for comma immediately following the last character\n        if text[i] == ',' and i + 1 < n and text[i + 1] == ',':\n            # Skip the comma and the next character\n            i += 2\n            continue\n        \n        # Check for double quote\n        if text[i] == '\"':\n            # Check for consecutive quotes (a pair)\n            if i + 1 < n and text[i + 1] == '\"':\n                # This is a quoted field\n                # Remove the quote delimiters\n                field = text[i + 2:i + 4]\n                result.append(field)\n                i += 4\n            else:\n                # This is an unquoted field, continue\n                result.append(text[i])\n                i += 1\n        else:\n            # This is a regular field, check for comma\n            if text[i] == ',' and i + 1 < n and text[i + 1] == ',':\n                # Skip the comma and the next character\n                i += 2\n                continue\n            \n            # Regular field\n            result.append(text[i])\n            i += 1\n            \n    return result\n```",
+  "raw_sha256": "ec5cb38ebb948c4eca0e3ea599aa849e8becd00885ecfc1016f2df9d910d16ce",
+  "input_tokens": 216,
+  "output_tokens": 390,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.622058287990512,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 5.622058287990512,
+  "sampled": true,
+  "prompt_sha256": "26f2c9f73e3fe5d8a271d46dd475b6c6e8cab502d4f05790a1ef69ab267c21a6"
+}

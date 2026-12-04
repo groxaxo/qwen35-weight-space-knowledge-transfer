@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-coalesce_sensor_runs",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted unique integer timestamps and nonnegative integer gap, group consecutive timestamps whose difference is <= gap. Return inclusive (first,last) tuples in chronological order; empty input returns [].\n\nRequired interface:\ndef coalesce_sensor_runs(values, gap)\n\nPublic input -> expected output (exact types):\n1. coalesce_sensor_runs(*([], 2)) -> []\n2. coalesce_sensor_runs(*([1, 3, 5, 10], 2)) -> [(1, 5), (10, 10)]\n3. coalesce_sensor_runs(*([0, 1, 2], 0)) -> [(0, 0), (1, 1), (2, 2)]\n\nActual public execution feedback for the previous candidate:\nCheck 2 failed: input ([1, 3, 5, 10], 2); expected [(1, 5), (10, 10)]. Observed typed value [\"list\",2,[[\"tuple\",2,[[\"int\",\"5\"],[\"int\",\"5\"]]],[\"tuple\",2,[[\"int\",\"10\"],[\"int\",\"10\"]]]]].\nPassed checks: 1,3",
+  "seed": 1853089727,
+  "raw": "def coalesce_sensor_runs(values, gap):\n    \"\"\"\n    Given sorted unique integer timestamps and nonnegative integer gap,\n    group consecutive timestamps whose difference is <= gap.\n    Return inclusive (first,last) tuples in chronological order.\n    Empty input returns [].\n    \"\"\"\n    if not values:\n        return []\n    \n    # Sort the values to ensure chronological order\n    values.sort()\n    \n    # Initialize a list to store results\n    results = []\n    \n    # Handle edge case: single value\n    if len(values) == 1:\n        return [(values[0], values[0])]\n    \n    current_start = values[0]\n    current_end = values[0]\n    \n    for value in values[1:]:\n        # Check if the difference between current value and previous one is within the gap\n        if value - current_start <= gap:\n            # Update current range to include this value\n            current_end = value\n        else:\n            # Add the previous range to results if it's not empty\n            if current_end != current_start:\n                results.append((current_start, current_end))\n            current_start = value\n            current_end = value\n    \n    # Add the last range to results if it's not empty\n    if current_end != current_start:\n        results.append((current_start, current_end))\n    \n    return results",
+  "raw_sha256": "be8aeef53a8e34eb639235a68813b7827dbd650315181a10eb8044a0cb899594",
+  "input_tokens": 319,
+  "output_tokens": 296,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.2436746539897285,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.2436746539897285,
+  "sampled": true,
+  "prompt_sha256": "a5ff074dc37db84e7951d478cdd7d58516ed84d0c23c5a939d0ca7da435fb276"
+}

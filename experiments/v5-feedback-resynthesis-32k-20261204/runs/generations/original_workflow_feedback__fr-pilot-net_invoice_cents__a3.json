@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-net_invoice_cents",
+  "arm": "original_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach line is (quantity, unit_price_cents), both nonnegative ints. Sum gross cents, then subtract one discount rounded half up to the nearest cent. discount_bp is 0..10000 basis points. Return integer net cents; empty list returns zero.\n\nRequired interface:\ndef net_invoice_cents(lines, discount_bp)\n\nPublic input -> expected output (exact types):\n1. net_invoice_cents(*([(1, 5)], 1000)) -> 4\n2. net_invoice_cents(*([(2, 100), (1, 75)], 2000)) -> 220\n3. net_invoice_cents(*([], 500)) -> 0\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(1, 5)], 1000); expected 4. Observed typed value [\"float\",\"4.5\"].\nCheck 2 failed: input ([(2, 100), (1, 75)], 2000); expected 220. Observed typed value [\"float\",\"220.0\"].\nPassed checks: 3\nEarlier failure categories: test_failure",
+  "seed": 2679345907,
+  "raw": "def net_invoice_cents(lines, discount_bp):\n    \"\"\"\n    Calculate the net cents of an invoice given a list of items and a discount rate in basis points.\n    \n    Args:\n        lines: List of tuples (quantity, unit_price_cents)\n        discount_bp: Discount rate in basis points (0 to 10000)\n    \n    Returns:\n        Integer net cents (0 if empty list or invalid discount)\n    \"\"\"\n    if not lines or not isinstance(lines, list):\n        return 0\n    \n    total_gross = 0\n    valid_discount = False\n    \n    for item in lines:\n        if not isinstance(item, tuple):\n            return 0\n        quantity = item[0]\n        unit_price = item[1]\n        \n        if not isinstance(quantity, int) or not isinstance(unit_price, int):\n            return 0\n        if quantity < 0 or unit_price < 0:\n            return 0\n        if quantity <= 0:\n            return 0\n        if unit_price <= 0:\n            return 0\n        \n        total_gross += quantity * unit_price\n    \n    if not valid_discount:\n        return 0\n    \n    bp = discount_bp\n    # Convert basis points to decimal rate (0.0001 to 0.1000)\n    if bp < 0:\n        return 0\n    if bp > 10000:\n        return 0\n    \n    discount_rate = bp / 10000.0\n    \n    # Calculate net cents: total gross - discount (rounded half up)\n    discount_cents = round(total_gross * discount_rate)\n    net_cents = total_gross - discount_cents\n    \n    return net_cents",
+  "raw_sha256": "096f8015f1f6e78a40de0d754e4a761cddfbbb3217d5c9bae810e4c280c63fa6",
+  "input_tokens": 331,
+  "output_tokens": 385,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.486861107987352,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 5.486861107987352,
+  "sampled": true,
+  "prompt_sha256": "753196b1fa8ecc84a52a840f9181438e090ba567b78c45435ed3aef0a7b66307"
+}

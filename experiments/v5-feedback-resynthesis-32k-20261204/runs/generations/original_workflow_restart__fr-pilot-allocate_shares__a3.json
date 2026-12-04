@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-allocate_shares",
+  "arm": "original_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]",
+  "seed": 2804562121,
+  "raw": "```python\ndef allocate_shares(total, weights):\n    if not weights:\n        return []\n    if total < 0:\n        raise ValueError(\"total must be nonnegative\")\n    if weights[0] < 0:\n        raise ValueError(\"weights must be positive integers\")\n    \n    if total == 0:\n        return [0] * len(weights)\n    \n    # Calculate total weight\n    total_weight = sum(weights)\n    \n    # Calculate proportional shares for each weight\n    shares = []\n    for w in weights:\n        share = total_weight // w\n        remainder = total % w\n        shares.append(share)\n        if remainder > 0:\n            shares[-1] += remainder\n    \n    # Distribute leftover units by descending fractional remainder, ties by smaller original index\n    for i in range(len(shares) - 1, -1, -1):\n        remainder = shares[i]\n        if remainder > 0:\n            shares[i] = remainder\n    \n    return shares\n```",
+  "raw_sha256": "d50ecba70b284010ebacb08a535cc0e31b4aa03ec66814531025f215d58ca972",
+  "input_tokens": 212,
+  "output_tokens": 224,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.203843337978469,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.203843337978469,
+  "sampled": true,
+  "prompt_sha256": "1b8a67d1523c546bd453a25ae843a253f1b971f2fd71c512a52a6998c3bdefed"
+}

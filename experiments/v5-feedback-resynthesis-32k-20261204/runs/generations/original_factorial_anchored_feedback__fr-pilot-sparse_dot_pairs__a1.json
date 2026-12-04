@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-sparse_dot_pairs",
+  "arm": "original_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach list contains (index, integer_value) pairs, in arbitrary order; repeated indices represent additive contributions. Compute the dot product after summing repeated indices on each side. Return an integer.\n\nRequired interface:\ndef sparse_dot_pairs(a, b)\n\nPublic input -> expected output (exact types):\n1. sparse_dot_pairs(*([(1, 2), (1, 3)], [(1, 4)])) -> 20\n2. sparse_dot_pairs(*([], [(1, 1)])) -> 0\n3. sparse_dot_pairs(*([(1, 3)], [(2, 4)])) -> 0\n\nFaulty proposed implementation:\ndef sparse_dot_pairs(a, b):\n    x=dict(a);y=dict(b)\n    return sum(v*y.get(i,0) for i,v in x.items())\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(1, 2), (1, 3)], [(1, 4)]); expected 20. Observed typed value [\"int\",\"12\"].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def sparse_dot_pairs(a, b):\n    x = {}\n    y = {}\n    for k, v in a.items():\n        x[k] = v\n    for k, v in b.items():\n        y[k] = v\n    return sum(v.get(i, 0) for i, v in x.items())",
+  "raw_sha256": "d6a1b6d6845f8c7d1bed402a8216929820ddded642da6e3510c672b400d12355",
+  "input_tokens": 305,
+  "output_tokens": 74,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.3752140470023733,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.3438035117505933,
+  "sampled": false,
+  "prompt_sha256": "93fafc6bae5e0df0737a37eff103b7d500ab2233fab648485d22fadb872767cc"
+}

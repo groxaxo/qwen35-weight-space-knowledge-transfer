@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-schedule_retry_slots",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (0, [2, 1], [2, 3]); expected [4, 5]. Observed typed value [\"list\",2,[[\"int\",\"3\"],[\"int\",\"4\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef schedule_retry_slots(start, delays, blocked):\n    scheduled = []\n    current = start\n    for delay in delays:\n        while True:\n            if current not in blocked:\n                scheduled.append(current)\n                break\n            current += 1\n        current += delay\n    return scheduled\n```",
+  "raw_sha256": "92e1ba399995246d5d95a98cb3b2fa107ff61095601e8a06ae737f4bd65b98c3",
+  "input_tokens": 289,
+  "output_tokens": 72,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.6381780999945477,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.9095445249986369,
+  "sampled": false,
+  "prompt_sha256": "c40be1c8417e8f2f3bfceec9f15579e8e617617c46c43f221bc7abacbdfae8de"
+}

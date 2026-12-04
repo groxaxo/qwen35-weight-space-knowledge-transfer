@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-quote_aware_fields",
+  "arm": "original_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nSplit text at commas outside double quotes. A pair of consecutive double quotes inside a quoted field represents one literal double quote. Quote delimiters are removed. Input is a valid CSV-like single record, no newlines; whitespace is preserved, empty fields retained.\n\nRequired interface:\ndef quote_aware_fields(text)\n\nPublic input -> expected output (exact types):\n1. quote_aware_fields(*('a,\"b,c\",d',)) -> ['a', 'b,c', 'd']\n2. quote_aware_fields(*('a,,',)) -> ['a', '', '']\n3. quote_aware_fields(*('\"x\"\"y\",z',)) -> ['x\"y', 'z']\n\nFaulty proposed implementation:\ndef quote_aware_fields(text):\n    return [p.strip('\"') for p in text.split(',')]\n",
+  "seed": null,
+  "raw": "def quote_aware_fields(text):\n    result = []\n    i = 0\n    n = len(text)\n    while i < n:\n        if text[i] == '\"':\n            # Check for escaped quote\n            if i + 1 < n and text[i + 1] == '\"':\n                i += 2\n            else:\n                # Found unescaped quote, add content, skip delimiter\n                result.append(text[i + 1])\n                i += 2\n        else:\n            # Check for comma\n            if text[i] == ',':\n                # Check for escaped comma\n                if i + 1 < n and text[i + 1] == ',':\n                    i += 2\n                else:\n                    # Found unescaped comma, add content, skip delimiter\n                    result.append(text[i + 1])\n                    i += 2\n            else:\n                # Found non-quote, non-comma character\n                result.append(text[i])\n                i += 1\n    return result",
+  "raw_sha256": "88a999549b1c75289a6bf2876e67d3dadedc2d0a26885c16317f7970dc933447",
+  "input_tokens": 245,
+  "output_tokens": 225,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.307001780020073,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.8267504450050183,
+  "sampled": false,
+  "prompt_sha256": "4452fcce5c9740bb236698723a9f54edb6c16ae26743d586e993f2151d704213"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "v5_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([2, 2, 1, 3], 2); expected [0, 1, 3]. Observed typed value [\"list\",3,[[\"int\",\"1\"],[\"int\",\"1\"],[\"int\",\"3\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    For each complete contiguous window of positive width in list xs, return the absolute index of its maximum.\n    Ties choose the earliest index within the window.\n    Return [] if width exceeds list length.\n    xs contains integers.\n    \"\"\"\n    if width > len(xs):\n        return []\n    \n    result = []\n    for i in range(len(xs) - width + 1):\n        window = xs[i:i + width]\n        if all(isinstance(x, int) and x > 0 for x in window):\n            max_idx = max(range(i, i + width), key=lambda j: (j if j < i else j + width))\n            result.append(max_idx)\n    \n    return result",
+  "raw_sha256": "4c871b2a7b6d7f8193d7d51109292a67d08cfbd093b4309a4f8f4a85131b21ca",
+  "input_tokens": 270,
+  "output_tokens": 169,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.955225625017192,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.988806406254298,
+  "sampled": false,
+  "prompt_sha256": "9880d81e541a273e696fc63b4c1eb95c2e93b690522fca76360388b46ac93c93"
+}

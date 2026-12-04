@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-parse_run_lengths",
+  "arm": "v5_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach run is (character, positive integer count). Combine adjacent runs with the same character, retaining order; return a list of (character,total_count) tuples. Nonadjacent equal characters remain separate. Empty input returns [].\n\nRequired interface:\ndef parse_run_lengths(runs)\n\nPublic input -> expected output (exact types):\n1. parse_run_lengths(*([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)) -> [('a', 3), ('b', 3), ('a', 1)]\n2. parse_run_lengths(*([],)) -> []\n3. parse_run_lengths(*([('x', 5)],)) -> [('x', 5)]\n\nFaulty proposed implementation:\ndef parse_run_lengths(runs):\n    d={}\n    for c,n in runs:d[c]=d.get(c,0)+n\n    return list(d.items())\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('a', 1), ('a', 2), ('b', 3), ('a', 1)],); expected [('a', 3), ('b', 3), ('a', 1)]. Observed typed value [\"list\",2,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"4\"]]],[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"3\"]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def parse_run_lengths(runs):\n    d = {}\n    for c, n in runs:\n        d[c] = d.get(c, 0) + n\n    return list(d.items())",
+  "raw_sha256": "c5f422f7b399d1e815bbbce98f1064ebd803d56a6abbb5240085b8ef3ae8ef39",
+  "input_tokens": 377,
+  "output_tokens": 46,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.5358654820010997,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.6339663705002749,
+  "sampled": false,
+  "prompt_sha256": "3804f17c80afb56f052a6626d9ece62de38ffbca853ecc3a9ec85fc1db1c101e"
+}

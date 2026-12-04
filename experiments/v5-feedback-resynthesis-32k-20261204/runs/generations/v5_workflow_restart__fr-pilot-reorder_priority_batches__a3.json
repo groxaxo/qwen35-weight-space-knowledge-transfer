@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-reorder_priority_batches",
+  "arm": "v5_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nItems are (priority,label) tuples. Sort by increasing integer priority, preserving original order among equal priorities. Then partition into consecutive lists of at most batch items (positive integer). Return a list of lists of original tuples.\n\nRequired interface:\ndef reorder_priority_batches(items, batch)\n\nPublic input -> expected output (exact types):\n1. reorder_priority_batches(*([(2, 'z'), (1, 'x'), (2, 'a')], 2)) -> [[(1, 'x'), (2, 'z')], [(2, 'a')]]\n2. reorder_priority_batches(*([], 2)) -> []\n3. reorder_priority_batches(*([(1, 'k')], 4)) -> [[(1, 'k')]]",
+  "seed": 1583950069,
+  "raw": "```python\ndef reorder_priority_batches(items, batch):\n    if not items or not isinstance(items, list) or len(items) == 0:\n        return []\n    \n    # Convert items to list of tuples (priority, label)\n    # Ensure all items are in the same order (original order)\n    items = [(item[0], item[1]) for item in items]\n    \n    # Sort by increasing integer priority, preserving original order among equal priorities\n    items.sort(key=lambda x: (x[0], x[1]))\n    \n    # Partition into consecutive lists of at most batch items\n    result = []\n    current_batch = []\n    for item in items:\n        if len(current_batch) + 1 <= batch:\n            current_batch.append(item)\n        else:\n            result.append(current_batch)\n            current_batch = [item]\n    \n    # Add the last batch if it's not empty\n    if current_batch:\n        result.append(current_batch)\n    \n    return result\n```",
+  "raw_sha256": "3d266261f5a032502bbce062c9c0ae3580b56ca72340711d489052a378bab95b",
+  "input_tokens": 227,
+  "output_tokens": 222,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.121895280026365,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.121895280026365,
+  "sampled": true,
+  "prompt_sha256": "5361a43364f3873ea73b3bafde299db20de58374aa373474d142368c918d29b2"
+}

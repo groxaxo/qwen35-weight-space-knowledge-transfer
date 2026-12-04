@@ -1,0 +1,62 @@
+{
+  "version": "feedback-resynthesis-pilot-20261204",
+  "scope": "20 hand-authored development families; no new weights, no independent confirmation or SWE-Pro claim",
+  "seed": 20261204,
+  "generation_budget": 512,
+  "max_answer_tokens": 512,
+  "batch_size": 4,
+  "docker_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+  "baseline_v5_sha256": "d02160a06a59be3203295ccee6225c5b7ed29d8f3808343ab913f0e8dc0f3960",
+  "data_sha256": {
+    "public_contracts": "3a2970eba5540e9a55e65ddb6923d6482292cfcb0245e184d153c754012b2515",
+    "withheld_grading": "03e2b60a620f998dc525e9d806473044a2a48bac667f9af55d223566cbc063d0",
+    "reference_candidates": "b9006a2c501d6a97af7114cbe280bc34d213798299e1db427ae88187fa160b7a"
+  },
+  "source_hashes": {
+    "contracts.json": "ad0ae19e4e3e50a8839e48782f9ad14e9343a834a10e60ddc7c183a2adc139f5",
+    "PLAN_PROTOCOL.json": "79c826a7b23dbfc3ab6afc17ba8f860a760c054afda01889540d2a8a22d4ec65",
+    "controller.py": "eaab64ffd8f4ada6595945bfa72dace8fdc4f01dd95a425c5226e67bb55b2764",
+    "sandbox.py": "7ba9e214b2400a883ce98f69d23d78578e922771aaca6ea8e29e6047fa8373b9",
+    "pilot_common.py": "b95de3b91f84bffd796bd19362ea1874090e765efcbd1e8b92ea6c7d504a38a7",
+    "build_contracts.py": "9bdba6a6de088c96eb1576236ab56b005ce359febac3da0d8209c4e51ae8a674",
+    "prepare.py": "0636f15eb2822981f8bee605fcd62f6072b7fbca020a798de4ae15a8dd179c39"
+  },
+  "factorial": {
+    "checkpoints": [
+      "original",
+      "v5"
+    ],
+    "candidate_present": [
+      false,
+      true
+    ],
+    "feedback_present": [
+      false,
+      true
+    ],
+    "decoding": "greedy batch4, 512 new tokens, same external faulty code/receipt"
+  },
+  "workflow": {
+    "checkpoints": [
+      "original",
+      "v5"
+    ],
+    "feedback": [
+      false,
+      true
+    ],
+    "max_candidates": 3,
+    "max_new_tokens": 512,
+    "total_generation_cap": 1536,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "rng": "per-task per-attempt singleton, common seeds",
+    "selection": "public pass/count/resource/validity/earliest; withheld after all selections frozen",
+    "input_cap": 4096,
+    "feedback_cap": 768
+  },
+  "teacher_reference": "one matched deterministic fresh-feedback arm, diagnostic reference only",
+  "reserved_original_V11_sealed": "not read",
+  "confirmatory_claim": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-coalesce_sensor_runs",
+  "arm": "original_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted unique integer timestamps and nonnegative integer gap, group consecutive timestamps whose difference is <= gap. Return inclusive (first,last) tuples in chronological order; empty input returns [].\n\nRequired interface:\ndef coalesce_sensor_runs(values, gap)\n\nPublic input -> expected output (exact types):\n1. coalesce_sensor_runs(*([], 2)) -> []\n2. coalesce_sensor_runs(*([1, 3, 5, 10], 2)) -> [(1, 5), (10, 10)]\n3. coalesce_sensor_runs(*([0, 1, 2], 0)) -> [(0, 0), (1, 1), (2, 2)]\n\nFaulty proposed implementation:\ndef coalesce_sensor_runs(values, gap):\n    out=[]\n    for x in values:\n        if out and x-out[-1][0]<=gap:out[-1]=(out[-1][0],x)\n        else:out.append((x,x))\n    return out\n\n\nActual public execution feedback for the previous candidate:\nCheck 2 failed: input ([1, 3, 5, 10], 2); expected [(1, 5), (10, 10)]. Observed typed value [\"list\",3,[[\"tuple\",2,[[\"int\",\"1\"],[\"int\",\"3\"]]],[\"tuple\",2,[[\"int\",\"5\"],[\"int\",\"5\"]]],[\"tuple\",2,[[\"int\",\"10\"],[\"int\",\"10\"]]]]].\nPassed checks: 1,3",
+  "seed": null,
+  "raw": "def coalesce_sensor_runs(values, gap):\n    if not values:\n        return []\n    \n    out = []\n    for x in values:\n        if out and x - out[-1][0] <= gap:\n            out[-1] = (out[-1][0], x)\n        else:\n            out.append((x, x))\n    return out",
+  "raw_sha256": "a0e0ca70a39967c93879769557b291c4d41c72f1c868cdd6575dbca8661f4a7b",
+  "input_tokens": 401,
+  "output_tokens": 84,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.4053251990117133,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.3513312997529283,
+  "sampled": false,
+  "prompt_sha256": "fa498ae760e2917efcbf274e701acd05af9ea87670d6dacd9702e7277be417fd"
+}

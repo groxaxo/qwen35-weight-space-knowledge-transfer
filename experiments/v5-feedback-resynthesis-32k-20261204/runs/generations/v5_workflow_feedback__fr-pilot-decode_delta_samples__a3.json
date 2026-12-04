@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-decode_delta_samples",
+  "arm": "v5_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nDecode a sequence of signed integer deltas. Starting from base, add each delta then clamp to [-limit,limit] before applying the next delta. Return the list of decoded values excluding base. limit is a nonnegative integer; base is within bounds.\n\nRequired interface:\ndef decode_delta_samples(base, changes, limit)\n\nPublic input -> expected output (exact types):\n1. decode_delta_samples(*(4, [4, -1, -10, 1], 5)) -> [5, 4, -5, -4]\n2. decode_delta_samples(*(0, [], 2)) -> []\n3. decode_delta_samples(*(0, [1, -1], 0)) -> [0, 0]\n\nActual public execution feedback for the previous candidate:\nCheck 2 failed: input (0, [], 2); expected []. Observed typed value [\"list\",1,[[\"int\",\"0\"]]].\nPassed checks: 1,3\nEarlier failure categories: test_failure",
+  "seed": 2392289760,
+  "raw": "```python\ndef decode_delta_samples(base, changes, limit):\n    \"\"\"\n    Decode a sequence of signed integer deltas from a base value, clamping each\n    intermediate value within the range [-limit, limit] before proceeding.\n    \n    Args:\n        base (int): Starting integer value.\n        changes (list of int): List of signed delta values.\n        limit (int): Maximum absolute value for intermediate values.\n    \n    Returns:\n        list of int: List of decoded values excluding the base.\n    \"\"\"\n    decoded = []\n    for delta in changes:\n        # Clamp delta to the range [-limit, limit]\n        delta = max(-limit, min(limit, delta))\n        # Apply the delta to the current base\n        current = base + delta\n        decoded.append(current)\n        # Update base for the next step\n        base = current\n    return decoded\n```",
+  "raw_sha256": "039ddaf38f58dc0d76299b7482a49f1d7e62090e67477be49f703a65182989be",
+  "input_tokens": 279,
+  "output_tokens": 196,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.7987156260060146,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.7987156260060146,
+  "sampled": true,
+  "prompt_sha256": "9c510076abd5b96bc2f38d47b81265a519c7d52a222214fdfc4f92d36fa358ba"
+}

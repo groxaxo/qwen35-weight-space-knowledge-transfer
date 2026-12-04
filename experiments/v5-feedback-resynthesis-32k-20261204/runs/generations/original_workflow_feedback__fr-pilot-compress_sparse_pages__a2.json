@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-compress_sparse_pages",
+  "arm": "original_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([0, 3, 4, 7, 9], 4); expected [(0, [0, 3]), (1, [0, 3]), (2, [1])]. AttributeError.\nCheck 3 failed: input ([0], 1); expected [(0, [0])]. AttributeError.\nPassed checks: 2",
+  "seed": 767579749,
+  "raw": "```python\ndef compress_sparse_pages(pages, size):\n    \"\"\"\n    Map sorted distinct nonnegative integer page IDs into groups by integer block index page//size.\n    Returns tuples (block_index, sorted list of offsets page%size) in increasing block order.\n    \n    Input:\n      pages: list of page IDs (nonnegative integers)\n      size: integer block size\n    \n    Output:\n      List of tuples (block_index, offsets), where offsets are sorted within each block.\n    \"\"\"\n    if not pages:\n        return []\n\n    # Sort pages to ensure consistent processing order\n    pages = sorted(pages)\n\n    # Initialize result list with one entry per page (block_index=0)\n    result = []\n    current_block_index = 0\n\n    for page in pages:\n        block_index = page // size\n        # Filter pages in this block and collect their offsets\n        offsets = [page % size for page in pages if page % size == page]\n        result.append((block_index, offsets))\n\n    return result\n```",
+  "raw_sha256": "6219c4f0d559e8d30d332f86edf85eab01e6e17d2d4b59ebf0aecbc4819d546d",
+  "input_tokens": 308,
+  "output_tokens": 228,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.2501728210190777,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.2501728210190777,
+  "sampled": true,
+  "prompt_sha256": "1c900d68553062de7d719e2c489ec1a7d66494aacc63d4a19ab24f9d92b842a2"
+}

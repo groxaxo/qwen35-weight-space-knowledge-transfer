@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-unbilled_intervals",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn the total length of the union of a list of integer half-open intervals [start,end). Input may be unsorted or contain overlapping, adjacent, empty or nested intervals, with start<=end. Return an integer.\n\nRequired interface:\ndef unbilled_intervals(intervals)\n\nPublic input -> expected output (exact types):\n1. unbilled_intervals(*([(1, 5), (3, 8)],)) -> 7\n2. unbilled_intervals(*([],)) -> 0\n3. unbilled_intervals(*([(5, 5), (1, 3), (3, 4)],)) -> 3\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(1, 5), (3, 8)],); expected 7. Observed typed value [\"int\",\"9\"].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef unbilled_intervals(intervals):\n    if not intervals:\n        return 0\n    intervals = sorted(intervals, key=lambda x: (x[0], x[1]))\n    merged = [intervals[0]]\n    for start, end in intervals[1:]:\n        if start <= merged[-1][1]:\n            merged[-1] = (merged[-1][0], max(merged[-1][1], end))\n        else:\n            merged.append((start, end))\n    return sum(end - start for start, end in merged)\n```",
+  "raw_sha256": "e3edafc45689c0a40afa282c071bbc897fe1a1b686dca47c0f1d411076d873f7",
+  "input_tokens": 252,
+  "output_tokens": 131,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.851823982986389,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.2129559957465972,
+  "sampled": false,
+  "prompt_sha256": "7a21bb5c4e231dda4410fa8803cb59b2f796c6bdf8ac733330447de54296cb83"
+}

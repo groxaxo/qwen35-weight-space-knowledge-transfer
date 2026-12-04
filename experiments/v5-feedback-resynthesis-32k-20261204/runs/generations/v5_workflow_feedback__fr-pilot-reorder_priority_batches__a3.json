@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-reorder_priority_batches",
+  "arm": "v5_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nItems are (priority,label) tuples. Sort by increasing integer priority, preserving original order among equal priorities. Then partition into consecutive lists of at most batch items (positive integer). Return a list of lists of original tuples.\n\nRequired interface:\ndef reorder_priority_batches(items, batch)\n\nPublic input -> expected output (exact types):\n1. reorder_priority_batches(*([(2, 'z'), (1, 'x'), (2, 'a')], 2)) -> [[(1, 'x'), (2, 'z')], [(2, 'a')]]\n2. reorder_priority_batches(*([], 2)) -> []\n3. reorder_priority_batches(*([(1, 'k')], 4)) -> [[(1, 'k')]]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(2, 'z'), (1, 'x'), (2, 'a')], 2); expected [[(1, 'x'), (2, 'z')], [(2, 'a')]]. IndexError.\nCheck 2 failed: input ([], 2); expected []. Observed typed value [\"list\",1,[[\"list\",0,[]]]].\nCheck 3 failed: input ([(1, 'k')], 4); expected [[(1, 'k')]]. IndexError.\nPassed checks: \nEarlier failure categories: test_failure",
+  "seed": 1583950069,
+  "raw": "```python\ndef reorder_priority_batches(items, batch):\n    if not items:\n        return []\n    \n    # Convert to list of tuples for processing\n    items_list = list(items)\n    \n    # Sort by priority (integer), then by original index for stability\n    items_list.sort(key=lambda x: (x[0], x[1]))\n    \n    # Partition into batches of size 'batch'\n    result = []\n    current_batch = []\n    for item in items_list:\n        if len(current_batch) < batch:\n            current_batch.append(item)\n        else:\n            result.append(current_batch)\n            current_batch = [item]\n    \n    # Add the last batch if it's not empty\n    if current_batch:\n        result.append(current_batch)\n    \n    return result\n```",
+  "raw_sha256": "5061df160cda7f9a6e984332af93aacbd1a598c3f15ea09c94ddc591cbcd794f",
+  "input_tokens": 362,
+  "output_tokens": 177,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.5316551459836774,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.5316551459836774,
+  "sampled": true,
+  "prompt_sha256": "89b6eb82e24f3b835f6bf43d68213dc0dc95541066dca0d2bb219880923c4e94"
+}

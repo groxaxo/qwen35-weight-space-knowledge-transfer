@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-circular_distance_sum",
+  "arm": "original_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven a list of integer positions on a circle with positive integer circumference (positions in 0..circumference-1), sum the shorter circular distances between consecutive listed positions. Do not close the path. Empty and singleton lists return zero.\n\nRequired interface:\ndef circular_distance_sum(points, circumference)\n\nPublic input -> expected output (exact types):\n1. circular_distance_sum(*([0, 9, 1], 10)) -> 3\n2. circular_distance_sum(*([], 7)) -> 0\n3. circular_distance_sum(*([4], 8)) -> 0",
+  "seed": 155414827,
+  "raw": "```python\ndef circular_distance_sum(points, circumference):\n    \"\"\"\n    Calculate the sum of shorter circular distances between consecutive listed positions \n    on a circle. Do not close the path.\n    \n    Parameters:\n    points (list): List of integer positions on a circle\n    circumference (int): Positive integer circumference\n    \n    Returns:\n    int: Sum of shorter circular distances between consecutive listed positions\n    \"\"\"\n    # Handle edge cases\n    if not points:\n        return 0\n    \n    # Sort the points\n    points.sort()\n    \n    # Calculate the sum of shorter circular distances between consecutive pairs\n    # Distance between i and j (where i < j) is (j - i) mod circumference\n    # Since we want the shorter distance, we use min(abs(j - i), circumference - abs(j - i))\n    total_distance = 0\n    for i in range(len(points)):\n        for j in range(i + 1, len(points)):\n            dist = (points[j] - points[i]) % circumference\n            if dist < circumference - dist:\n                total_distance += dist\n    \n    return total_distance\n```",
+  "raw_sha256": "b1fa4589bd52b28b7484d2d18d157adae23c9187ea71e47d22c4a2281b1a82c6",
+  "input_tokens": 194,
+  "output_tokens": 244,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.4767938209988642,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.4767938209988642,
+  "sampled": true,
+  "prompt_sha256": "5294a7823683b699e716eac9b13dab871089c8541682bcd5e8b67d0a316f19fa"
+}

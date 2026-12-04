@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-pairwise_overlap_flags",
+  "arm": "original_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven two equal-length lists of integer half-open intervals (start,end), return one boolean per index indicating whether the two intervals at that index have a nonempty intersection. Empty intervals never overlap.\n\nRequired interface:\ndef pairwise_overlap_flags(a,b)\n\nPublic input -> expected output (exact types):\n1. pairwise_overlap_flags(*([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])) -> [False, False, True]\n2. pairwise_overlap_flags(*([], [])) -> []\n3. pairwise_overlap_flags(*([(0, 2)], [(1, 3)])) -> [True]",
+  "seed": 523889857,
+  "raw": "```python\ndef pairwise_overlap_flags(a, b):\n    \"\"\"\n    Given two equal-length lists of integer half-open intervals [start, end],\n    return a boolean list where each element indicates whether the two intervals\n    at that index have a nonempty intersection.\n\n    Input:\n    * a: list of length n (start, end)\n    * b: list of length n (start, end)\n    \"\"\"\n    n = len(a)\n    if n == 0:\n        return []\n    \n    # Ensure both lists have the same length\n    if len(a) != len(b):\n        raise ValueError(\"Both lists must have equal length.\")\n    \n    # Create a list to store results\n    result = [False] * n\n    \n    # Iterate through the first list\n    for i in range(n):\n        start_a, end_a = a[i]\n        \n        # Find the first element in the second list that is >= start_a\n        # Since both lists are half-open, we check for >= start_a\n        # If the start is included, the interval [start, end] overlaps with [start, end]\n        # because the second interval also starts at start.\n        \n        # We need to find the smallest index j such that a[j].start >= start_a\n        # However, the problem implies equal length, so we can just compare\n        # the start values directly.\n        \n        # If start_a is within [start_b, end_b], they overlap.\n        # Since the lists are equal length and the first list starts at a[i],\n        # we just check if a[i].start >= start_b (where start_b is b[i].start).\n        # Actually, since they are equal length and the first list starts at a[i],\n        # the first element of b is b[i].start. If a[i].start >= b[i].start,\n        # then the intervals overlap.\n        \n        if a[i].start >= b[i].start:\n            result[i] = True\n        else:\n            result[i] = False\n    \n    return result\n```",
+  "raw_sha256": "5677804ed9704049f67ac32d5009accd65d72a09181d842da5aba4bc1c3e06ce",
+  "input_tokens": 218,
+  "output_tokens": 456,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 6.565497498988407,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 6.565497498988407,
+  "sampled": true,
+  "prompt_sha256": "600313189de452eec2660315cf70d66cc72c9460658799876fcf7319549d4c07"
+}

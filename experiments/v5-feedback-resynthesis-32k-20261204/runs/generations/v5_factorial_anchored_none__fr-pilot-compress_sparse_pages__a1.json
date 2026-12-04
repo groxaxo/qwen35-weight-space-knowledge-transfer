@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-compress_sparse_pages",
+  "arm": "v5_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]\n\nFaulty proposed implementation:\ndef compress_sparse_pages(pages, size):\n    d={}\n    for p in pages:d.setdefault(p//size,[]).append(p)\n    return list(d.items())\n",
+  "seed": null,
+  "raw": "def compress_sparse_pages(pages, size):\n    d = {}\n    for p in pages:\n        d.setdefault(p // size, []).append(p)\n    return [(p // size, sorted(p)) for p, offsets in d.items()]",
+  "raw_sha256": "310f8097308c93ea24b523a0ba7c3b20535cd72f7bdab6bb851305e0e7d48dcc",
+  "input_tokens": 259,
+  "output_tokens": 54,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 0.8163648239860777,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.20409120599651942,
+  "sampled": false,
+  "prompt_sha256": "a5867f7e5099c741e8948350e587c33cc146cc0f8e778986ece496fd940b9c69"
+}

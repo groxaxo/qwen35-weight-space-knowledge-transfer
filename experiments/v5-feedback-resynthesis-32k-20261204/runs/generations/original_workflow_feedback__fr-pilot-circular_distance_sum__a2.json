@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-circular_distance_sum",
+  "arm": "original_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven a list of integer positions on a circle with positive integer circumference (positions in 0..circumference-1), sum the shorter circular distances between consecutive listed positions. Do not close the path. Empty and singleton lists return zero.\n\nRequired interface:\ndef circular_distance_sum(points, circumference)\n\nPublic input -> expected output (exact types):\n1. circular_distance_sum(*([0, 9, 1], 10)) -> 3\n2. circular_distance_sum(*([], 7)) -> 0\n3. circular_distance_sum(*([4], 8)) -> 0\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([0, 9, 1], 10); expected 3. Observed typed value [\"int\",\"1\"].\nPassed checks: 2,3",
+  "seed": 3360608659,
+  "raw": "def circular_distance_sum(points, circumference):\n    \"\"\"\n    Calculate the sum of shorter circular distances between consecutive listed positions.\n    The \"shorter circular distance\" is the minimum of the clockwise and counter-clockwise steps.\n    Empty and singleton lists return 0.\n    \"\"\"\n    if not points:\n        return 0\n\n    # Convert to integers for consistent handling\n    points = [int(x) for x in points]\n    circumference = int(circumference)\n\n    if len(points) < 2:\n        return 0\n\n    # Calculate the total distance traversed by the circle\n    total_distance = sum(abs(p - (points[i] + i) % circumference) for i in range(len(points)))\n    total_distance = abs(total_distance)  # Ensure positive\n\n    # Iterate through the list, computing distance between consecutive points\n    total_dist = 0\n    for i in range(len(points) - 1):\n        dist = abs(points[i + 1] - points[i])\n        if dist > circumference:\n            dist = circumference - dist\n        total_dist += dist\n\n    return total_dist",
+  "raw_sha256": "45dd8abb4aa0a9bdb55484091a0d6b12894c85c9e201088844b7c14718a24636",
+  "input_tokens": 245,
+  "output_tokens": 244,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.4461210269946605,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.4461210269946605,
+  "sampled": true,
+  "prompt_sha256": "9f1d2f2c2edfb29b0f129248a3ff78369fe338880c3da4b6ab37fd06c3b034ed"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-net_invoice_cents",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach line is (quantity, unit_price_cents), both nonnegative ints. Sum gross cents, then subtract one discount rounded half up to the nearest cent. discount_bp is 0..10000 basis points. Return integer net cents; empty list returns zero.\n\nRequired interface:\ndef net_invoice_cents(lines, discount_bp)\n\nPublic input -> expected output (exact types):\n1. net_invoice_cents(*([(1, 5)], 1000)) -> 4\n2. net_invoice_cents(*([(2, 100), (1, 75)], 2000)) -> 220\n3. net_invoice_cents(*([], 500)) -> 0\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(1, 5)], 1000); expected 4. Observed typed value [\"int\",\"-4995\"].\nCheck 2 failed: input ([(2, 100), (1, 75)], 2000); expected 220. Observed typed value [\"int\",\"-549725\"].\nPassed checks: 3",
+  "seed": 3659360636,
+  "raw": "```python\ndef net_invoice_cents(lines, discount_bp):\n    if not lines:\n        return 0\n    total_gross = 0\n    for qty, price in lines:\n        total_gross += qty * price\n    discount = int(discount_bp / 100) * total_gross\n    return total_gross - discount\n```",
+  "raw_sha256": "21b4375a9b1c43608bb0353a10cfe6bf4b799c326ac5790a45771f8d44d507bb",
+  "input_tokens": 328,
+  "output_tokens": 81,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.1800806210085284,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 1.1800806210085284,
+  "sampled": true,
+  "prompt_sha256": "e140079c6b2e1e5f51e7b4523a66008df18e32895827e3bee8c8fcebd6a73e4c"
+}

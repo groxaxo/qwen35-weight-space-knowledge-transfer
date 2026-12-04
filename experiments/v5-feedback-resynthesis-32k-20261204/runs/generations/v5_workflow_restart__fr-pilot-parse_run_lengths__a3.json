@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-parse_run_lengths",
+  "arm": "v5_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach run is (character, positive integer count). Combine adjacent runs with the same character, retaining order; return a list of (character,total_count) tuples. Nonadjacent equal characters remain separate. Empty input returns [].\n\nRequired interface:\ndef parse_run_lengths(runs)\n\nPublic input -> expected output (exact types):\n1. parse_run_lengths(*([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)) -> [('a', 3), ('b', 3), ('a', 1)]\n2. parse_run_lengths(*([],)) -> []\n3. parse_run_lengths(*([('x', 5)],)) -> [('x', 5)]",
+  "seed": 3231819592,
+  "raw": "```python\ndef parse_run_lengths(runs):\n    \"\"\"\n    Parse a list of run lengths where adjacent equal characters form a single run.\n    \n    Input:\n        runs: List of (character, count) tuples.\n    \n    Output:\n        List of (character, total_count) tuples. Adjacent equal characters \n        are combined, non-adjacent remain separate.\n    \"\"\"\n    result = []\n    current_char = \"\"\n    current_count = 0\n    for char, count in runs:\n        if char == current_char:\n            current_count += count\n        else:\n            if current_char:\n                result.append((current_char, current_count))\n            current_char = char\n            current_count = count\n    if current_char:\n        result.append((current_char, current_count))\n    return result\n```",
+  "raw_sha256": "d81bc85785cb22cea04e01a3acd3e04d72032a8727b6bacab6be953d0123e1ff",
+  "input_tokens": 219,
+  "output_tokens": 184,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.6643239409895614,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.6643239409895614,
+  "sampled": true,
+  "prompt_sha256": "d70af47fe31431e5343675be1589e0b49f199946457ec85840760b6a7a75dc77"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_label_union",
+  "arm": "original_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach input is a list of (label, value) pairs with unique labels within that list. Return tuples in the order labels first occur in left then right. If a label occurs in right, its right-hand value overrides the left value, without changing its original position.\n\nRequired interface:\ndef stable_label_union(left, right)\n\nPublic input -> expected output (exact types):\n1. stable_label_union(*([('b', 1), ('a', 2)], [('b', 9), ('c', 3)])) -> [('b', 9), ('a', 2), ('c', 3)]\n2. stable_label_union(*([], [('z', 3), ('a', 4)])) -> [('z', 3), ('a', 4)]\n3. stable_label_union(*([], [])) -> []\n\nFaulty proposed implementation:\ndef stable_label_union(left, right):\n    d=dict(left+right)\n    return sorted(d.items())\n",
+  "seed": null,
+  "raw": "def stable_label_union(left, right):\n    d = {}\n    for label, value in left:\n        d[label] = value\n    for label, value in right:\n        if label in d:\n            d[label] = value\n    return sorted(d.items())",
+  "raw_sha256": "460627834d8fa72193e8a8449b11a1782f8908627b8da7d96654d7f0ed33ccf6",
+  "input_tokens": 274,
+  "output_tokens": 62,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.307001780020073,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.8267504450050183,
+  "sampled": false,
+  "prompt_sha256": "9bfbc90cd8bd116c4f1eeec11b86331ffebdf1d2ac6f32e6ef55ca6f5252c9d4"
+}

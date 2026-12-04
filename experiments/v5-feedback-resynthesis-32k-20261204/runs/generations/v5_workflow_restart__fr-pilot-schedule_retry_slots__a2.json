@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-schedule_retry_slots",
+  "arm": "v5_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]",
+  "seed": 2333997019,
+  "raw": "```python\ndef schedule_retry_slots(start, delays, blocked):\n    \"\"\"\n    Schedule retry slots based on delays and blocked timestamps.\n    \n    Args:\n        start (int): Starting timestamp\n        delays (list): List of nonnegative integer delays\n        blocked (list): List of blocked integer timestamps\n    \n    Returns:\n        list: List of scheduled timestamps\n    \"\"\"\n    # Initialize current time\n    current_time = start\n    \n    # Track blocked slots\n    blocked_set = set(blocked)\n    \n    # Schedule slots\n    result = []\n    \n    # Iterate through each delay\n    for delay in delays:\n        # If current time is within a blocked slot, skip\n        if current_time in blocked_set:\n            continue\n        \n        # Add delay to current time\n        current_time += delay\n        \n        # Check if new time is blocked\n        if current_time in blocked_set:\n            # If it's already blocked, just increment time\n            current_time += 1\n        else:\n            # This time is free, add it to result\n            result.append(current_time)\n            \n            # Advance time to next unit\n            current_time += 1\n    \n    return result\n```",
+  "raw_sha256": "dde02ffb1cbb4fa2520f132be73caf387ed70b10e550e764b6cfc3f53da7fed6",
+  "input_tokens": 223,
+  "output_tokens": 256,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.6350147299817763,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.6350147299817763,
+  "sampled": true,
+  "prompt_sha256": "5ee0ff76471cba42fb636a3db29b167ab9238c9a1febfdb323c02b807e692501"
+}

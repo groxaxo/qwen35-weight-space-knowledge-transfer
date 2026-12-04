@@ -1,0 +1,2313 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "id": "fr-pilot-allocate_shares",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]\n\nFaulty proposed implementation:\ndef allocate_shares(total, weights):\n    s=sum(weights)\n    return [total*w//s for w in weights]\n",
+      "seed": null,
+      "raw": "def allocate_shares(total, weights):\n    s = sum(weights)\n    if s == 0:\n        return [0] * len(weights)\n    result = []\n    for w in weights:\n        share = total // s\n        remainder = total % s\n        result.append(share)\n        if remainder > 0:\n            result.append(remainder)\n    return result",
+      "raw_sha256": "4b6181d972a4b61fbc24e86e08b294167170f2f0ca1ee4d753b3173b6b3df469",
+      "input_tokens": 246,
+      "output_tokens": 88,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 1.3399996740045026,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.33499991850112565,
+      "sampled": false,
+      "prompt_sha256": "aedd39824128b9625d5611c7dd734d4b6d374f74b070bc009193c0e94b538041",
+      "code": "def allocate_shares(total, weights):\n    s = sum(weights)\n    if s == 0:\n        return [0] * len(weights)\n    result = []\n    for w in weights:\n        share = total // s\n        remainder = total % s\n        result.append(share)\n        if remainder > 0:\n            result.append(remainder)\n    return result\n",
+      "receipt": {
+        "task_id": "fr-pilot-allocate_shares",
+        "attempt": 1,
+        "candidate_sha256": "bbdec67f316b814eb8d99a5dde7ae2024dfc81ad4783be4d7afefbfbdb24c356",
+        "raw_sha256": "4b6181d972a4b61fbc24e86e08b294167170f2f0ca1ee4d753b3173b6b3df469",
+        "suite_sha256": "0cf51e96eb7a2696e1a2c96f7834f14c812a8e8db9c0961a182a2c81be217c8d",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 1,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "(7, [1, 1, 1])",
+            "expected": "[3, 2, 2]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              6,
+              [
+                [
+                  "int",
+                  "2"
+                ],
+                [
+                  "int",
+                  "1"
+                ],
+                [
+                  "int",
+                  "2"
+                ],
+                [
+                  "int",
+                  "1"
+                ],
+                [
+                  "int",
+                  "2"
+                ],
+                [
+                  "int",
+                  "1"
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": false,
+            "input": "(5, [1, 3])",
+            "expected": "[1, 4]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              4,
+              [
+                [
+                  "int",
+                  "1"
+                ],
+                [
+                  "int",
+                  "1"
+                ],
+                [
+                  "int",
+                  "1"
+                ],
+                [
+                  "int",
+                  "1"
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "(0, [1, 2])",
+            "expected": "[0, 0]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",6,[[\"int\",\"2\"],[\"int\",\"1\"],[\"int\",\"2\"],[\"int\",\"1\"],[\"int\",\"2\"],[\"int\",\"1\"]]]"
+            },
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",4,[[\"int\",\"1\"],[\"int\",\"1\"],[\"int\",\"1\"],[\"int\",\"1\"]]]"
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-0da0d18ce3eb40aa",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-coalesce_sensor_runs",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted unique integer timestamps and nonnegative integer gap, group consecutive timestamps whose difference is <= gap. Return inclusive (first,last) tuples in chronological order; empty input returns [].\n\nRequired interface:\ndef coalesce_sensor_runs(values, gap)\n\nPublic input -> expected output (exact types):\n1. coalesce_sensor_runs(*([], 2)) -> []\n2. coalesce_sensor_runs(*([1, 3, 5, 10], 2)) -> [(1, 5), (10, 10)]\n3. coalesce_sensor_runs(*([0, 1, 2], 0)) -> [(0, 0), (1, 1), (2, 2)]\n\nFaulty proposed implementation:\ndef coalesce_sensor_runs(values, gap):\n    out=[]\n    for x in values:\n        if out and x-out[-1][0]<=gap:out[-1]=(out[-1][0],x)\n        else:out.append((x,x))\n    return out\n",
+      "seed": null,
+      "raw": "def coalesce_sensor_runs(values, gap):\n    out = []\n    if not values:\n        return out\n    for x in values:\n        if out and x - out[-1][0] <= gap:\n            out[-1] = (out[-1][0], x)\n        else:\n            out.append((x, x))\n    return out",
+      "raw_sha256": "99cabf569880255ccfb35b91adaf33dfc006aa9914d31becb1c0f54b8b35dbcf",
+      "input_tokens": 288,
+      "output_tokens": 83,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 1.3399996740045026,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.33499991850112565,
+      "sampled": false,
+      "prompt_sha256": "9a999d264e5114bfc81e2cb67a0ae6061c140162478a3f22ffa24bfad9869040",
+      "code": "def coalesce_sensor_runs(values, gap):\n    out = []\n    if not values:\n        return out\n    for x in values:\n        if out and x - out[-1][0] <= gap:\n            out[-1] = (out[-1][0], x)\n        else:\n            out.append((x, x))\n    return out\n",
+      "receipt": {
+        "task_id": "fr-pilot-coalesce_sensor_runs",
+        "attempt": 1,
+        "candidate_sha256": "71ab2e8f44da200a157266549016d3886192c898b5f05ca46c95b1862e05e209",
+        "raw_sha256": "99cabf569880255ccfb35b91adaf33dfc006aa9914d31becb1c0f54b8b35dbcf",
+        "suite_sha256": "381e54facce440b9950a1e96d22fcb6f8e7fb8f3f81f804ca39833b6c119b051",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": true,
+            "input": "([], 2)",
+            "expected": "[]"
+          },
+          {
+            "check_id": 2,
+            "passed": false,
+            "input": "([1, 3, 5, 10], 2)",
+            "expected": "[(1, 5), (10, 10)]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              3,
+              [
+                [
+                  "tuple",
+                  2,
+                  [
+                    [
+                      "int",
+                      "1"
+                    ],
+                    [
+                      "int",
+                      "3"
+                    ]
+                  ]
+                ],
+                [
+                  "tuple",
+                  2,
+                  [
+                    [
+                      "int",
+                      "5"
+                    ],
+                    [
+                      "int",
+                      "5"
+                    ]
+                  ]
+                ],
+                [
+                  "tuple",
+                  2,
+                  [
+                    [
+                      "int",
+                      "10"
+                    ],
+                    [
+                      "int",
+                      "10"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([0, 1, 2], 0)",
+            "expected": "[(0, 0), (1, 1), (2, 2)]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": true
+            },
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",3,[[\"tuple\",2,[[\"int\",\"1\"],[\"int\",\"3\"]]],[\"tuple\",2,[[\"int\",\"5\"],[\"int\",\"5\"]]],[\"tuple\",2,[[\"int\",\"10\"],[\"int\",\"10\"]]]]]"
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-db463cba043c4c4d",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-decode_delta_samples",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nDecode a sequence of signed integer deltas. Starting from base, add each delta then clamp to [-limit,limit] before applying the next delta. Return the list of decoded values excluding base. limit is a nonnegative integer; base is within bounds.\n\nRequired interface:\ndef decode_delta_samples(base, changes, limit)\n\nPublic input -> expected output (exact types):\n1. decode_delta_samples(*(4, [4, -1, -10, 1], 5)) -> [5, 4, -5, -4]\n2. decode_delta_samples(*(0, [], 2)) -> []\n3. decode_delta_samples(*(0, [1, -1], 0)) -> [0, 0]\n\nFaulty proposed implementation:\ndef decode_delta_samples(base, changes, limit):\n    out=[]\n    for d in changes:\n        base+=d\n        out.append(max(-limit,min(limit,base)))\n    return out\n",
+      "seed": null,
+      "raw": "```python\ndef decode_delta_samples(base, changes, limit):\n    out = []\n    for d in changes:\n        base += d\n        out.append(max(-limit, min(limit, base)))\n    return out\n```",
+      "raw_sha256": "2580f0dd14eb96e3171060c62ac28acb20ea6708e4cfc62b83358efe417c162d",
+      "input_tokens": 272,
+      "output_tokens": 52,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 1.3399996740045026,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.33499991850112565,
+      "sampled": false,
+      "prompt_sha256": "4e5ccb7a6f879897c349582ed3a4305551e69429586f3b980e931437b3d46916",
+      "code": "def decode_delta_samples(base, changes, limit):\n    out = []\n    for d in changes:\n        base += d\n        out.append(max(-limit, min(limit, base)))\n    return out\n",
+      "receipt": {
+        "task_id": "fr-pilot-decode_delta_samples",
+        "attempt": 1,
+        "candidate_sha256": "510932bc866c409a97da8ae0e516cee0b7f7967d5b1fc4673f07c13ceb2212d0",
+        "raw_sha256": "2580f0dd14eb96e3171060c62ac28acb20ea6708e4cfc62b83358efe417c162d",
+        "suite_sha256": "757eced44cdc302f8579cf2b8ea3f0fe7ffc51a85c10ae41bbef8ba0638b4f50",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "(4, [4, -1, -10, 1], 5)",
+            "expected": "[5, 4, -5, -4]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              4,
+              [
+                [
+                  "int",
+                  "5"
+                ],
+                [
+                  "int",
+                  "5"
+                ],
+                [
+                  "int",
+                  "-3"
+                ],
+                [
+                  "int",
+                  "-2"
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "(0, [], 2)",
+            "expected": "[]"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "(0, [1, -1], 0)",
+            "expected": "[0, 0]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",4,[[\"int\",\"5\"],[\"int\",\"5\"],[\"int\",\"-3\"],[\"int\",\"-2\"]]]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-aea90ebca80d4e61",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-net_invoice_cents",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach line is (quantity, unit_price_cents), both nonnegative ints. Sum gross cents, then subtract one discount rounded half up to the nearest cent. discount_bp is 0..10000 basis points. Return integer net cents; empty list returns zero.\n\nRequired interface:\ndef net_invoice_cents(lines, discount_bp)\n\nPublic input -> expected output (exact types):\n1. net_invoice_cents(*([(1, 5)], 1000)) -> 4\n2. net_invoice_cents(*([(2, 100), (1, 75)], 2000)) -> 220\n3. net_invoice_cents(*([], 500)) -> 0\n\nFaulty proposed implementation:\ndef net_invoice_cents(lines, discount_bp):\n    gross=sum(q*p for q,p in lines)\n    return gross-gross*discount_bp//10000\n",
+      "seed": null,
+      "raw": "def net_invoice_cents(lines, discount_bp):\n    if not lines:\n        return 0\n    gross = sum(q * p for q, p in lines)\n    discount = int(discount_bp / 100)\n    return gross - (gross * discount) // 100",
+      "raw_sha256": "e2fd009f310709cee1371d619fe6fef46b0846a6e72bfc418b5a14e38abd0347",
+      "input_tokens": 269,
+      "output_tokens": 68,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 1.3399996740045026,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.33499991850112565,
+      "sampled": false,
+      "prompt_sha256": "d423d1ffe6768c2a0d6155e6c27851182526700d117d4f3ed2b15fc5a70c728b",
+      "code": "def net_invoice_cents(lines, discount_bp):\n    if not lines:\n        return 0\n    gross = sum(q * p for q, p in lines)\n    discount = int(discount_bp / 100)\n    return gross - (gross * discount) // 100\n",
+      "receipt": {
+        "task_id": "fr-pilot-net_invoice_cents",
+        "attempt": 1,
+        "candidate_sha256": "b56889d905ae5b98ad9140851ed038b8c9895c7e3ffd51633ff8737e6afd2267",
+        "raw_sha256": "e2fd009f310709cee1371d619fe6fef46b0846a6e72bfc418b5a14e38abd0347",
+        "suite_sha256": "d34c542b0c09d16ed18e48413abd43282b92decefda84d6798d7cc4bb93cc345",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([(1, 5)], 1000)",
+            "expected": "4",
+            "category": "wrong_result",
+            "actual_typed": [
+              "int",
+              "5"
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([(2, 100), (1, 75)], 2000)",
+            "expected": "220"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([], 500)",
+            "expected": "0"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"int\",\"5\"]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-7992533e85914d86",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-stable_label_union",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach input is a list of (label, value) pairs with unique labels within that list. Return tuples in the order labels first occur in left then right. If a label occurs in right, its right-hand value overrides the left value, without changing its original position.\n\nRequired interface:\ndef stable_label_union(left, right)\n\nPublic input -> expected output (exact types):\n1. stable_label_union(*([('b', 1), ('a', 2)], [('b', 9), ('c', 3)])) -> [('b', 9), ('a', 2), ('c', 3)]\n2. stable_label_union(*([], [('z', 3), ('a', 4)])) -> [('z', 3), ('a', 4)]\n3. stable_label_union(*([], [])) -> []\n\nFaulty proposed implementation:\ndef stable_label_union(left, right):\n    d=dict(left+right)\n    return sorted(d.items())\n",
+      "seed": null,
+      "raw": "def stable_label_union(left, right):\n    d = {}\n    for label, value in left:\n        d[label] = value\n    for label, value in right:\n        d[label] = value\n    return sorted(d.items())",
+      "raw_sha256": "e9505ca7db7789521fc0acdb364a5c238d05d6f0eaa15f2a6c35031a0e4267cc",
+      "input_tokens": 274,
+      "output_tokens": 55,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 2.566676082991762,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.6416690207479405,
+      "sampled": false,
+      "prompt_sha256": "9bfbc90cd8bd116c4f1eeec11b86331ffebdf1d2ac6f32e6ef55ca6f5252c9d4",
+      "code": "def stable_label_union(left, right):\n    d = {}\n    for label, value in left:\n        d[label] = value\n    for label, value in right:\n        d[label] = value\n    return sorted(d.items())\n",
+      "receipt": {
+        "task_id": "fr-pilot-stable_label_union",
+        "attempt": 1,
+        "candidate_sha256": "8f5458568a5409254e0a926055841778ec47b997d212b50b5f4c34262cd7c88a",
+        "raw_sha256": "e9505ca7db7789521fc0acdb364a5c238d05d6f0eaa15f2a6c35031a0e4267cc",
+        "suite_sha256": "fdd8f7b6412ccd0da30e133d9784b89571e7c04956535b1608e447e3d1a8aa42",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 1,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([('b', 1), ('a', 2)], [('b', 9), ('c', 3)])",
+            "expected": "[('b', 9), ('a', 2), ('c', 3)]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              3,
+              [
+                [
+                  "tuple",
+                  2,
+                  [
+                    [
+                      "str",
+                      "a",
+                      1
+                    ],
+                    [
+                      "int",
+                      "2"
+                    ]
+                  ]
+                ],
+                [
+                  "tuple",
+                  2,
+                  [
+                    [
+                      "str",
+                      "b",
+                      1
+                    ],
+                    [
+                      "int",
+                      "9"
+                    ]
+                  ]
+                ],
+                [
+                  "tuple",
+                  2,
+                  [
+                    [
+                      "str",
+                      "c",
+                      1
+                    ],
+                    [
+                      "int",
+                      "3"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": false,
+            "input": "([], [('z', 3), ('a', 4)])",
+            "expected": "[('z', 3), ('a', 4)]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              2,
+              [
+                [
+                  "tuple",
+                  2,
+                  [
+                    [
+                      "str",
+                      "a",
+                      1
+                    ],
+                    [
+                      "int",
+                      "4"
+                    ]
+                  ]
+                ],
+                [
+                  "tuple",
+                  2,
+                  [
+                    [
+                      "str",
+                      "z",
+                      1
+                    ],
+                    [
+                      "int",
+                      "3"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([], [])",
+            "expected": "[]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",3,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"2\"]]],[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"9\"]]],[\"tuple\",2,[[\"str\",\"c\",1],[\"int\",\"3\"]]]]]"
+            },
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",2,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"4\"]]],[\"tuple\",2,[[\"str\",\"z\",1],[\"int\",\"3\"]]]]]"
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-bcf71a52a5ae4352",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-unbilled_intervals",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn the total length of the union of a list of integer half-open intervals [start,end). Input may be unsorted or contain overlapping, adjacent, empty or nested intervals, with start<=end. Return an integer.\n\nRequired interface:\ndef unbilled_intervals(intervals)\n\nPublic input -> expected output (exact types):\n1. unbilled_intervals(*([(1, 5), (3, 8)],)) -> 7\n2. unbilled_intervals(*([],)) -> 0\n3. unbilled_intervals(*([(5, 5), (1, 3), (3, 4)],)) -> 3\n\nFaulty proposed implementation:\ndef unbilled_intervals(intervals):\n    return sum(b-a for a,b in intervals)\n",
+      "seed": null,
+      "raw": "def unbilled_intervals(intervals):\n    total = 0\n    for a, b in intervals:\n        if a > b:\n            a, b = b, a\n        total += b - a\n    return total",
+      "raw_sha256": "be13120ced5e873f2d2ff8d6e425b3bfc7403cf1fc3ad15834bbf6a0b425db8e",
+      "input_tokens": 226,
+      "output_tokens": 52,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 2.566676082991762,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.6416690207479405,
+      "sampled": false,
+      "prompt_sha256": "2ca6767be824e2bb88d84047c5320d5f776439903d35ffadecf3c2bb354273c7",
+      "code": "def unbilled_intervals(intervals):\n    total = 0\n    for a, b in intervals:\n        if a > b:\n            a, b = b, a\n        total += b - a\n    return total\n",
+      "receipt": {
+        "task_id": "fr-pilot-unbilled_intervals",
+        "attempt": 1,
+        "candidate_sha256": "9970457461b9e55ad6f5da63b52c08425ab50cad0fe1672266c1ee4bf6e67405",
+        "raw_sha256": "be13120ced5e873f2d2ff8d6e425b3bfc7403cf1fc3ad15834bbf6a0b425db8e",
+        "suite_sha256": "1120be79df7356e320879f095c322ec5984a150c4f43a9d48623f3c5e22fa29e",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([(1, 5), (3, 8)],)",
+            "expected": "7",
+            "category": "wrong_result",
+            "actual_typed": [
+              "int",
+              "9"
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([],)",
+            "expected": "0"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([(5, 5), (1, 3), (3, 4)],)",
+            "expected": "3"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"int\",\"9\"]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-9a37b15f89ba402c",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-rolling_peak_indices",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []\n\nFaulty proposed implementation:\ndef rolling_peak_indices(xs, width):\n    return [max(range(i,i+width),key=lambda j:(xs[j],j)) for i in range(len(xs)-width+1)]\n",
+      "seed": null,
+      "raw": "def rolling_peak_indices(xs, width):\n    if width > len(xs):\n        return []\n    result = []\n    for i in range(len(xs) - width + 1):\n        max_val = max(xs[i:i+width], key=lambda j: (xs[j], j))\n        result.append(max_val)\n    return result",
+      "raw_sha256": "076f16491b7be85daabe38c01f4d577f34c7478b3bc9b2415a188a2572a25924",
+      "input_tokens": 243,
+      "output_tokens": 76,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 2.566676082991762,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.6416690207479405,
+      "sampled": false,
+      "prompt_sha256": "874bbfcbc1363ca5119a48f74bb40b51e68e3db980a8d8f69a864628e09a26f6",
+      "code": "def rolling_peak_indices(xs, width):\n    if width > len(xs):\n        return []\n    result = []\n    for i in range(len(xs) - width + 1):\n        max_val = max(xs[i:i+width], key=lambda j: (xs[j], j))\n        result.append(max_val)\n    return result\n",
+      "receipt": {
+        "task_id": "fr-pilot-rolling_peak_indices",
+        "attempt": 1,
+        "candidate_sha256": "3a735c0d349c3e42a6f718d9cf92bb716687fd2d6b9f1c9df719407a1966bbf1",
+        "raw_sha256": "076f16491b7be85daabe38c01f4d577f34c7478b3bc9b2415a188a2572a25924",
+        "suite_sha256": "d0224c782b086a351f179ef2e544d9a8ac90ddf798b92d2e4872b1192de90c90",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([2, 2, 1, 3], 2)",
+            "expected": "[0, 1, 3]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              3,
+              [
+                [
+                  "int",
+                  "2"
+                ],
+                [
+                  "int",
+                  "1"
+                ],
+                [
+                  "int",
+                  "3"
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([], 1)",
+            "expected": "[]"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([9, 1], 3)",
+            "expected": "[]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",3,[[\"int\",\"2\"],[\"int\",\"1\"],[\"int\",\"3\"]]]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-4ca18b78df6042ea",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-quote_aware_fields",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nSplit text at commas outside double quotes. A pair of consecutive double quotes inside a quoted field represents one literal double quote. Quote delimiters are removed. Input is a valid CSV-like single record, no newlines; whitespace is preserved, empty fields retained.\n\nRequired interface:\ndef quote_aware_fields(text)\n\nPublic input -> expected output (exact types):\n1. quote_aware_fields(*('a,\"b,c\",d',)) -> ['a', 'b,c', 'd']\n2. quote_aware_fields(*('a,,',)) -> ['a', '', '']\n3. quote_aware_fields(*('\"x\"\"y\",z',)) -> ['x\"y', 'z']\n\nFaulty proposed implementation:\ndef quote_aware_fields(text):\n    return [p.strip('\"') for p in text.split(',')]\n",
+      "seed": null,
+      "raw": "def quote_aware_fields(text):\n    result = []\n    i = 0\n    n = len(text)\n    while i < n:\n        if text[i] == '\"':\n            # Check for escaped quote\n            if i + 1 < n and text[i + 1] == '\"':\n                result.append(text[i + 1])\n                i += 2\n            else:\n                result.append(text[i])\n                i += 1\n        elif text[i] == ',' and i + 1 < n and text[i + 1] == '\"':\n            # Handle comma inside a quoted field\n            result.append(text[i])\n            i += 1\n            i += 2\n        else:\n            result.append(text[i])\n            i += 1\n    return result",
+      "raw_sha256": "9625e33a973b16e8ebf9020204e4e6ffcecab03599e3d1c76d7138aceb0aa199",
+      "input_tokens": 245,
+      "output_tokens": 177,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 2.566676082991762,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.6416690207479405,
+      "sampled": false,
+      "prompt_sha256": "4452fcce5c9740bb236698723a9f54edb6c16ae26743d586e993f2151d704213",
+      "code": "def quote_aware_fields(text):\n    result = []\n    i = 0\n    n = len(text)\n    while i < n:\n        if text[i] == '\"':\n            # Check for escaped quote\n            if i + 1 < n and text[i + 1] == '\"':\n                result.append(text[i + 1])\n                i += 2\n            else:\n                result.append(text[i])\n                i += 1\n        elif text[i] == ',' and i + 1 < n and text[i + 1] == '\"':\n            # Handle comma inside a quoted field\n            result.append(text[i])\n            i += 1\n            i += 2\n        else:\n            result.append(text[i])\n            i += 1\n    return result\n",
+      "receipt": {
+        "task_id": "fr-pilot-quote_aware_fields",
+        "attempt": 1,
+        "candidate_sha256": "427422afe672075013c98af0036c5fd73c081c9f70999f966c667fc6ff0cbb5f",
+        "raw_sha256": "9625e33a973b16e8ebf9020204e4e6ffcecab03599e3d1c76d7138aceb0aa199",
+        "suite_sha256": "66f1455016ebd56f462d2e3f99addc7a3b0462ddc076f95038f0a7c379424c2a",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 0,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "('a,\"b,c\",d',)",
+            "expected": "['a', 'b,c', 'd']",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              7,
+              [
+                [
+                  "str",
+                  "a",
+                  1
+                ],
+                [
+                  "str",
+                  ",",
+                  1
+                ],
+                [
+                  "str",
+                  ",",
+                  1
+                ],
+                [
+                  "str",
+                  "c",
+                  1
+                ],
+                [
+                  "str",
+                  "\"",
+                  1
+                ],
+                [
+                  "str",
+                  ",",
+                  1
+                ],
+                [
+                  "str",
+                  "d",
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": false,
+            "input": "('a,,',)",
+            "expected": "['a', '', '']",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              3,
+              [
+                [
+                  "str",
+                  "a",
+                  1
+                ],
+                [
+                  "str",
+                  ",",
+                  1
+                ],
+                [
+                  "str",
+                  ",",
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 3,
+            "passed": false,
+            "input": "('\"x\"\"y\",z',)",
+            "expected": "['x\"y', 'z']",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              7,
+              [
+                [
+                  "str",
+                  "\"",
+                  1
+                ],
+                [
+                  "str",
+                  "x",
+                  1
+                ],
+                [
+                  "str",
+                  "\"",
+                  1
+                ],
+                [
+                  "str",
+                  "y",
+                  1
+                ],
+                [
+                  "str",
+                  "\"",
+                  1
+                ],
+                [
+                  "str",
+                  ",",
+                  1
+                ],
+                [
+                  "str",
+                  "z",
+                  1
+                ]
+              ]
+            ]
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",7,[[\"str\",\"a\",1],[\"str\",\",\",1],[\"str\",\",\",1],[\"str\",\"c\",1],[\"str\",\"\\\"\",1],[\"str\",\",\",1],[\"str\",\"d\",1]]]"
+            },
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",3,[[\"str\",\"a\",1],[\"str\",\",\",1],[\"str\",\",\",1]]]"
+            },
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",7,[[\"str\",\"\\\"\",1],[\"str\",\"x\",1],[\"str\",\"\\\"\",1],[\"str\",\"y\",1],[\"str\",\"\\\"\",1],[\"str\",\",\",1],[\"str\",\"z\",1]]]"
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-88f5f5bee78d4a5e",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-reorder_priority_batches",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nItems are (priority,label) tuples. Sort by increasing integer priority, preserving original order among equal priorities. Then partition into consecutive lists of at most batch items (positive integer). Return a list of lists of original tuples.\n\nRequired interface:\ndef reorder_priority_batches(items, batch)\n\nPublic input -> expected output (exact types):\n1. reorder_priority_batches(*([(2, 'z'), (1, 'x'), (2, 'a')], 2)) -> [[(1, 'x'), (2, 'z')], [(2, 'a')]]\n2. reorder_priority_batches(*([], 2)) -> []\n3. reorder_priority_batches(*([(1, 'k')], 4)) -> [[(1, 'k')]]\n\nFaulty proposed implementation:\ndef reorder_priority_batches(items, batch):\n    a=sorted(items)\n    return [a[i:i+batch] for i in range(0,len(a),batch)]\n",
+      "seed": null,
+      "raw": "def reorder_priority_batches(items, batch):\n    a = sorted(items)\n    return [a[i:i+batch] for i in range(0, len(a), batch)]",
+      "raw_sha256": "9131221d2cfd238b5cb98dcaec2076d5685b62fe8689c938e426fc2fe42a589b",
+      "input_tokens": 270,
+      "output_tokens": 40,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 1.7639041820075363,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.4409760455018841,
+      "sampled": false,
+      "prompt_sha256": "c7252d66801521265b7d8380304adf9955d1973d176c118bcc89d1cfdf47e00f",
+      "code": "def reorder_priority_batches(items, batch):\n    a = sorted(items)\n    return [a[i:i+batch] for i in range(0, len(a), batch)]\n",
+      "receipt": {
+        "task_id": "fr-pilot-reorder_priority_batches",
+        "attempt": 1,
+        "candidate_sha256": "4dc8aa43359348c43ef876a70b9d0f9475352ce21d02a755761707f5a3ece7ce",
+        "raw_sha256": "9131221d2cfd238b5cb98dcaec2076d5685b62fe8689c938e426fc2fe42a589b",
+        "suite_sha256": "399fa7ad4f71be31b7c6d3bcfd7a3f71218b5fd6b857c02c4ed9c866f3f74bca",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([(2, 'z'), (1, 'x'), (2, 'a')], 2)",
+            "expected": "[[(1, 'x'), (2, 'z')], [(2, 'a')]]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              2,
+              [
+                [
+                  "list",
+                  2,
+                  [
+                    [
+                      "tuple",
+                      2,
+                      [
+                        [
+                          "int",
+                          "1"
+                        ],
+                        [
+                          "str",
+                          "x",
+                          1
+                        ]
+                      ]
+                    ],
+                    [
+                      "tuple",
+                      2,
+                      [
+                        [
+                          "int",
+                          "2"
+                        ],
+                        [
+                          "str",
+                          "a",
+                          1
+                        ]
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "list",
+                  1,
+                  [
+                    [
+                      "tuple",
+                      2,
+                      [
+                        [
+                          "int",
+                          "2"
+                        ],
+                        [
+                          "str",
+                          "z",
+                          1
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([], 2)",
+            "expected": "[]"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([(1, 'k')], 4)",
+            "expected": "[[(1, 'k')]]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",2,[[\"list\",2,[[\"tuple\",2,[[\"int\",\"1\"],[\"str\",\"x\",1]]],[\"tuple\",2,[[\"int\",\"2\"],[\"str\",\"a\",1]]]]],[\"list\",1,[[\"tuple\",2,[[\"int\",\"2\"],[\"str\",\"z\",1]]]]]]]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-1478ad84bf0a4c9c",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-parse_run_lengths",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach run is (character, positive integer count). Combine adjacent runs with the same character, retaining order; return a list of (character,total_count) tuples. Nonadjacent equal characters remain separate. Empty input returns [].\n\nRequired interface:\ndef parse_run_lengths(runs)\n\nPublic input -> expected output (exact types):\n1. parse_run_lengths(*([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)) -> [('a', 3), ('b', 3), ('a', 1)]\n2. parse_run_lengths(*([],)) -> []\n3. parse_run_lengths(*([('x', 5)],)) -> [('x', 5)]\n\nFaulty proposed implementation:\ndef parse_run_lengths(runs):\n    d={}\n    for c,n in runs:d[c]=d.get(c,0)+n\n    return list(d.items())\n",
+      "seed": null,
+      "raw": "def parse_run_lengths(runs):\n    d = {}\n    for c, n in runs:\n        d[c] = d.get(c, 0) + n\n    return list(d.items())",
+      "raw_sha256": "c5f422f7b399d1e815bbbce98f1064ebd803d56a6abbb5240085b8ef3ae8ef39",
+      "input_tokens": 261,
+      "output_tokens": 46,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 1.7639041820075363,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.4409760455018841,
+      "sampled": false,
+      "prompt_sha256": "725217c04f723ec4055219159d8f2efe6b5607ac3d4b3340c02b3b1bfab3c479",
+      "code": "def parse_run_lengths(runs):\n    d = {}\n    for c, n in runs:\n        d[c] = d.get(c, 0) + n\n    return list(d.items())\n",
+      "receipt": {
+        "task_id": "fr-pilot-parse_run_lengths",
+        "attempt": 1,
+        "candidate_sha256": "a48c51c0107446bf62aeb5255a056b8bc9b6dbd13b5e15403b4b1e6a7bc556ab",
+        "raw_sha256": "c5f422f7b399d1e815bbbce98f1064ebd803d56a6abbb5240085b8ef3ae8ef39",
+        "suite_sha256": "5453481952fb10b645b62ce1a4cd38a5ab192c3fd6ed3d638966f7311ace4732",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)",
+            "expected": "[('a', 3), ('b', 3), ('a', 1)]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              2,
+              [
+                [
+                  "tuple",
+                  2,
+                  [
+                    [
+                      "str",
+                      "a",
+                      1
+                    ],
+                    [
+                      "int",
+                      "4"
+                    ]
+                  ]
+                ],
+                [
+                  "tuple",
+                  2,
+                  [
+                    [
+                      "str",
+                      "b",
+                      1
+                    ],
+                    [
+                      "int",
+                      "3"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([],)",
+            "expected": "[]"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([('x', 5)],)",
+            "expected": "[('x', 5)]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",2,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"4\"]]],[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"3\"]]]]]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-c99ff578e41b4d0c",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-schedule_retry_slots",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]\n\nFaulty proposed implementation:\ndef schedule_retry_slots(start, delays, blocked):\n    b=set(blocked);out=[]\n    for d in delays:\n        start+=d\n        if start in b:start+=1\n        out.append(start)\n    return out\n",
+      "seed": null,
+      "raw": "def schedule_retry_slots(start, delays, blocked):\n    b = set(blocked)\n    out = []\n    for d in delays:\n        start += d\n        if start in b:\n            start += 1\n        out.append(start)\n    return out",
+      "raw_sha256": "d7a03c3efd33f53a0403219b71a106423be74827c0f276033ce95bd6b580559a",
+      "input_tokens": 280,
+      "output_tokens": 61,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 1.7639041820075363,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.4409760455018841,
+      "sampled": false,
+      "prompt_sha256": "597ee3df90a051eeba585871a5d47a1cae886ef2eba40f57956b6b855957392a",
+      "code": "def schedule_retry_slots(start, delays, blocked):\n    b = set(blocked)\n    out = []\n    for d in delays:\n        start += d\n        if start in b:\n            start += 1\n        out.append(start)\n    return out\n",
+      "receipt": {
+        "task_id": "fr-pilot-schedule_retry_slots",
+        "attempt": 1,
+        "candidate_sha256": "4c17595d53d8a1b6f33b35e197cfc453d0e8ae7fb1b5e3ce02a34fe00f6cc8e6",
+        "raw_sha256": "d7a03c3efd33f53a0403219b71a106423be74827c0f276033ce95bd6b580559a",
+        "suite_sha256": "6bf35c9010762382b2951e80874152b6b648094a85e950b57f9f318dd9af9978",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "(0, [2, 1], [2, 3])",
+            "expected": "[4, 5]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              2,
+              [
+                [
+                  "int",
+                  "3"
+                ],
+                [
+                  "int",
+                  "4"
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "(10, [], [10])",
+            "expected": "[]"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "(1, [0, 0], [1])",
+            "expected": "[2, 2]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",2,[[\"int\",\"3\"],[\"int\",\"4\"]]]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-cbb91fb875da462a",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-normalize_measurements",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}\n\nFaulty proposed implementation:\ndef normalize_measurements(rows):\n    out={}\n    for s,v in rows:\n        if not v:continue\n        if s in out:\n            a,b,n=out[s];out[s]=(min(a,v),max(b,v),n+1)\n        else:out[s]=(v,v,1)\n    return out\n",
+      "seed": null,
+      "raw": "def normalize_measurements(rows):\n    out = {}\n    for s, v in rows:\n        if v is None:\n            continue\n        if s in out:\n            min_val, max_val, count = out[s]\n            min_val = min(min_val, v)\n            max_val = max(max_val, v)\n            count = count + 1\n            out[s] = (min_val, max_val, count)\n        else:\n            out[s] = (v, v, 1)\n    return out",
+      "raw_sha256": "cb6b1754f6ebef89618f077c596483b7168322fd894c4fecad77cd2627229056",
+      "input_tokens": 291,
+      "output_tokens": 120,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 1.7639041820075363,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.4409760455018841,
+      "sampled": false,
+      "prompt_sha256": "55a7ce3399ee1a8e9d0220b164d665145572590444bd5485c25250e125520398",
+      "code": "def normalize_measurements(rows):\n    out = {}\n    for s, v in rows:\n        if v is None:\n            continue\n        if s in out:\n            min_val, max_val, count = out[s]\n            min_val = min(min_val, v)\n            max_val = max(max_val, v)\n            count = count + 1\n            out[s] = (min_val, max_val, count)\n        else:\n            out[s] = (v, v, 1)\n    return out\n",
+      "receipt": {
+        "task_id": "fr-pilot-normalize_measurements",
+        "attempt": 1,
+        "candidate_sha256": "e7b9d2dc1b2bd51dbc52a6b413e5981b7593ceb7b368aecdadf854cd11722d51",
+        "raw_sha256": "cb6b1754f6ebef89618f077c596483b7168322fd894c4fecad77cd2627229056",
+        "suite_sha256": "790763ec86254444d25bc927accf273c84af826ba3472df56c992e7e8baa9662",
+        "code_valid": true,
+        "passed": true,
+        "pass_count": 3,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": true,
+            "input": "([('a', None), ('a', 0), ('b', 2), ('a', 5)],)",
+            "expected": "{'a': (0, 5, 2), 'b': (2, 2, 1)}"
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([],)",
+            "expected": "{}"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([('x', None)],)",
+            "expected": "{}"
+          }
+        ],
+        "sandbox": {
+          "passed": true,
+          "tests": 3,
+          "results": [
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-0aa757580f6d4e13",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "pass",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-sparse_dot_pairs",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach list contains (index, integer_value) pairs, in arbitrary order; repeated indices represent additive contributions. Compute the dot product after summing repeated indices on each side. Return an integer.\n\nRequired interface:\ndef sparse_dot_pairs(a, b)\n\nPublic input -> expected output (exact types):\n1. sparse_dot_pairs(*([(1, 2), (1, 3)], [(1, 4)])) -> 20\n2. sparse_dot_pairs(*([], [(1, 1)])) -> 0\n3. sparse_dot_pairs(*([(1, 3)], [(2, 4)])) -> 0\n\nFaulty proposed implementation:\ndef sparse_dot_pairs(a, b):\n    x=dict(a);y=dict(b)\n    return sum(v*y.get(i,0) for i,v in x.items())\n",
+      "seed": null,
+      "raw": "def sparse_dot_pairs(a, b):\n    x = dict(a)\n    y = dict(b)\n    return sum(v * y.get(i, 0) for i, v in x.items())",
+      "raw_sha256": "056b2e7ddc2225298eb3411c50f3d8a8237be742b3d20ed980521913ae0e8eb0",
+      "input_tokens": 245,
+      "output_tokens": 46,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 0.8322218490066007,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.20805546225165017,
+      "sampled": false,
+      "prompt_sha256": "37fa5c35303117c8697c6e7a67966e08b968a31ec1d1d4e20954b474ae006927",
+      "code": "def sparse_dot_pairs(a, b):\n    x = dict(a)\n    y = dict(b)\n    return sum(v * y.get(i, 0) for i, v in x.items())\n",
+      "receipt": {
+        "task_id": "fr-pilot-sparse_dot_pairs",
+        "attempt": 1,
+        "candidate_sha256": "05abb68d1941b45a7b61ca1900cbfb6c7956513b0b494c5e3671d94e42cebd27",
+        "raw_sha256": "056b2e7ddc2225298eb3411c50f3d8a8237be742b3d20ed980521913ae0e8eb0",
+        "suite_sha256": "aa8915f93b859f1659da8ab9a9962b33df8970db71e503fe2698630aaa4e07b3",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([(1, 2), (1, 3)], [(1, 4)])",
+            "expected": "20",
+            "category": "wrong_result",
+            "actual_typed": [
+              "int",
+              "12"
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([], [(1, 1)])",
+            "expected": "0"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([(1, 3)], [(2, 4)])",
+            "expected": "0"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"int\",\"12\"]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-e5375b609fc24787",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-rotate_ring_window",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []\n\nFaulty proposed implementation:\ndef rotate_ring_window(xs, offset, count):\n    if not xs:return []\n    offset%=len(xs)\n    return (xs[offset:]+xs[:offset])[:count]\n",
+      "seed": null,
+      "raw": "def rotate_ring_window(xs, offset, count):\n    if not xs:\n        return []\n    offset = offset % len(xs)\n    return (xs[offset:]+xs[:offset])[:count]",
+      "raw_sha256": "55088704afe7ba950bf753db6111f4bd62ca82fb141acd47680959a49ac6f30f",
+      "input_tokens": 254,
+      "output_tokens": 47,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 0.8322218490066007,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.20805546225165017,
+      "sampled": false,
+      "prompt_sha256": "e982bf70a1f6b5d6a353d4e5b412a0f6747d6ec6eb625375ca5a9a0dddf22039",
+      "code": "def rotate_ring_window(xs, offset, count):\n    if not xs:\n        return []\n    offset = offset % len(xs)\n    return (xs[offset:]+xs[:offset])[:count]\n",
+      "receipt": {
+        "task_id": "fr-pilot-rotate_ring_window",
+        "attempt": 1,
+        "candidate_sha256": "b06bc44e785d13dc620924efde326c4fb353cc9cde4caa3a56a7842c3e559091",
+        "raw_sha256": "55088704afe7ba950bf753db6111f4bd62ca82fb141acd47680959a49ac6f30f",
+        "suite_sha256": "c69d0ba0f42000355c9c30e55960a64765cc03d61ee4d3f969121184e17310a0",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([1, 2, 3], -1, 5)",
+            "expected": "[3, 1, 2, 3, 1]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              3,
+              [
+                [
+                  "int",
+                  "3"
+                ],
+                [
+                  "int",
+                  "1"
+                ],
+                [
+                  "int",
+                  "2"
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([], 4, 7)",
+            "expected": "[]"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([7], 1, 0)",
+            "expected": "[]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",3,[[\"int\",\"3\"],[\"int\",\"1\"],[\"int\",\"2\"]]]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-fd8fb18363e94b39",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-join_time_slots",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted distinct integer time slots and nonnegative integer duration, return the earliest slot s such that all integer slots s through s+duration-1 are present. If duration is zero return first slot if any; if no qualifying slot return None.\n\nRequired interface:\ndef join_time_slots(slots, duration)\n\nPublic input -> expected output (exact types):\n1. join_time_slots(*([1, 3, 4, 5], 3)) -> 3\n2. join_time_slots(*([], 0)) -> None\n3. join_time_slots(*([9, 12], 0)) -> 9\n\nFaulty proposed implementation:\ndef join_time_slots(slots, duration):\n    for s in slots:\n        if s+duration-1 in slots:return s\n    return None\n",
+      "seed": null,
+      "raw": "def join_time_slots(slots, duration):\n    for s in slots:\n        if s + duration - 1 in slots:\n            return s\n    return None",
+      "raw_sha256": "1853f197aebf22d3e5bc02ec570b7e66dde25f43ab7b6d80df412145dd42df86",
+      "input_tokens": 240,
+      "output_tokens": 39,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 0.8322218490066007,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.20805546225165017,
+      "sampled": false,
+      "prompt_sha256": "55ea4a3fb129e5838e64ee5f990595e979f2cbb6229aed55696c31d262befde8",
+      "code": "def join_time_slots(slots, duration):\n    for s in slots:\n        if s + duration - 1 in slots:\n            return s\n    return None\n",
+      "receipt": {
+        "task_id": "fr-pilot-join_time_slots",
+        "attempt": 1,
+        "candidate_sha256": "57b2dcf4830026a839850ae28eeeb9239f3401f66e1550913ef26f2bb140e71f",
+        "raw_sha256": "1853f197aebf22d3e5bc02ec570b7e66dde25f43ab7b6d80df412145dd42df86",
+        "suite_sha256": "98c14b6df444d2895d54b1226f5d9f019717b9d0786cb49214a57155c2ac1533",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 1,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([1, 3, 4, 5], 3)",
+            "expected": "3",
+            "category": "wrong_result",
+            "actual_typed": [
+              "int",
+              "1"
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([], 0)",
+            "expected": "None"
+          },
+          {
+            "check_id": 3,
+            "passed": false,
+            "input": "([9, 12], 0)",
+            "expected": "9",
+            "category": "wrong_result",
+            "actual_typed": [
+              "NoneType",
+              null
+            ]
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"int\",\"1\"]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"NoneType\",null]"
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-3bd9ea6accf4446b",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-compress_sparse_pages",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]\n\nFaulty proposed implementation:\ndef compress_sparse_pages(pages, size):\n    d={}\n    for p in pages:d.setdefault(p//size,[]).append(p)\n    return list(d.items())\n",
+      "seed": null,
+      "raw": "def compress_sparse_pages(pages, size):\n    d = {}\n    for p in pages:\n        d.setdefault(p // size, []).append(p)\n    return [(p // size, sorted(p)) for p, offsets in d.items()]",
+      "raw_sha256": "310f8097308c93ea24b523a0ba7c3b20535cd72f7bdab6bb851305e0e7d48dcc",
+      "input_tokens": 259,
+      "output_tokens": 54,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 0.8322218490066007,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 0.20805546225165017,
+      "sampled": false,
+      "prompt_sha256": "a5867f7e5099c741e8948350e587c33cc146cc0f8e778986ece496fd940b9c69",
+      "code": "def compress_sparse_pages(pages, size):\n    d = {}\n    for p in pages:\n        d.setdefault(p // size, []).append(p)\n    return [(p // size, sorted(p)) for p, offsets in d.items()]\n",
+      "receipt": {
+        "task_id": "fr-pilot-compress_sparse_pages",
+        "attempt": 1,
+        "candidate_sha256": "0f420dd106dce070b7476aadd9965dc7e9c7164529d7a0a87501b32d92ed6500",
+        "raw_sha256": "310f8097308c93ea24b523a0ba7c3b20535cd72f7bdab6bb851305e0e7d48dcc",
+        "suite_sha256": "568cef365559e1f39ca8f79500e9f1eaa1c79440ea50ae156e1869c1ddf81d76",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 1,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([0, 3, 4, 7, 9], 4)",
+            "expected": "[(0, [0, 3]), (1, [0, 3]), (2, [1])]",
+            "category": "exception",
+            "exception": "TypeError"
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([], 3)",
+            "expected": "[]"
+          },
+          {
+            "check_id": 3,
+            "passed": false,
+            "input": "([0], 1)",
+            "expected": "[(0, [0])]",
+            "category": "exception",
+            "exception": "TypeError"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "TypeError: 'int' object is not iterable"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": false,
+              "error": "TypeError: 'int' object is not iterable"
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-cdbdd344af874820",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-settle_ledger",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an opening nonnegative integer balance and a list of signed transaction amounts, apply each in order only if the resulting balance is nonnegative. Return (final_balance, list_of_zero_based_rejected_indices). A rejected transaction does not change the balance.\n\nRequired interface:\ndef settle_ledger(entries, opening)\n\nPublic input -> expected output (exact types):\n1. settle_ledger(*([-8, -4, 7, -10], 5)) -> (8, [0, 3])\n2. settle_ledger(*([], 3)) -> (3, [])\n3. settle_ledger(*([-3], 3)) -> (0, [])\n\nFaulty proposed implementation:\ndef settle_ledger(entries, opening):\n    bad=[]\n    for i,d in enumerate(entries):\n        opening+=d\n        if opening<0:bad.append(i);opening=0\n    return opening,bad\n",
+      "seed": null,
+      "raw": "def settle_ledger(entries, opening):\n    bad = []\n    for i, d in enumerate(entries):\n        balance = opening + d\n        if balance < 0:\n            bad.append(i)\n            opening = 0\n    return balance, bad",
+      "raw_sha256": "aeed4ee74970d31d9fdd36fdc70711d4fab23c3b839e17b5d28b160cdeb89160",
+      "input_tokens": 263,
+      "output_tokens": 59,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 7.434688937006285,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 1.8586722342515714,
+      "sampled": false,
+      "prompt_sha256": "5671b81e76152060d83ca83115dfc887b40d122fe914e785fbca0834913e3ee2",
+      "code": "def settle_ledger(entries, opening):\n    bad = []\n    for i, d in enumerate(entries):\n        balance = opening + d\n        if balance < 0:\n            bad.append(i)\n            opening = 0\n    return balance, bad\n",
+      "receipt": {
+        "task_id": "fr-pilot-settle_ledger",
+        "attempt": 1,
+        "candidate_sha256": "8d824db93b2264457356fbd0f0475dc8698b1ebd05ff54bce9d4da49d59ec317",
+        "raw_sha256": "aeed4ee74970d31d9fdd36fdc70711d4fab23c3b839e17b5d28b160cdeb89160",
+        "suite_sha256": "9b799222402e873e276f63b3b408aeee174f07bc661a5ad7116466801b416392",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 1,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([-8, -4, 7, -10], 5)",
+            "expected": "(8, [0, 3])",
+            "category": "wrong_result",
+            "actual_typed": [
+              "tuple",
+              2,
+              [
+                [
+                  "int",
+                  "-10"
+                ],
+                [
+                  "list",
+                  3,
+                  [
+                    [
+                      "int",
+                      "0"
+                    ],
+                    [
+                      "int",
+                      "1"
+                    ],
+                    [
+                      "int",
+                      "3"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": false,
+            "input": "([], 3)",
+            "expected": "(3, [])",
+            "category": "exception",
+            "exception": "UnboundLocalError"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([-3], 3)",
+            "expected": "(0, [])"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"tuple\",2,[[\"int\",\"-10\"],[\"list\",3,[[\"int\",\"0\"],[\"int\",\"1\"],[\"int\",\"3\"]]]]]"
+            },
+            {
+              "passed": false,
+              "error": "UnboundLocalError: cannot access local variable 'balance' where it is not associated with a value"
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-19389701f7804556",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-pairwise_overlap_flags",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven two equal-length lists of integer half-open intervals (start,end), return one boolean per index indicating whether the two intervals at that index have a nonempty intersection. Empty intervals never overlap.\n\nRequired interface:\ndef pairwise_overlap_flags(a,b)\n\nPublic input -> expected output (exact types):\n1. pairwise_overlap_flags(*([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])) -> [False, False, True]\n2. pairwise_overlap_flags(*([], [])) -> []\n3. pairwise_overlap_flags(*([(0, 2)], [(1, 3)])) -> [True]\n\nFaulty proposed implementation:\ndef pairwise_overlap_flags(a,b):\n    return [max(x[0],y[0])<=min(x[1],y[1]) for x,y in zip(a,b)]\n",
+      "seed": null,
+      "raw": "def pairwise_overlap_flags(a,b):\n    return [max(x[0],y[0])<=min(x[1],y[1]) for x,y in zip(a,b)]",
+      "raw_sha256": "41eb5cfe2b6ab5619d7ba8daea9748fd3ed7169a5234ff7fabf5a286fb7b4007",
+      "input_tokens": 263,
+      "output_tokens": 41,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 7.434688937006285,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 1.8586722342515714,
+      "sampled": false,
+      "prompt_sha256": "ff1a3cefcff1368719c511d5eeda4f74dc735c10dec68deecbbd0e6bdc04cd16",
+      "code": "def pairwise_overlap_flags(a,b):\n    return [max(x[0],y[0])<=min(x[1],y[1]) for x,y in zip(a,b)]\n",
+      "receipt": {
+        "task_id": "fr-pilot-pairwise_overlap_flags",
+        "attempt": 1,
+        "candidate_sha256": "ac48f1778ca68263c16ce9b1894fd08a2b7b6bad2457d1dd04e8a65aec363939",
+        "raw_sha256": "41eb5cfe2b6ab5619d7ba8daea9748fd3ed7169a5234ff7fabf5a286fb7b4007",
+        "suite_sha256": "362c2e22e2ad832b1c29600a11cc61c7575417e43922c14695d79d285248b34e",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])",
+            "expected": "[False, False, True]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              3,
+              [
+                [
+                  "bool",
+                  true
+                ],
+                [
+                  "bool",
+                  true
+                ],
+                [
+                  "bool",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([], [])",
+            "expected": "[]"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([(0, 2)], [(1, 3)])",
+            "expected": "[True]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",3,[[\"bool\",true],[\"bool\",true],[\"bool\",true]]]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-c58262009a194b61",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-circular_distance_sum",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven a list of integer positions on a circle with positive integer circumference (positions in 0..circumference-1), sum the shorter circular distances between consecutive listed positions. Do not close the path. Empty and singleton lists return zero.\n\nRequired interface:\ndef circular_distance_sum(points, circumference)\n\nPublic input -> expected output (exact types):\n1. circular_distance_sum(*([0, 9, 1], 10)) -> 3\n2. circular_distance_sum(*([], 7)) -> 0\n3. circular_distance_sum(*([4], 8)) -> 0\n\nFaulty proposed implementation:\ndef circular_distance_sum(points, circumference):\n    return sum(abs(a-b) for a,b in zip(points,points[1:]))\n",
+      "seed": null,
+      "raw": "def circular_distance_sum(points, circumference):\n    if not points:\n        return 0\n    if len(points) == 1:\n        return 0\n    if len(points) == 2:\n        return abs(points[0] - points[1])\n    \n    # Normalize points to be within [0, circumference)\n    # Since we are summing distances between consecutive positions,\n    # we can treat the circle as a sequence of length circumference.\n    # We need to find the shortest distance between adjacent points in this sequence.\n    # If the sequence wraps around, we need to handle the wrap-around case.\n    \n    # Create a list of (index, value) pairs to handle wrapping\n    # We'll use a list of tuples: (index, value)\n    # But since we need to sum distances between consecutive points,\n    # we can think of it as finding the minimum distance between consecutive elements\n    # in the circular sequence.\n    \n    # Let's create a list of (index, value) pairs\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping, we can use a list of tuples: (index, value)\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping, we can use a list of tuples: (index, value)\n    \n    # Let's create a list of (index, value) pairs\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping, we can use a list of tuples: (index, value)\n    \n    # Let's create a list of (index, value) pairs\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping, we can use a list of tuples: (index, value)\n    \n    # Let's create a list of (index, value) pairs\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping, we can use a list of tuples: (index, value)\n    \n    # Let's create a list of (index, value) pairs\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping,",
+      "raw_sha256": "de62379cf92be93bab71a5ab7714b366b971947a3bceb05c7b8f37835fc7869f",
+      "input_tokens": 229,
+      "output_tokens": 512,
+      "stop_reason": "token_cap",
+      "generation_batch_seconds": 7.434688937006285,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 1.8586722342515714,
+      "sampled": false,
+      "prompt_sha256": "fb32e296ec159c60b4190a306b88dc3e7accf7ddae26b2e5ccd73ae53b83c32c",
+      "code": "def circular_distance_sum(points, circumference):\n    if not points:\n        return 0\n    if len(points) == 1:\n        return 0\n    if len(points) == 2:\n        return abs(points[0] - points[1])\n    \n    # Normalize points to be within [0, circumference)\n    # Since we are summing distances between consecutive positions,\n    # we can treat the circle as a sequence of length circumference.\n    # We need to find the shortest distance between adjacent points in this sequence.\n    # If the sequence wraps around, we need to handle the wrap-around case.\n    \n    # Create a list of (index, value) pairs to handle wrapping\n    # We'll use a list of tuples: (index, value)\n    # But since we need to sum distances between consecutive points,\n    # we can think of it as finding the minimum distance between consecutive elements\n    # in the circular sequence.\n    \n    # Let's create a list of (index, value) pairs\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping, we can use a list of tuples: (index, value)\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping, we can use a list of tuples: (index, value)\n    \n    # Let's create a list of (index, value) pairs\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping, we can use a list of tuples: (index, value)\n    \n    # Let's create a list of (index, value) pairs\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping, we can use a list of tuples: (index, value)\n    \n    # Let's create a list of (index, value) pairs\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping, we can use a list of tuples: (index, value)\n    \n    # Let's create a list of (index, value) pairs\n    # We'll use a list of tuples: (index, value)\n    # But since we need to handle wrapping,\n",
+      "receipt": {
+        "task_id": "fr-pilot-circular_distance_sum",
+        "attempt": 1,
+        "candidate_sha256": "628606b46c39f8b01d7a255027f96b50022711dccd0463fcf9e1acdfaa6405c4",
+        "raw_sha256": "de62379cf92be93bab71a5ab7714b366b971947a3bceb05c7b8f37835fc7869f",
+        "suite_sha256": "3928d1f13e9dfb4e15e6eb0cfcbfee176dc173b7165a2ed2a28277d97381de10",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([0, 9, 1], 10)",
+            "expected": "3",
+            "category": "wrong_result",
+            "actual_typed": [
+              "NoneType",
+              null
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([], 7)",
+            "expected": "0"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([4], 8)",
+            "expected": "0"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"NoneType\",null]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-b0679d39322b4742",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    },
+    {
+      "id": "fr-pilot-stable_mode_windows",
+      "arm": "v5_factorial_anchored_none",
+      "attempt": 1,
+      "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]\n\nFaulty proposed implementation:\ndef stable_mode_windows(xs, width):\n    from collections import Counter\n    return [Counter(xs[i:i+width]).most_common(1)[0][0] for i in range(len(xs)-width+1)]\n",
+      "seed": null,
+      "raw": "def stable_mode_windows(xs, width):\n    from collections import Counter\n    result = []\n    for i in range(len(xs) - width + 1):\n        window = Counter(xs[i:i+width])\n        freq = window.most_common(1)[0][0]\n        result.append(freq)\n    return result",
+      "raw_sha256": "c4db5f1831fc5507a6d51170fcecf69069ebca49d634aa78420c79f4649c1b0e",
+      "input_tokens": 247,
+      "output_tokens": 73,
+      "stop_reason": "eos",
+      "generation_batch_seconds": 7.434688937006285,
+      "generation_batch_size": 4,
+      "allocated_generation_seconds": 1.8586722342515714,
+      "sampled": false,
+      "prompt_sha256": "93d4a2d4dd002621443bbce6e0c0d7618b5d84c243e517fbc9caf0aae73a1127",
+      "code": "def stable_mode_windows(xs, width):\n    from collections import Counter\n    result = []\n    for i in range(len(xs) - width + 1):\n        window = Counter(xs[i:i+width])\n        freq = window.most_common(1)[0][0]\n        result.append(freq)\n    return result\n",
+      "receipt": {
+        "task_id": "fr-pilot-stable_mode_windows",
+        "attempt": 1,
+        "candidate_sha256": "19f183af2ddd565223b9b0c8e0c095db187d2e84b5c48b61d13d9949e9791884",
+        "raw_sha256": "c4db5f1831fc5507a6d51170fcecf69069ebca49d634aa78420c79f4649c1b0e",
+        "suite_sha256": "b360560878969f47dc743e7e6780253048f8177466b900c4a3caf6304eb8af8d",
+        "code_valid": true,
+        "passed": false,
+        "pass_count": 2,
+        "expected_count": 3,
+        "resource": null,
+        "infrastructure": false,
+        "checks": [
+          {
+            "check_id": 1,
+            "passed": false,
+            "input": "([3, 2, 3, 2, 1], 2)",
+            "expected": "[2, 2, 2, 1]",
+            "category": "wrong_result",
+            "actual_typed": [
+              "list",
+              4,
+              [
+                [
+                  "int",
+                  "3"
+                ],
+                [
+                  "int",
+                  "2"
+                ],
+                [
+                  "int",
+                  "3"
+                ],
+                [
+                  "int",
+                  "2"
+                ]
+              ]
+            ]
+          },
+          {
+            "check_id": 2,
+            "passed": true,
+            "input": "([], 2)",
+            "expected": "[]"
+          },
+          {
+            "check_id": 3,
+            "passed": true,
+            "input": "([7, 7], 2)",
+            "expected": "[7]"
+          }
+        ],
+        "sandbox": {
+          "passed": false,
+          "tests": 3,
+          "results": [
+            {
+              "passed": false,
+              "error": "AssertionError: FR_VALUE [\"list\",4,[[\"int\",\"3\"],[\"int\",\"2\"],[\"int\",\"3\"],[\"int\",\"2\"]]]"
+            },
+            {
+              "passed": true
+            },
+            {
+              "passed": true
+            }
+          ],
+          "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+          "container_name": "distill-check-6dfb7f4959a14448",
+          "isolation": "network-none/read-only/unprivileged",
+          "limits": {
+            "memory_bytes": 536870912,
+            "cpus": 1,
+            "pids": 64,
+            "timeout_seconds": 20
+          },
+          "exit_code": 0,
+          "container_state": {
+            "available": true,
+            "OOMKilled": false,
+            "ExitCode": 0,
+            "Status": "exited",
+            "Error": ""
+          }
+        },
+        "category": "test_failure",
+        "parse_error": null
+      }
+    }
+  ]
+}

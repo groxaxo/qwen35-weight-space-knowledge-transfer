@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-coalesce_sensor_runs",
+  "arm": "original_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted unique integer timestamps and nonnegative integer gap, group consecutive timestamps whose difference is <= gap. Return inclusive (first,last) tuples in chronological order; empty input returns [].\n\nRequired interface:\ndef coalesce_sensor_runs(values, gap)\n\nPublic input -> expected output (exact types):\n1. coalesce_sensor_runs(*([], 2)) -> []\n2. coalesce_sensor_runs(*([1, 3, 5, 10], 2)) -> [(1, 5), (10, 10)]\n3. coalesce_sensor_runs(*([0, 1, 2], 0)) -> [(0, 0), (1, 1), (2, 2)]",
+  "seed": 1853089727,
+  "raw": "```python\ndef coalesce_sensor_runs(values, gap):\n    \"\"\"\n    Given sorted unique integer timestamps and nonnegative integer gap,\n    group consecutive timestamps whose difference is <= gap.\n    Return inclusive (first,last) tuples in chronological order.\n    Empty input returns [].\n    \n    Input:\n        values: list of integers\n        gap: nonnegative integer\n    \n    Output:\n        list of tuples (first, last) where (first, last) is a consecutive \n        sequence of values within the gap, sorted chronologically.\n    \"\"\"\n    if not values:\n        return []\n    \n    result = []\n    current_start = values[0]\n    current_end = current_start\n    \n    for val in values[1:]:\n        if val - current_start <= gap:\n            current_end = val\n        else:\n            if current_end != current_start:\n                result.append((current_start, current_end))\n            current_start = val\n            current_end = val\n    \n    if current_end != current_start:\n        result.append((current_start, current_end))\n    \n    return result\n```",
+  "raw_sha256": "b2b9456feb5af912ae437be0a1aa36b01ff1689ddacf0c6313a629630de9899a",
+  "input_tokens": 221,
+  "output_tokens": 240,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.5030382959812414,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.5030382959812414,
+  "sampled": true,
+  "prompt_sha256": "11a3e02b98094a8583e30c4c3b875e608e5792d13841e2120e3468046ee3cb31"
+}

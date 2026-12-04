@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/home/op/miniforge3/envs/ai-toolkit/bin/python",
+    "-m",
+    "unittest",
+    "-v",
+    "test_controller",
+    "test_32k_budget"
+  ],
+  "cuda_visible_devices": "",
+  "exit_code": 0,
+  "seconds": 3.6108821049856488,
+  "source_sha256": {
+    "controller.py": "eaab64ffd8f4ada6595945bfa72dace8fdc4f01dd95a425c5226e67bb55b2764",
+    "run_pilot.py": "13b1d8d4b0e261d46c9e98bb9089c9e5e836b486cdfee1ac54029a61e8794d14",
+    "pilot_common.py": "0af94e17410116a40aeb8c57a7a8d011661ab92f26ff6a0eba7af8716949c78b",
+    "test_controller.py": "2655511a44c3210a10f09f6c5e4dff2eb991b593cd3000e9a2438d096c3b5048",
+    "test_32k_budget.py": "74b71e10d0917fe82970785a9650699c97e0886dbcbce4da791e4088300a7057"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "v5_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}\n\nFaulty proposed implementation:\ndef normalize_measurements(rows):\n    out={}\n    for s,v in rows:\n        if not v:continue\n        if s in out:\n            a,b,n=out[s];out[s]=(min(a,v),max(b,v),n+1)\n        else:out[s]=(v,v,1)\n    return out\n",
+  "seed": null,
+  "raw": "def normalize_measurements(rows):\n    out = {}\n    for s, v in rows:\n        if v is None:\n            continue\n        if s in out:\n            min_val, max_val, count = out[s]\n            min_val = min(min_val, v)\n            max_val = max(max_val, v)\n            count = count + 1\n            out[s] = (min_val, max_val, count)\n        else:\n            out[s] = (v, v, 1)\n    return out",
+  "raw_sha256": "cb6b1754f6ebef89618f077c596483b7168322fd894c4fecad77cd2627229056",
+  "input_tokens": 291,
+  "output_tokens": 120,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.773780141986208,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.443445035496552,
+  "sampled": false,
+  "prompt_sha256": "55a7ce3399ee1a8e9d0220b164d665145572590444bd5485c25250e125520398"
+}

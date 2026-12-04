@@ -1,0 +1,82 @@
+{
+  "fr-pilot-allocate_shares": {
+    "reference": "def allocate_shares(total, weights):\n    s=sum(weights)\n    out=[total*w//s for w in weights]\n    order=sorted(range(len(weights)),key=lambda i:(-(total*weights[i]%s),i))\n    for i in order[:total-sum(out)]:out[i]+=1\n    return out\n",
+    "faulty": "def allocate_shares(total, weights):\n    s=sum(weights)\n    return [total*w//s for w in weights]\n"
+  },
+  "fr-pilot-coalesce_sensor_runs": {
+    "reference": "def coalesce_sensor_runs(values, gap):\n    out=[]\n    for x in values:\n        if out and x-out[-1][1]<=gap:out[-1]=(out[-1][0],x)\n        else:out.append((x,x))\n    return out\n",
+    "faulty": "def coalesce_sensor_runs(values, gap):\n    out=[]\n    for x in values:\n        if out and x-out[-1][0]<=gap:out[-1]=(out[-1][0],x)\n        else:out.append((x,x))\n    return out\n"
+  },
+  "fr-pilot-decode_delta_samples": {
+    "reference": "def decode_delta_samples(base, changes, limit):\n    out=[]\n    for d in changes:\n        base=max(-limit,min(limit,base+d))\n        out.append(base)\n    return out\n",
+    "faulty": "def decode_delta_samples(base, changes, limit):\n    out=[]\n    for d in changes:\n        base+=d\n        out.append(max(-limit,min(limit,base)))\n    return out\n"
+  },
+  "fr-pilot-net_invoice_cents": {
+    "reference": "def net_invoice_cents(lines, discount_bp):\n    gross=sum(q*p for q,p in lines)\n    return gross-(gross*discount_bp+5000)//10000\n",
+    "faulty": "def net_invoice_cents(lines, discount_bp):\n    gross=sum(q*p for q,p in lines)\n    return gross-gross*discount_bp//10000\n"
+  },
+  "fr-pilot-stable_label_union": {
+    "reference": "def stable_label_union(left, right):\n    d=dict(left)\n    d.update(right)\n    return list(d.items())\n",
+    "faulty": "def stable_label_union(left, right):\n    d=dict(left+right)\n    return sorted(d.items())\n"
+  },
+  "fr-pilot-unbilled_intervals": {
+    "reference": "def unbilled_intervals(intervals):\n    total=0\n    end=None\n    for a,b in sorted(intervals):\n        if end is None or a>=end:total+=b-a;end=b\n        elif b>end:total+=b-end;end=b\n    return total\n",
+    "faulty": "def unbilled_intervals(intervals):\n    return sum(b-a for a,b in intervals)\n"
+  },
+  "fr-pilot-rolling_peak_indices": {
+    "reference": "def rolling_peak_indices(xs, width):\n    return [max(range(i,i+width),key=lambda j:(xs[j],-j)) for i in range(len(xs)-width+1)]\n",
+    "faulty": "def rolling_peak_indices(xs, width):\n    return [max(range(i,i+width),key=lambda j:(xs[j],j)) for i in range(len(xs)-width+1)]\n"
+  },
+  "fr-pilot-quote_aware_fields": {
+    "reference": "def quote_aware_fields(text):\n    out=[];buf='';quoted=False;i=0\n    while i<len(text):\n        c=text[i]\n        if c=='\"':\n            if quoted and i+1<len(text) and text[i+1]=='\"':buf+='\"';i+=1\n            else:quoted=not quoted\n        elif c==',' and not quoted:out.append(buf);buf=''\n        else:buf+=c\n        i+=1\n    return out+[buf]\n",
+    "faulty": "def quote_aware_fields(text):\n    return [p.strip('\"') for p in text.split(',')]\n"
+  },
+  "fr-pilot-reorder_priority_batches": {
+    "reference": "def reorder_priority_batches(items, batch):\n    a=sorted(items,key=lambda x:x[0])\n    return [a[i:i+batch] for i in range(0,len(a),batch)]\n",
+    "faulty": "def reorder_priority_batches(items, batch):\n    a=sorted(items)\n    return [a[i:i+batch] for i in range(0,len(a),batch)]\n"
+  },
+  "fr-pilot-parse_run_lengths": {
+    "reference": "def parse_run_lengths(runs):\n    out=[]\n    for c,n in runs:\n        if out and out[-1][0]==c:out[-1]=(c,out[-1][1]+n)\n        else:out.append((c,n))\n    return out\n",
+    "faulty": "def parse_run_lengths(runs):\n    d={}\n    for c,n in runs:d[c]=d.get(c,0)+n\n    return list(d.items())\n"
+  },
+  "fr-pilot-schedule_retry_slots": {
+    "reference": "def schedule_retry_slots(start, delays, blocked):\n    b=set(blocked);out=[]\n    for d in delays:\n        start+=d\n        while start in b:start+=1\n        out.append(start)\n    return out\n",
+    "faulty": "def schedule_retry_slots(start, delays, blocked):\n    b=set(blocked);out=[]\n    for d in delays:\n        start+=d\n        if start in b:start+=1\n        out.append(start)\n    return out\n"
+  },
+  "fr-pilot-normalize_measurements": {
+    "reference": "def normalize_measurements(rows):\n    out={}\n    for s,v in rows:\n        if v is None:continue\n        if s in out:\n            a,b,n=out[s];out[s]=(min(a,v),max(b,v),n+1)\n        else:out[s]=(v,v,1)\n    return out\n",
+    "faulty": "def normalize_measurements(rows):\n    out={}\n    for s,v in rows:\n        if not v:continue\n        if s in out:\n            a,b,n=out[s];out[s]=(min(a,v),max(b,v),n+1)\n        else:out[s]=(v,v,1)\n    return out\n"
+  },
+  "fr-pilot-sparse_dot_pairs": {
+    "reference": "def sparse_dot_pairs(a, b):\n    x={};y={}\n    for i,v in a:x[i]=x.get(i,0)+v\n    for i,v in b:y[i]=y.get(i,0)+v\n    return sum(v*y.get(i,0) for i,v in x.items())\n",
+    "faulty": "def sparse_dot_pairs(a, b):\n    x=dict(a);y=dict(b)\n    return sum(v*y.get(i,0) for i,v in x.items())\n"
+  },
+  "fr-pilot-rotate_ring_window": {
+    "reference": "def rotate_ring_window(xs, offset, count):\n    return [xs[(offset+i)%len(xs)] for i in range(count)] if xs else []\n",
+    "faulty": "def rotate_ring_window(xs, offset, count):\n    if not xs:return []\n    offset%=len(xs)\n    return (xs[offset:]+xs[:offset])[:count]\n"
+  },
+  "fr-pilot-join_time_slots": {
+    "reference": "def join_time_slots(slots, duration):\n    if not slots:return None\n    if duration==0:return slots[0]\n    count=1\n    for i,s in enumerate(slots):\n        if i:count=count+1 if s==slots[i-1]+1 else 1\n        if count>=duration:return s-duration+1\n    return None\n",
+    "faulty": "def join_time_slots(slots, duration):\n    for s in slots:\n        if s+duration-1 in slots:return s\n    return None\n"
+  },
+  "fr-pilot-compress_sparse_pages": {
+    "reference": "def compress_sparse_pages(pages, size):\n    d={}\n    for p in pages:d.setdefault(p//size,[]).append(p%size)\n    return list(d.items())\n",
+    "faulty": "def compress_sparse_pages(pages, size):\n    d={}\n    for p in pages:d.setdefault(p//size,[]).append(p)\n    return list(d.items())\n"
+  },
+  "fr-pilot-settle_ledger": {
+    "reference": "def settle_ledger(entries, opening):\n    bad=[]\n    for i,d in enumerate(entries):\n        if opening+d<0:bad.append(i)\n        else:opening+=d\n    return opening,bad\n",
+    "faulty": "def settle_ledger(entries, opening):\n    bad=[]\n    for i,d in enumerate(entries):\n        opening+=d\n        if opening<0:bad.append(i);opening=0\n    return opening,bad\n"
+  },
+  "fr-pilot-pairwise_overlap_flags": {
+    "reference": "def pairwise_overlap_flags(a,b):\n    return [max(x[0],y[0])<min(x[1],y[1]) for x,y in zip(a,b)]\n",
+    "faulty": "def pairwise_overlap_flags(a,b):\n    return [max(x[0],y[0])<=min(x[1],y[1]) for x,y in zip(a,b)]\n"
+  },
+  "fr-pilot-circular_distance_sum": {
+    "reference": "def circular_distance_sum(points, circumference):\n    s=0\n    for a,b in zip(points,points[1:]):\n        d=abs(a-b);s+=min(d,circumference-d)\n    return s\n",
+    "faulty": "def circular_distance_sum(points, circumference):\n    return sum(abs(a-b) for a,b in zip(points,points[1:]))\n"
+  },
+  "fr-pilot-stable_mode_windows": {
+    "reference": "def stable_mode_windows(xs, width):\n    from collections import Counter\n    out=[]\n    for i in range(len(xs)-width+1):\n        d=Counter(xs[i:i+width]);out.append(min(d,key=lambda x:(-d[x],x)))\n    return out\n",
+    "faulty": "def stable_mode_windows(xs, width):\n    from collections import Counter\n    return [Counter(xs[i:i+width]).most_common(1)[0][0] for i in range(len(xs)-width+1)]\n"
+  }
+}

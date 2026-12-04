@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([1, 2, 3], -1, 5); expected [3, 1, 2, 3, 1]. Observed typed value [\"list\",3,[[\"int\",\"3\"],[\"int\",\"1\"],[\"int\",\"2\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef rotate_ring_window(xs, offset, count):\n    if not xs:\n        return []\n    n = len(xs)\n    if count == 0:\n        return []\n    offset = offset % n\n    result = []\n    for _ in range(count):\n        result.append(xs[offset])\n        offset = (offset + 1) % n\n    return result\n```",
+  "raw_sha256": "8209bbcf9839ec3241485980f463fa47aa32a680583c440f2bdca989ae36b642",
+  "input_tokens": 287,
+  "output_tokens": 90,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.018670599005418,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.7546676497513545,
+  "sampled": false,
+  "prompt_sha256": "35ea12da1aaba0f726220d524dd7867f348e9017afbb0cce41b0995595f1a2f5"
+}

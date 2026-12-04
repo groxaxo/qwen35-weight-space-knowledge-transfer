@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-circular_distance_sum",
+  "arm": "v5_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven a list of integer positions on a circle with positive integer circumference (positions in 0..circumference-1), sum the shorter circular distances between consecutive listed positions. Do not close the path. Empty and singleton lists return zero.\n\nRequired interface:\ndef circular_distance_sum(points, circumference)\n\nPublic input -> expected output (exact types):\n1. circular_distance_sum(*([0, 9, 1], 10)) -> 3\n2. circular_distance_sum(*([], 7)) -> 0\n3. circular_distance_sum(*([4], 8)) -> 0",
+  "seed": 155414827,
+  "raw": "```python\ndef circular_distance_sum(points, circumference):\n    \"\"\"\n    Calculate the sum of shorter circular distances between consecutive listed positions \n    on a circle. Do not close the path.\n    \n    Parameters:\n    points (list): List of integer positions (0..circumference-1)\n    circumference (int): Positive integer circumference\n    \n    Returns:\n    int: Sum of shorter circular distances (0 for empty or singleton)\n    \"\"\"\n    if not points or len(points) == 1:\n        return 0\n    \n    # Create a sorted list of positions\n    sorted_points = sorted(points)\n    \n    # Calculate distances between consecutive sorted positions\n    total_distance = 0\n    for i in range(len(sorted_points) - 1):\n        dist = abs(sorted_points[i] - sorted_points[i + 1])\n        total_distance += min(dist, circumference - dist)\n    \n    return total_distance\n```",
+  "raw_sha256": "bf95a4f7679d1f4caf9b668b4399c7f2f158f1cc75b5b30fb4639cfd3c231c9c",
+  "input_tokens": 194,
+  "output_tokens": 201,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.9024796790035907,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.9024796790035907,
+  "sampled": true,
+  "prompt_sha256": "5294a7823683b699e716eac9b13dab871089c8541682bcd5e8b67d0a316f19fa"
+}

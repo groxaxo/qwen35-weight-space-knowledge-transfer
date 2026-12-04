@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-allocate_shares",
+  "arm": "original_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (7, [1, 1, 1]); expected [3, 2, 2]. Observed typed value [\"list\",6,[[\"int\",\"1\"],[\"int\",\"0\"],[\"int\",\"1\"],[\"int\",\"0\"],[\"int\",\"1\"],[\"int\",\"0\"]]].\nCheck 2 failed: input (5, [1, 3]); expected [1, 4]. Observed typed value [\"list\",4,[[\"int\",\"2\"],[\"int\",\"0\"],[\"int\",\"0\"],[\"int\",\"2\"]]].\nPassed checks: 3",
+  "seed": 1275860546,
+  "raw": "```python\ndef allocate_shares(total, weights):\n    \"\"\"\n    Allocate a nonnegative integer total across a nonempty list of positive integer weights.\n    Use floor of each proportional share; distribute leftover units by descending fractional remainder,\n    ties by smaller original index. Return the list of integer allocations in input order.\n    \n    Input:\n        total (int): Nonnegative integer total to distribute.\n        weights (list of ints): Positive integers representing weights.\n    \n    Output:\n        list of ints: Integer allocations for each weight in the input list.\n    \"\"\"\n    if total < 0:\n        raise ValueError(\"total must be nonnegative\")\n    if not weights:\n        raise ValueError(\"weights list must be nonempty\")\n    \n    # Calculate initial proportional shares using floor\n    shares = []\n    for w in weights:\n        shares.append(total // w)\n    \n    # Handle case where all shares are 0 (though spec says positive integers, so this shouldn't happen)\n    if not shares:\n        return [0] * len(weights)\n    \n    # Sort shares in descending order of fractional remainder, then by original index\n    shares.sort(key=lambda x: (-x, weights.index(x)))\n    \n    # Distribute remaining units to the first available weight (smallest index among those with fractional remainder)\n    remaining = total - sum(shares)\n    for i, w in enumerate(weights):\n        shares[i] = w + remaining // w\n        remaining = remaining % w\n    \n    return shares\n```",
+  "raw_sha256": "5056bf3fad7e8b9ce89c189cd8a7c75814721edf2fc893e42b9d9ac79a5646c8",
+  "input_tokens": 342,
+  "output_tokens": 332,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.773908180010039,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.773908180010039,
+  "sampled": true,
+  "prompt_sha256": "978a45253274d5ecd3217f486682dd220760b17acbc0d050a1ee84f83487bf98"
+}

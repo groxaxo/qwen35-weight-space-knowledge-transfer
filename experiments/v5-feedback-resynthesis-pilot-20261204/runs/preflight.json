@@ -1,0 +1,4852 @@
+[
+  {
+    "id": "fr-pilot-allocate_shares",
+    "reference_public": {
+      "task_id": "fr-pilot-allocate_shares",
+      "attempt": 0,
+      "candidate_sha256": "ae26e1e23cb18fdb6a220f425d843183b451797c9fc719bec6acb1d387f5071a",
+      "raw_sha256": "ae26e1e23cb18fdb6a220f425d843183b451797c9fc719bec6acb1d387f5071a",
+      "suite_sha256": "0cf51e96eb7a2696e1a2c96f7834f14c812a8e8db9c0961a182a2c81be217c8d",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "(7, [1, 1, 1])",
+          "expected": "[3, 2, 2]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "(5, [1, 3])",
+          "expected": "[1, 4]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "(0, [1, 2])",
+          "expected": "[0, 0]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-56df68134bc9404d",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-allocate_shares",
+      "attempt": 0,
+      "candidate_sha256": "ae26e1e23cb18fdb6a220f425d843183b451797c9fc719bec6acb1d387f5071a",
+      "raw_sha256": "ae26e1e23cb18fdb6a220f425d843183b451797c9fc719bec6acb1d387f5071a",
+      "suite_sha256": "7252af669486e3329c59dcb9dd0aa8560c6f9377217b0415ce611d6fe5ade7ff",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "(11, [2, 3, 5])",
+          "expected": "[2, 3, 6]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "(2, [5, 5, 5])",
+          "expected": "[1, 1, 0]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "(9, [1])",
+          "expected": "[9]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "(13, [1, 2, 2])",
+          "expected": "[3, 5, 5]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-eaab0da86f964aa9",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-allocate_shares",
+      "attempt": 0,
+      "candidate_sha256": "b175cea98349afc3666b63340fcbc2b3a92fe92a8c27c0b2fd9006a5bf064af0",
+      "raw_sha256": "b175cea98349afc3666b63340fcbc2b3a92fe92a8c27c0b2fd9006a5bf064af0",
+      "suite_sha256": "0cf51e96eb7a2696e1a2c96f7834f14c812a8e8db9c0961a182a2c81be217c8d",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 1,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "(7, [1, 1, 1])",
+          "expected": "[3, 2, 2]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            3,
+            [
+              [
+                "int",
+                "2"
+              ],
+              [
+                "int",
+                "2"
+              ],
+              [
+                "int",
+                "2"
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": false,
+          "input": "(5, [1, 3])",
+          "expected": "[1, 4]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            2,
+            [
+              [
+                "int",
+                "1"
+              ],
+              [
+                "int",
+                "3"
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "(0, [1, 2])",
+          "expected": "[0, 0]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",3,[[\"int\",\"2\"],[\"int\",\"2\"],[\"int\",\"2\"]]]"
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",2,[[\"int\",\"1\"],[\"int\",\"3\"]]]"
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-6749feb93af54451",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-coalesce_sensor_runs",
+    "reference_public": {
+      "task_id": "fr-pilot-coalesce_sensor_runs",
+      "attempt": 0,
+      "candidate_sha256": "7c6981b3d2d929a83407105a34fdb74992cc4e541bfa601fa5310ef6682b071a",
+      "raw_sha256": "7c6981b3d2d929a83407105a34fdb74992cc4e541bfa601fa5310ef6682b071a",
+      "suite_sha256": "381e54facce440b9950a1e96d22fcb6f8e7fb8f3f81f804ca39833b6c119b051",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([], 2)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([1, 3, 5, 10], 2)",
+          "expected": "[(1, 5), (10, 10)]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([0, 1, 2], 0)",
+          "expected": "[(0, 0), (1, 1), (2, 2)]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-e7d412037efa4f1c",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-coalesce_sensor_runs",
+      "attempt": 0,
+      "candidate_sha256": "7c6981b3d2d929a83407105a34fdb74992cc4e541bfa601fa5310ef6682b071a",
+      "raw_sha256": "7c6981b3d2d929a83407105a34fdb74992cc4e541bfa601fa5310ef6682b071a",
+      "suite_sha256": "a1c572d6cdf6f45f8fc6f630cbfbbf129f2e3d6f014e6ff4254728a0398c8d88",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([-5, -3, -1, 3], 2)",
+          "expected": "[(-5, -1), (3, 3)]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([4], 0)",
+          "expected": "[(4, 4)]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([1, 4, 7, 10], 3)",
+          "expected": "[(1, 10)]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([0, 4, 5], 2)",
+          "expected": "[(0, 0), (4, 5)]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-22e00b40ca3347ad",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-coalesce_sensor_runs",
+      "attempt": 0,
+      "candidate_sha256": "d243017865974afcc8778bec8ed812775ee400f88eedd8eda3b0b1475ea7a6bb",
+      "raw_sha256": "d243017865974afcc8778bec8ed812775ee400f88eedd8eda3b0b1475ea7a6bb",
+      "suite_sha256": "381e54facce440b9950a1e96d22fcb6f8e7fb8f3f81f804ca39833b6c119b051",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([], 2)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 2,
+          "passed": false,
+          "input": "([1, 3, 5, 10], 2)",
+          "expected": "[(1, 5), (10, 10)]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            3,
+            [
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "int",
+                    "1"
+                  ],
+                  [
+                    "int",
+                    "3"
+                  ]
+                ]
+              ],
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "int",
+                    "5"
+                  ],
+                  [
+                    "int",
+                    "5"
+                  ]
+                ]
+              ],
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "int",
+                    "10"
+                  ],
+                  [
+                    "int",
+                    "10"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([0, 1, 2], 0)",
+          "expected": "[(0, 0), (1, 1), (2, 2)]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",3,[[\"tuple\",2,[[\"int\",\"1\"],[\"int\",\"3\"]]],[\"tuple\",2,[[\"int\",\"5\"],[\"int\",\"5\"]]],[\"tuple\",2,[[\"int\",\"10\"],[\"int\",\"10\"]]]]]"
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-1708420364554a7d",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-decode_delta_samples",
+    "reference_public": {
+      "task_id": "fr-pilot-decode_delta_samples",
+      "attempt": 0,
+      "candidate_sha256": "d3317881f15ce0d9538a3633d88beacd0bfe9a940b336ef87d1fb035e005e7c6",
+      "raw_sha256": "d3317881f15ce0d9538a3633d88beacd0bfe9a940b336ef87d1fb035e005e7c6",
+      "suite_sha256": "757eced44cdc302f8579cf2b8ea3f0fe7ffc51a85c10ae41bbef8ba0638b4f50",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "(4, [4, -1, -10, 1], 5)",
+          "expected": "[5, 4, -5, -4]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "(0, [], 2)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "(0, [1, -1], 0)",
+          "expected": "[0, 0]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-d0fbdd22d1c84bf5",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-decode_delta_samples",
+      "attempt": 0,
+      "candidate_sha256": "d3317881f15ce0d9538a3633d88beacd0bfe9a940b336ef87d1fb035e005e7c6",
+      "raw_sha256": "d3317881f15ce0d9538a3633d88beacd0bfe9a940b336ef87d1fb035e005e7c6",
+      "suite_sha256": "c43eb84c1ad94a840291d7d3764591958766962ca16e41b6db8e99896565183d",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "(-3, [-4, 2, 8, -1], 4)",
+          "expected": "[-4, -2, 4, 3]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "(0, [9, -9, 9], 3)",
+          "expected": "[3, -3, 3]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "(1, [0, 0], 2)",
+          "expected": "[1, 1]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "(0, [-2, 3], 10)",
+          "expected": "[-2, 1]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-43825ee4444c492b",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-decode_delta_samples",
+      "attempt": 0,
+      "candidate_sha256": "f07860d626495cb44169dd0d48970d671ca053631dbaa9373f0dd0bad8653b07",
+      "raw_sha256": "f07860d626495cb44169dd0d48970d671ca053631dbaa9373f0dd0bad8653b07",
+      "suite_sha256": "757eced44cdc302f8579cf2b8ea3f0fe7ffc51a85c10ae41bbef8ba0638b4f50",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "(4, [4, -1, -10, 1], 5)",
+          "expected": "[5, 4, -5, -4]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            4,
+            [
+              [
+                "int",
+                "5"
+              ],
+              [
+                "int",
+                "5"
+              ],
+              [
+                "int",
+                "-3"
+              ],
+              [
+                "int",
+                "-2"
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "(0, [], 2)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "(0, [1, -1], 0)",
+          "expected": "[0, 0]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",4,[[\"int\",\"5\"],[\"int\",\"5\"],[\"int\",\"-3\"],[\"int\",\"-2\"]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-15a693c4f58b4a14",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-net_invoice_cents",
+    "reference_public": {
+      "task_id": "fr-pilot-net_invoice_cents",
+      "attempt": 0,
+      "candidate_sha256": "7043eda0fa48a836c6d734c3f128988b2c779435078d4f0c46f3a5e16f6f1821",
+      "raw_sha256": "7043eda0fa48a836c6d734c3f128988b2c779435078d4f0c46f3a5e16f6f1821",
+      "suite_sha256": "d34c542b0c09d16ed18e48413abd43282b92decefda84d6798d7cc4bb93cc345",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([(1, 5)], 1000)",
+          "expected": "4"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([(2, 100), (1, 75)], 2000)",
+          "expected": "220"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([], 500)",
+          "expected": "0"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-46c0d46b28af4e44",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-net_invoice_cents",
+      "attempt": 0,
+      "candidate_sha256": "7043eda0fa48a836c6d734c3f128988b2c779435078d4f0c46f3a5e16f6f1821",
+      "raw_sha256": "7043eda0fa48a836c6d734c3f128988b2c779435078d4f0c46f3a5e16f6f1821",
+      "suite_sha256": "166003564653043d5ca548c27bc1c980bebe66c0b2f95a83cb38d7ad23d855cb",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([(1, 1)], 5000)",
+          "expected": "0"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([(3, 7)], 5000)",
+          "expected": "10"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(2, 999)], 0)",
+          "expected": "1998"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([(1, 17)], 10000)",
+          "expected": "0"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-52fcc12f1ddf4180",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-net_invoice_cents",
+      "attempt": 0,
+      "candidate_sha256": "aa436f5106d19d7020d10b831fe14a5da254cd02dc7031ca2b65b70e579798f1",
+      "raw_sha256": "aa436f5106d19d7020d10b831fe14a5da254cd02dc7031ca2b65b70e579798f1",
+      "suite_sha256": "d34c542b0c09d16ed18e48413abd43282b92decefda84d6798d7cc4bb93cc345",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([(1, 5)], 1000)",
+          "expected": "4",
+          "category": "wrong_result",
+          "actual_typed": [
+            "int",
+            "5"
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([(2, 100), (1, 75)], 2000)",
+          "expected": "220"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([], 500)",
+          "expected": "0"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"int\",\"5\"]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-a34243f656b449a3",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-stable_label_union",
+    "reference_public": {
+      "task_id": "fr-pilot-stable_label_union",
+      "attempt": 0,
+      "candidate_sha256": "2d97ef4de4f6e3397a6756d95bcf007ab7905db89b04cd9578d016a92bf1184b",
+      "raw_sha256": "2d97ef4de4f6e3397a6756d95bcf007ab7905db89b04cd9578d016a92bf1184b",
+      "suite_sha256": "fdd8f7b6412ccd0da30e133d9784b89571e7c04956535b1608e447e3d1a8aa42",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([('b', 1), ('a', 2)], [('b', 9), ('c', 3)])",
+          "expected": "[('b', 9), ('a', 2), ('c', 3)]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], [('z', 3), ('a', 4)])",
+          "expected": "[('z', 3), ('a', 4)]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([], [])",
+          "expected": "[]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-2b3bcab36a104a36",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-stable_label_union",
+      "attempt": 0,
+      "candidate_sha256": "2d97ef4de4f6e3397a6756d95bcf007ab7905db89b04cd9578d016a92bf1184b",
+      "raw_sha256": "2d97ef4de4f6e3397a6756d95bcf007ab7905db89b04cd9578d016a92bf1184b",
+      "suite_sha256": "b86632c46cf55b7e1be0d50b43a303e712fff6088841571d2e92c9c61c992709",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([('q', 0), ('k', 1)], [('k', 8), ('q', 4)])",
+          "expected": "[('q', 4), ('k', 8)]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([('m', False)], [])",
+          "expected": "[('m', False)]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([('z', 1)], [('x', 2), ('a', 3)])",
+          "expected": "[('z', 1), ('x', 2), ('a', 3)]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([('x', 1)], [('x', None)])",
+          "expected": "[('x', None)]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-b19666c439d74654",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-stable_label_union",
+      "attempt": 0,
+      "candidate_sha256": "3de3a1cbe8da5f9af5a26d154a104c96f47bdf064d9e68b84c34bf30d4fda802",
+      "raw_sha256": "3de3a1cbe8da5f9af5a26d154a104c96f47bdf064d9e68b84c34bf30d4fda802",
+      "suite_sha256": "fdd8f7b6412ccd0da30e133d9784b89571e7c04956535b1608e447e3d1a8aa42",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 1,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([('b', 1), ('a', 2)], [('b', 9), ('c', 3)])",
+          "expected": "[('b', 9), ('a', 2), ('c', 3)]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            3,
+            [
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "str",
+                    "a",
+                    1
+                  ],
+                  [
+                    "int",
+                    "2"
+                  ]
+                ]
+              ],
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "str",
+                    "b",
+                    1
+                  ],
+                  [
+                    "int",
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "str",
+                    "c",
+                    1
+                  ],
+                  [
+                    "int",
+                    "3"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": false,
+          "input": "([], [('z', 3), ('a', 4)])",
+          "expected": "[('z', 3), ('a', 4)]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            2,
+            [
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "str",
+                    "a",
+                    1
+                  ],
+                  [
+                    "int",
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "str",
+                    "z",
+                    1
+                  ],
+                  [
+                    "int",
+                    "3"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([], [])",
+          "expected": "[]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",3,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"2\"]]],[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"9\"]]],[\"tuple\",2,[[\"str\",\"c\",1],[\"int\",\"3\"]]]]]"
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",2,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"4\"]]],[\"tuple\",2,[[\"str\",\"z\",1],[\"int\",\"3\"]]]]]"
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-ff81072981c44d43",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-unbilled_intervals",
+    "reference_public": {
+      "task_id": "fr-pilot-unbilled_intervals",
+      "attempt": 0,
+      "candidate_sha256": "240c62a21c063ce8dbad8a4ab64f719d3c8f77dc356eb6ab39168b0df5f685d4",
+      "raw_sha256": "240c62a21c063ce8dbad8a4ab64f719d3c8f77dc356eb6ab39168b0df5f685d4",
+      "suite_sha256": "1120be79df7356e320879f095c322ec5984a150c4f43a9d48623f3c5e22fa29e",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([(1, 5), (3, 8)],)",
+          "expected": "7"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([],)",
+          "expected": "0"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(5, 5), (1, 3), (3, 4)],)",
+          "expected": "3"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-6ac927c651844119",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-unbilled_intervals",
+      "attempt": 0,
+      "candidate_sha256": "240c62a21c063ce8dbad8a4ab64f719d3c8f77dc356eb6ab39168b0df5f685d4",
+      "raw_sha256": "240c62a21c063ce8dbad8a4ab64f719d3c8f77dc356eb6ab39168b0df5f685d4",
+      "suite_sha256": "8ee223e53ee40f95bb108a1814ddbbbca413388abf0d11c99b550e68b4ea9932",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([(0, 10), (2, 3), (4, 8)],)",
+          "expected": "10"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([(-4, 0), (-2, 3)],)",
+          "expected": "7"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(10, 12), (1, 2)],)",
+          "expected": "3"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([(2, 2), (3, 3)],)",
+          "expected": "0"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-c5e3db3b74274b44",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-unbilled_intervals",
+      "attempt": 0,
+      "candidate_sha256": "f9e6ae46e98c013bd9b4363080dea4c6af40740a241a7571f1d5ff2721948e65",
+      "raw_sha256": "f9e6ae46e98c013bd9b4363080dea4c6af40740a241a7571f1d5ff2721948e65",
+      "suite_sha256": "1120be79df7356e320879f095c322ec5984a150c4f43a9d48623f3c5e22fa29e",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([(1, 5), (3, 8)],)",
+          "expected": "7",
+          "category": "wrong_result",
+          "actual_typed": [
+            "int",
+            "9"
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([],)",
+          "expected": "0"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(5, 5), (1, 3), (3, 4)],)",
+          "expected": "3"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"int\",\"9\"]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-4ca9d5688c274bcf",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-rolling_peak_indices",
+    "reference_public": {
+      "task_id": "fr-pilot-rolling_peak_indices",
+      "attempt": 0,
+      "candidate_sha256": "6bbc9f9d093dca95e81c2b1baca155c339dc4bbc7a9220c24ddc98e586738180",
+      "raw_sha256": "6bbc9f9d093dca95e81c2b1baca155c339dc4bbc7a9220c24ddc98e586738180",
+      "suite_sha256": "d0224c782b086a351f179ef2e544d9a8ac90ddf798b92d2e4872b1192de90c90",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([2, 2, 1, 3], 2)",
+          "expected": "[0, 1, 3]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 1)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([9, 1], 3)",
+          "expected": "[]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-23e2f5c7a1df4c69",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-rolling_peak_indices",
+      "attempt": 0,
+      "candidate_sha256": "6bbc9f9d093dca95e81c2b1baca155c339dc4bbc7a9220c24ddc98e586738180",
+      "raw_sha256": "6bbc9f9d093dca95e81c2b1baca155c339dc4bbc7a9220c24ddc98e586738180",
+      "suite_sha256": "428d1c77e9aa49f4dee9f0c18223277c995ed63290d2eaa7787f49bff6383f79",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([-1, -1, -2], 2)",
+          "expected": "[0, 1]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([8, 5, 8, 8], 3)",
+          "expected": "[0, 2]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([3, 2, 4], 1)",
+          "expected": "[0, 1, 2]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([0, 7, 6], 3)",
+          "expected": "[1]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-501202ee9afb4321",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-rolling_peak_indices",
+      "attempt": 0,
+      "candidate_sha256": "f1eb94d379c6a505a0a1fba2d29eb3efc393a48af03f5889c68de851b6fa2048",
+      "raw_sha256": "f1eb94d379c6a505a0a1fba2d29eb3efc393a48af03f5889c68de851b6fa2048",
+      "suite_sha256": "d0224c782b086a351f179ef2e544d9a8ac90ddf798b92d2e4872b1192de90c90",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([2, 2, 1, 3], 2)",
+          "expected": "[0, 1, 3]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            3,
+            [
+              [
+                "int",
+                "1"
+              ],
+              [
+                "int",
+                "1"
+              ],
+              [
+                "int",
+                "3"
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 1)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([9, 1], 3)",
+          "expected": "[]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",3,[[\"int\",\"1\"],[\"int\",\"1\"],[\"int\",\"3\"]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-39498e44abaa4bd0",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-quote_aware_fields",
+    "reference_public": {
+      "task_id": "fr-pilot-quote_aware_fields",
+      "attempt": 0,
+      "candidate_sha256": "01fb82c56ee8619eaf3c557dc92e79fc40d44c1f885e4c0d2014a35f479c25ca",
+      "raw_sha256": "01fb82c56ee8619eaf3c557dc92e79fc40d44c1f885e4c0d2014a35f479c25ca",
+      "suite_sha256": "66f1455016ebd56f462d2e3f99addc7a3b0462ddc076f95038f0a7c379424c2a",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "('a,\"b,c\",d',)",
+          "expected": "['a', 'b,c', 'd']"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "('a,,',)",
+          "expected": "['a', '', '']"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "('\"x\"\"y\",z',)",
+          "expected": "['x\"y', 'z']"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-74ef835d3cc744c0",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-quote_aware_fields",
+      "attempt": 0,
+      "candidate_sha256": "01fb82c56ee8619eaf3c557dc92e79fc40d44c1f885e4c0d2014a35f479c25ca",
+      "raw_sha256": "01fb82c56ee8619eaf3c557dc92e79fc40d44c1f885e4c0d2014a35f479c25ca",
+      "suite_sha256": "b75ba3cc65e9e64fbe90eba93049a3ddb0a7a07350c7324dc9b9d6325750fd34",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "('',)",
+          "expected": "['']"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "('\"\"',)",
+          "expected": "['']"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "('\"a,b\",,x',)",
+          "expected": "['a,b', '', 'x']"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "(' a , b ',)",
+          "expected": "[' a ', ' b ']"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-eb77111ff0124f82",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-quote_aware_fields",
+      "attempt": 0,
+      "candidate_sha256": "831f9d8e78a71207b5d5dfc0c5426bf694195752344803efa260d1c2eb6772ac",
+      "raw_sha256": "831f9d8e78a71207b5d5dfc0c5426bf694195752344803efa260d1c2eb6772ac",
+      "suite_sha256": "66f1455016ebd56f462d2e3f99addc7a3b0462ddc076f95038f0a7c379424c2a",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 1,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "('a,\"b,c\",d',)",
+          "expected": "['a', 'b,c', 'd']",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            4,
+            [
+              [
+                "str",
+                "a",
+                1
+              ],
+              [
+                "str",
+                "b",
+                1
+              ],
+              [
+                "str",
+                "c",
+                1
+              ],
+              [
+                "str",
+                "d",
+                1
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "('a,,',)",
+          "expected": "['a', '', '']"
+        },
+        {
+          "check_id": 3,
+          "passed": false,
+          "input": "('\"x\"\"y\",z',)",
+          "expected": "['x\"y', 'z']",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            2,
+            [
+              [
+                "str",
+                "x\"\"y",
+                4
+              ],
+              [
+                "str",
+                "z",
+                1
+              ]
+            ]
+          ]
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",4,[[\"str\",\"a\",1],[\"str\",\"b\",1],[\"str\",\"c\",1],[\"str\",\"d\",1]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",2,[[\"str\",\"x\\\"\\\"y\",4],[\"str\",\"z\",1]]]"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-5de5f0be3faf4776",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-reorder_priority_batches",
+    "reference_public": {
+      "task_id": "fr-pilot-reorder_priority_batches",
+      "attempt": 0,
+      "candidate_sha256": "53e547e182c995096a596aca5b8ea8542c45c08924d8336e4ce3365284866841",
+      "raw_sha256": "53e547e182c995096a596aca5b8ea8542c45c08924d8336e4ce3365284866841",
+      "suite_sha256": "399fa7ad4f71be31b7c6d3bcfd7a3f71218b5fd6b857c02c4ed9c866f3f74bca",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([(2, 'z'), (1, 'x'), (2, 'a')], 2)",
+          "expected": "[[(1, 'x'), (2, 'z')], [(2, 'a')]]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 2)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(1, 'k')], 4)",
+          "expected": "[[(1, 'k')]]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-50ccfa30fa3a41d2",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-reorder_priority_batches",
+      "attempt": 0,
+      "candidate_sha256": "53e547e182c995096a596aca5b8ea8542c45c08924d8336e4ce3365284866841",
+      "raw_sha256": "53e547e182c995096a596aca5b8ea8542c45c08924d8336e4ce3365284866841",
+      "suite_sha256": "5caf39133ea661c835c43b32c452c36288ee56299fdc74326ec7b42124f7fb8f",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([(0, 'b'), (0, 'a')], 1)",
+          "expected": "[[(0, 'b')], [(0, 'a')]]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([(3, 'c'), (-1, 'd'), (1, 'e')], 3)",
+          "expected": "[[(-1, 'd'), (1, 'e'), (3, 'c')]]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(2, 'a'), (1, 'b')], 1)",
+          "expected": "[[(1, 'b')], [(2, 'a')]]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([(0, 'b'), (0, 'b')], 2)",
+          "expected": "[[(0, 'b'), (0, 'b')]]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-95a931f0d02d42a4",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-reorder_priority_batches",
+      "attempt": 0,
+      "candidate_sha256": "52494e6c2cb191277b7882ab036e31c1d12ebf26b6f2b5cdf8b889c122ccf85f",
+      "raw_sha256": "52494e6c2cb191277b7882ab036e31c1d12ebf26b6f2b5cdf8b889c122ccf85f",
+      "suite_sha256": "399fa7ad4f71be31b7c6d3bcfd7a3f71218b5fd6b857c02c4ed9c866f3f74bca",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([(2, 'z'), (1, 'x'), (2, 'a')], 2)",
+          "expected": "[[(1, 'x'), (2, 'z')], [(2, 'a')]]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            2,
+            [
+              [
+                "list",
+                2,
+                [
+                  [
+                    "tuple",
+                    2,
+                    [
+                      [
+                        "int",
+                        "1"
+                      ],
+                      [
+                        "str",
+                        "x",
+                        1
+                      ]
+                    ]
+                  ],
+                  [
+                    "tuple",
+                    2,
+                    [
+                      [
+                        "int",
+                        "2"
+                      ],
+                      [
+                        "str",
+                        "a",
+                        1
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "list",
+                1,
+                [
+                  [
+                    "tuple",
+                    2,
+                    [
+                      [
+                        "int",
+                        "2"
+                      ],
+                      [
+                        "str",
+                        "z",
+                        1
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 2)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(1, 'k')], 4)",
+          "expected": "[[(1, 'k')]]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",2,[[\"list\",2,[[\"tuple\",2,[[\"int\",\"1\"],[\"str\",\"x\",1]]],[\"tuple\",2,[[\"int\",\"2\"],[\"str\",\"a\",1]]]]],[\"list\",1,[[\"tuple\",2,[[\"int\",\"2\"],[\"str\",\"z\",1]]]]]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-bf86e1c1a1b84e92",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-parse_run_lengths",
+    "reference_public": {
+      "task_id": "fr-pilot-parse_run_lengths",
+      "attempt": 0,
+      "candidate_sha256": "d5b987dd5f89d65b98dc6dfe1699e3a0b1e6f84d028b7cc4bcafce3c1f1ecbb8",
+      "raw_sha256": "d5b987dd5f89d65b98dc6dfe1699e3a0b1e6f84d028b7cc4bcafce3c1f1ecbb8",
+      "suite_sha256": "5453481952fb10b645b62ce1a4cd38a5ab192c3fd6ed3d638966f7311ace4732",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)",
+          "expected": "[('a', 3), ('b', 3), ('a', 1)]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([],)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([('x', 5)],)",
+          "expected": "[('x', 5)]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-9979e6da07e143d2",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-parse_run_lengths",
+      "attempt": 0,
+      "candidate_sha256": "d5b987dd5f89d65b98dc6dfe1699e3a0b1e6f84d028b7cc4bcafce3c1f1ecbb8",
+      "raw_sha256": "d5b987dd5f89d65b98dc6dfe1699e3a0b1e6f84d028b7cc4bcafce3c1f1ecbb8",
+      "suite_sha256": "c0301c34ebc74e350462b32b40c566a0f1be0c3c09be3789a1ca58ea642089a9",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([('a', 1), ('b', 2), ('b', 4), ('a', 3)],)",
+          "expected": "[('a', 1), ('b', 6), ('a', 3)]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([('a', 1), ('a', 1), ('a', 3)],)",
+          "expected": "[('a', 5)]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([('z', 1), ('y', 1)],)",
+          "expected": "[('z', 1), ('y', 1)]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([('q', 9), ('r', 2), ('q', 4)],)",
+          "expected": "[('q', 9), ('r', 2), ('q', 4)]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-6740e58b5ca14b56",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-parse_run_lengths",
+      "attempt": 0,
+      "candidate_sha256": "130ca58f1816ad79b1a720aedaef5f8ae446c055dab5115d141c2a49c6ebf067",
+      "raw_sha256": "130ca58f1816ad79b1a720aedaef5f8ae446c055dab5115d141c2a49c6ebf067",
+      "suite_sha256": "5453481952fb10b645b62ce1a4cd38a5ab192c3fd6ed3d638966f7311ace4732",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)",
+          "expected": "[('a', 3), ('b', 3), ('a', 1)]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            2,
+            [
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "str",
+                    "a",
+                    1
+                  ],
+                  [
+                    "int",
+                    "4"
+                  ]
+                ]
+              ],
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "str",
+                    "b",
+                    1
+                  ],
+                  [
+                    "int",
+                    "3"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([],)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([('x', 5)],)",
+          "expected": "[('x', 5)]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",2,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"4\"]]],[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"3\"]]]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-82b3234cc2ec425c",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-schedule_retry_slots",
+    "reference_public": {
+      "task_id": "fr-pilot-schedule_retry_slots",
+      "attempt": 0,
+      "candidate_sha256": "aee47fce753d8f6667a4f7730cf39cc4802648c195f9cd81a4522b68003bcf8f",
+      "raw_sha256": "aee47fce753d8f6667a4f7730cf39cc4802648c195f9cd81a4522b68003bcf8f",
+      "suite_sha256": "6bf35c9010762382b2951e80874152b6b648094a85e950b57f9f318dd9af9978",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "(0, [2, 1], [2, 3])",
+          "expected": "[4, 5]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "(10, [], [10])",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "(1, [0, 0], [1])",
+          "expected": "[2, 2]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-acb8240efa124c64",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-schedule_retry_slots",
+      "attempt": 0,
+      "candidate_sha256": "aee47fce753d8f6667a4f7730cf39cc4802648c195f9cd81a4522b68003bcf8f",
+      "raw_sha256": "aee47fce753d8f6667a4f7730cf39cc4802648c195f9cd81a4522b68003bcf8f",
+      "suite_sha256": "56d3f13a87f05d5c68fac50f6db0179736cce57ba7c5a05112ceff84a7818254",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "(-2, [1, 1], [-1, 0, 1])",
+          "expected": "[2, 3]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "(0, [0], [0, 1, 2])",
+          "expected": "[3]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "(3, [2, 2], [4])",
+          "expected": "[5, 7]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "(5, [0, 1], [6, 7])",
+          "expected": "[5, 8]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-7648429c727540be",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-schedule_retry_slots",
+      "attempt": 0,
+      "candidate_sha256": "e73f7e65a9fa01ec1271ef6d83ac0b2d6c5b4c51b11bfe8e5ad3e259432ecb84",
+      "raw_sha256": "e73f7e65a9fa01ec1271ef6d83ac0b2d6c5b4c51b11bfe8e5ad3e259432ecb84",
+      "suite_sha256": "6bf35c9010762382b2951e80874152b6b648094a85e950b57f9f318dd9af9978",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "(0, [2, 1], [2, 3])",
+          "expected": "[4, 5]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            2,
+            [
+              [
+                "int",
+                "3"
+              ],
+              [
+                "int",
+                "4"
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "(10, [], [10])",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "(1, [0, 0], [1])",
+          "expected": "[2, 2]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",2,[[\"int\",\"3\"],[\"int\",\"4\"]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-a5ef9ef0a59d4ca5",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-normalize_measurements",
+    "reference_public": {
+      "task_id": "fr-pilot-normalize_measurements",
+      "attempt": 0,
+      "candidate_sha256": "091893bd5e85c8171cf0124be734a023c886a287c08dcbb1e3ae545948fa7777",
+      "raw_sha256": "091893bd5e85c8171cf0124be734a023c886a287c08dcbb1e3ae545948fa7777",
+      "suite_sha256": "790763ec86254444d25bc927accf273c84af826ba3472df56c992e7e8baa9662",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([('a', None), ('a', 0), ('b', 2), ('a', 5)],)",
+          "expected": "{'a': (0, 5, 2), 'b': (2, 2, 1)}"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([],)",
+          "expected": "{}"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([('x', None)],)",
+          "expected": "{}"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-b5d65733a4204854",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-normalize_measurements",
+      "attempt": 0,
+      "candidate_sha256": "091893bd5e85c8171cf0124be734a023c886a287c08dcbb1e3ae545948fa7777",
+      "raw_sha256": "091893bd5e85c8171cf0124be734a023c886a287c08dcbb1e3ae545948fa7777",
+      "suite_sha256": "d0b2213be54f73c95e7eaca5639a02fb41ccac039e794e6249f87a727246e0ae",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([('m', -3), ('m', 0), ('m', -4)],)",
+          "expected": "{'m': (-4, 0, 3)}"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([('a', 0), ('b', 0)],)",
+          "expected": "{'a': (0, 0, 1), 'b': (0, 0, 1)}"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([('z', 9), ('z', 9)],)",
+          "expected": "{'z': (9, 9, 2)}"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([('b', None), ('b', 1)],)",
+          "expected": "{'b': (1, 1, 1)}"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-17daebfbe9cf46ad",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-normalize_measurements",
+      "attempt": 0,
+      "candidate_sha256": "f35b8f0bcd323b576c43e40dc618847dd7c2a788188175483e81b8372bfa0bc9",
+      "raw_sha256": "f35b8f0bcd323b576c43e40dc618847dd7c2a788188175483e81b8372bfa0bc9",
+      "suite_sha256": "790763ec86254444d25bc927accf273c84af826ba3472df56c992e7e8baa9662",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([('a', None), ('a', 0), ('b', 2), ('a', 5)],)",
+          "expected": "{'a': (0, 5, 2), 'b': (2, 2, 1)}",
+          "category": "wrong_result",
+          "actual_typed": [
+            "dict",
+            2,
+            [
+              [
+                [
+                  "str",
+                  "b",
+                  1
+                ],
+                [
+                  "tuple",
+                  3,
+                  [
+                    [
+                      "int",
+                      "2"
+                    ],
+                    [
+                      "int",
+                      "2"
+                    ],
+                    [
+                      "int",
+                      "1"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                [
+                  "str",
+                  "a",
+                  1
+                ],
+                [
+                  "tuple",
+                  3,
+                  [
+                    [
+                      "int",
+                      "5"
+                    ],
+                    [
+                      "int",
+                      "5"
+                    ],
+                    [
+                      "int",
+                      "1"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([],)",
+          "expected": "{}"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([('x', None)],)",
+          "expected": "{}"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"dict\",2,[[[\"str\",\"b\",1],[\"tuple\",3,[[\"int\",\"2\"],[\"int\",\"2\"],[\"int\",\"1\"]]]],[[\"str\",\"a\",1],[\"tuple\",3,[[\"int\",\"5\"],[\"int\",\"5\"],[\"int\",\"1\"]]]]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-ad50359e02d6412c",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-sparse_dot_pairs",
+    "reference_public": {
+      "task_id": "fr-pilot-sparse_dot_pairs",
+      "attempt": 0,
+      "candidate_sha256": "e10cb655bdd4101263c86d9a9a84e75ecdda96f74b036ce33e97998f82623207",
+      "raw_sha256": "e10cb655bdd4101263c86d9a9a84e75ecdda96f74b036ce33e97998f82623207",
+      "suite_sha256": "aa8915f93b859f1659da8ab9a9962b33df8970db71e503fe2698630aaa4e07b3",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([(1, 2), (1, 3)], [(1, 4)])",
+          "expected": "20"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], [(1, 1)])",
+          "expected": "0"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(1, 3)], [(2, 4)])",
+          "expected": "0"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-588efd3112ce425e",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-sparse_dot_pairs",
+      "attempt": 0,
+      "candidate_sha256": "e10cb655bdd4101263c86d9a9a84e75ecdda96f74b036ce33e97998f82623207",
+      "raw_sha256": "e10cb655bdd4101263c86d9a9a84e75ecdda96f74b036ce33e97998f82623207",
+      "suite_sha256": "46d4914d6bebbd62391f2d4feaa3505726e4f92c8c078dff3a7e30d03d8c35ca",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([(2, -2), (3, 5)], [(2, 3), (2, 1), (3, 1)])",
+          "expected": "-3"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([(1, 1), (1, -1)], [(1, 9)])",
+          "expected": "0"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(0, 4)], [(0, 0), (0, 2)])",
+          "expected": "8"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([(5, -3)], [(5, -2)])",
+          "expected": "6"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-ff5f054a383442b3",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-sparse_dot_pairs",
+      "attempt": 0,
+      "candidate_sha256": "1dcf55476f382be04ad300a20230c552250fadaa6eb2675d9ef2977cb96f5684",
+      "raw_sha256": "1dcf55476f382be04ad300a20230c552250fadaa6eb2675d9ef2977cb96f5684",
+      "suite_sha256": "aa8915f93b859f1659da8ab9a9962b33df8970db71e503fe2698630aaa4e07b3",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([(1, 2), (1, 3)], [(1, 4)])",
+          "expected": "20",
+          "category": "wrong_result",
+          "actual_typed": [
+            "int",
+            "12"
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], [(1, 1)])",
+          "expected": "0"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(1, 3)], [(2, 4)])",
+          "expected": "0"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"int\",\"12\"]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-fbf8f855fd27466d",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-rotate_ring_window",
+    "reference_public": {
+      "task_id": "fr-pilot-rotate_ring_window",
+      "attempt": 0,
+      "candidate_sha256": "583ca07ac1f9a080679e9e370fc374ee56a94c47a4a60b6110a4453ae035a01c",
+      "raw_sha256": "583ca07ac1f9a080679e9e370fc374ee56a94c47a4a60b6110a4453ae035a01c",
+      "suite_sha256": "c69d0ba0f42000355c9c30e55960a64765cc03d61ee4d3f969121184e17310a0",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([1, 2, 3], -1, 5)",
+          "expected": "[3, 1, 2, 3, 1]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 4, 7)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([7], 1, 0)",
+          "expected": "[]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-eb20dcbf435549be",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-rotate_ring_window",
+      "attempt": 0,
+      "candidate_sha256": "583ca07ac1f9a080679e9e370fc374ee56a94c47a4a60b6110a4453ae035a01c",
+      "raw_sha256": "583ca07ac1f9a080679e9e370fc374ee56a94c47a4a60b6110a4453ae035a01c",
+      "suite_sha256": "6cc8ead9f0d311414994eb9e4993b52f07116332a77e0990e720048819b5d403",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "(['a', 'b'], 3, 4)",
+          "expected": "['b', 'a', 'b', 'a']"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([1], -7, 3)",
+          "expected": "[1, 1, 1]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([0, 9, 8], 0, 1)",
+          "expected": "[0]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([1, 2], -4, 2)",
+          "expected": "[1, 2]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-18002c70579e40a5",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-rotate_ring_window",
+      "attempt": 0,
+      "candidate_sha256": "8e7a3fafbf4eeea69ec5766cae45597dc7ee1866cdb07055a58c53a8b5153a9f",
+      "raw_sha256": "8e7a3fafbf4eeea69ec5766cae45597dc7ee1866cdb07055a58c53a8b5153a9f",
+      "suite_sha256": "c69d0ba0f42000355c9c30e55960a64765cc03d61ee4d3f969121184e17310a0",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([1, 2, 3], -1, 5)",
+          "expected": "[3, 1, 2, 3, 1]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            3,
+            [
+              [
+                "int",
+                "3"
+              ],
+              [
+                "int",
+                "1"
+              ],
+              [
+                "int",
+                "2"
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 4, 7)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([7], 1, 0)",
+          "expected": "[]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",3,[[\"int\",\"3\"],[\"int\",\"1\"],[\"int\",\"2\"]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-47a8e97562364bce",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-join_time_slots",
+    "reference_public": {
+      "task_id": "fr-pilot-join_time_slots",
+      "attempt": 0,
+      "candidate_sha256": "4edd038083c10276f3777d332cd555cf026105b8900e8bc791be71413551188d",
+      "raw_sha256": "4edd038083c10276f3777d332cd555cf026105b8900e8bc791be71413551188d",
+      "suite_sha256": "98c14b6df444d2895d54b1226f5d9f019717b9d0786cb49214a57155c2ac1533",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([1, 3, 4, 5], 3)",
+          "expected": "3"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 0)",
+          "expected": "None"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([9, 12], 0)",
+          "expected": "9"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-147f828d02984016",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-join_time_slots",
+      "attempt": 0,
+      "candidate_sha256": "4edd038083c10276f3777d332cd555cf026105b8900e8bc791be71413551188d",
+      "raw_sha256": "4edd038083c10276f3777d332cd555cf026105b8900e8bc791be71413551188d",
+      "suite_sha256": "ef7220aaad149e5b6b296f893f1d170008ec7339555451729203de786ccfd74a",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([-2, -1, 0, 3], 3)",
+          "expected": "-2"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([1, 4], 4)",
+          "expected": "None"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([5, 6, 7], 1)",
+          "expected": "5"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([1, 2, 4, 5, 6], 3)",
+          "expected": "4"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-65032d1fa2094ae9",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-join_time_slots",
+      "attempt": 0,
+      "candidate_sha256": "425812bf678c50975cef9ea70696017762d6a9c721849fcadc0174c994d62064",
+      "raw_sha256": "425812bf678c50975cef9ea70696017762d6a9c721849fcadc0174c994d62064",
+      "suite_sha256": "98c14b6df444d2895d54b1226f5d9f019717b9d0786cb49214a57155c2ac1533",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 1,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([1, 3, 4, 5], 3)",
+          "expected": "3",
+          "category": "wrong_result",
+          "actual_typed": [
+            "int",
+            "1"
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 0)",
+          "expected": "None"
+        },
+        {
+          "check_id": 3,
+          "passed": false,
+          "input": "([9, 12], 0)",
+          "expected": "9",
+          "category": "wrong_result",
+          "actual_typed": [
+            "NoneType",
+            null
+          ]
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"int\",\"1\"]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"NoneType\",null]"
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-938723d5dcd3402b",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-compress_sparse_pages",
+    "reference_public": {
+      "task_id": "fr-pilot-compress_sparse_pages",
+      "attempt": 0,
+      "candidate_sha256": "6f5c8b5356f1e6c7b7c49670f95ea33550d9847916fe5de5f96ea7de26cb57ce",
+      "raw_sha256": "6f5c8b5356f1e6c7b7c49670f95ea33550d9847916fe5de5f96ea7de26cb57ce",
+      "suite_sha256": "568cef365559e1f39ca8f79500e9f1eaa1c79440ea50ae156e1869c1ddf81d76",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([0, 3, 4, 7, 9], 4)",
+          "expected": "[(0, [0, 3]), (1, [0, 3]), (2, [1])]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 3)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([0], 1)",
+          "expected": "[(0, [0])]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-157fa6f1778f4bd2",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-compress_sparse_pages",
+      "attempt": 0,
+      "candidate_sha256": "6f5c8b5356f1e6c7b7c49670f95ea33550d9847916fe5de5f96ea7de26cb57ce",
+      "raw_sha256": "6f5c8b5356f1e6c7b7c49670f95ea33550d9847916fe5de5f96ea7de26cb57ce",
+      "suite_sha256": "d5e59dae1f5e6dd1e949d058e2425b595c3d7b19f8257aeaa524bb4a351f00ab",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([4, 5, 10], 3)",
+          "expected": "[(1, [1, 2]), (3, [1])]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([10, 20], 1)",
+          "expected": "[(10, [0]), (20, [0])]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([0, 1, 2], 10)",
+          "expected": "[(0, [0, 1, 2])]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([6, 7], 2)",
+          "expected": "[(3, [0, 1])]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-aae064e4c4774694",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-compress_sparse_pages",
+      "attempt": 0,
+      "candidate_sha256": "9eb1b3913e6050ce11fb541bd84273c7a962ccd94c20ce99adc0d4102408152b",
+      "raw_sha256": "9eb1b3913e6050ce11fb541bd84273c7a962ccd94c20ce99adc0d4102408152b",
+      "suite_sha256": "568cef365559e1f39ca8f79500e9f1eaa1c79440ea50ae156e1869c1ddf81d76",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([0, 3, 4, 7, 9], 4)",
+          "expected": "[(0, [0, 3]), (1, [0, 3]), (2, [1])]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            3,
+            [
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "int",
+                    "0"
+                  ],
+                  [
+                    "list",
+                    2,
+                    [
+                      [
+                        "int",
+                        "0"
+                      ],
+                      [
+                        "int",
+                        "3"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "int",
+                    "1"
+                  ],
+                  [
+                    "list",
+                    2,
+                    [
+                      [
+                        "int",
+                        "4"
+                      ],
+                      [
+                        "int",
+                        "7"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "tuple",
+                2,
+                [
+                  [
+                    "int",
+                    "2"
+                  ],
+                  [
+                    "list",
+                    1,
+                    [
+                      [
+                        "int",
+                        "9"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 3)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([0], 1)",
+          "expected": "[(0, [0])]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",3,[[\"tuple\",2,[[\"int\",\"0\"],[\"list\",2,[[\"int\",\"0\"],[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"1\"],[\"list\",2,[[\"int\",\"4\"],[\"int\",\"7\"]]]]],[\"tuple\",2,[[\"int\",\"2\"],[\"list\",1,[[\"int\",\"9\"]]]]]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-3f987b748afe4095",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-settle_ledger",
+    "reference_public": {
+      "task_id": "fr-pilot-settle_ledger",
+      "attempt": 0,
+      "candidate_sha256": "373e6cbef87fd1bd67d377a13114b396339503fdda11ceeb2b45839c0d1fa626",
+      "raw_sha256": "373e6cbef87fd1bd67d377a13114b396339503fdda11ceeb2b45839c0d1fa626",
+      "suite_sha256": "9b799222402e873e276f63b3b408aeee174f07bc661a5ad7116466801b416392",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([-8, -4, 7, -10], 5)",
+          "expected": "(8, [0, 3])"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 3)",
+          "expected": "(3, [])"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([-3], 3)",
+          "expected": "(0, [])"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-35d91bf16974453b",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-settle_ledger",
+      "attempt": 0,
+      "candidate_sha256": "373e6cbef87fd1bd67d377a13114b396339503fdda11ceeb2b45839c0d1fa626",
+      "raw_sha256": "373e6cbef87fd1bd67d377a13114b396339503fdda11ceeb2b45839c0d1fa626",
+      "suite_sha256": "2c7aff429df2e296e7af387f94e75e49ab7289b74246ff4277a4cfa14d038e25",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([-1, 1, -1], 0)",
+          "expected": "(0, [0])"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([-6, -5], 5)",
+          "expected": "(0, [0])"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([4, -8, -1], 2)",
+          "expected": "(5, [1])"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([-3, 2], 3)",
+          "expected": "(2, [])"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-db63c5d2a85c4907",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-settle_ledger",
+      "attempt": 0,
+      "candidate_sha256": "dce5e17e4492e1e37340a81a663f3f8a6f67bad5da99849c60255371bf2f0ad4",
+      "raw_sha256": "dce5e17e4492e1e37340a81a663f3f8a6f67bad5da99849c60255371bf2f0ad4",
+      "suite_sha256": "9b799222402e873e276f63b3b408aeee174f07bc661a5ad7116466801b416392",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([-8, -4, 7, -10], 5)",
+          "expected": "(8, [0, 3])",
+          "category": "wrong_result",
+          "actual_typed": [
+            "tuple",
+            2,
+            [
+              [
+                "int",
+                "0"
+              ],
+              [
+                "list",
+                3,
+                [
+                  [
+                    "int",
+                    "0"
+                  ],
+                  [
+                    "int",
+                    "1"
+                  ],
+                  [
+                    "int",
+                    "3"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 3)",
+          "expected": "(3, [])"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([-3], 3)",
+          "expected": "(0, [])"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"tuple\",2,[[\"int\",\"0\"],[\"list\",3,[[\"int\",\"0\"],[\"int\",\"1\"],[\"int\",\"3\"]]]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-db1553f5d71a4a87",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-pairwise_overlap_flags",
+    "reference_public": {
+      "task_id": "fr-pilot-pairwise_overlap_flags",
+      "attempt": 0,
+      "candidate_sha256": "c19fce00d52c59ac4f9506c0445912f1edad8adfbd8e5bdae8a82e5bdc0fa8c4",
+      "raw_sha256": "c19fce00d52c59ac4f9506c0445912f1edad8adfbd8e5bdae8a82e5bdc0fa8c4",
+      "suite_sha256": "362c2e22e2ad832b1c29600a11cc61c7575417e43922c14695d79d285248b34e",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])",
+          "expected": "[False, False, True]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], [])",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(0, 2)], [(1, 3)])",
+          "expected": "[True]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-eb6716d7ba2f4aa4",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-pairwise_overlap_flags",
+      "attempt": 0,
+      "candidate_sha256": "c19fce00d52c59ac4f9506c0445912f1edad8adfbd8e5bdae8a82e5bdc0fa8c4",
+      "raw_sha256": "c19fce00d52c59ac4f9506c0445912f1edad8adfbd8e5bdae8a82e5bdc0fa8c4",
+      "suite_sha256": "7b761e177ee96b9cc2d905e16b57f7b49423705ef8440836610a2b3bf6d58148",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([(-2, 0)], [(0, 1)])",
+          "expected": "[False]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([(3, 3)], [(3, 3)])",
+          "expected": "[False]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(1, 10)], [(2, 3)])",
+          "expected": "[True]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([(1, 3), (1, 4)], [(4, 5), (0, 2)])",
+          "expected": "[False, True]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-dad11a0c01b948fb",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-pairwise_overlap_flags",
+      "attempt": 0,
+      "candidate_sha256": "ac48f1778ca68263c16ce9b1894fd08a2b7b6bad2457d1dd04e8a65aec363939",
+      "raw_sha256": "ac48f1778ca68263c16ce9b1894fd08a2b7b6bad2457d1dd04e8a65aec363939",
+      "suite_sha256": "362c2e22e2ad832b1c29600a11cc61c7575417e43922c14695d79d285248b34e",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])",
+          "expected": "[False, False, True]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            3,
+            [
+              [
+                "bool",
+                true
+              ],
+              [
+                "bool",
+                true
+              ],
+              [
+                "bool",
+                true
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], [])",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([(0, 2)], [(1, 3)])",
+          "expected": "[True]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",3,[[\"bool\",true],[\"bool\",true],[\"bool\",true]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-7566cb8130df4d70",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-circular_distance_sum",
+    "reference_public": {
+      "task_id": "fr-pilot-circular_distance_sum",
+      "attempt": 0,
+      "candidate_sha256": "75f191f8fbdc75da4da70a581c879883fd2d9ce622cdc5a612a6926b35dd09f6",
+      "raw_sha256": "75f191f8fbdc75da4da70a581c879883fd2d9ce622cdc5a612a6926b35dd09f6",
+      "suite_sha256": "3928d1f13e9dfb4e15e6eb0cfcbfee176dc173b7165a2ed2a28277d97381de10",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([0, 9, 1], 10)",
+          "expected": "3"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 7)",
+          "expected": "0"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([4], 8)",
+          "expected": "0"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-c40928466cd34eae",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-circular_distance_sum",
+      "attempt": 0,
+      "candidate_sha256": "75f191f8fbdc75da4da70a581c879883fd2d9ce622cdc5a612a6926b35dd09f6",
+      "raw_sha256": "75f191f8fbdc75da4da70a581c879883fd2d9ce622cdc5a612a6926b35dd09f6",
+      "suite_sha256": "6d803af8d817e6c2311d2dac27c62257b873b36c3322ecf7dbcbd9b3e4d5622a",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([1, 5, 1], 8)",
+          "expected": "8"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([0, 4, 2], 5)",
+          "expected": "3"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([1, 1, 1], 3)",
+          "expected": "0"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([8, 0, 8], 9)",
+          "expected": "2"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-dfd27a3ed5ef415c",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-circular_distance_sum",
+      "attempt": 0,
+      "candidate_sha256": "80a257a6c4da7d80b6d1550f8fc2dad1a03c29b4a948e2fed43aad33789eae0c",
+      "raw_sha256": "80a257a6c4da7d80b6d1550f8fc2dad1a03c29b4a948e2fed43aad33789eae0c",
+      "suite_sha256": "3928d1f13e9dfb4e15e6eb0cfcbfee176dc173b7165a2ed2a28277d97381de10",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([0, 9, 1], 10)",
+          "expected": "3",
+          "category": "wrong_result",
+          "actual_typed": [
+            "int",
+            "17"
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 7)",
+          "expected": "0"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([4], 8)",
+          "expected": "0"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"int\",\"17\"]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-102056410fa84e77",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  },
+  {
+    "id": "fr-pilot-stable_mode_windows",
+    "reference_public": {
+      "task_id": "fr-pilot-stable_mode_windows",
+      "attempt": 0,
+      "candidate_sha256": "aec3009254a391e6b10329db0d6d2ac04d8a4ceda5120c5b2f199336e1bd9539",
+      "raw_sha256": "aec3009254a391e6b10329db0d6d2ac04d8a4ceda5120c5b2f199336e1bd9539",
+      "suite_sha256": "b360560878969f47dc743e7e6780253048f8177466b900c4a3caf6304eb8af8d",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 3,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([3, 2, 3, 2, 1], 2)",
+          "expected": "[2, 2, 2, 1]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 2)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([7, 7], 2)",
+          "expected": "[7]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 3,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-a21853b207824b9b",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "reference_withheld": {
+      "task_id": "fr-pilot-stable_mode_windows",
+      "attempt": 0,
+      "candidate_sha256": "aec3009254a391e6b10329db0d6d2ac04d8a4ceda5120c5b2f199336e1bd9539",
+      "raw_sha256": "aec3009254a391e6b10329db0d6d2ac04d8a4ceda5120c5b2f199336e1bd9539",
+      "suite_sha256": "2046e285b3b2479b20757ff7fe82d599834df1b209d4f8ffbdb70906179962e0",
+      "code_valid": true,
+      "passed": true,
+      "pass_count": 4,
+      "expected_count": 4,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": true,
+          "input": "([4, 1, 4, 1], 4)",
+          "expected": "[1]"
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([-1, -3, 5], 2)",
+          "expected": "[-3, -3]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([2, 1], 3)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 4,
+          "passed": true,
+          "input": "([3, 2, 3], 3)",
+          "expected": "[3]"
+        }
+      ],
+      "sandbox": {
+        "passed": true,
+        "tests": 4,
+        "results": [
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-7cae339050564b74",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "pass"
+    },
+    "faulty_public": {
+      "task_id": "fr-pilot-stable_mode_windows",
+      "attempt": 0,
+      "candidate_sha256": "eba96f8ee5e8450c0c11ca9a1196a71c1dcd51efebb845e295edca5b6fa927bd",
+      "raw_sha256": "eba96f8ee5e8450c0c11ca9a1196a71c1dcd51efebb845e295edca5b6fa927bd",
+      "suite_sha256": "b360560878969f47dc743e7e6780253048f8177466b900c4a3caf6304eb8af8d",
+      "code_valid": true,
+      "passed": false,
+      "pass_count": 2,
+      "expected_count": 3,
+      "resource": null,
+      "infrastructure": false,
+      "checks": [
+        {
+          "check_id": 1,
+          "passed": false,
+          "input": "([3, 2, 3, 2, 1], 2)",
+          "expected": "[2, 2, 2, 1]",
+          "category": "wrong_result",
+          "actual_typed": [
+            "list",
+            4,
+            [
+              [
+                "int",
+                "3"
+              ],
+              [
+                "int",
+                "2"
+              ],
+              [
+                "int",
+                "3"
+              ],
+              [
+                "int",
+                "2"
+              ]
+            ]
+          ]
+        },
+        {
+          "check_id": 2,
+          "passed": true,
+          "input": "([], 2)",
+          "expected": "[]"
+        },
+        {
+          "check_id": 3,
+          "passed": true,
+          "input": "([7, 7], 2)",
+          "expected": "[7]"
+        }
+      ],
+      "sandbox": {
+        "passed": false,
+        "tests": 3,
+        "results": [
+          {
+            "passed": false,
+            "error": "AssertionError: FR_VALUE [\"list\",4,[[\"int\",\"3\"],[\"int\",\"2\"],[\"int\",\"3\"],[\"int\",\"2\"]]]"
+          },
+          {
+            "passed": true
+          },
+          {
+            "passed": true
+          }
+        ],
+        "container_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+        "container_name": "distill-check-64e12ef12bb44472",
+        "isolation": "network-none/read-only/unprivileged",
+        "limits": {
+          "memory_bytes": 536870912,
+          "cpus": 1,
+          "pids": 64,
+          "timeout_seconds": 20
+        },
+        "exit_code": 0,
+        "container_state": {
+          "available": true,
+          "OOMKilled": false,
+          "ExitCode": 0,
+          "Status": "exited",
+          "Error": ""
+        }
+      },
+      "category": "test_failure"
+    }
+  }
+]

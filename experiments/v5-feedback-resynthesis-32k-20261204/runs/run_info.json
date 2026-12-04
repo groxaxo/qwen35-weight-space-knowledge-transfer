@@ -1,0 +1,16 @@
+{
+  "model_hashes": {
+    "student": {
+      "model.safetensors-00001-of-00001.safetensors": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+    },
+    "teacher": {
+      "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "cuda_visible_devices": "GPU-89c6bfdc-6f42-d312-de77-a9fb1ae370d8",
+  "protocol_sha256": "be75fcf4fe2c56acafb05dda2fc3a04a7d6016dad4f62021811649352e52cc8c",
+  "runner_sha256": "13b1d8d4b0e261d46c9e98bb9089c9e5e836b486cdfee1ac54029a61e8794d14",
+  "torch": "2.13.0+cu130"
+}

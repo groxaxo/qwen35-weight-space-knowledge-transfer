@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "original_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []\n\nFaulty proposed implementation:\ndef rotate_ring_window(xs, offset, count):\n    if not xs:return []\n    offset%=len(xs)\n    return (xs[offset:]+xs[:offset])[:count]\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([1, 2, 3], -1, 5); expected [3, 1, 2, 3, 1]. Observed typed value [\"list\",3,[[\"int\",\"3\"],[\"int\",\"1\"],[\"int\",\"2\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def rotate_ring_window(xs, offset, count):\n    if not xs:\n        return []\n    offset = offset % len(xs)\n    if offset < 0:\n        offset += len(xs)\n    if count < 0:\n        count = -count\n    result = []\n    for i in range(count):\n        result.append(xs[(offset + i) % len(xs)])\n    return result",
+  "raw_sha256": "34ffabee9dd8be2af06daf8044620e195a51ca58da773040dbff29bd909b8fa4",
+  "input_tokens": 333,
+  "output_tokens": 92,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.3752140470023733,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.3438035117505933,
+  "sampled": false,
+  "prompt_sha256": "1c70e13cabe7132b78d59b28bf85f1499cd93350087ded0dd0c625b76a293a66"
+}

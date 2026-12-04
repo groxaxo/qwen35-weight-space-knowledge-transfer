@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "original_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([2, 2, 1, 3], 2); expected [0, 1, 3]. Observed typed value [\"list\",3,[[\"int\",\"1\"],[\"int\",\"1\"],[\"int\",\"3\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    For each complete contiguous window of positive width in list xs, return the absolute index of its maximum.\n    Ties choose the earliest index within the window.\n    Return [] if width exceeds list length.\n    xs contains integers.\n    \"\"\"\n    if width <= 0:\n        return []\n    \n    if len(xs) < width:\n        return []\n    \n    max_idx = -1\n    max_val = -float('inf')\n    \n    for i in range(len(xs)):\n        # Check if current window is valid (width > 0)\n        if i + width - 1 < len(xs):\n            current_max = max_val\n            current_max_idx = max_idx\n            \n            # Update max if current element is greater\n            if xs[i] > current_max:\n                current_max = xs[i]\n                current_max_idx = i\n            \n            # Update max if current element is greater or equal\n            if xs[i] >= current_max:\n                current_max_idx = i\n            \n            # If current max is greater than the previously found max, update\n            if current_max > max_val:\n                max_val = current_max\n                max_idx = current_max_idx\n    \n    return [max_idx] if max_idx != -1 else []",
+  "raw_sha256": "ead9d386529936904423000a6a4a1e27970cdf866f2928092c890921521a9a7c",
+  "input_tokens": 270,
+  "output_tokens": 282,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 884.396369716007,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 221.09909242900176,
+  "sampled": false,
+  "prompt_sha256": "9880d81e541a273e696fc63b4c1eb95c2e93b690522fca76360388b46ac93c93"
+}

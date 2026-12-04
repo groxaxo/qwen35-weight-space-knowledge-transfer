@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-reorder_priority_batches",
+  "arm": "v5_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nItems are (priority,label) tuples. Sort by increasing integer priority, preserving original order among equal priorities. Then partition into consecutive lists of at most batch items (positive integer). Return a list of lists of original tuples.\n\nRequired interface:\ndef reorder_priority_batches(items, batch)\n\nPublic input -> expected output (exact types):\n1. reorder_priority_batches(*([(2, 'z'), (1, 'x'), (2, 'a')], 2)) -> [[(1, 'x'), (2, 'z')], [(2, 'a')]]\n2. reorder_priority_batches(*([], 2)) -> []\n3. reorder_priority_batches(*([(1, 'k')], 4)) -> [[(1, 'k')]]\n\nFaulty proposed implementation:\ndef reorder_priority_batches(items, batch):\n    a=sorted(items)\n    return [a[i:i+batch] for i in range(0,len(a),batch)]\n",
+  "seed": null,
+  "raw": "def reorder_priority_batches(items, batch):\n    a = sorted(items)\n    return [a[i:i+batch] for i in range(0, len(a), batch)]",
+  "raw_sha256": "9131221d2cfd238b5cb98dcaec2076d5685b62fe8689c938e426fc2fe42a589b",
+  "input_tokens": 270,
+  "output_tokens": 40,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.773780141986208,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.443445035496552,
+  "sampled": false,
+  "prompt_sha256": "c7252d66801521265b7d8380304adf9955d1973d176c118bcc89d1cfdf47e00f"
+}

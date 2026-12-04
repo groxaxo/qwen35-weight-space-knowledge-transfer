@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "v5_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([3, 2, 3, 2, 1], 2); expected [2, 2, 2, 1]. IndexError.\nCheck 3 failed: input ([7, 7], 2); expected [7]. IndexError.\nPassed checks: 2\nEarlier failure categories: test_failure",
+  "seed": 3541455889,
+  "raw": "def stable_mode_windows(xs, width):\n    \"\"\"\n    For each complete window of positive width in xs, return its most frequent integer.\n    Break ties by the smallest integer.\n    Return [] if no complete window is found.\n    \"\"\"\n    if not xs:\n        return []\n\n    if width <= 0:\n        return []\n\n    # Determine the range of values to consider\n    min_val = min(xs)\n    max_val = max(xs)\n    \n    # Ensure min_val is strictly less than max_val for a valid window\n    if min_val == max_val:\n        return []\n\n    # Create a list of tuples (value, count) for complete windows\n    # A complete window spans from min_val to max_val\n    # The number of complete windows is (max_val - min_val) // width + 1\n    num_windows = (max_val - min_val) // width + 1\n    \n    windows = []\n    for i in range(num_windows):\n        start = min_val + i * width\n        end = start + width\n        \n        if start > max_val:\n            break\n            \n        window_values = [x for x in xs if min_val <= x <= end]\n        \n        if not window_values:\n            continue\n            \n        # Sort by frequency (descending), then by value (ascending)\n        window_values.sort(key=lambda x: (-count(x), x))\n        \n        # Take the most frequent integer\n        most_common = window_values[0]\n        return [most_common]\n\n    return []",
+  "raw_sha256": "81821bedafc222b07d3623ed0bba204221c81d12d7a6e3477161c1cf95703117",
+  "input_tokens": 280,
+  "output_tokens": 332,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.765688440005761,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.765688440005761,
+  "sampled": true,
+  "prompt_sha256": "368077303f029fef3680a4f278797b1f169331450d5ad1bdc1f6df6cbd68ae31"
+}

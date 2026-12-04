@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_label_union",
+  "arm": "v5_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach input is a list of (label, value) pairs with unique labels within that list. Return tuples in the order labels first occur in left then right. If a label occurs in right, its right-hand value overrides the left value, without changing its original position.\n\nRequired interface:\ndef stable_label_union(left, right)\n\nPublic input -> expected output (exact types):\n1. stable_label_union(*([('b', 1), ('a', 2)], [('b', 9), ('c', 3)])) -> [('b', 9), ('a', 2), ('c', 3)]\n2. stable_label_union(*([], [('z', 3), ('a', 4)])) -> [('z', 3), ('a', 4)]\n3. stable_label_union(*([], [])) -> []",
+  "seed": null,
+  "raw": "```python\ndef stable_label_union(left, right):\n    \"\"\"\n    Union of two lists of (label, value) pairs.\n    If a label appears in both lists, the value from the right list overrides the left.\n    The result preserves the order of first appearance in left, then right.\n    \n    Parameters:\n    left (list of tuples): List of (label, value) pairs\n    right (list of tuples): List of (label, value) pairs\n    \n    Returns:\n    list of tuples: Union of labels with right values overriding left\n    \"\"\"\n    result = []\n    seen_labels = set()\n    \n    for label, value in left:\n        if label not in seen_labels:\n            seen_labels.add(label)\n            result.append((label, value))\n    \n    for label, value in right:\n        if label not in seen_labels:\n            seen_labels.add(label)\n            result.append((label, value))\n    \n    return result\n```",
+  "raw_sha256": "da8903e0b0bd73add782eed52ed1ca66cc8714d5290386939b43c5d642117100",
+  "input_tokens": 244,
+  "output_tokens": 214,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.437272089999169,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.3593180224997923,
+  "sampled": false,
+  "prompt_sha256": "254f27f808e8c4393751ae3b04e6bb286d789edb6e06e5f0b411b7c5e595c1d3"
+}

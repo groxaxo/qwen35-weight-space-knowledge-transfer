@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-reorder_priority_batches",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nItems are (priority,label) tuples. Sort by increasing integer priority, preserving original order among equal priorities. Then partition into consecutive lists of at most batch items (positive integer). Return a list of lists of original tuples.\n\nRequired interface:\ndef reorder_priority_batches(items, batch)\n\nPublic input -> expected output (exact types):\n1. reorder_priority_batches(*([(2, 'z'), (1, 'x'), (2, 'a')], 2)) -> [[(1, 'x'), (2, 'z')], [(2, 'a')]]\n2. reorder_priority_batches(*([], 2)) -> []\n3. reorder_priority_batches(*([(1, 'k')], 4)) -> [[(1, 'k')]]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(2, 'z'), (1, 'x'), (2, 'a')], 2); expected [[(1, 'x'), (2, 'z')], [(2, 'a')]]. Observed typed value [\"list\",2,[[\"list\",2,[[\"tuple\",2,[[\"int\",\"1\"],[\"str\",\"x\",1]]],[\"tuple\",2,[[\"int\",\"2\"],[\"str\",\"a\",1]]]]],[\"list\",1,[[\"tuple\",2,[[\"int\",\"2\"],[\"str\",\"z\",1]]]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef reorder_priority_batches(items, batch):\n    sorted_items = sorted(items, key=lambda x: x[0])\n    result = []\n    current_batch = []\n    for item in sorted_items:\n        current_batch.append(item)\n        if len(current_batch) >= batch:\n            result.append(current_batch)\n            current_batch = []\n    if current_batch:\n        result.append(current_batch)\n    return result\n```",
+  "raw_sha256": "5cd7ca811376fbb23a8aef33f21d84ef8f9b9b08188f76e7eedda6429f28d9d6",
+  "input_tokens": 370,
+  "output_tokens": 98,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.6381780999945477,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.9095445249986369,
+  "sampled": false,
+  "prompt_sha256": "b9f7fe7423e85b3832f76596ef96c2625ba6cc3326eaacc9798f5d7e2e829118"
+}

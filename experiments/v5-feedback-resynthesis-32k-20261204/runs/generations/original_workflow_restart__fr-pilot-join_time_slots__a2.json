@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-join_time_slots",
+  "arm": "original_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted distinct integer time slots and nonnegative integer duration, return the earliest slot s such that all integer slots s through s+duration-1 are present. If duration is zero return first slot if any; if no qualifying slot return None.\n\nRequired interface:\ndef join_time_slots(slots, duration)\n\nPublic input -> expected output (exact types):\n1. join_time_slots(*([1, 3, 4, 5], 3)) -> 3\n2. join_time_slots(*([], 0)) -> None\n3. join_time_slots(*([9, 12], 0)) -> 9",
+  "seed": 4281159142,
+  "raw": "```python\ndef join_time_slots(slots, duration):\n    if duration == 0:\n        return 0 if len(slots) > 0 else None\n    if duration > len(slots):\n        return None\n    \n    start = min(slots)\n    end = start + duration\n    \n    if end > len(slots):\n        return None\n    \n    return start\n```",
+  "raw_sha256": "5ecf592f7ac7ecebf5b85966aaa04f70cf5986fc4fa5da23ef15e3722df22d27",
+  "input_tokens": 201,
+  "output_tokens": 85,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.2182164349942468,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 1.2182164349942468,
+  "sampled": true,
+  "prompt_sha256": "9bb366d2f1762587127f44e41168b7996b72f6fa3da15ce62ab077baae53d99d"
+}

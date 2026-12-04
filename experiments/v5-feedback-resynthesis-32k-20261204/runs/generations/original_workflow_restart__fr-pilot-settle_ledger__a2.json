@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-settle_ledger",
+  "arm": "original_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an opening nonnegative integer balance and a list of signed transaction amounts, apply each in order only if the resulting balance is nonnegative. Return (final_balance, list_of_zero_based_rejected_indices). A rejected transaction does not change the balance.\n\nRequired interface:\ndef settle_ledger(entries, opening)\n\nPublic input -> expected output (exact types):\n1. settle_ledger(*([-8, -4, 7, -10], 5)) -> (8, [0, 3])\n2. settle_ledger(*([], 3)) -> (3, [])\n3. settle_ledger(*([-3], 3)) -> (0, [])",
+  "seed": 3869813811,
+  "raw": "```python\ndef settle_ledger(entries, opening):\n    \"\"\"\n    Apply transactions to a balance, only if the resulting balance is nonnegative.\n    \n    Args:\n        entries (list): List of signed transaction amounts (can be negative)\n        opening (int): Starting balance\n        \n    Returns:\n        tuple: (final_balance, list_of_zero_based_rejected_indices)\n            final_balance: Nonnegative integer representing the final balance\n            list_of_zero_based_rejected_indices: List of indices where transactions were rejected\n    \"\"\"\n    final_balance = opening\n    rejected_indices = []\n    \n    for index, amount in enumerate(entries):\n        # Check if balance is nonnegative\n        if final_balance >= 0:\n            final_balance += amount\n        else:\n            rejected_indices.append(index)\n    \n    return (final_balance, rejected_indices)\n```",
+  "raw_sha256": "190a502a87d0bf2b55513d9b0e16ec8d74d2e4f838172f6bf5aa3d309ccd159e",
+  "input_tokens": 210,
+  "output_tokens": 186,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.6261507119925227,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.6261507119925227,
+  "sampled": true,
+  "prompt_sha256": "07d09db41775f064cfb4c5228c186d83fc087bbf8719b32fdc3f5e07daba6304"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "original_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []",
+  "seed": 2019494888,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    For each complete contiguous window of positive width in list xs, return the absolute index of its maximum.\n    Ties choose the earliest index within the window.\n    Return [] if width exceeds list length.\n    xs contains integers.\n    \n    Public input -> expected output (exact types):\n    1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n    2. rolling_peak_indices(*([], 1)) -> []\n    3. rolling_peak_indices(*([9, 1], 3)) -> []\n    \"\"\"\n    if width <= 0:\n        return []\n    if len(xs) < width:\n        return []\n    \n    # Create a dictionary to store the maximum value and its index for each window\n    window_max = {}\n    \n    # Initialize the first window\n    start_idx = 0\n    while start_idx < len(xs) - width:\n        current_max = xs[start_idx]\n        current_window = [xs[start_idx], xs[start_idx + 1], ..., xs[start_idx + width - 1]]\n        if current_max not in window_max:\n            window_max[current_max] = start_idx\n        else:\n            # Update if current window is larger or at same max with earlier index\n            if current_max > window_max[current_max]:\n                window_max[current_max] = start_idx\n            elif current_max == window_max[current_max] and start_idx < window_max[current_max]:\n                pass  # Already handled by comparison\n        start_idx += 1\n    \n    # Build result list\n    result = []\n    for max_val in window_max.values():\n        result.append(max_val)\n    \n    return result",
+  "raw_sha256": "556ece51a7fd24e57f10a18804e79d147acface141e2cb51c42dd58251d54680",
+  "input_tokens": 197,
+  "output_tokens": 390,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.536897278012475,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 5.536897278012475,
+  "sampled": true,
+  "prompt_sha256": "d026d3cc5ee2f877697e622834e7c7d628b8513ff8e63dffbfcfeb0a61a83f4a"
+}

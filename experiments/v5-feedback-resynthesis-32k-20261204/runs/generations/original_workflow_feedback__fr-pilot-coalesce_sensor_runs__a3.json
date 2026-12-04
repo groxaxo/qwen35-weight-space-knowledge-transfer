@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-coalesce_sensor_runs",
+  "arm": "original_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted unique integer timestamps and nonnegative integer gap, group consecutive timestamps whose difference is <= gap. Return inclusive (first,last) tuples in chronological order; empty input returns [].\n\nRequired interface:\ndef coalesce_sensor_runs(values, gap)\n\nPublic input -> expected output (exact types):\n1. coalesce_sensor_runs(*([], 2)) -> []\n2. coalesce_sensor_runs(*([1, 3, 5, 10], 2)) -> [(1, 5), (10, 10)]\n3. coalesce_sensor_runs(*([0, 1, 2], 0)) -> [(0, 0), (1, 1), (2, 2)]\n\nActual public execution feedback for the previous candidate:\nCheck 2 failed: input ([1, 3, 5, 10], 2); expected [(1, 5), (10, 10)]. Observed typed value [\"list\",3,[[\"tuple\",2,[[\"int\",\"1\"],[\"int\",\"5\"]]],[\"tuple\",2,[[\"int\",\"5\"],[\"int\",\"10\"]]],[\"tuple\",2,[[\"int\",\"10\"],[\"int\",\"10\"]]]]].\nCheck 3 failed: input ([0, 1, 2], 0); expected [(0, 0), (1, 1), (2, 2)]. Observed typed value [\"list\",3,[[\"tuple\",2,[[\"int\",\"0\"],[\"int\",\"1\"]]],[\"tuple\",2,[[\"int\",\"1\"],[\"int\",\"2\"]]],[\"tuple\",2,[[\"int\",\"2\"],[\"int\",\"2\"]]]]].\nPassed checks: 1\nEarlier failure categories: test_failure",
+  "seed": 2222787,
+  "raw": "def coalesce_sensor_runs(values, gap):\n    if not values:\n        return []\n    \n    result = []\n    current_start = 0\n    current_end = 0\n    \n    for i, val in enumerate(values):\n        if current_end < len(values):\n            prev_end = current_end\n            prev_val = values[current_end]\n            \n            if prev_val == val:\n                current_end = i\n            else:\n                # Check if current gap is within limit\n                if (val - prev_val) <= gap:\n                    # Valid group: (prev_val, current_end)\n                    result.append((prev_val, current_end))\n                    current_start = i + 1\n                else:\n                    # Invalid group: (prev_val, current_end)\n                    result.append((prev_val, current_end))\n                    current_start = i + 1\n        else:\n            # Last element in the sequence\n            if current_end < len(values):\n                prev_end = current_end\n                prev_val = values[current_end]\n                \n                if prev_val == val:\n                    current_end = i\n                else:\n                    result.append((prev_val, current_end))\n                    current_start = i + 1\n            else:\n                result.append((prev_val, current_end))\n                current_start = i + 1\n    \n    return result",
+  "raw_sha256": "8970970a062a43b670d9bfd316c7a605086a394d2e775269f7a35af46039ff1c",
+  "input_tokens": 433,
+  "output_tokens": 292,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.21810596701107,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.21810596701107,
+  "sampled": true,
+  "prompt_sha256": "09878dbd5e4641f5a0969cc1559e26e0dbcd76edeffa62d16dcf801fbfbf266a"
+}

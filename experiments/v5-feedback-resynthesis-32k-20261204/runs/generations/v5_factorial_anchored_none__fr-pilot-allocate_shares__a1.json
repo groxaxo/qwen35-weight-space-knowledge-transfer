@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-allocate_shares",
+  "arm": "v5_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]\n\nFaulty proposed implementation:\ndef allocate_shares(total, weights):\n    s=sum(weights)\n    return [total*w//s for w in weights]\n",
+  "seed": null,
+  "raw": "def allocate_shares(total, weights):\n    s = sum(weights)\n    if s == 0:\n        return [0] * len(weights)\n    result = []\n    for w in weights:\n        share = total // s\n        remainder = total % s\n        result.append(share)\n        if remainder > 0:\n            result.append(remainder)\n    return result",
+  "raw_sha256": "4b6181d972a4b61fbc24e86e08b294167170f2f0ca1ee4d753b3173b6b3df469",
+  "input_tokens": 246,
+  "output_tokens": 88,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.3096799440099858,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.32741998600249644,
+  "sampled": false,
+  "prompt_sha256": "aedd39824128b9625d5611c7dd734d4b6d374f74b070bc009193c0e94b538041"
+}

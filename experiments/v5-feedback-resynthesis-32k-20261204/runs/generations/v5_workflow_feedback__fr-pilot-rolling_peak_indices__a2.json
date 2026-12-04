@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([2, 2, 1, 3], 2); expected [0, 1, 3]. Observed typed value [\"int\",\"4\"].\nPassed checks: 2,3",
+  "seed": 2019494888,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    For each complete contiguous window of positive width in list xs, return the absolute index of its maximum.\n    Ties choose the earliest index within the window.\n    Return [] if width exceeds list length.\n    xs contains integers.\n    \"\"\"\n    if width > len(xs):\n        return []\n    \n    max_idx = -1\n    current_max = -1\n    \n    for i in range(len(xs) - width + 1):\n        window = xs[i:i + width]\n        if window:\n            max_val = max(window)\n            if max_val > current_max:\n                current_max = max_val\n                max_idx = i\n            elif max_val == current_max:\n                max_idx = min(max_idx, i)\n    \n    return [max_idx]",
+  "raw_sha256": "7568ca1a706b9b6affbcc2ee306edb8a5aad6567907e32ff86858e613ce663a1",
+  "input_tokens": 256,
+  "output_tokens": 182,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.6232854120025877,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.6232854120025877,
+  "sampled": true,
+  "prompt_sha256": "7b485704bf73721d6d485b25f34064ee7e59b22a465d343d1700d20b24084e7c"
+}

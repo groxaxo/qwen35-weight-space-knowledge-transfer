@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "original_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([1, 2, 3], -1, 5); expected [3, 1, 2, 3, 1]. Observed typed value [\"list\",3,[[\"int\",\"3\"],[\"int\",\"3\"],[\"int\",\"3\"]]].\nCheck 3 failed: input ([7], 1, 0); expected []. Observed typed value [\"list\",1,[[\"int\",\"7\"]]].\nPassed checks: 2\nEarlier failure categories: test_failure",
+  "seed": 988029495,
+  "raw": "```python\ndef rotate_ring_window(xs, offset, count):\n    \"\"\"\n    Rotate the elements of a list starting at index offset, wrapping around.\n    \n    Args:\n        xs (list): The list to rotate.\n        offset (int): The starting index to begin rotation from.\n        count (int): The number of elements to move forward.\n    \n    Returns:\n        list: The rotated list.\n    \"\"\"\n    if not xs:\n        return []\n    \n    # Handle negative offset\n    if offset < 0:\n        offset = len(xs) + offset\n    \n    # Handle negative count\n    if count < 0:\n        count = -count\n    \n    # Calculate total elements to move forward\n    total = count + offset\n    \n    # Check if total exceeds length\n    if total > len(xs):\n        # If total > len(xs), wrap around the whole list\n        # The first element of the rotated list corresponds to the last element of xs\n        # The last element of the rotated list corresponds to the first element of xs\n        return xs[-offset:] + xs[:total]\n    \n    # Calculate the new starting index\n    new_start = offset + count\n    \n    # If new_start is within bounds, return slice\n    if new_start < len(xs) and new_start > 0:\n        return xs[new_start:new_start + count]\n    \n    # Otherwise, wrap around the entire list\n    return xs[-count:] + xs[:new_start]\n```",
+  "raw_sha256": "ae0135a3b390c49eb0b0318c9cd5668300373373803cbcbaecd3d5877ad3eb78",
+  "input_tokens": 325,
+  "output_tokens": 323,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.6397467339993455,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.6397467339993455,
+  "sampled": true,
+  "prompt_sha256": "8882aebe2a64bd3906d75f97c6edc1981756f8d7c1933aa34b9c6e215ed496a9"
+}

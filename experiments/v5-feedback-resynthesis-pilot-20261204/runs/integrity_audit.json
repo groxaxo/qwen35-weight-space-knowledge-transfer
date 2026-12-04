@@ -1,0 +1,13 @@
+{
+  "verified": true,
+  "scope": "Offline hashes, selection reconstruction, prompt provenance, raw and receipt hashes, scoring cardinality, paired comparisons; no inference replay or execution regrade",
+  "arms": 13,
+  "tasks": 20,
+  "selected_programs": 260,
+  "logical_attempts": 411,
+  "logical_public_sandbox_calls": 395,
+  "selected_withheld_sandbox_calls": 255,
+  "shared_initial_entries": 80,
+  "historical_fixtures": 17,
+  "weights_unchanged": true
+}

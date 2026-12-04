@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "original_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([1, 2, 3], -1, 5); expected [3, 1, 2, 3, 1]. Observed typed value [\"list\",0,[]].\nCheck 3 failed: input ([7], 1, 0); expected []. Observed typed value [\"list\",1,[[\"int\",\"7\"]]].\nPassed checks: 2",
+  "seed": 1013193902,
+  "raw": "```python\ndef rotate_ring_window(xs, offset, count):\n    \"\"\"\n    Rotate the elements of a list starting at a given offset, \n    wrapping around as needed.\n    \n    Args:\n        xs (list): The list to rotate.\n        offset (int): Starting index within the list.\n        count (int): Number of elements to move forward.\n    \n    Returns:\n        list: The rotated list.\n    \"\"\"\n    if not xs:\n        return []\n    \n    # Calculate the total length\n    length = len(xs)\n    \n    # Calculate the new starting index (offset + count)\n    new_start = offset + count\n    \n    # Calculate the new offset within the list\n    new_offset = new_start % length\n    \n    # Calculate the number of elements to move forward\n    forward_move = count % length\n    \n    # Perform the rotation\n    result = []\n    for _ in range(forward_move):\n        result.append(xs[-1])\n    \n    # Move the last element to the front\n    result.insert(0, xs[-1])\n    \n    return result\n```",
+  "raw_sha256": "227a58c2fbf81f7ed1028a8528d0eaa958bcbcf17412dd6e32ee0c3e40e60237",
+  "input_tokens": 306,
+  "output_tokens": 240,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.391120679996675,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.391120679996675,
+  "sampled": true,
+  "prompt_sha256": "f53872cb26d54f2669278723dde6e76959b5755e26e043ba70dfab7230c6f8ec"
+}

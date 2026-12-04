@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-compress_sparse_pages",
+  "arm": "v5_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([0, 3, 4, 7, 9], 4); expected [(0, [0, 3]), (1, [0, 3]), (2, [1])]. Observed typed value [\"list\",3,[[\"tuple\",2,[[\"int\",\"0\"],[\"list\",2,[[\"int\",\"0\"],[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"1\"],[\"list\",2,[[\"int\",\"4\"],[\"int\",\"7\"]]]]],[\"tuple\",2,[[\"int\",\"2\"],[\"list\",1,[[\"int\",\"9\"]]]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef compress_sparse_pages(pages, size):\n    \"\"\"\n    Map sorted distinct nonnegative integer page IDs into groups by integer block index page//size.\n    Returns tuples (block_index, sorted list of offsets page%size) in increasing block order.\n    \n    Input: pages (list of nonnegative integers), size (positive integer)\n    Output: list of tuples (block_index, sorted list of offsets)\n    \n    Example:\n    >>> compress_sparse_pages([0, 3, 4, 7, 9], 4)\n    [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n    \"\"\"\n    if not pages:\n        return []\n    \n    # Sort pages to ensure consistent ordering\n    pages.sort()\n    \n    # Group pages by their integer block index\n    groups = {}\n    for page in pages:\n        block_index = page // size\n        if block_index not in groups:\n            groups[block_index] = []\n        groups[block_index].append(page)\n    \n    # Convert groups to lists of offsets\n    result = []\n    for block_index, offsets in groups.items():\n        result.append((block_index, sorted(offsets)))\n    \n    return result\n```",
+  "raw_sha256": "abbfb895b4af3c83f9052903737813b0e4a82833fcc46e3fa437b1b93357f04e",
+  "input_tokens": 366,
+  "output_tokens": 277,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.0079677809844725,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.0019919452461181,
+  "sampled": false,
+  "prompt_sha256": "24ab6dfb30a976d2c2f9bf0dcb104c6c3bb6ffd7ce10e9971f63fe696c6db8eb"
+}

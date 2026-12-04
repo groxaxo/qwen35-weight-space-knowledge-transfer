@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "v5_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]",
+  "seed": 3541455889,
+  "raw": "def stable_mode_windows(xs, width):\n    \"\"\"\n    For each complete window of positive width in xs, return its most frequent integer.\n    Break ties by the smallest integer.\n    Return [] if no complete window.\n    \n    Input:\n    - xs: list of integers representing values in the sequence\n    - width: integer width of the window\n    \n    Output:\n    - List of integers (or empty list)\n    \"\"\"\n    if not xs or width <= 0:\n        return []\n    \n    result = []\n    count = [0] * len(xs)\n    \n    for i in range(len(xs)):\n        window_start = i\n        window_len = min(i + 1, len(xs))\n        window = xs[window_start:i + 1]\n        \n        # Count frequencies\n        freq = {}\n        for val in window:\n            freq[val] = freq.get(val, 0) + 1\n        \n        # Find most frequent, breaking ties by smallest value\n        max_freq = -1\n        max_val = -1\n        for val, count in freq.items():\n            if count > max_freq:\n                max_freq = count\n                max_val = val\n            elif count == max_freq and val < max_val:\n                max_val = val\n        \n        if max_val != -1:\n            result.append(max_val)\n    \n    return result",
+  "raw_sha256": "5ca21ef6ce067fc444678c228142d5ef4ab0738f95f2a02eceee46f3f8e65042",
+  "input_tokens": 195,
+  "output_tokens": 301,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.411731938016601,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.411731938016601,
+  "sampled": true,
+  "prompt_sha256": "b8299cf6fe188876471a2062ac1fd77720c76dad0c09024907988083919f0b6d"
+}

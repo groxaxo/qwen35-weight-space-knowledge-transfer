@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_label_union",
+  "arm": "original_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach input is a list of (label, value) pairs with unique labels within that list. Return tuples in the order labels first occur in left then right. If a label occurs in right, its right-hand value overrides the left value, without changing its original position.\n\nRequired interface:\ndef stable_label_union(left, right)\n\nPublic input -> expected output (exact types):\n1. stable_label_union(*([('b', 1), ('a', 2)], [('b', 9), ('c', 3)])) -> [('b', 9), ('a', 2), ('c', 3)]\n2. stable_label_union(*([], [('z', 3), ('a', 4)])) -> [('z', 3), ('a', 4)]\n3. stable_label_union(*([], [])) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('b', 1), ('a', 2)], [('b', 9), ('c', 3)]); expected [('b', 9), ('a', 2), ('c', 3)]. Observed typed value [\"list\",4,[[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"1\"]]],[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"2\"]]],[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"9\"]]],[\"tuple\",2,[[\"str\",\"c\",1],[\"int\",\"3\"]]]]].\nPassed checks: 2,3\nEarlier failure categories: test_failure",
+  "seed": 4088136327,
+  "raw": "def stable_label_union(left, right):\n    \"\"\"\n    Union two lists of labels and values.\n    Left list appears first. If a label is in the right list, its right value overrides the left value.\n    The output maintains the order of first appearance in left.\n    \"\"\"\n    left_set = set()\n    for label, value in left:\n        left_set.add((label, value))\n    \n    result = []\n    for label, value in right:\n        if label in left_set:\n            result.append((label, value))\n        else:\n            result.append((label, value))\n    \n    return result",
+  "raw_sha256": "2042ec87d212684f2bfda2dada6894caa62de92403d072e5f34e499e9bc455dc",
+  "input_tokens": 403,
+  "output_tokens": 140,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.0188614040089305,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.0188614040089305,
+  "sampled": true,
+  "prompt_sha256": "162241f3b292118262332629cb93a80ee621e5fdc28deb59aec51ac560e58709"
+}

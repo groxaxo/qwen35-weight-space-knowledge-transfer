@@ -1,0 +1,28 @@
+test_best (test_controller.TestController.test_best) ... ok
+test_contract_boundary (test_controller.TestController.test_contract_boundary) ... ok
+test_error_redaction (test_controller.TestController.test_error_redaction) ... ok
+test_feedback (test_controller.TestController.test_feedback) ... ok
+test_infra (test_controller.TestController.test_infra) ... ok
+test_literal_only (test_controller.TestController.test_literal_only) ... ok
+test_mismatched_receipt (test_controller.TestController.test_mismatched_receipt) ... ok
+test_no_feedback (test_controller.TestController.test_no_feedback) ... ok
+test_oom (test_controller.TestController.test_oom) ... ok
+test_partial (test_controller.TestController.test_partial) ... ok
+test_pass (test_controller.TestController.test_pass) ... ok
+test_receipt (test_controller.TestController.test_receipt) ... ok
+test_seed (test_controller.TestController.test_seed) ... ok
+test_signature (test_controller.TestController.test_signature) ... ok
+test_tie (test_controller.TestController.test_tie) ... ok
+test_types (test_controller.TestController.test_types) ... ok
+test_eos_terminates_before_cap (test_32k_budget.BudgetTests.test_eos_terminates_before_cap) ... ok
+test_immutable_raw_record_is_not_overwritten (test_32k_budget.BudgetTests.test_immutable_raw_record_is_not_overwritten) ... ok
+test_long_valid_source_and_declared_character_guard (test_32k_budget.BudgetTests.test_long_valid_source_and_declared_character_guard) ... ok
+test_protocol_caps_are_coherent (test_32k_budget.BudgetTests.test_protocol_caps_are_coherent) ... ok
+test_real_generate_receives_32768_and_cap_is_labeled (test_32k_budget.BudgetTests.test_real_generate_receives_32768_and_cap_is_labeled) ... ok
+test_sampling_keeps_settings_and_restores_rng (test_32k_budget.BudgetTests.test_sampling_keeps_settings_and_restores_rng) ... ok
+test_three_attempt_workflow_accepts_98304 (test_32k_budget.BudgetTests.test_three_attempt_workflow_accepts_98304) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.302s
+
+OK

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "v5_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []",
+  "seed": 988029495,
+  "raw": "```python\ndef rotate_ring_window(xs, offset, count):\n    \"\"\"\n    Rotate the elements of list xs starting at index offset, moving forward \n    and wrapping around as needed. count is the number of elements to rotate.\n    \n    Parameters:\n    xs (list): The input list\n    offset (int): Starting index of rotation window\n    count (int): Number of elements to rotate\n    \n    Returns:\n    list: Rotated list elements\n    \"\"\"\n    if not xs:\n        return []\n    \n    # Handle negative offset by taking modulo\n    offset = offset % len(xs)\n    \n    # Handle negative count by taking modulo\n    count = count % len(xs)\n    \n    # Calculate new start index\n    new_start = (offset + count) % len(xs)\n    \n    # Extract and rotate the window\n    rotated = []\n    for i in range(len(xs)):\n        rotated.append(xs[new_start + i])\n    \n    return rotated\n```",
+  "raw_sha256": "2e0345f11cef255a198b4781f10807cc9ca53d9f55d91fc8c2c9b1c600d4ec07",
+  "input_tokens": 208,
+  "output_tokens": 212,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.0129524979856797,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.0129524979856797,
+  "sampled": true,
+  "prompt_sha256": "f03f693efe060b166698a5a0e74adaaaf151211788c371cac2fc7671dbf0e7bd"
+}

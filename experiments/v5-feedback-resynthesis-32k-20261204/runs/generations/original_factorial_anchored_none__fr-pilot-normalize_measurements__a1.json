@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "original_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}\n\nFaulty proposed implementation:\ndef normalize_measurements(rows):\n    out={}\n    for s,v in rows:\n        if not v:continue\n        if s in out:\n            a,b,n=out[s];out[s]=(min(a,v),max(b,v),n+1)\n        else:out[s]=(v,v,1)\n    return out\n",
+  "seed": null,
+  "raw": "def normalize_measurements(rows):\n    out = {}\n    for s, v in rows:\n        if v is not None:\n            if s in out:\n                a, b, n = out[s]\n                out[s] = (min(a, v), max(b, v), n + 1)\n            else:\n                out[s] = (v, v, 1)\n    return out",
+  "raw_sha256": "08c7c6f03fbf03bff281e3b5b1a3a87e4e841ea17903b7d4d586ee66de07bbba",
+  "input_tokens": 291,
+  "output_tokens": 93,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.3708918670017738,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.34272296675044345,
+  "sampled": false,
+  "prompt_sha256": "55a7ce3399ee1a8e9d0220b164d665145572590444bd5485c25250e125520398"
+}

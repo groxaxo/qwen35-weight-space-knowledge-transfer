@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('a', None), ('a', 0), ('b', 2), ('a', 5)],); expected {'a': (0, 5, 2), 'b': (2, 2, 1)}. NameError: missing name count.\nPassed checks: 2,3",
+  "seed": 2968453614,
+  "raw": "```python\ndef normalize_measurements(rows):\n    result = {}\n    for row in rows:\n        sensor = row[0]\n        reading = row[1]\n        if reading is None:\n            continue\n        count = 1\n        min_val = reading\n        max_val = reading\n        for _ in range(count):\n            count += 1\n            if reading < min_val:\n                min_val = reading\n            if reading > max_val:\n                max_val = reading\n        result[sensor] = (min_val, max_val, count)\n    return result\n```",
+  "raw_sha256": "d48d49ef87b3d00cd1781980933e6d27a4183199ea54f48c6be7969e04858c8e",
+  "input_tokens": 295,
+  "output_tokens": 132,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.8744954799767584,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 1.8744954799767584,
+  "sampled": true,
+  "prompt_sha256": "acafa7c7861b2045662f04a877e545cbde3c113525da42a1f80669076d5f4bd7"
+}

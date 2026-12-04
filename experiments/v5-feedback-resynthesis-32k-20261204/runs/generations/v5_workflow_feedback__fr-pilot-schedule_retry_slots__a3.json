@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-schedule_retry_slots",
+  "arm": "v5_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (0, [2, 1], [2, 3]); expected [4, 5]. Observed typed value [\"list\",0,[]].\nCheck 3 failed: input (1, [0, 0], [1]); expected [2, 2]. Observed typed value [\"list\",0,[]].\nPassed checks: 2\nEarlier failure categories: test_failure",
+  "seed": 140514328,
+  "raw": "```python\ndef schedule_retry_slots(start, delays, blocked):\n    \"\"\"\n    Schedule retry slots by adding delays to a starting timestamp,\n    advancing one unit per second until blocked slots are cleared.\n    \n    Parameters:\n    start (int): Starting timestamp\n    delays (list): List of non-negative integers representing delays\n    blocked (list): List of non-negative integers representing blocked timestamps\n    \n    Returns:\n    list: List of scheduled timestamps\n    \"\"\"\n    if len(delayed) != len(delayed) or len(blocked) != len(blocked):\n        raise ValueError(\"Delay and blocked lists must have the same length\")\n    \n    # Convert to sets for O(1) lookup\n    delayed_set = {d for d in delayed}\n    blocked_set = {b for b in blocked}\n    \n    # Calculate total time to clear all blocked slots\n    blocked_time = sum(delayed) + sum(blocked)\n    \n    # Build schedule list\n    schedule = []\n    current_time = start\n    \n    while len(schedule) < len(delayed) and current_time < blocked_time:\n        # Add delay to current time\n        current_time += delayed[0]\n        schedule.append(current_time)\n        \n        # Move forward one unit at a time\n        current_time += 1\n        \n        # Check if current time is blocked\n        if current_time in blocked_set:\n            # If current time is blocked, skip it (it will be cleared later)\n            # However, the problem implies we need to return scheduled slots.\n            # If a slot is blocked, we skip adding it to the schedule.\n            # The next iteration will handle this.\n            continue\n\n    return schedule\n```",
+  "raw_sha256": "8c3f156dea01d9a6ee92b521d44cb120e713af3dbe961219da404c7fd6ed564d",
+  "input_tokens": 323,
+  "output_tokens": 365,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.229653763992246,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 5.229653763992246,
+  "sampled": true,
+  "prompt_sha256": "734c4ed50e719a0107f17b0bd56033d4a8f00df16dc7ad7ee531f4318b2f6993"
+}

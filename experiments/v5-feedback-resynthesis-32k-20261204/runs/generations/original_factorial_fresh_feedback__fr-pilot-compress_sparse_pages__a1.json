@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-compress_sparse_pages",
+  "arm": "original_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([0, 3, 4, 7, 9], 4); expected [(0, [0, 3]), (1, [0, 3]), (2, [1])]. Observed typed value [\"list\",3,[[\"tuple\",2,[[\"int\",\"0\"],[\"list\",2,[[\"int\",\"0\"],[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"1\"],[\"list\",2,[[\"int\",\"4\"],[\"int\",\"7\"]]]]],[\"tuple\",2,[[\"int\",\"2\"],[\"list\",1,[[\"int\",\"9\"]]]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "```python\ndef compress_sparse_pages(pages, size):\n    \"\"\"\n    Map sorted distinct nonnegative integer page IDs into groups by integer block index page//size.\n    Returns tuples (block_index, sorted list of offsets page%size) in increasing block order.\n    \n    Input:\n    - pages: list of nonnegative integers (page IDs)\n    - size: positive integer (page size)\n    \n    Output:\n    - List of tuples (block_index, offsets) where offsets are sorted within each block.\n    \"\"\"\n    if not pages:\n        return []\n    \n    # Sort pages to ensure consistent ordering\n    pages.sort()\n    \n    # Initialize blocks\n    blocks = []\n    current_block = 0\n    \n    for page in pages:\n        block = page // size\n        if block not in blocks:\n            blocks.append(block)\n        # Add page to the current block's list\n        blocks[current_block].append(page % size)\n        current_block += 1\n    \n    # Sort each block's list and return\n    result = []\n    for block in blocks:\n        result.append((block, sorted(block)))\n    \n    return result\n```",
+  "raw_sha256": "f3e3fe14b20768a0004e3dc0610f4967812544471c53791ef2178b15a81fd326",
+  "input_tokens": 366,
+  "output_tokens": 255,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.752010196010815,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.9380025490027037,
+  "sampled": false,
+  "prompt_sha256": "24ab6dfb30a976d2c2f9bf0dcb104c6c3bb6ffd7ce10e9971f63fe696c6db8eb"
+}

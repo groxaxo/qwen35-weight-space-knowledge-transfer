@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-quote_aware_fields",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nSplit text at commas outside double quotes. A pair of consecutive double quotes inside a quoted field represents one literal double quote. Quote delimiters are removed. Input is a valid CSV-like single record, no newlines; whitespace is preserved, empty fields retained.\n\nRequired interface:\ndef quote_aware_fields(text)\n\nPublic input -> expected output (exact types):\n1. quote_aware_fields(*('a,\"b,c\",d',)) -> ['a', 'b,c', 'd']\n2. quote_aware_fields(*('a,,',)) -> ['a', '', '']\n3. quote_aware_fields(*('\"x\"\"y\",z',)) -> ['x\"y', 'z']\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ('a,\"b,c\",d',); expected ['a', 'b,c', 'd']. Observed typed value [\"list\",9,[[\"str\",\"a\",1],[\"str\",\",\",1],[\"str\",\"\\\"\",1],[\"str\",\"b\",1],[\"str\",\",\",1],[\"str\",\"c\",1],[\"str\",\"\\\"\",1],[\"str\",\",\",1]]].\nCheck 2 failed: input ('a,,',); expected ['a', '', '']. Observed typed value [\"list\",1,[[\"str\",\"a\",1]]].\nCheck 3 failed: input ('\"x\"\"y\",z',); expected ['x\"y', 'z']. Observed typed value [\"list\",5,[[\"str\",\"\\\"\",1],[\"str\",\"x\",1],[\"str\",\"y\\\"\",2],[\"str\",\",\",1],[\"str\",\"z\",1]]].\nPassed checks: ",
+  "seed": 2420082185,
+  "raw": "```python\ndef quote_aware_fields(text):\n    \"\"\"\n    Split text at commas outside double quotes.\n    A pair of consecutive double quotes inside a quoted field represents one literal double quote.\n    Quote delimiters are removed.\n    \n    Input: A valid CSV-like single record (no newlines), whitespace preserved.\n    Output: List of strings.\n    \"\"\"\n    result = []\n    current_quote = None\n    in_quote = False\n    quote_char = None\n\n    for char in text:\n        if char == '\"':\n            if in_quote:\n                quote_char = quote_char\n                result.append(current_quote)\n                current_quote = None\n            else:\n                quote_char = char\n                current_quote = char\n        elif char == ',':\n            if current_quote is not None:\n                result.append(current_quote)\n                current_quote = None\n            in_quote = False\n            quote_char = None\n        elif not in_quote:\n            if quote_char is not None:\n                result.append(current_quote)\n                current_quote = None\n            quote_char = char\n            current_quote = char\n\n    # Handle trailing content\n    if quote_char is not None:\n        result.append(quote_char)\n\n    return result\n```",
+  "raw_sha256": "3317c26617d2198497387c473db0cf6bbf139d3966ecfd20490cbaae5468744f",
+  "input_tokens": 426,
+  "output_tokens": 272,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.9057118379860185,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.9057118379860185,
+  "sampled": true,
+  "prompt_sha256": "e1c3b4620e936ef75ffc225d8b807bfb31c15e818fbfc5329af62fd13d88a555"
+}

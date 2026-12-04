@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-join_time_slots",
+  "arm": "original_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted distinct integer time slots and nonnegative integer duration, return the earliest slot s such that all integer slots s through s+duration-1 are present. If duration is zero return first slot if any; if no qualifying slot return None.\n\nRequired interface:\ndef join_time_slots(slots, duration)\n\nPublic input -> expected output (exact types):\n1. join_time_slots(*([1, 3, 4, 5], 3)) -> 3\n2. join_time_slots(*([], 0)) -> None\n3. join_time_slots(*([9, 12], 0)) -> 9\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([1, 3, 4, 5], 3); expected 3. Observed typed value [\"int\",\"0\"].\nCheck 3 failed: input ([9, 12], 0); expected 9. Observed typed value [\"int\",\"0\"].\nPassed checks: 2",
+  "seed": 4281159142,
+  "raw": "def join_time_slots(slots, duration)\n    if duration == 0:\n        return 0\n    if len(slots) == 0:\n        return None\n    if len(slots) == 1:\n        return slots[0] + duration\n    if len(slots) >= 2:\n        sorted_slots = sorted(slots)\n        # Check if sorted_slots[0] + duration exists\n        if sorted_slots[0] + duration >= len(sorted_slots):\n            return sorted_slots[0] + duration\n        # Check if sorted_slots[0] + duration is present in the list\n        if sorted_slots[0] + duration in sorted_slots:\n            return sorted_slots[0] + duration\n    # Fallback for small inputs to ensure type safety\n    return 0",
+  "raw_sha256": "2d2449a11276298eca9dca2d0e284d5b7cea98aae6cc439e0444f339b2da302b",
+  "input_tokens": 282,
+  "output_tokens": 176,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.5156419000122696,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.5156419000122696,
+  "sampled": true,
+  "prompt_sha256": "682b5f07a9d1064b0270ca1e96de46d465e8d95e1c5af0fe2873d57b9028d14b"
+}

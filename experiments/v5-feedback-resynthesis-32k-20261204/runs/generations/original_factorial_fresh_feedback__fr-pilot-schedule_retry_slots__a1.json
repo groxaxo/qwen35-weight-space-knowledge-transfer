@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-schedule_retry_slots",
+  "arm": "original_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (0, [2, 1], [2, 3]); expected [4, 5]. Observed typed value [\"list\",2,[[\"int\",\"3\"],[\"int\",\"4\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def schedule_retry_slots(start, delays, blocked):\n    \"\"\"\n    Schedule retry slots based on a given start time, delays, and blocked timestamps.\n    \n    Logic:\n    1. Initialize a list of scheduled slots.\n    2. Iterate through each delay in the delays list.\n    3. For each delay, add it to the current start time.\n    4. If the current time is within any blocked timestamp, skip that slot.\n    5. Otherwise, add the current time to the list of scheduled slots.\n    6. Return the list of scheduled slots.\n    \n    Parameters:\n        start (int): Initial start time.\n        delays (list): List of nonnegative integers representing delays.\n        blocked (list): List of blocked integer timestamps.\n    \n    Returns:\n        list: List of scheduled retry slots.\n    \"\"\"\n    scheduled = []\n    current_time = start\n    \n    for delay in delays:\n        # Add delay to current time\n        current_time += delay\n        \n        # Check if current time is within any blocked timestamp\n        for blocked_time in blocked:\n            if current_time <= blocked_time:\n                # Skip this slot\n                break\n        \n        # Add the current time to the scheduled slots\n        scheduled.append(current_time)\n    \n    return scheduled",
+  "raw_sha256": "8b803e8bf65841dd4b8fc597682568dcc75ac09fede7be12ebfc15846fb4c9c3",
+  "input_tokens": 289,
+  "output_tokens": 283,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.196299336006632,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.049074834001658,
+  "sampled": false,
+  "prompt_sha256": "c40be1c8417e8f2f3bfceec9f15579e8e617617c46c43f221bc7abacbdfae8de"
+}

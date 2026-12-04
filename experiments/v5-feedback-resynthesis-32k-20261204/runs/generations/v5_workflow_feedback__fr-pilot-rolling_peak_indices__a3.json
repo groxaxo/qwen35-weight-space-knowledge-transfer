@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "v5_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([2, 2, 1, 3], 2); expected [0, 1, 3]. Observed typed value [\"list\",1,[[\"int\",\"2\"]]].\nPassed checks: 2,3\nEarlier failure categories: test_failure",
+  "seed": 4040938676,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    Find the absolute index of the maximum element in each contiguous window of positive width.\n    Ties are broken by choosing the earliest index within the window.\n    Returns [] if width is greater than the length of xs.\n    \"\"\"\n    if width <= 0:\n        return []\n    \n    # Handle empty list\n    if len(xs) == 0:\n        return []\n    \n    # Create a list of (value, index) pairs\n    values_by_index = [(val, idx) for idx, val in enumerate(xs)]\n    \n    # Sort by value descending, then by index ascending for ties\n    values_by_index.sort(key=lambda x: (-x[0], x[1]))\n    \n    # Iterate through the sorted list to find the peak in each window\n    result = []\n    for i in range(len(values_by_index) - width + 1):\n        # The element at index i is the peak in the window starting at i\n        # because it has the maximum value among all elements in the window\n        result.append(values_by_index[i][1])\n    \n    return result",
+  "raw_sha256": "08af3edcb097d455f357725141b5443f2289a348e84e749824727261b97b9171",
+  "input_tokens": 269,
+  "output_tokens": 250,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.560636309994152,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.560636309994152,
+  "sampled": true,
+  "prompt_sha256": "f2cff1a1f6b8b357aa0b197835557ccc0df333135365f35b53c09b8b700d6dd8"
+}

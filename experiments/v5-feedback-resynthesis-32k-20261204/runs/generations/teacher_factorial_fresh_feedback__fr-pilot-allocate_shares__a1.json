@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-allocate_shares",
+  "arm": "teacher_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nAllocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.\n\nRequired interface:\ndef allocate_shares(total, weights)\n\nPublic input -> expected output (exact types):\n1. allocate_shares(*(7, [1, 1, 1])) -> [3, 2, 2]\n2. allocate_shares(*(5, [1, 3])) -> [1, 4]\n3. allocate_shares(*(0, [1, 2])) -> [0, 0]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input (7, [1, 1, 1]); expected [3, 2, 2]. Observed typed value [\"list\",3,[[\"int\",\"2\"],[\"int\",\"2\"],[\"int\",\"2\"]]].\nCheck 2 failed: input (5, [1, 3]); expected [1, 4]. Observed typed value [\"list\",2,[[\"int\",\"1\"],[\"int\",\"3\"]]].\nPassed checks: 3",
+  "seed": null,
+  "raw": "```python\ndef allocate_shares(total, weights):\n    if not weights:\n        return []\n    n = len(weights)\n    if total == 0:\n        return [0] * n\n    shares = [int(w / total * total) for w in weights]\n    remainder = total - sum(shares)\n    remainders = []\n    for i, w in enumerate(weights):\n        frac = w / total\n        remainders.append((frac, i))\n    remainders.sort(key=lambda x: (-x[0], x[1]))\n    for i in range(remainder):\n        _, idx = remainders[i]\n        shares[idx] += 1\n    return shares\n```",
+  "raw_sha256": "e7206ef5cb923c34fbbc012a4c26f3a69809b1098c31b5746d30c9b40f00437d",
+  "input_tokens": 322,
+  "output_tokens": 157,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.521996441006195,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.8804991102515487,
+  "sampled": false,
+  "prompt_sha256": "4cc2c63ad8cbcf991c7f35104f73b11a021507e47dded8528096949e7bf25053"
+}

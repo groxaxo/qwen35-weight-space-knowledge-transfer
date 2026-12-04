@@ -1,0 +1,41 @@
+{
+  "scope": "Read-only post-launch provenance; no process instrumentation, model load, kernel change or CUDA initialization by this capture",
+  "files": [
+    {
+      "package": "transformers",
+      "package_version": "5.5.3",
+      "module_path": "transformers/cache_utils.py",
+      "sha256": "a51d2cd525f4458941a20cb5b3b8a8d989d8ca5bcd451855a27bb41743fed586",
+      "bytes": 74556
+    },
+    {
+      "package": "transformers",
+      "package_version": "5.5.3",
+      "module_path": "transformers/generation/utils.py",
+      "sha256": "dde2df36821c0d724b5af47cb0ff71c3c4c1990c86d81b821911127ae4dc1254",
+      "bytes": 211600
+    },
+    {
+      "package": "transformers",
+      "package_version": "5.5.3",
+      "module_path": "transformers/models/qwen3_5/modeling_qwen3_5.py",
+      "sha256": "aee59d55ee4e8ce0e50bf0e279796b85c2c66a28dfae55c3fcbb62fa9bcba048",
+      "bytes": 96220
+    },
+    {
+      "package": "torch",
+      "package_version": "2.13.0+cu130",
+      "module_path": "torch/cuda/memory.py",
+      "sha256": "7dc1d9d2a00b571977e6ecc6997d7ccfa4f13b620c11faf1f3f82317c548ec99",
+      "bytes": 58601
+    }
+  ],
+  "running_job_pid": 3605427,
+  "selected_environment_only": {
+    "CUDA_VISIBLE_DEVICES": "GPU-89c6bfdc-6f42-d312-de77-a9fb1ae370d8",
+    "OPENBLAS_NUM_THREADS": "4",
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4"
+  },
+  "interpretation": "Installed DynamicCache grows K/V through torch.cat; eager attention repeats K/V heads. Failed allocation warnings can recover after allocator cache reclamation. nvidia-smi resident memory is not equivalent to live tensor allocation; warnings alone are not terminal OOMs or proof of fragmentation. No cap bug established."
+}

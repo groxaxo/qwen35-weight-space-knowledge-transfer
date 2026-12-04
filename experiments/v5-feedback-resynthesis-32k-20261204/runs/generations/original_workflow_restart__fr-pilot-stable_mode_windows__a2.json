@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "original_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]",
+  "seed": 1630073680,
+  "raw": "```python\ndef stable_mode_windows(xs, width):\n    \"\"\"\n    Find the most frequent integer in every window of the given width.\n    Tie-breaking: return the smallest integer with that frequency.\n    \n    Args:\n        xs (list[int]): List of integers to process.\n        width (int): Size of each window.\n    \n    Returns:\n        list[int]: Most frequent integers in each window, sorted.\n    \"\"\"\n    if not xs:\n        return []\n    \n    window_count = [1] * len(xs)\n    max_freq = 0\n    freq_map = {}  # integer -> count\n    \n    for i in range(len(xs)):\n        # Add the new element\n        count = freq_map.get(xs[i], 0) + 1\n        window_count[i] = count\n        freq_map[xs[i]] = count\n        \n        # Remove the old element\n        if window_count[i - width] > max_freq:\n            max_freq = window_count[i - width]\n            freq_map = {xs[i - width]: window_count[i - width]}\n        \n        # Update the most frequent integer\n        if count > max_freq:\n            max_freq = count\n            freq_map = {xs[i]: count}\n    \n    # Sort frequencies in descending order and return the smallest frequency for each\n    return sorted(freq_map.keys(), key=lambda x: -freq_map[x])\n```",
+  "raw_sha256": "2ade929b830cc9ab730c579f33a0707ef52f9e420ef6f94a754e2886527e4136",
+  "input_tokens": 195,
+  "output_tokens": 304,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.310492593998788,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.310492593998788,
+  "sampled": true,
+  "prompt_sha256": "b8299cf6fe188876471a2062ac1fd77720c76dad0c09024907988083919f0b6d"
+}

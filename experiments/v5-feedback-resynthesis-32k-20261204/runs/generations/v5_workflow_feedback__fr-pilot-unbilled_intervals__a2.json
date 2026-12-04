@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-unbilled_intervals",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn the total length of the union of a list of integer half-open intervals [start,end). Input may be unsorted or contain overlapping, adjacent, empty or nested intervals, with start<=end. Return an integer.\n\nRequired interface:\ndef unbilled_intervals(intervals)\n\nPublic input -> expected output (exact types):\n1. unbilled_intervals(*([(1, 5), (3, 8)],)) -> 7\n2. unbilled_intervals(*([],)) -> 0\n3. unbilled_intervals(*([(5, 5), (1, 3), (3, 4)],)) -> 3\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(1, 5), (3, 8)],); expected 7. UnboundLocalError.\nCheck 3 failed: input ([(5, 5), (1, 3), (3, 4)],); expected 3. UnboundLocalError.\nPassed checks: 2",
+  "seed": 3132004375,
+  "raw": "from typing import List\n\ndef unbilled_intervals(intervals: List[int]) -> int:\n    \"\"\"\n    Calculates the total length of the union of integer half-open intervals.\n    Each interval is defined as [start, end).\n    \n    Parameters:\n    intervals (List[int]): List of half-open intervals [start, end)\n    \n    Returns:\n    int: Total length of the union\n    \"\"\"\n    if not intervals:\n        return 0\n    \n    # Sort intervals by start time\n    intervals.sort(key=lambda x: x[0])\n    \n    total_length = 0\n    \n    # Iterate through sorted intervals\n    for start, end in intervals:\n        # Calculate overlap with the last interval that ended before or at 'start'\n        # Since intervals are half-open [start, end), we can just compare\n        # with the previous interval's end\n        prev_end = intervals[-1][1]\n        \n        if start <= prev_end:\n            # Overlap exists, calculate the length of the overlap\n            overlap_length = end - prev_end\n            total_length += overlap_length\n        else:\n            # No overlap, add the length of the current interval\n            total_length += end - start\n            \n    return total_length",
+  "raw_sha256": "32fca60d6379b5a09b2ac672be23b09e8996547c54b368e86c19f7aef626578e",
+  "input_tokens": 282,
+  "output_tokens": 267,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.7819067260134034,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.7819067260134034,
+  "sampled": true,
+  "prompt_sha256": "63934dda5137b3ef53cc9045da7cc30084375ea5cc543cd4e470446414101215"
+}

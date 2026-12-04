@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "original_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([1, 2, 3], -1, 5); expected [3, 1, 2, 3, 1]. Observed typed value [\"list\",3,[[\"int\",\"3\"],[\"int\",\"1\"],[\"int\",\"2\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def rotate_ring_window(xs, offset, count):\n    \"\"\"\n    Rotate the elements of a list starting at offset modulo len(xs), moving forward and wrapping around as needed.\n    \n    Parameters:\n    xs (list): The input list.\n    offset (int): The starting index to begin rotation.\n    count (int): The number of elements to rotate forward.\n    \n    Returns:\n    list: The rotated list.\n    \"\"\"\n    if not xs:\n        return []\n    \n    n = len(xs)\n    start = offset % n\n    end = (start + count) % n\n    \n    # Create a new list with elements from start to end (inclusive)\n    rotated = [xs[i] for i in range(start, end)]\n    \n    # Return the rotated list\n    return rotated",
+  "raw_sha256": "592b9977484b535130b45a5f5b6b6e11eaba585058dbee676abe085921cf04e2",
+  "input_tokens": 287,
+  "output_tokens": 177,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.752010196010815,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.9380025490027037,
+  "sampled": false,
+  "prompt_sha256": "35ea12da1aaba0f726220d524dd7867f348e9017afbb0cce41b0995595f1a2f5"
+}

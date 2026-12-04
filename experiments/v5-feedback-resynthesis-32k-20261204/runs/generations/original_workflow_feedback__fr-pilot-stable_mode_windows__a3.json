@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_mode_windows",
+  "arm": "original_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.\n\nRequired interface:\ndef stable_mode_windows(xs, width)\n\nPublic input -> expected output (exact types):\n1. stable_mode_windows(*([3, 2, 3, 2, 1], 2)) -> [2, 2, 2, 1]\n2. stable_mode_windows(*([], 2)) -> []\n3. stable_mode_windows(*([7, 7], 2)) -> [7]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([3, 2, 3, 2, 1], 2); expected [2, 2, 2, 1]. Observed typed value [\"list\",4,[[\"int\",\"1\"],[\"int\",\"1\"],[\"int\",\"1\"],[\"int\",\"1\"]]].\nCheck 3 failed: input ([7, 7], 2); expected [7]. Observed typed value [\"list\",2,[[\"int\",\"2\"],[\"int\",\"2\"]]].\nPassed checks: 2\nEarlier failure categories: test_failure",
+  "seed": 3541455889,
+  "raw": "def stable_mode_windows(xs, width):\n    \"\"\"\n    For each complete window of positive width in xs, return its most frequent integer.\n    Break ties by the smallest integer.\n    Return [] if no complete window is found.\n    \"\"\"\n    if not xs:\n        return []\n\n    if width <= 0:\n        return []\n\n    # Convert xs to a list of integers for processing\n    integers = [int(x) for x in xs]\n\n    # Sort integers to easily find windows\n    sorted_ints = sorted(integers)\n\n    # Calculate the number of integers in each window of the specified width\n    window_counts = [0] * (len(sorted_ints) // width + 1)\n\n    for i in range(len(sorted_ints) - width + 1):\n        window = sorted_ints[i:i + width]\n        window_counts[i] = len(window)\n\n    # Find the mode: most frequent integer\n    # Iterate through the sorted list to find the count\n    mode_count = 0\n    mode_val = 0\n\n    for count in window_counts:\n        if count > mode_count:\n            mode_count = count\n            mode_val = window_counts.index(count)\n\n    if mode_count == 0:\n        return []\n\n    # Get the most frequent integer\n    result = [mode_val] * mode_count\n\n    # Tie-breaker: smallest integer for the mode\n    for i in range(mode_count):\n        if result[i] != mode_val:\n            result[i] = sorted_ints[mode_val]\n\n    return result",
+  "raw_sha256": "5e03afeea4734276febfb4b2a7f2d0a48365ec6c911e411ad5899da8e1de731b",
+  "input_tokens": 322,
+  "output_tokens": 344,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.925393922982039,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.925393922982039,
+  "sampled": true,
+  "prompt_sha256": "823ba1fc413ed432649173975a8b636b4efe915e6f196c55048f9ad9a11936d4"
+}

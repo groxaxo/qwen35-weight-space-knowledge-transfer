@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "original_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('a', None), ('a', 0), ('b', 2), ('a', 5)],); expected {'a': (0, 5, 2), 'b': (2, 2, 1)}. TypeError.\nCheck 3 failed: input ([('x', None)],); expected {}. Observed typed value [\"dict\",1,[[[\"str\",\"x\",1],[\"tuple\",3,[[\"NoneType\",null],[\"NoneType\",null],[\"int\",\"1\"]]]]]].\nPassed checks: 2\nEarlier failure categories: test_failure",
+  "seed": 3577049645,
+  "raw": "def normalize_measurements(rows):\n    \"\"\"\n    Normalize a list of (sensor, reading) pairs.\n    - Ignore None values.\n    - Return a dictionary mapping sensors to (min, max, count) tuples.\n    \"\"\"\n    # Handle empty list\n    if not rows:\n        return {}\n\n    # Create a dictionary to store data for each sensor\n    sensor_data = {}\n\n    for sensor, reading in rows:\n        # Skip None values\n        if reading is None:\n            continue\n        # Convert to integer if it's a string or float, else keep as int\n        try:\n            value = int(reading)\n        except ValueError:\n            value = int(reading)  # Fallback to int if it looks like a float or string\n\n        if value not in sensor_data:\n            sensor_data[sensor] = []\n\n        sensor_data[sensor].append(value)\n\n    # Compute statistics for each sensor\n    result = {}\n    for sensor, values in sensor_data.items():\n        if len(values) == 0:\n            # No data, skip\n            continue\n        min_val = min(values)\n        max_val = max(values)\n        count = len(values)\n        result[sensor] = (min_val, max_val, count)\n\n    return result",
+  "raw_sha256": "fe292173eeea60c96be1c6fb7afbee4ec24566b878d7306c4bdb41b97a6ee54a",
+  "input_tokens": 353,
+  "output_tokens": 284,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.102098642993951,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.102098642993951,
+  "sampled": true,
+  "prompt_sha256": "671c6234c0842cb5decde004b858c784af7a0baaba37c8f417fe10099d466c10"
+}

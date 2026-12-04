@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "v5_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []",
+  "seed": 1013193902,
+  "raw": "```python\ndef rotate_ring_window(xs, offset, count):\n    \"\"\"\n    Rotate the ring of elements starting at the given offset.\n    \n    Args:\n        xs (list): List of integers.\n        offset (int): Starting index in the ring (can be negative).\n        count (int): Number of elements to move forward.\n    \n    Returns:\n        list: Rotated list with the same length as xs.\n    \"\"\"\n    if not xs:\n        return []\n    \n    # Handle negative offset by taking modulo\n    offset = offset % len(xs)\n    \n    # Calculate the new starting index\n    new_start = (offset + count) % len(xs)\n    \n    # Create a new list with the elements in the new order\n    rotated = []\n    for i in range(len(xs)):\n        rotated.append(xs[new_start + i])\n    \n    return rotated\n```",
+  "raw_sha256": "fb2e19737f713cdbde4a51d00a0cf906c9b1975f1f9768be58c5751dd3b0a4bf",
+  "input_tokens": 208,
+  "output_tokens": 196,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.8323898120142985,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.8323898120142985,
+  "sampled": true,
+  "prompt_sha256": "f03f693efe060b166698a5a0e74adaaaf151211788c371cac2fc7671dbf0e7bd"
+}

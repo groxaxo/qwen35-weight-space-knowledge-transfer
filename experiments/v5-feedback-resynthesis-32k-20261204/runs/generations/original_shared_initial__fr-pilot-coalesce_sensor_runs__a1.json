@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-coalesce_sensor_runs",
+  "arm": "original_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted unique integer timestamps and nonnegative integer gap, group consecutive timestamps whose difference is <= gap. Return inclusive (first,last) tuples in chronological order; empty input returns [].\n\nRequired interface:\ndef coalesce_sensor_runs(values, gap)\n\nPublic input -> expected output (exact types):\n1. coalesce_sensor_runs(*([], 2)) -> []\n2. coalesce_sensor_runs(*([1, 3, 5, 10], 2)) -> [(1, 5), (10, 10)]\n3. coalesce_sensor_runs(*([0, 1, 2], 0)) -> [(0, 0), (1, 1), (2, 2)]",
+  "seed": 1467930377,
+  "raw": "```python\ndef coalesce_sensor_runs(values, gap):\n    \"\"\"\n    Group consecutive timestamps whose difference is <= gap.\n    \n    Parameters:\n    values (list): Sorted unique integer timestamps\n    gap (int): Nonnegative integer gap\n    \n    Returns:\n    list: List of (first, last) tuples in chronological order\n    \"\"\"\n    if not values:\n        return []\n    \n    result = []\n    current_start = values[0]\n    \n    for i in range(1, len(values)):\n        if values[i] - values[i-1] <= gap:\n            current_start = values[i]\n        else:\n            if current_start > 0:\n                result.append((current_start, current_start))\n            current_start = values[i]\n    \n    # Don't forget the last group\n    if current_start > 0:\n        result.append((current_start, current_start))\n    \n    return result\n```",
+  "raw_sha256": "66b3bd26541a10713f971103d2dc59776e6c335d223786894635dfb8994757b7",
+  "input_tokens": 221,
+  "output_tokens": 206,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.9810260369849857,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.9810260369849857,
+  "sampled": true,
+  "prompt_sha256": "11a3e02b98094a8583e30c4c3b875e608e5792d13841e2120e3468046ee3cb31"
+}

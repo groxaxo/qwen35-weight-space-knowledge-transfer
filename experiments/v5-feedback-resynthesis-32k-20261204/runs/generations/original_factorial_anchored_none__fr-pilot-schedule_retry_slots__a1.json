@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-schedule_retry_slots",
+  "arm": "original_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]\n\nFaulty proposed implementation:\ndef schedule_retry_slots(start, delays, blocked):\n    b=set(blocked);out=[]\n    for d in delays:\n        start+=d\n        if start in b:start+=1\n        out.append(start)\n    return out\n",
+  "seed": null,
+  "raw": "def schedule_retry_slots(start, delays, blocked):\n    b = set(blocked)\n    out = []\n    for d in delays:\n        start += d\n        if start in b:\n            start += 1\n        out.append(start)\n    return out",
+  "raw_sha256": "d7a03c3efd33f53a0403219b71a106423be74827c0f276033ce95bd6b580559a",
+  "input_tokens": 280,
+  "output_tokens": 61,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.3708918670017738,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.34272296675044345,
+  "sampled": false,
+  "prompt_sha256": "597ee3df90a051eeba585871a5d47a1cae886ef2eba40f57956b6b855957392a"
+}

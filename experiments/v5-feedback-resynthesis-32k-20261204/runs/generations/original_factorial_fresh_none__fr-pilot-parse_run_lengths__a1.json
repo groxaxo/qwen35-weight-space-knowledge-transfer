@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-parse_run_lengths",
+  "arm": "original_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach run is (character, positive integer count). Combine adjacent runs with the same character, retaining order; return a list of (character,total_count) tuples. Nonadjacent equal characters remain separate. Empty input returns [].\n\nRequired interface:\ndef parse_run_lengths(runs)\n\nPublic input -> expected output (exact types):\n1. parse_run_lengths(*([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)) -> [('a', 3), ('b', 3), ('a', 1)]\n2. parse_run_lengths(*([],)) -> []\n3. parse_run_lengths(*([('x', 5)],)) -> [('x', 5)]",
+  "seed": null,
+  "raw": "```python\ndef parse_run_lengths(runs):\n    \"\"\"\n    Parse a list of run lengths and return a list of (character, total_count) tuples.\n    \n    Args:\n        runs: List of tuples (character, count) representing run lengths.\n        \n    Returns:\n        List of (character, total_count) tuples.\n    \"\"\"\n    result = []\n    current_char = \"\"\n    current_count = 0\n    \n    for char, count in runs:\n        if char == current_char:\n            current_count += count\n        else:\n            if current_char:\n                result.append((current_char, current_count))\n            current_char = char\n            current_count = 1\n    \n    if current_char:\n        result.append((current_char, current_count))\n    \n    return result\n```",
+  "raw_sha256": "11d7ccf2c060087ecdc67582948c972cf4685a108452d04fa03f1dcb4b25b184",
+  "input_tokens": 219,
+  "output_tokens": 177,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.8667749680171255,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.9666937420042814,
+  "sampled": false,
+  "prompt_sha256": "d70af47fe31431e5343675be1589e0b49f199946457ec85840760b6a7a75dc77"
+}

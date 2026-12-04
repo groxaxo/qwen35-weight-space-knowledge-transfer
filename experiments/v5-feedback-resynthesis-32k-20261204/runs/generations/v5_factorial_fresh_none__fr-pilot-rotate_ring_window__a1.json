@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "v5_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []",
+  "seed": null,
+  "raw": "```python\ndef rotate_ring_window(xs, offset, count):\n    \"\"\"\n    Rotate the elements of a list starting at offset modulo len(xs),\n    moving forward and wrapping around as needed.\n    \n    Parameters:\n    xs (list): The list to rotate\n    offset (int): Starting index (can be negative)\n    count (int): Number of elements to move forward\n    \n    Returns:\n    list: The rotated list\n    \"\"\"\n    if not xs:\n        return []\n    \n    n = len(xs)\n    start = offset % n\n    end = (start + count) % n\n    \n    # Create a new list with elements from start to end\n    result = []\n    for i in range(start, min(end, n)):\n        result.append(xs[i])\n    \n    return result\n```",
+  "raw_sha256": "58e41a55819eb2033d00858806d5e7ec3ce1e0fa89d06844ac2d19988b4e4e5e",
+  "input_tokens": 208,
+  "output_tokens": 179,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.0839626070228405,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.0209906517557101,
+  "sampled": false,
+  "prompt_sha256": "f03f693efe060b166698a5a0e74adaaaf151211788c371cac2fc7671dbf0e7bd"
+}

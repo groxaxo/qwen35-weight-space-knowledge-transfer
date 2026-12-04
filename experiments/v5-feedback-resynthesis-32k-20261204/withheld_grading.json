@@ -1,0 +1,362 @@
+{
+  "fr-pilot-allocate_shares": [
+    {
+      "args": "(11, [2, 3, 5])",
+      "expected": "[2, 3, 6]"
+    },
+    {
+      "args": "(2, [5, 5, 5])",
+      "expected": "[1, 1, 0]"
+    },
+    {
+      "args": "(9, [1])",
+      "expected": "[9]"
+    },
+    {
+      "args": "(13, [1, 2, 2])",
+      "expected": "[3, 5, 5]"
+    }
+  ],
+  "fr-pilot-coalesce_sensor_runs": [
+    {
+      "args": "([-5, -3, -1, 3], 2)",
+      "expected": "[(-5, -1), (3, 3)]"
+    },
+    {
+      "args": "([4], 0)",
+      "expected": "[(4, 4)]"
+    },
+    {
+      "args": "([1, 4, 7, 10], 3)",
+      "expected": "[(1, 10)]"
+    },
+    {
+      "args": "([0, 4, 5], 2)",
+      "expected": "[(0, 0), (4, 5)]"
+    }
+  ],
+  "fr-pilot-decode_delta_samples": [
+    {
+      "args": "(-3, [-4, 2, 8, -1], 4)",
+      "expected": "[-4, -2, 4, 3]"
+    },
+    {
+      "args": "(0, [9, -9, 9], 3)",
+      "expected": "[3, -3, 3]"
+    },
+    {
+      "args": "(1, [0, 0], 2)",
+      "expected": "[1, 1]"
+    },
+    {
+      "args": "(0, [-2, 3], 10)",
+      "expected": "[-2, 1]"
+    }
+  ],
+  "fr-pilot-net_invoice_cents": [
+    {
+      "args": "([(1, 1)], 5000)",
+      "expected": "0"
+    },
+    {
+      "args": "([(3, 7)], 5000)",
+      "expected": "10"
+    },
+    {
+      "args": "([(2, 999)], 0)",
+      "expected": "1998"
+    },
+    {
+      "args": "([(1, 17)], 10000)",
+      "expected": "0"
+    }
+  ],
+  "fr-pilot-stable_label_union": [
+    {
+      "args": "([('q', 0), ('k', 1)], [('k', 8), ('q', 4)])",
+      "expected": "[('q', 4), ('k', 8)]"
+    },
+    {
+      "args": "([('m', False)], [])",
+      "expected": "[('m', False)]"
+    },
+    {
+      "args": "([('z', 1)], [('x', 2), ('a', 3)])",
+      "expected": "[('z', 1), ('x', 2), ('a', 3)]"
+    },
+    {
+      "args": "([('x', 1)], [('x', None)])",
+      "expected": "[('x', None)]"
+    }
+  ],
+  "fr-pilot-unbilled_intervals": [
+    {
+      "args": "([(0, 10), (2, 3), (4, 8)],)",
+      "expected": "10"
+    },
+    {
+      "args": "([(-4, 0), (-2, 3)],)",
+      "expected": "7"
+    },
+    {
+      "args": "([(10, 12), (1, 2)],)",
+      "expected": "3"
+    },
+    {
+      "args": "([(2, 2), (3, 3)],)",
+      "expected": "0"
+    }
+  ],
+  "fr-pilot-rolling_peak_indices": [
+    {
+      "args": "([-1, -1, -2], 2)",
+      "expected": "[0, 1]"
+    },
+    {
+      "args": "([8, 5, 8, 8], 3)",
+      "expected": "[0, 2]"
+    },
+    {
+      "args": "([3, 2, 4], 1)",
+      "expected": "[0, 1, 2]"
+    },
+    {
+      "args": "([0, 7, 6], 3)",
+      "expected": "[1]"
+    }
+  ],
+  "fr-pilot-quote_aware_fields": [
+    {
+      "args": "('',)",
+      "expected": "['']"
+    },
+    {
+      "args": "('\"\"',)",
+      "expected": "['']"
+    },
+    {
+      "args": "('\"a,b\",,x',)",
+      "expected": "['a,b', '', 'x']"
+    },
+    {
+      "args": "(' a , b ',)",
+      "expected": "[' a ', ' b ']"
+    }
+  ],
+  "fr-pilot-reorder_priority_batches": [
+    {
+      "args": "([(0, 'b'), (0, 'a')], 1)",
+      "expected": "[[(0, 'b')], [(0, 'a')]]"
+    },
+    {
+      "args": "([(3, 'c'), (-1, 'd'), (1, 'e')], 3)",
+      "expected": "[[(-1, 'd'), (1, 'e'), (3, 'c')]]"
+    },
+    {
+      "args": "([(2, 'a'), (1, 'b')], 1)",
+      "expected": "[[(1, 'b')], [(2, 'a')]]"
+    },
+    {
+      "args": "([(0, 'b'), (0, 'b')], 2)",
+      "expected": "[[(0, 'b'), (0, 'b')]]"
+    }
+  ],
+  "fr-pilot-parse_run_lengths": [
+    {
+      "args": "([('a', 1), ('b', 2), ('b', 4), ('a', 3)],)",
+      "expected": "[('a', 1), ('b', 6), ('a', 3)]"
+    },
+    {
+      "args": "([('a', 1), ('a', 1), ('a', 3)],)",
+      "expected": "[('a', 5)]"
+    },
+    {
+      "args": "([('z', 1), ('y', 1)],)",
+      "expected": "[('z', 1), ('y', 1)]"
+    },
+    {
+      "args": "([('q', 9), ('r', 2), ('q', 4)],)",
+      "expected": "[('q', 9), ('r', 2), ('q', 4)]"
+    }
+  ],
+  "fr-pilot-schedule_retry_slots": [
+    {
+      "args": "(-2, [1, 1], [-1, 0, 1])",
+      "expected": "[2, 3]"
+    },
+    {
+      "args": "(0, [0], [0, 1, 2])",
+      "expected": "[3]"
+    },
+    {
+      "args": "(3, [2, 2], [4])",
+      "expected": "[5, 7]"
+    },
+    {
+      "args": "(5, [0, 1], [6, 7])",
+      "expected": "[5, 8]"
+    }
+  ],
+  "fr-pilot-normalize_measurements": [
+    {
+      "args": "([('m', -3), ('m', 0), ('m', -4)],)",
+      "expected": "{'m': (-4, 0, 3)}"
+    },
+    {
+      "args": "([('a', 0), ('b', 0)],)",
+      "expected": "{'a': (0, 0, 1), 'b': (0, 0, 1)}"
+    },
+    {
+      "args": "([('z', 9), ('z', 9)],)",
+      "expected": "{'z': (9, 9, 2)}"
+    },
+    {
+      "args": "([('b', None), ('b', 1)],)",
+      "expected": "{'b': (1, 1, 1)}"
+    }
+  ],
+  "fr-pilot-sparse_dot_pairs": [
+    {
+      "args": "([(2, -2), (3, 5)], [(2, 3), (2, 1), (3, 1)])",
+      "expected": "-3"
+    },
+    {
+      "args": "([(1, 1), (1, -1)], [(1, 9)])",
+      "expected": "0"
+    },
+    {
+      "args": "([(0, 4)], [(0, 0), (0, 2)])",
+      "expected": "8"
+    },
+    {
+      "args": "([(5, -3)], [(5, -2)])",
+      "expected": "6"
+    }
+  ],
+  "fr-pilot-rotate_ring_window": [
+    {
+      "args": "(['a', 'b'], 3, 4)",
+      "expected": "['b', 'a', 'b', 'a']"
+    },
+    {
+      "args": "([1], -7, 3)",
+      "expected": "[1, 1, 1]"
+    },
+    {
+      "args": "([0, 9, 8], 0, 1)",
+      "expected": "[0]"
+    },
+    {
+      "args": "([1, 2], -4, 2)",
+      "expected": "[1, 2]"
+    }
+  ],
+  "fr-pilot-join_time_slots": [
+    {
+      "args": "([-2, -1, 0, 3], 3)",
+      "expected": "-2"
+    },
+    {
+      "args": "([1, 4], 4)",
+      "expected": "None"
+    },
+    {
+      "args": "([5, 6, 7], 1)",
+      "expected": "5"
+    },
+    {
+      "args": "([1, 2, 4, 5, 6], 3)",
+      "expected": "4"
+    }
+  ],
+  "fr-pilot-compress_sparse_pages": [
+    {
+      "args": "([4, 5, 10], 3)",
+      "expected": "[(1, [1, 2]), (3, [1])]"
+    },
+    {
+      "args": "([10, 20], 1)",
+      "expected": "[(10, [0]), (20, [0])]"
+    },
+    {
+      "args": "([0, 1, 2], 10)",
+      "expected": "[(0, [0, 1, 2])]"
+    },
+    {
+      "args": "([6, 7], 2)",
+      "expected": "[(3, [0, 1])]"
+    }
+  ],
+  "fr-pilot-settle_ledger": [
+    {
+      "args": "([-1, 1, -1], 0)",
+      "expected": "(0, [0])"
+    },
+    {
+      "args": "([-6, -5], 5)",
+      "expected": "(0, [0])"
+    },
+    {
+      "args": "([4, -8, -1], 2)",
+      "expected": "(5, [1])"
+    },
+    {
+      "args": "([-3, 2], 3)",
+      "expected": "(2, [])"
+    }
+  ],
+  "fr-pilot-pairwise_overlap_flags": [
+    {
+      "args": "([(-2, 0)], [(0, 1)])",
+      "expected": "[False]"
+    },
+    {
+      "args": "([(3, 3)], [(3, 3)])",
+      "expected": "[False]"
+    },
+    {
+      "args": "([(1, 10)], [(2, 3)])",
+      "expected": "[True]"
+    },
+    {
+      "args": "([(1, 3), (1, 4)], [(4, 5), (0, 2)])",
+      "expected": "[False, True]"
+    }
+  ],
+  "fr-pilot-circular_distance_sum": [
+    {
+      "args": "([1, 5, 1], 8)",
+      "expected": "8"
+    },
+    {
+      "args": "([0, 4, 2], 5)",
+      "expected": "3"
+    },
+    {
+      "args": "([1, 1, 1], 3)",
+      "expected": "0"
+    },
+    {
+      "args": "([8, 0, 8], 9)",
+      "expected": "2"
+    }
+  ],
+  "fr-pilot-stable_mode_windows": [
+    {
+      "args": "([4, 1, 4, 1], 4)",
+      "expected": "[1]"
+    },
+    {
+      "args": "([-1, -3, 5], 2)",
+      "expected": "[-3, -3]"
+    },
+    {
+      "args": "([2, 1], 3)",
+      "expected": "[]"
+    },
+    {
+      "args": "([3, 2, 3], 3)",
+      "expected": "[3]"
+    }
+  ]
+}

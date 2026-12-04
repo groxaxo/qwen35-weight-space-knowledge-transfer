@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "original_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []\n\nFaulty proposed implementation:\ndef rolling_peak_indices(xs, width):\n    return [max(range(i,i+width),key=lambda j:(xs[j],j)) for i in range(len(xs)-width+1)]\n",
+  "seed": null,
+  "raw": "def rolling_peak_indices(xs, width):\n    if width > len(xs):\n        return []\n    return [max(range(i, i + width), key=lambda j: (xs[j], j)) for i in range(len(xs) - width + 1)]",
+  "raw_sha256": "631bfc0f91fee86c30e9facb6c24f5bd8d5ec6447bb0bea04349a0ff373b1ac5",
+  "input_tokens": 243,
+  "output_tokens": 58,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.307001780020073,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.8267504450050183,
+  "sampled": false,
+  "prompt_sha256": "874bbfcbc1363ca5119a48f74bb40b51e68e3db980a8d8f69a864628e09a26f6"
+}

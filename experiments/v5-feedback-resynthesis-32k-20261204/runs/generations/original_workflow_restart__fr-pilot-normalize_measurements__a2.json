@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "original_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}",
+  "seed": 2968453614,
+  "raw": "```python\ndef normalize_measurements(rows):\n    result = {}\n    for row in rows:\n        sensor = row[0]\n        reading = row[1]\n        if reading is None:\n            continue\n        if sensor not in result:\n            result[sensor] = []\n        result[sensor].append((reading, None))\n    for sensor, readings in result.items():\n        min_val = min(r[0] for r in readings)\n        max_val = max(r[0] for r in readings)\n        count = len(readings)\n        return {sensor: (min_val, max_val, count)}\n```",
+  "raw_sha256": "b2b1bdafbf4669a69f7e05ee9bdf7e3817d576f8f6afcffa920ef88edb3e0e0c",
+  "input_tokens": 213,
+  "output_tokens": 143,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.0593932409828994,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.0593932409828994,
+  "sampled": true,
+  "prompt_sha256": "5d7bb259236e9d5d0bf57adb00c7d1e47c9dfc561b7cd9b043413aef45d4277d"
+}

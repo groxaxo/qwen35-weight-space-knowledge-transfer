@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-settle_ledger",
+  "arm": "original_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an opening nonnegative integer balance and a list of signed transaction amounts, apply each in order only if the resulting balance is nonnegative. Return (final_balance, list_of_zero_based_rejected_indices). A rejected transaction does not change the balance.\n\nRequired interface:\ndef settle_ledger(entries, opening)\n\nPublic input -> expected output (exact types):\n1. settle_ledger(*([-8, -4, 7, -10], 5)) -> (8, [0, 3])\n2. settle_ledger(*([], 3)) -> (3, [])\n3. settle_ledger(*([-3], 3)) -> (0, [])",
+  "seed": 3204860807,
+  "raw": "```python\ndef settle_ledger(entries, opening):\n    \"\"\"\n    Apply transactions to an opening balance, returning the final balance \n    and the list of zero-based indices of rejected transactions.\n    \n    A transaction is rejected if adding it would make the balance negative.\n    The result is a tuple (final_balance, list_of_rejected_indices).\n    \n    Args:\n        entries: List of integers (transaction amounts).\n        opening: Initial nonnegative integer balance.\n        \n    Returns:\n        Tuple of (final_balance, list_of_rejected_indices) where indices are 0-based.\n    \"\"\"\n    if not entries:\n        return (opening, [])\n    \n    final_balance = opening\n    rejected_indices = []\n    \n    for idx, amount in enumerate(entries):\n        new_balance = final_balance + amount\n        if new_balance < 0:\n            rejected_indices.append(idx)\n            final_balance = new_balance  # Do not add this amount\n        else:\n            final_balance = new_balance\n    \n    return (final_balance, rejected_indices)\n```",
+  "raw_sha256": "0fbb3c8c1722a652139328cfd6e8246dd899b981c3f14ccfa91b145b9687c340",
+  "input_tokens": 210,
+  "output_tokens": 230,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.268323801981751,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.268323801981751,
+  "sampled": true,
+  "prompt_sha256": "07d09db41775f064cfb4c5228c186d83fc087bbf8719b32fdc3f5e07daba6304"
+}

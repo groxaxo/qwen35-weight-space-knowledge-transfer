@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-unbilled_intervals",
+  "arm": "original_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn the total length of the union of a list of integer half-open intervals [start,end). Input may be unsorted or contain overlapping, adjacent, empty or nested intervals, with start<=end. Return an integer.\n\nRequired interface:\ndef unbilled_intervals(intervals)\n\nPublic input -> expected output (exact types):\n1. unbilled_intervals(*([(1, 5), (3, 8)],)) -> 7\n2. unbilled_intervals(*([],)) -> 0\n3. unbilled_intervals(*([(5, 5), (1, 3), (3, 4)],)) -> 3\n\nFaulty proposed implementation:\ndef unbilled_intervals(intervals):\n    return sum(b-a for a,b in intervals)\n",
+  "seed": null,
+  "raw": "def unbilled_intervals(intervals):\n    total = 0\n    for a, b in intervals:\n        if a > b:\n            a, b = b, a\n        total += b - a\n    return total",
+  "raw_sha256": "be13120ced5e873f2d2ff8d6e425b3bfc7403cf1fc3ad15834bbf6a0b425db8e",
+  "input_tokens": 226,
+  "output_tokens": 52,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.307001780020073,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.8267504450050183,
+  "sampled": false,
+  "prompt_sha256": "2ca6767be824e2bb88d84047c5320d5f776439903d35ffadecf3c2bb354273c7"
+}

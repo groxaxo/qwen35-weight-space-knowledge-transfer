@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "original_factorial_anchored_none",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []\n\nFaulty proposed implementation:\ndef rotate_ring_window(xs, offset, count):\n    if not xs:return []\n    offset%=len(xs)\n    return (xs[offset:]+xs[:offset])[:count]\n",
+  "seed": null,
+  "raw": "def rotate_ring_window(xs, offset, count):\n    if not xs:\n        return []\n    offset = offset % len(xs)\n    if offset < 0:\n        offset += len(xs)\n    return (xs[offset:]+xs[:offset])[:count]",
+  "raw_sha256": "cb5872cd258a8a9b1bb7d46f4c3ea4c21cfa9328e9ce485eb45cdd6e812a6ad5",
+  "input_tokens": 254,
+  "output_tokens": 62,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 1.0865120110101998,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.27162800275254995,
+  "sampled": false,
+  "prompt_sha256": "e982bf70a1f6b5d6a353d4e5b412a0f6747d6ec6eb625375ca5a9a0dddf22039"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "v5_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []\n\nFaulty proposed implementation:\ndef rolling_peak_indices(xs, width):\n    return [max(range(i,i+width),key=lambda j:(xs[j],j)) for i in range(len(xs)-width+1)]\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([2, 2, 1, 3], 2); expected [0, 1, 3]. Observed typed value [\"list\",3,[[\"int\",\"1\"],[\"int\",\"1\"],[\"int\",\"3\"]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def rolling_peak_indices(xs, width):\n    if width > len(xs):\n        return []\n    if len(xs) == 0:\n        return []\n    \n    # Filter positive integers\n    positive_xs = [x for x in xs if x > 0]\n    \n    if not positive_xs:\n        return []\n    \n    # Sort by value, then by index to handle ties (earliest index wins)\n    positive_xs.sort(key=lambda x: (x, x))\n    \n    # Calculate the maximum index for each contiguous window of positive width\n    max_indices = []\n    for i in range(len(positive_xs) - width + 1):\n        # Get the value at the current index\n        val = positive_xs[i]\n        # Get the index of the value at the current position\n        idx = positive_xs.index(val)\n        max_indices.append(idx)\n    \n    return max_indices",
+  "raw_sha256": "58a74b79820370115cb545bd39da6934616516ab3a11e06606eb1afa76fc04e0",
+  "input_tokens": 316,
+  "output_tokens": 198,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.958970895007951,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.7397427237519878,
+  "sampled": false,
+  "prompt_sha256": "66ca0d49efe24e2306e12c92b41a11748975c8159c3d5f86948757c3febd0e8c"
+}

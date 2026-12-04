@@ -1,0 +1,68 @@
+{
+  "version": "feedback-resynthesis-32k-20261204",
+  "scope": "Same20 hand-authored development families as512-token pilot; no new weights, no independent confirmation or SWE-Pro claim",
+  "seed": 20261204,
+  "generation_budget": 32768,
+  "max_answer_tokens": 32768,
+  "batch_size": 4,
+  "docker_image": "python@sha256:4840d514c583a4d3d8cad3940e68dee6f0f6f3635c12fcd0a3d74c21a5b93a54",
+  "baseline_v5_sha256": "d02160a06a59be3203295ccee6225c5b7ed29d8f3808343ab913f0e8dc0f3960",
+  "data_sha256": {
+    "public_contracts": "3a2970eba5540e9a55e65ddb6923d6482292cfcb0245e184d153c754012b2515",
+    "withheld_grading": "03e2b60a620f998dc525e9d806473044a2a48bac667f9af55d223566cbc063d0",
+    "reference_candidates": "b9006a2c501d6a97af7114cbe280bc34d213798299e1db427ae88187fa160b7a"
+  },
+  "source_hashes": {
+    "contracts.json": "ad0ae19e4e3e50a8839e48782f9ad14e9343a834a10e60ddc7c183a2adc139f5",
+    "PLAN_PROTOCOL.json": "79c826a7b23dbfc3ab6afc17ba8f860a760c054afda01889540d2a8a22d4ec65",
+    "controller.py": "eaab64ffd8f4ada6595945bfa72dace8fdc4f01dd95a425c5226e67bb55b2764",
+    "sandbox.py": "7ba9e214b2400a883ce98f69d23d78578e922771aaca6ea8e29e6047fa8373b9",
+    "pilot_common.py": "0af94e17410116a40aeb8c57a7a8d011661ab92f26ff6a0eba7af8716949c78b",
+    "build_contracts.py": "9bdba6a6de088c96eb1576236ab56b005ce359febac3da0d8209c4e51ae8a674",
+    "prepare.py": "d9dedceead9d8bc2135d61b7b9472f13788d60f96f83d99f3dc984557f5dbd4b",
+    "run_pilot.py": "13b1d8d4b0e261d46c9e98bb9089c9e5e836b486cdfee1ac54029a61e8794d14"
+  },
+  "factorial": {
+    "checkpoints": [
+      "original",
+      "v5"
+    ],
+    "candidate_present": [
+      false,
+      true
+    ],
+    "feedback_present": [
+      false,
+      true
+    ],
+    "decoding": "greedy batch4, 32768 new tokens, same external faulty code/receipt"
+  },
+  "workflow": {
+    "checkpoints": [
+      "original",
+      "v5"
+    ],
+    "feedback": [
+      false,
+      true
+    ],
+    "max_candidates": 3,
+    "max_new_tokens": 32768,
+    "total_generation_cap": 98304,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "rng": "per-task per-attempt singleton, common seeds",
+    "selection": "public pass/count/resource/validity/earliest; withheld after all selections frozen",
+    "input_cap": 4096,
+    "feedback_cap": 768
+  },
+  "teacher_reference": "one matched deterministic fresh-feedback arm, diagnostic reference only",
+  "reserved_original_V11_sealed": "not read",
+  "confirmatory_claim": false,
+  "max_source_characters": 262144,
+  "parent_protocol_sha256": "9b7fa3d93aff45ca95aeeb11f85009a204fb79603e9b8e8d365999bad0f35d21",
+  "parent_job_id": "594aa94cde5e",
+  "parent_directory": "/home/op/Projects/qwen35-feedback-resynthesis-pilot-20261204",
+  "budget_change": "User requested32768 NEW tokens per attempt; up to98304 per3-candidate policy. Same tasks, prompts, sampling, greedy batch4, singleton sampling, thinking disabled, model checkpoints and sandbox limits. Compatible source limit262144characters and per-generation persistence."
+}

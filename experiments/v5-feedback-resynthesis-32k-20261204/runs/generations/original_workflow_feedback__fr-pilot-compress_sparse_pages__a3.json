@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-compress_sparse_pages",
+  "arm": "original_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([0, 3, 4, 7, 9], 4); expected [(0, [0, 3]), (1, [0, 3]), (2, [1])]. Observed typed value [\"list\",5,[[\"tuple\",2,[[\"int\",\"0\"],[\"list\",2,[[\"int\",\"0\"],[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"0\"],[\"list\",2,[[\"int\",\"0\"],[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"1\"],[\"list\",2,[[\"int\",\"0\"],[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"1\"],[\"list\",2,[[\"int\",\"0\"],[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"2\"],[\"list\",2,[[\"int\",\"0\"],[\"int\",\"3\"]]]]]]].\nPassed checks: 2,3\nEarlier failure categories: test_failure",
+  "seed": 2750802504,
+  "raw": "```python\ndef compress_sparse_pages(pages, size):\n    \"\"\"\n    Map sorted distinct nonnegative integer page IDs into groups by integer block index.\n    \n    Parameters:\n    pages (list): Sorted list of distinct nonnegative integer page IDs\n    size (int): Integer block size\n    \n    Returns:\n    list: List of tuples (block_index, sorted list of offsets)\n    \"\"\"\n    if not pages:\n        return []\n    \n    result = []\n    current_block = 0\n    current_offset = 0\n    \n    for page_id in pages:\n        if page_id > current_offset:\n            # New block starts\n            result.append((current_block, [current_offset]))\n            current_block = page_id // size\n            current_offset = page_id % size\n        else:\n            current_offset += 1\n            \n    # Handle remaining pages in current block\n    if current_offset < page_id:\n        result.append((current_block, [current_offset]))\n    \n    return result\n```",
+  "raw_sha256": "fbe28e3f198fd3fcbc257aeb60684abd0d2d34aac0195b1ae4b4098379d2ec27",
+  "input_tokens": 427,
+  "output_tokens": 217,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.1309167290164623,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.1309167290164623,
+  "sampled": true,
+  "prompt_sha256": "3711f67625f4637b6d899e45fef4ef7453fe18f2768f2adc81cfd98189ce0469"
+}

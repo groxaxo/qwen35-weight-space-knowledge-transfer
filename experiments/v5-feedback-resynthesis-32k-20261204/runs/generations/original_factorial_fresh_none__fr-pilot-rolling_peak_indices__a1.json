@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rolling_peak_indices",
+  "arm": "original_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nFor each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.\n\nRequired interface:\ndef rolling_peak_indices(xs, width)\n\nPublic input -> expected output (exact types):\n1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n2. rolling_peak_indices(*([], 1)) -> []\n3. rolling_peak_indices(*([9, 1], 3)) -> []",
+  "seed": null,
+  "raw": "def rolling_peak_indices(xs, width):\n    \"\"\"\n    For each complete contiguous window of positive width in list xs, return the absolute index of its maximum.\n    Ties choose the earliest index within the window.\n    Return [] if width exceeds list length.\n    xs contains integers.\n    \n    Public input -> expected output (exact types):\n    1. rolling_peak_indices(*([2, 2, 1, 3], 2)) -> [0, 1, 3]\n    2. rolling_peak_indices(*([], 1)) -> []\n    3. rolling_peak_indices(*([9, 1], 3)) -> []\n    \"\"\"\n    if width <= 0:\n        return []\n    \n    if len(xs) < width:\n        return []\n    \n    # Initialize the maximum value and its index for the first window\n    max_val = xs[0]\n    max_idx = 0\n    \n    # Iterate through the list to find the maximum in each window\n    for i in range(1, len(xs)):\n        # Update the maximum value and index for the current window\n        if xs[i] > max_val:\n            max_val = xs[i]\n            max_idx = i\n        elif xs[i] == max_val:\n            # If the current value is equal to the maximum, keep the earliest index\n            # (already handled by the if condition above, but explicit check ensures consistency)\n            pass\n    \n    return [max_idx]",
+  "raw_sha256": "67465b5e15dc63b409be7635f8ac951ecfdfa957be558deb250267325f76f9a2",
+  "input_tokens": 197,
+  "output_tokens": 323,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.088466304994654,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.2721165762486635,
+  "sampled": false,
+  "prompt_sha256": "d026d3cc5ee2f877697e622834e7c7d628b8513ff8e63dffbfcfeb0a61a83f4a"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-rotate_ring_window",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.\n\nRequired interface:\ndef rotate_ring_window(xs, offset, count)\n\nPublic input -> expected output (exact types):\n1. rotate_ring_window(*([1, 2, 3], -1, 5)) -> [3, 1, 2, 3, 1]\n2. rotate_ring_window(*([], 4, 7)) -> []\n3. rotate_ring_window(*([7], 1, 0)) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([1, 2, 3], -1, 5); expected [3, 1, 2, 3, 1]. Observed typed value [\"list\",2,[[\"int\",\"2\"],[\"int\",\"3\"]]].\nPassed checks: 2,3",
+  "seed": 1013193902,
+  "raw": "```python\ndef rotate_ring_window(xs, offset, count):\n    \"\"\"\n    Rotate the ring of elements starting at the given offset.\n    The window wraps around when the offset exceeds the length.\n    \n    Args:\n        xs (list): The list of elements.\n        offset (int): The starting offset in the ring.\n        count (int): The number of elements to move forward.\n    \n    Returns:\n        list: The rotated list.\n    \"\"\"\n    if not xs or not isinstance(xs, list):\n        return []\n    \n    if count < 0:\n        count = -count\n    \n    if len(xs) == 0:\n        return []\n    \n    if offset >= len(xs) or offset < 0:\n        offset = len(xs)\n    \n    # Calculate new starting index\n    new_start = (offset + count) % len(xs)\n    \n    # Create a copy to avoid modifying the original\n    result = list(xs)\n    result[new_start:] = result[:new_start]\n    \n    return result\n```",
+  "raw_sha256": "5275912ba89b38a99fbbe9037115c216a10b2053c271c38656160cfba4555a23",
+  "input_tokens": 283,
+  "output_tokens": 231,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.261125721008284,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.261125721008284,
+  "sampled": true,
+  "prompt_sha256": "50d2ec1f3aca9f5e11d5fa4e3bb677819d8dad83d137f40e53e892adaff31ba3"
+}

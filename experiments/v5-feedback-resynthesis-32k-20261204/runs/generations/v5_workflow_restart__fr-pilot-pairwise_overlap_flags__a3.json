@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-pairwise_overlap_flags",
+  "arm": "v5_workflow_restart",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven two equal-length lists of integer half-open intervals (start,end), return one boolean per index indicating whether the two intervals at that index have a nonempty intersection. Empty intervals never overlap.\n\nRequired interface:\ndef pairwise_overlap_flags(a,b)\n\nPublic input -> expected output (exact types):\n1. pairwise_overlap_flags(*([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])) -> [False, False, True]\n2. pairwise_overlap_flags(*([], [])) -> []\n3. pairwise_overlap_flags(*([(0, 2)], [(1, 3)])) -> [True]",
+  "seed": 1608981106,
+  "raw": "def pairwise_overlap_flags(a, b):\n    \"\"\"\n    Given two equal-length lists of integer half-open intervals,\n    return a list of booleans where the i-th element is True if\n    the i-th intervals in a and b have a nonempty intersection.\n    \n    Empty intervals never overlap.\n    \"\"\"\n    # Handle empty input\n    if not a or not b:\n        return []\n\n    # Convert intervals to a list of (start, end) tuples\n    a_intervals = [(start, end) for start, end in a]\n    b_intervals = [(start, end) for start, end in b]\n\n    # Use two pointers to iterate through the intervals\n    i = 0\n    while i < len(a_intervals):\n        start_a, end_a = a_intervals[i]\n        start_b, end_b = b_intervals[i]\n\n        # If they have no common part, the intervals are disjoint\n        if end_a < start_b or start_a > end_b:\n            return [False] * len(a_intervals)\n        \n        # Find the overlap\n        common_start = max(start_a, start_b)\n        common_end = min(end_a, end_b)\n\n        if common_start <= common_end:\n            return [True] * len(a_intervals)\n        else:\n            return [False] * len(a_intervals)",
+  "raw_sha256": "6d5d30527aa15a4ed5f4d8aa036c8fd2ac414e5d3677be5c21692363ae385e5e",
+  "input_tokens": 218,
+  "output_tokens": 302,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.35640095200506,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.35640095200506,
+  "sampled": true,
+  "prompt_sha256": "600313189de452eec2660315cf70d66cc72c9460658799876fcf7319549d4c07"
+}

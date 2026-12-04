@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-schedule_retry_slots",
+  "arm": "v5_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.\n\nRequired interface:\ndef schedule_retry_slots(start, delays, blocked)\n\nPublic input -> expected output (exact types):\n1. schedule_retry_slots(*(0, [2, 1], [2, 3])) -> [4, 5]\n2. schedule_retry_slots(*(10, [], [10])) -> []\n3. schedule_retry_slots(*(1, [0, 0], [1])) -> [2, 2]",
+  "seed": 779596361,
+  "raw": "```python\ndef schedule_retry_slots(start, delays, blocked):\n    \"\"\"\n    Schedule retry slots based on given delays and blocked timestamps.\n    \n    Parameters:\n    start (int): Starting timestamp\n    delays (list): List of nonnegative integer delays\n    blocked (list): List of blocked integer timestamps\n    \n    Returns:\n    list: Scheduled timestamps\n    \"\"\"\n    if not isinstance(start, int) or not isinstance(delay, int) or not isinstance(blocked, list):\n        raise TypeError(\"All inputs must be integers\")\n    if not all(isinstance(x, int) for x in [start, delays, blocked]):\n        raise TypeError(\"All inputs must be integers\")\n    if len(delay) == 0 or len(blocked) == 0:\n        return []\n    if len(delay) > len(blocked):\n        return [blocked[0]]\n    \n    result = []\n    current_time = start\n    for delay in delays:\n        # Find the earliest blocked slot within the delay\n        earliest_blocked = min(blocked)\n        # Add delay to current time\n        slot = current_time + delay\n        # If slot is not blocked, add it to result\n        if slot not in result:\n            result.append(slot)\n            current_time += delay\n    return result\n```",
+  "raw_sha256": "5edf0d345c98776991e9c8677caa996f7f6b0392ec13ce63ba19122843f30801",
+  "input_tokens": 223,
+  "output_tokens": 282,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 4.043134564999491,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 4.043134564999491,
+  "sampled": true,
+  "prompt_sha256": "5ee0ff76471cba42fb636a3db29b167ab9238c9a1febfdb323c02b807e692501"
+}

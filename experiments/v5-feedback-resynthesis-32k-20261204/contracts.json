@@ -1,0 +1,822 @@
+[
+  {
+    "id": "fr-pilot-allocate_shares",
+    "family": "allocate_shares",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def allocate_shares(total, weights)",
+    "spec": "Allocate a nonnegative integer total across a nonempty list of positive integer weights. Use floor of each proportional share; distribute leftover units by descending fractional remainder, ties by smaller original index. Return the list of integer allocations in input order.",
+    "public": [
+      {
+        "args": "(7, [1, 1, 1])",
+        "expected": "[3, 2, 2]"
+      },
+      {
+        "args": "(5, [1, 3])",
+        "expected": "[1, 4]"
+      },
+      {
+        "args": "(0, [1, 2])",
+        "expected": "[0, 0]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "(11, [2, 3, 5])",
+        "expected": "[2, 3, 6]"
+      },
+      {
+        "args": "(2, [5, 5, 5])",
+        "expected": "[1, 1, 0]"
+      },
+      {
+        "args": "(9, [1])",
+        "expected": "[9]"
+      },
+      {
+        "args": "(13, [1, 2, 2])",
+        "expected": "[3, 5, 5]"
+      }
+    ],
+    "reference": "def allocate_shares(total, weights):\n    s=sum(weights)\n    out=[total*w//s for w in weights]\n    order=sorted(range(len(weights)),key=lambda i:(-(total*weights[i]%s),i))\n    for i in order[:total-sum(out)]:out[i]+=1\n    return out\n",
+    "faulty": "def allocate_shares(total, weights):\n    s=sum(weights)\n    return [total*w//s for w in weights]\n"
+  },
+  {
+    "id": "fr-pilot-coalesce_sensor_runs",
+    "family": "coalesce_sensor_runs",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def coalesce_sensor_runs(values, gap)",
+    "spec": "Given sorted unique integer timestamps and nonnegative integer gap, group consecutive timestamps whose difference is <= gap. Return inclusive (first,last) tuples in chronological order; empty input returns [].",
+    "public": [
+      {
+        "args": "([], 2)",
+        "expected": "[]"
+      },
+      {
+        "args": "([1, 3, 5, 10], 2)",
+        "expected": "[(1, 5), (10, 10)]"
+      },
+      {
+        "args": "([0, 1, 2], 0)",
+        "expected": "[(0, 0), (1, 1), (2, 2)]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([-5, -3, -1, 3], 2)",
+        "expected": "[(-5, -1), (3, 3)]"
+      },
+      {
+        "args": "([4], 0)",
+        "expected": "[(4, 4)]"
+      },
+      {
+        "args": "([1, 4, 7, 10], 3)",
+        "expected": "[(1, 10)]"
+      },
+      {
+        "args": "([0, 4, 5], 2)",
+        "expected": "[(0, 0), (4, 5)]"
+      }
+    ],
+    "reference": "def coalesce_sensor_runs(values, gap):\n    out=[]\n    for x in values:\n        if out and x-out[-1][1]<=gap:out[-1]=(out[-1][0],x)\n        else:out.append((x,x))\n    return out\n",
+    "faulty": "def coalesce_sensor_runs(values, gap):\n    out=[]\n    for x in values:\n        if out and x-out[-1][0]<=gap:out[-1]=(out[-1][0],x)\n        else:out.append((x,x))\n    return out\n"
+  },
+  {
+    "id": "fr-pilot-decode_delta_samples",
+    "family": "decode_delta_samples",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def decode_delta_samples(base, changes, limit)",
+    "spec": "Decode a sequence of signed integer deltas. Starting from base, add each delta then clamp to [-limit,limit] before applying the next delta. Return the list of decoded values excluding base. limit is a nonnegative integer; base is within bounds.",
+    "public": [
+      {
+        "args": "(4, [4, -1, -10, 1], 5)",
+        "expected": "[5, 4, -5, -4]"
+      },
+      {
+        "args": "(0, [], 2)",
+        "expected": "[]"
+      },
+      {
+        "args": "(0, [1, -1], 0)",
+        "expected": "[0, 0]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "(-3, [-4, 2, 8, -1], 4)",
+        "expected": "[-4, -2, 4, 3]"
+      },
+      {
+        "args": "(0, [9, -9, 9], 3)",
+        "expected": "[3, -3, 3]"
+      },
+      {
+        "args": "(1, [0, 0], 2)",
+        "expected": "[1, 1]"
+      },
+      {
+        "args": "(0, [-2, 3], 10)",
+        "expected": "[-2, 1]"
+      }
+    ],
+    "reference": "def decode_delta_samples(base, changes, limit):\n    out=[]\n    for d in changes:\n        base=max(-limit,min(limit,base+d))\n        out.append(base)\n    return out\n",
+    "faulty": "def decode_delta_samples(base, changes, limit):\n    out=[]\n    for d in changes:\n        base+=d\n        out.append(max(-limit,min(limit,base)))\n    return out\n"
+  },
+  {
+    "id": "fr-pilot-net_invoice_cents",
+    "family": "net_invoice_cents",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def net_invoice_cents(lines, discount_bp)",
+    "spec": "Each line is (quantity, unit_price_cents), both nonnegative ints. Sum gross cents, then subtract one discount rounded half up to the nearest cent. discount_bp is 0..10000 basis points. Return integer net cents; empty list returns zero.",
+    "public": [
+      {
+        "args": "([(1, 5)], 1000)",
+        "expected": "4"
+      },
+      {
+        "args": "([(2, 100), (1, 75)], 2000)",
+        "expected": "220"
+      },
+      {
+        "args": "([], 500)",
+        "expected": "0"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([(1, 1)], 5000)",
+        "expected": "0"
+      },
+      {
+        "args": "([(3, 7)], 5000)",
+        "expected": "10"
+      },
+      {
+        "args": "([(2, 999)], 0)",
+        "expected": "1998"
+      },
+      {
+        "args": "([(1, 17)], 10000)",
+        "expected": "0"
+      }
+    ],
+    "reference": "def net_invoice_cents(lines, discount_bp):\n    gross=sum(q*p for q,p in lines)\n    return gross-(gross*discount_bp+5000)//10000\n",
+    "faulty": "def net_invoice_cents(lines, discount_bp):\n    gross=sum(q*p for q,p in lines)\n    return gross-gross*discount_bp//10000\n"
+  },
+  {
+    "id": "fr-pilot-stable_label_union",
+    "family": "stable_label_union",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def stable_label_union(left, right)",
+    "spec": "Each input is a list of (label, value) pairs with unique labels within that list. Return tuples in the order labels first occur in left then right. If a label occurs in right, its right-hand value overrides the left value, without changing its original position.",
+    "public": [
+      {
+        "args": "([('b', 1), ('a', 2)], [('b', 9), ('c', 3)])",
+        "expected": "[('b', 9), ('a', 2), ('c', 3)]"
+      },
+      {
+        "args": "([], [('z', 3), ('a', 4)])",
+        "expected": "[('z', 3), ('a', 4)]"
+      },
+      {
+        "args": "([], [])",
+        "expected": "[]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([('q', 0), ('k', 1)], [('k', 8), ('q', 4)])",
+        "expected": "[('q', 4), ('k', 8)]"
+      },
+      {
+        "args": "([('m', False)], [])",
+        "expected": "[('m', False)]"
+      },
+      {
+        "args": "([('z', 1)], [('x', 2), ('a', 3)])",
+        "expected": "[('z', 1), ('x', 2), ('a', 3)]"
+      },
+      {
+        "args": "([('x', 1)], [('x', None)])",
+        "expected": "[('x', None)]"
+      }
+    ],
+    "reference": "def stable_label_union(left, right):\n    d=dict(left)\n    d.update(right)\n    return list(d.items())\n",
+    "faulty": "def stable_label_union(left, right):\n    d=dict(left+right)\n    return sorted(d.items())\n"
+  },
+  {
+    "id": "fr-pilot-unbilled_intervals",
+    "family": "unbilled_intervals",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def unbilled_intervals(intervals)",
+    "spec": "Return the total length of the union of a list of integer half-open intervals [start,end). Input may be unsorted or contain overlapping, adjacent, empty or nested intervals, with start<=end. Return an integer.",
+    "public": [
+      {
+        "args": "([(1, 5), (3, 8)],)",
+        "expected": "7"
+      },
+      {
+        "args": "([],)",
+        "expected": "0"
+      },
+      {
+        "args": "([(5, 5), (1, 3), (3, 4)],)",
+        "expected": "3"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([(0, 10), (2, 3), (4, 8)],)",
+        "expected": "10"
+      },
+      {
+        "args": "([(-4, 0), (-2, 3)],)",
+        "expected": "7"
+      },
+      {
+        "args": "([(10, 12), (1, 2)],)",
+        "expected": "3"
+      },
+      {
+        "args": "([(2, 2), (3, 3)],)",
+        "expected": "0"
+      }
+    ],
+    "reference": "def unbilled_intervals(intervals):\n    total=0\n    end=None\n    for a,b in sorted(intervals):\n        if end is None or a>=end:total+=b-a;end=b\n        elif b>end:total+=b-end;end=b\n    return total\n",
+    "faulty": "def unbilled_intervals(intervals):\n    return sum(b-a for a,b in intervals)\n"
+  },
+  {
+    "id": "fr-pilot-rolling_peak_indices",
+    "family": "rolling_peak_indices",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def rolling_peak_indices(xs, width)",
+    "spec": "For each complete contiguous window of positive width in list xs, return the absolute index of its maximum; ties choose the earliest index within the window. Return [] if width exceeds list length. xs contains integers.",
+    "public": [
+      {
+        "args": "([2, 2, 1, 3], 2)",
+        "expected": "[0, 1, 3]"
+      },
+      {
+        "args": "([], 1)",
+        "expected": "[]"
+      },
+      {
+        "args": "([9, 1], 3)",
+        "expected": "[]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([-1, -1, -2], 2)",
+        "expected": "[0, 1]"
+      },
+      {
+        "args": "([8, 5, 8, 8], 3)",
+        "expected": "[0, 2]"
+      },
+      {
+        "args": "([3, 2, 4], 1)",
+        "expected": "[0, 1, 2]"
+      },
+      {
+        "args": "([0, 7, 6], 3)",
+        "expected": "[1]"
+      }
+    ],
+    "reference": "def rolling_peak_indices(xs, width):\n    return [max(range(i,i+width),key=lambda j:(xs[j],-j)) for i in range(len(xs)-width+1)]\n",
+    "faulty": "def rolling_peak_indices(xs, width):\n    return [max(range(i,i+width),key=lambda j:(xs[j],j)) for i in range(len(xs)-width+1)]\n"
+  },
+  {
+    "id": "fr-pilot-quote_aware_fields",
+    "family": "quote_aware_fields",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def quote_aware_fields(text)",
+    "spec": "Split text at commas outside double quotes. A pair of consecutive double quotes inside a quoted field represents one literal double quote. Quote delimiters are removed. Input is a valid CSV-like single record, no newlines; whitespace is preserved, empty fields retained.",
+    "public": [
+      {
+        "args": "('a,\"b,c\",d',)",
+        "expected": "['a', 'b,c', 'd']"
+      },
+      {
+        "args": "('a,,',)",
+        "expected": "['a', '', '']"
+      },
+      {
+        "args": "('\"x\"\"y\",z',)",
+        "expected": "['x\"y', 'z']"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "('',)",
+        "expected": "['']"
+      },
+      {
+        "args": "('\"\"',)",
+        "expected": "['']"
+      },
+      {
+        "args": "('\"a,b\",,x',)",
+        "expected": "['a,b', '', 'x']"
+      },
+      {
+        "args": "(' a , b ',)",
+        "expected": "[' a ', ' b ']"
+      }
+    ],
+    "reference": "def quote_aware_fields(text):\n    out=[];buf='';quoted=False;i=0\n    while i<len(text):\n        c=text[i]\n        if c=='\"':\n            if quoted and i+1<len(text) and text[i+1]=='\"':buf+='\"';i+=1\n            else:quoted=not quoted\n        elif c==',' and not quoted:out.append(buf);buf=''\n        else:buf+=c\n        i+=1\n    return out+[buf]\n",
+    "faulty": "def quote_aware_fields(text):\n    return [p.strip('\"') for p in text.split(',')]\n"
+  },
+  {
+    "id": "fr-pilot-reorder_priority_batches",
+    "family": "reorder_priority_batches",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def reorder_priority_batches(items, batch)",
+    "spec": "Items are (priority,label) tuples. Sort by increasing integer priority, preserving original order among equal priorities. Then partition into consecutive lists of at most batch items (positive integer). Return a list of lists of original tuples.",
+    "public": [
+      {
+        "args": "([(2, 'z'), (1, 'x'), (2, 'a')], 2)",
+        "expected": "[[(1, 'x'), (2, 'z')], [(2, 'a')]]"
+      },
+      {
+        "args": "([], 2)",
+        "expected": "[]"
+      },
+      {
+        "args": "([(1, 'k')], 4)",
+        "expected": "[[(1, 'k')]]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([(0, 'b'), (0, 'a')], 1)",
+        "expected": "[[(0, 'b')], [(0, 'a')]]"
+      },
+      {
+        "args": "([(3, 'c'), (-1, 'd'), (1, 'e')], 3)",
+        "expected": "[[(-1, 'd'), (1, 'e'), (3, 'c')]]"
+      },
+      {
+        "args": "([(2, 'a'), (1, 'b')], 1)",
+        "expected": "[[(1, 'b')], [(2, 'a')]]"
+      },
+      {
+        "args": "([(0, 'b'), (0, 'b')], 2)",
+        "expected": "[[(0, 'b'), (0, 'b')]]"
+      }
+    ],
+    "reference": "def reorder_priority_batches(items, batch):\n    a=sorted(items,key=lambda x:x[0])\n    return [a[i:i+batch] for i in range(0,len(a),batch)]\n",
+    "faulty": "def reorder_priority_batches(items, batch):\n    a=sorted(items)\n    return [a[i:i+batch] for i in range(0,len(a),batch)]\n"
+  },
+  {
+    "id": "fr-pilot-parse_run_lengths",
+    "family": "parse_run_lengths",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def parse_run_lengths(runs)",
+    "spec": "Each run is (character, positive integer count). Combine adjacent runs with the same character, retaining order; return a list of (character,total_count) tuples. Nonadjacent equal characters remain separate. Empty input returns [].",
+    "public": [
+      {
+        "args": "([('a', 1), ('a', 2), ('b', 3), ('a', 1)],)",
+        "expected": "[('a', 3), ('b', 3), ('a', 1)]"
+      },
+      {
+        "args": "([],)",
+        "expected": "[]"
+      },
+      {
+        "args": "([('x', 5)],)",
+        "expected": "[('x', 5)]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([('a', 1), ('b', 2), ('b', 4), ('a', 3)],)",
+        "expected": "[('a', 1), ('b', 6), ('a', 3)]"
+      },
+      {
+        "args": "([('a', 1), ('a', 1), ('a', 3)],)",
+        "expected": "[('a', 5)]"
+      },
+      {
+        "args": "([('z', 1), ('y', 1)],)",
+        "expected": "[('z', 1), ('y', 1)]"
+      },
+      {
+        "args": "([('q', 9), ('r', 2), ('q', 4)],)",
+        "expected": "[('q', 9), ('r', 2), ('q', 4)]"
+      }
+    ],
+    "reference": "def parse_run_lengths(runs):\n    out=[]\n    for c,n in runs:\n        if out and out[-1][0]==c:out[-1]=(c,out[-1][1]+n)\n        else:out.append((c,n))\n    return out\n",
+    "faulty": "def parse_run_lengths(runs):\n    d={}\n    for c,n in runs:d[c]=d.get(c,0)+n\n    return list(d.items())\n"
+  },
+  {
+    "id": "fr-pilot-schedule_retry_slots",
+    "family": "schedule_retry_slots",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def schedule_retry_slots(start, delays, blocked)",
+    "spec": "Given an integer starting timestamp, a list of nonnegative integer delays and a list of blocked integer timestamps, schedule each attempt by adding its delay to the previously scheduled time (initially start), then advance one unit at a time until unblocked. Return scheduled timestamps; blocked slots never appear.",
+    "public": [
+      {
+        "args": "(0, [2, 1], [2, 3])",
+        "expected": "[4, 5]"
+      },
+      {
+        "args": "(10, [], [10])",
+        "expected": "[]"
+      },
+      {
+        "args": "(1, [0, 0], [1])",
+        "expected": "[2, 2]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "(-2, [1, 1], [-1, 0, 1])",
+        "expected": "[2, 3]"
+      },
+      {
+        "args": "(0, [0], [0, 1, 2])",
+        "expected": "[3]"
+      },
+      {
+        "args": "(3, [2, 2], [4])",
+        "expected": "[5, 7]"
+      },
+      {
+        "args": "(5, [0, 1], [6, 7])",
+        "expected": "[5, 8]"
+      }
+    ],
+    "reference": "def schedule_retry_slots(start, delays, blocked):\n    b=set(blocked);out=[]\n    for d in delays:\n        start+=d\n        while start in b:start+=1\n        out.append(start)\n    return out\n",
+    "faulty": "def schedule_retry_slots(start, delays, blocked):\n    b=set(blocked);out=[]\n    for d in delays:\n        start+=d\n        if start in b:start+=1\n        out.append(start)\n    return out\n"
+  },
+  {
+    "id": "fr-pilot-normalize_measurements",
+    "family": "normalize_measurements",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def normalize_measurements(rows)",
+    "spec": "Rows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.",
+    "public": [
+      {
+        "args": "([('a', None), ('a', 0), ('b', 2), ('a', 5)],)",
+        "expected": "{'a': (0, 5, 2), 'b': (2, 2, 1)}"
+      },
+      {
+        "args": "([],)",
+        "expected": "{}"
+      },
+      {
+        "args": "([('x', None)],)",
+        "expected": "{}"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([('m', -3), ('m', 0), ('m', -4)],)",
+        "expected": "{'m': (-4, 0, 3)}"
+      },
+      {
+        "args": "([('a', 0), ('b', 0)],)",
+        "expected": "{'a': (0, 0, 1), 'b': (0, 0, 1)}"
+      },
+      {
+        "args": "([('z', 9), ('z', 9)],)",
+        "expected": "{'z': (9, 9, 2)}"
+      },
+      {
+        "args": "([('b', None), ('b', 1)],)",
+        "expected": "{'b': (1, 1, 1)}"
+      }
+    ],
+    "reference": "def normalize_measurements(rows):\n    out={}\n    for s,v in rows:\n        if v is None:continue\n        if s in out:\n            a,b,n=out[s];out[s]=(min(a,v),max(b,v),n+1)\n        else:out[s]=(v,v,1)\n    return out\n",
+    "faulty": "def normalize_measurements(rows):\n    out={}\n    for s,v in rows:\n        if not v:continue\n        if s in out:\n            a,b,n=out[s];out[s]=(min(a,v),max(b,v),n+1)\n        else:out[s]=(v,v,1)\n    return out\n"
+  },
+  {
+    "id": "fr-pilot-sparse_dot_pairs",
+    "family": "sparse_dot_pairs",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def sparse_dot_pairs(a, b)",
+    "spec": "Each list contains (index, integer_value) pairs, in arbitrary order; repeated indices represent additive contributions. Compute the dot product after summing repeated indices on each side. Return an integer.",
+    "public": [
+      {
+        "args": "([(1, 2), (1, 3)], [(1, 4)])",
+        "expected": "20"
+      },
+      {
+        "args": "([], [(1, 1)])",
+        "expected": "0"
+      },
+      {
+        "args": "([(1, 3)], [(2, 4)])",
+        "expected": "0"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([(2, -2), (3, 5)], [(2, 3), (2, 1), (3, 1)])",
+        "expected": "-3"
+      },
+      {
+        "args": "([(1, 1), (1, -1)], [(1, 9)])",
+        "expected": "0"
+      },
+      {
+        "args": "([(0, 4)], [(0, 0), (0, 2)])",
+        "expected": "8"
+      },
+      {
+        "args": "([(5, -3)], [(5, -2)])",
+        "expected": "6"
+      }
+    ],
+    "reference": "def sparse_dot_pairs(a, b):\n    x={};y={}\n    for i,v in a:x[i]=x.get(i,0)+v\n    for i,v in b:y[i]=y.get(i,0)+v\n    return sum(v*y.get(i,0) for i,v in x.items())\n",
+    "faulty": "def sparse_dot_pairs(a, b):\n    x=dict(a);y=dict(b)\n    return sum(v*y.get(i,0) for i,v in x.items())\n"
+  },
+  {
+    "id": "fr-pilot-rotate_ring_window",
+    "family": "rotate_ring_window",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def rotate_ring_window(xs, offset, count)",
+    "spec": "Return count elements of list xs starting at offset modulo len(xs), moving forward and wrapping around as needed. count is nonnegative, offset may be negative. If xs is empty return [] for all count.",
+    "public": [
+      {
+        "args": "([1, 2, 3], -1, 5)",
+        "expected": "[3, 1, 2, 3, 1]"
+      },
+      {
+        "args": "([], 4, 7)",
+        "expected": "[]"
+      },
+      {
+        "args": "([7], 1, 0)",
+        "expected": "[]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "(['a', 'b'], 3, 4)",
+        "expected": "['b', 'a', 'b', 'a']"
+      },
+      {
+        "args": "([1], -7, 3)",
+        "expected": "[1, 1, 1]"
+      },
+      {
+        "args": "([0, 9, 8], 0, 1)",
+        "expected": "[0]"
+      },
+      {
+        "args": "([1, 2], -4, 2)",
+        "expected": "[1, 2]"
+      }
+    ],
+    "reference": "def rotate_ring_window(xs, offset, count):\n    return [xs[(offset+i)%len(xs)] for i in range(count)] if xs else []\n",
+    "faulty": "def rotate_ring_window(xs, offset, count):\n    if not xs:return []\n    offset%=len(xs)\n    return (xs[offset:]+xs[:offset])[:count]\n"
+  },
+  {
+    "id": "fr-pilot-join_time_slots",
+    "family": "join_time_slots",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def join_time_slots(slots, duration)",
+    "spec": "Given sorted distinct integer time slots and nonnegative integer duration, return the earliest slot s such that all integer slots s through s+duration-1 are present. If duration is zero return first slot if any; if no qualifying slot return None.",
+    "public": [
+      {
+        "args": "([1, 3, 4, 5], 3)",
+        "expected": "3"
+      },
+      {
+        "args": "([], 0)",
+        "expected": "None"
+      },
+      {
+        "args": "([9, 12], 0)",
+        "expected": "9"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([-2, -1, 0, 3], 3)",
+        "expected": "-2"
+      },
+      {
+        "args": "([1, 4], 4)",
+        "expected": "None"
+      },
+      {
+        "args": "([5, 6, 7], 1)",
+        "expected": "5"
+      },
+      {
+        "args": "([1, 2, 4, 5, 6], 3)",
+        "expected": "4"
+      }
+    ],
+    "reference": "def join_time_slots(slots, duration):\n    if not slots:return None\n    if duration==0:return slots[0]\n    count=1\n    for i,s in enumerate(slots):\n        if i:count=count+1 if s==slots[i-1]+1 else 1\n        if count>=duration:return s-duration+1\n    return None\n",
+    "faulty": "def join_time_slots(slots, duration):\n    for s in slots:\n        if s+duration-1 in slots:return s\n    return None\n"
+  },
+  {
+    "id": "fr-pilot-compress_sparse_pages",
+    "family": "compress_sparse_pages",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def compress_sparse_pages(pages, size)",
+    "spec": "Map sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.",
+    "public": [
+      {
+        "args": "([0, 3, 4, 7, 9], 4)",
+        "expected": "[(0, [0, 3]), (1, [0, 3]), (2, [1])]"
+      },
+      {
+        "args": "([], 3)",
+        "expected": "[]"
+      },
+      {
+        "args": "([0], 1)",
+        "expected": "[(0, [0])]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([4, 5, 10], 3)",
+        "expected": "[(1, [1, 2]), (3, [1])]"
+      },
+      {
+        "args": "([10, 20], 1)",
+        "expected": "[(10, [0]), (20, [0])]"
+      },
+      {
+        "args": "([0, 1, 2], 10)",
+        "expected": "[(0, [0, 1, 2])]"
+      },
+      {
+        "args": "([6, 7], 2)",
+        "expected": "[(3, [0, 1])]"
+      }
+    ],
+    "reference": "def compress_sparse_pages(pages, size):\n    d={}\n    for p in pages:d.setdefault(p//size,[]).append(p%size)\n    return list(d.items())\n",
+    "faulty": "def compress_sparse_pages(pages, size):\n    d={}\n    for p in pages:d.setdefault(p//size,[]).append(p)\n    return list(d.items())\n"
+  },
+  {
+    "id": "fr-pilot-settle_ledger",
+    "family": "settle_ledger",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def settle_ledger(entries, opening)",
+    "spec": "Given an opening nonnegative integer balance and a list of signed transaction amounts, apply each in order only if the resulting balance is nonnegative. Return (final_balance, list_of_zero_based_rejected_indices). A rejected transaction does not change the balance.",
+    "public": [
+      {
+        "args": "([-8, -4, 7, -10], 5)",
+        "expected": "(8, [0, 3])"
+      },
+      {
+        "args": "([], 3)",
+        "expected": "(3, [])"
+      },
+      {
+        "args": "([-3], 3)",
+        "expected": "(0, [])"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([-1, 1, -1], 0)",
+        "expected": "(0, [0])"
+      },
+      {
+        "args": "([-6, -5], 5)",
+        "expected": "(0, [0])"
+      },
+      {
+        "args": "([4, -8, -1], 2)",
+        "expected": "(5, [1])"
+      },
+      {
+        "args": "([-3, 2], 3)",
+        "expected": "(2, [])"
+      }
+    ],
+    "reference": "def settle_ledger(entries, opening):\n    bad=[]\n    for i,d in enumerate(entries):\n        if opening+d<0:bad.append(i)\n        else:opening+=d\n    return opening,bad\n",
+    "faulty": "def settle_ledger(entries, opening):\n    bad=[]\n    for i,d in enumerate(entries):\n        opening+=d\n        if opening<0:bad.append(i);opening=0\n    return opening,bad\n"
+  },
+  {
+    "id": "fr-pilot-pairwise_overlap_flags",
+    "family": "pairwise_overlap_flags",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def pairwise_overlap_flags(a,b)",
+    "spec": "Given two equal-length lists of integer half-open intervals (start,end), return one boolean per index indicating whether the two intervals at that index have a nonempty intersection. Empty intervals never overlap.",
+    "public": [
+      {
+        "args": "([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])",
+        "expected": "[False, False, True]"
+      },
+      {
+        "args": "([], [])",
+        "expected": "[]"
+      },
+      {
+        "args": "([(0, 2)], [(1, 3)])",
+        "expected": "[True]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([(-2, 0)], [(0, 1)])",
+        "expected": "[False]"
+      },
+      {
+        "args": "([(3, 3)], [(3, 3)])",
+        "expected": "[False]"
+      },
+      {
+        "args": "([(1, 10)], [(2, 3)])",
+        "expected": "[True]"
+      },
+      {
+        "args": "([(1, 3), (1, 4)], [(4, 5), (0, 2)])",
+        "expected": "[False, True]"
+      }
+    ],
+    "reference": "def pairwise_overlap_flags(a,b):\n    return [max(x[0],y[0])<min(x[1],y[1]) for x,y in zip(a,b)]\n",
+    "faulty": "def pairwise_overlap_flags(a,b):\n    return [max(x[0],y[0])<=min(x[1],y[1]) for x,y in zip(a,b)]\n"
+  },
+  {
+    "id": "fr-pilot-circular_distance_sum",
+    "family": "circular_distance_sum",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def circular_distance_sum(points, circumference)",
+    "spec": "Given a list of integer positions on a circle with positive integer circumference (positions in 0..circumference-1), sum the shorter circular distances between consecutive listed positions. Do not close the path. Empty and singleton lists return zero.",
+    "public": [
+      {
+        "args": "([0, 9, 1], 10)",
+        "expected": "3"
+      },
+      {
+        "args": "([], 7)",
+        "expected": "0"
+      },
+      {
+        "args": "([4], 8)",
+        "expected": "0"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([1, 5, 1], 8)",
+        "expected": "8"
+      },
+      {
+        "args": "([0, 4, 2], 5)",
+        "expected": "3"
+      },
+      {
+        "args": "([1, 1, 1], 3)",
+        "expected": "0"
+      },
+      {
+        "args": "([8, 0, 8], 9)",
+        "expected": "2"
+      }
+    ],
+    "reference": "def circular_distance_sum(points, circumference):\n    s=0\n    for a,b in zip(points,points[1:]):\n        d=abs(a-b);s+=min(d,circumference-d)\n    return s\n",
+    "faulty": "def circular_distance_sum(points, circumference):\n    return sum(abs(a-b) for a,b in zip(points,points[1:]))\n"
+  },
+  {
+    "id": "fr-pilot-stable_mode_windows",
+    "family": "stable_mode_windows",
+    "source": "independently authored development fixture, 2026-12-04",
+    "signature": "def stable_mode_windows(xs, width)",
+    "spec": "For each complete window of positive width in xs, return its most frequent integer. Break frequency ties by the smallest integer. Return [] if no complete window.",
+    "public": [
+      {
+        "args": "([3, 2, 3, 2, 1], 2)",
+        "expected": "[2, 2, 2, 1]"
+      },
+      {
+        "args": "([], 2)",
+        "expected": "[]"
+      },
+      {
+        "args": "([7, 7], 2)",
+        "expected": "[7]"
+      }
+    ],
+    "withheld": [
+      {
+        "args": "([4, 1, 4, 1], 4)",
+        "expected": "[1]"
+      },
+      {
+        "args": "([-1, -3, 5], 2)",
+        "expected": "[-3, -3]"
+      },
+      {
+        "args": "([2, 1], 3)",
+        "expected": "[]"
+      },
+      {
+        "args": "([3, 2, 3], 3)",
+        "expected": "[3]"
+      }
+    ],
+    "reference": "def stable_mode_windows(xs, width):\n    from collections import Counter\n    out=[]\n    for i in range(len(xs)-width+1):\n        d=Counter(xs[i:i+width]);out.append(min(d,key=lambda x:(-d[x],x)))\n    return out\n",
+    "faulty": "def stable_mode_windows(xs, width):\n    from collections import Counter\n    return [Counter(xs[i:i+width]).most_common(1)[0][0] for i in range(len(xs)-width+1)]\n"
+  }
+]

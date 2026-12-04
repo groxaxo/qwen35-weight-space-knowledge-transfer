@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-pairwise_overlap_flags",
+  "arm": "v5_workflow_feedback",
+  "attempt": 3,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven two equal-length lists of integer half-open intervals (start,end), return one boolean per index indicating whether the two intervals at that index have a nonempty intersection. Empty intervals never overlap.\n\nRequired interface:\ndef pairwise_overlap_flags(a,b)\n\nPublic input -> expected output (exact types):\n1. pairwise_overlap_flags(*([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)])) -> [False, False, True]\n2. pairwise_overlap_flags(*([], [])) -> []\n3. pairwise_overlap_flags(*([(0, 2)], [(1, 3)])) -> [True]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([(0, 2), (1, 1), (2, 5)], [(2, 4), (0, 3), (3, 4)]); expected [False, False, True]. Observed typed value [\"list\",3,[[\"bool\",false],[\"bool\",true],[\"bool\",true]]].\nPassed checks: 2,3\nEarlier failure categories: test_failure",
+  "seed": 1608981106,
+  "raw": "def pairwise_overlap_flags(a,b):\n    result = []\n    for i in range(len(a)):\n        # Extract start and end from interval a[i]\n        a_start = a[i][0]\n        a_end = a[i][1]\n        \n        # Extract start and end from interval b[i]\n        b_start = b[i][0]\n        b_end = b[i][1]\n        \n        # Calculate intersection length (using float for comparison)\n        intersection_length = max(0, min(a_end, b_end) - max(a_start, b_start))\n        \n        # Check if intersection is nonempty (length > 0)\n        if intersection_length > 0:\n            result.append(True)\n        else:\n            result.append(False)\n    \n    return result",
+  "raw_sha256": "373a43281f1ab0dfd1dc4c9340a687527b06d7ff4f585dd8bfc14b2390ee12e5",
+  "input_tokens": 321,
+  "output_tokens": 172,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.462851969001349,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.462851969001349,
+  "sampled": true,
+  "prompt_sha256": "8d1da2bdbeb6e314aa2be09cd0eb30da055d7d00bd50fe832b5222c246e65806"
+}

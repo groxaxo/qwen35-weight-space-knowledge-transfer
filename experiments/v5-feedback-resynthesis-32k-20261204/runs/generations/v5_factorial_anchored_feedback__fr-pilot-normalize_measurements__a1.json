@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-normalize_measurements",
+  "arm": "v5_factorial_anchored_feedback",
+  "attempt": 1,
+  "prompt": "Review the supplied faulty program and return a complete corrected Python implementation.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nRows are (sensor, reading) pairs, where reading is an integer or None. Ignore None. Return a dictionary mapping every sensor with at least one reading to (minimum,maximum,count) tuple.\n\nRequired interface:\ndef normalize_measurements(rows)\n\nPublic input -> expected output (exact types):\n1. normalize_measurements(*([('a', None), ('a', 0), ('b', 2), ('a', 5)],)) -> {'a': (0, 5, 2), 'b': (2, 2, 1)}\n2. normalize_measurements(*([],)) -> {}\n3. normalize_measurements(*([('x', None)],)) -> {}\n\nFaulty proposed implementation:\ndef normalize_measurements(rows):\n    out={}\n    for s,v in rows:\n        if not v:continue\n        if s in out:\n            a,b,n=out[s];out[s]=(min(a,v),max(b,v),n+1)\n        else:out[s]=(v,v,1)\n    return out\n\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('a', None), ('a', 0), ('b', 2), ('a', 5)],); expected {'a': (0, 5, 2), 'b': (2, 2, 1)}. Observed typed value [\"dict\",2,[[[\"str\",\"b\",1],[\"tuple\",3,[[\"int\",\"2\"],[\"int\",\"2\"],[\"int\",\"1\"]]]],[[\"str\",\"a\",1],[\"tuple\",3,[[\"int\",\"5\"],[\"int\",\"5\"],[\"int\",\"1\"]]]]]].\nPassed checks: 2,3",
+  "seed": null,
+  "raw": "def normalize_measurements(rows):\n    out = {}\n    for s, v in rows:\n        if v is None:\n            continue\n        if s in out:\n            min_val, max_val, count = out[s]\n            min_val = min(min_val, v)\n            max_val = max(max_val, v)\n            count = min(count, v)\n            out[s] = (min_val, max_val, count)\n        else:\n            out[s] = (v, v, 1)\n    return out",
+  "raw_sha256": "fb697cfb8a2ed23beaa210e7e2f3764f49cdb0f0ab74a9dd1d10aaa82eb98957",
+  "input_tokens": 431,
+  "output_tokens": 121,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.5358654820010997,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 0.6339663705002749,
+  "sampled": false,
+  "prompt_sha256": "48da5894df385b89498b4e61e4d6dc581eb9b8bed082062ddb5d2b4ae6bb7c4a"
+}

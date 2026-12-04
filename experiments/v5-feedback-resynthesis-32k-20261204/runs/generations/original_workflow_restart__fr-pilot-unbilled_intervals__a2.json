@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-unbilled_intervals",
+  "arm": "original_workflow_restart",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn the total length of the union of a list of integer half-open intervals [start,end). Input may be unsorted or contain overlapping, adjacent, empty or nested intervals, with start<=end. Return an integer.\n\nRequired interface:\ndef unbilled_intervals(intervals)\n\nPublic input -> expected output (exact types):\n1. unbilled_intervals(*([(1, 5), (3, 8)],)) -> 7\n2. unbilled_intervals(*([],)) -> 0\n3. unbilled_intervals(*([(5, 5), (1, 3), (3, 4)],)) -> 3",
+  "seed": 3132004375,
+  "raw": "from typing import List\n\ndef unbilled_intervals(intervals: List[int]) -> int:\n    \"\"\"\n    Calculate the total length of the union of integer half-open intervals.\n    \n    Parameters:\n    intervals (List[int]): List of half-open intervals [start, end)\n    \n    Returns:\n    int: Total length of the union\n    \"\"\"\n    # Sort intervals by start time\n    sorted_intervals = sorted(intervals, key=lambda x: x[0])\n    \n    total_length = 0\n    current_start = sorted_intervals[0][0]\n    current_end = sorted_intervals[0][1]\n    \n    for start, end in sorted_intervals[1:]:\n        if start < current_end:\n            # Overlap exists, extend the current interval\n            current_end = max(current_end, end)\n        else:\n            # No overlap, calculate the new length\n            total_length += end - start\n    \n    return total_length",
+  "raw_sha256": "7959c3477efa59c36e21b3521cdd4700ac15875a951f7286d98a7df416bc278b",
+  "input_tokens": 200,
+  "output_tokens": 206,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.9329316320072394,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.9329316320072394,
+  "sampled": true,
+  "prompt_sha256": "5b4cd016644f8f9be733b6175f69df313dd368896743467a4a24ca68c16208dd"
+}

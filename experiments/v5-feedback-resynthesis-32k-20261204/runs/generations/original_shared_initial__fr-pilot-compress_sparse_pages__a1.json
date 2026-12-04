@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-compress_sparse_pages",
+  "arm": "original_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]",
+  "seed": 177407231,
+  "raw": "def compress_sparse_pages(pages, size):\n    \"\"\"\n    Compress sparse pages by grouping them into blocks based on their page//size quotient.\n    \n    Parameters:\n    pages (list): Sorted list of page IDs (nonnegative integers)\n    size (int): Page size\n    \n    Returns:\n    list of tuples: [(block_index, sorted list of offsets), ...]\n    \"\"\"\n    if not pages:\n        return []\n    \n    blocks = []\n    current_block = 0\n    \n    for page_id in pages:\n        block_idx = page_id // size\n        offset = page_id % size\n        \n        if block_idx not in blocks:\n            blocks.append((current_block, []))\n            current_block = block_idx\n        blocks[0][0].append(offset)\n    \n    # Sort the blocks by their index (which is already the order of input)\n    blocks.sort(key=lambda x: x[0])\n    \n    return blocks",
+  "raw_sha256": "8736043beda7bb451f69e78d98835c0a0cf106e13dc69b389d73ca49c92347f4",
+  "input_tokens": 216,
+  "output_tokens": 207,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 2.966015170997707,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 2.966015170997707,
+  "sampled": true,
+  "prompt_sha256": "a0e1c2e3b9a2e9e5128b192223c3428014c52e27a13be9e46a75cd65ce943985"
+}

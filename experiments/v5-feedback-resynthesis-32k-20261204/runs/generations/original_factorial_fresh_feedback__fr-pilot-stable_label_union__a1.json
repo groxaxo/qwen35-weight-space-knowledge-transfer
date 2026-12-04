@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-stable_label_union",
+  "arm": "original_factorial_fresh_feedback",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nEach input is a list of (label, value) pairs with unique labels within that list. Return tuples in the order labels first occur in left then right. If a label occurs in right, its right-hand value overrides the left value, without changing its original position.\n\nRequired interface:\ndef stable_label_union(left, right)\n\nPublic input -> expected output (exact types):\n1. stable_label_union(*([('b', 1), ('a', 2)], [('b', 9), ('c', 3)])) -> [('b', 9), ('a', 2), ('c', 3)]\n2. stable_label_union(*([], [('z', 3), ('a', 4)])) -> [('z', 3), ('a', 4)]\n3. stable_label_union(*([], [])) -> []\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([('b', 1), ('a', 2)], [('b', 9), ('c', 3)]); expected [('b', 9), ('a', 2), ('c', 3)]. Observed typed value [\"list\",3,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"2\"]]],[\"tuple\",2,[[\"str\",\"b\",1],[\"int\",\"9\"]]],[\"tuple\",2,[[\"str\",\"c\",1],[\"int\",\"3\"]]]]].\nCheck 2 failed: input ([], [('z', 3), ('a', 4)]); expected [('z', 3), ('a', 4)]. Observed typed value [\"list\",2,[[\"tuple\",2,[[\"str\",\"a\",1],[\"int\",\"4\"]]],[\"tuple\",2,[[\"str\",\"z\",1],[\"int\",\"3\"]]]]].\nPassed checks: 3",
+  "seed": null,
+  "raw": "def stable_label_union(left, right):\n    \"\"\"\n    Stable union of two lists of (label, value) pairs.\n    If a label appears in both lists, the value from the right list overrides the left.\n    The order of labels in the result is the order they first appear in left, then right.\n    \"\"\"\n    result = []\n    seen_labels = set()\n\n    for label, value in left:\n        if label not in seen_labels:\n            seen_labels.add(label)\n            result.append((label, value))\n\n    for label, value in right:\n        if label not in seen_labels:\n            seen_labels.add(label)\n            result.append((label, value))\n\n    return result",
+  "raw_sha256": "d91a24be190541752d846f3d323e3407f9201121c8c085623901346db983c852",
+  "input_tokens": 457,
+  "output_tokens": 157,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 884.396369716007,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 221.09909242900176,
+  "sampled": false,
+  "prompt_sha256": "cb82b0b31f8ad051ea8b38f3336a0159bddc8ce8f095865d95c63861afde78fe"
+}

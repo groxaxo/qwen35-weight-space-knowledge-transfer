@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-compress_sparse_pages",
+  "arm": "v5_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nMap sorted distinct nonnegative integer page IDs into groups by integer block index page//size (positive size). Return tuples (block_index, sorted list of offsets page%size) in increasing block order.\n\nRequired interface:\ndef compress_sparse_pages(pages, size)\n\nPublic input -> expected output (exact types):\n1. compress_sparse_pages(*([0, 3, 4, 7, 9], 4)) -> [(0, [0, 3]), (1, [0, 3]), (2, [1])]\n2. compress_sparse_pages(*([], 3)) -> []\n3. compress_sparse_pages(*([0], 1)) -> [(0, [0])]\n\nActual public execution feedback for the previous candidate:\nCheck 1 failed: input ([0, 3, 4, 7, 9], 4); expected [(0, [0, 3]), (1, [0, 3]), (2, [1])]. Observed typed value [\"list\",6,[[\"tuple\",2,[[\"int\",\"0\"],[\"list\",1,[[\"int\",\"0\"]]]]],[\"tuple\",2,[[\"int\",\"0\"],[\"list\",1,[[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"1\"],[\"list\",1,[[\"int\",\"0\"]]]]],[\"tuple\",2,[[\"int\",\"1\"],[\"list\",1,[[\"int\",\"3\"]]]]],[\"tuple\",2,[[\"int\",\"2\"],[\"list\",1,[[\"int\",\"1\"]]]]],[\"tuple\",2,[[\"int\",\"2\"],[\"list\",1,[[\"int\",\"1\"]]]]]]].\nCheck 3 failed: input ([0], 1); expected [(0, [0])]. Observed typed value [\"list\",2,[[\"tuple\",2,[[\"int\",\"0\"],[\"list\",1,[[\"int\",\"0\"]]]]],[\"tuple\",2,[[\"int\",\"0\"],[\"list\",1,[[\"int\",\"0\"]]]]]]].\nPassed checks: 2",
+  "seed": 767579749,
+  "raw": "```python\ndef compress_sparse_pages(pages, size):\n    \"\"\"\n    Map sorted distinct nonnegative integer page IDs into groups by integer block index page//size.\n    Returns tuples (block_index, sorted list of offsets page%size) in increasing block order.\n    \n    Input:\n    - pages: list of nonnegative integers representing page IDs\n    - size: positive integer representing page size\n    \n    Output:\n    - List of tuples (block_index, list_of_offsets)\n    \"\"\"\n    if size <= 0:\n        raise ValueError(\"size must be positive\")\n    \n    # Create a dictionary to group pages by their block index\n    # key: block_index, value: sorted list of offsets\n    page_groups: dict = {}\n    \n    for page_id in pages:\n        block_index = page_id // size\n        offsets = page_id % size\n        if block_index not in page_groups:\n            page_groups[block_index] = []\n        page_groups[block_index].append(offsets)\n    \n    # Build the result list\n    result = []\n    for block_index, offsets in page_groups.items():\n        result.append((block_index, offsets))\n    \n    return result\n```",
+  "raw_sha256": "c851edc3c78f070719db501005475d6f4a874438490ac3ce88b526f238b1aed9",
+  "input_tokens": 492,
+  "output_tokens": 259,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.698703842004761,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.698703842004761,
+  "sampled": true,
+  "prompt_sha256": "1c9a44dbcc8dff0d814a011c5dc5c3097e0e1ebe20ca3857c321effaf5dad8c0"
+}

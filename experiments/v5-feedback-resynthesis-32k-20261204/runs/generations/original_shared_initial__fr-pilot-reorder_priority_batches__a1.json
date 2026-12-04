@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-reorder_priority_batches",
+  "arm": "original_shared_initial",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nItems are (priority,label) tuples. Sort by increasing integer priority, preserving original order among equal priorities. Then partition into consecutive lists of at most batch items (positive integer). Return a list of lists of original tuples.\n\nRequired interface:\ndef reorder_priority_batches(items, batch)\n\nPublic input -> expected output (exact types):\n1. reorder_priority_batches(*([(2, 'z'), (1, 'x'), (2, 'a')], 2)) -> [[(1, 'x'), (2, 'z')], [(2, 'a')]]\n2. reorder_priority_batches(*([], 2)) -> []\n3. reorder_priority_batches(*([(1, 'k')], 4)) -> [[(1, 'k')]]",
+  "seed": 2184694619,
+  "raw": "def reorder_priority_batches(items, batch):\n    \"\"\"\n    Reorders a list of priority-label tuples based on a given batch size.\n    \n    Parameters:\n    items (list of tuples): List of (priority, label) tuples.\n    batch (int): Target batch size for sorting.\n    \n    Returns:\n    list of lists: Sorted list of tuples grouped into consecutive batches of at most 'batch' items.\n    \"\"\"\n    if not items:\n        return []\n    \n    # Sort items by priority (ascending), then by original position for stability\n    sorted_items = sorted(items, key=lambda x: (x[0], x[1]))\n    \n    # Group into batches of at most 'batch' items\n    batches = []\n    current_batch = []\n    \n    for item in sorted_items:\n        if len(current_batch) >= batch:\n            batches.append(current_batch)\n            current_batch = []\n        current_batch.append(item)\n    \n    # Add the last batch if there are remaining items\n    if current_batch:\n        batches.append(current_batch)\n    \n    return batches",
+  "raw_sha256": "306bc41c78773ad5f3728f54fca36d6c05a9f8f6e73bd19efcfff66c746de6a5",
+  "input_tokens": 227,
+  "output_tokens": 238,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 3.4596044800127856,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 3.4596044800127856,
+  "sampled": true,
+  "prompt_sha256": "5361a43364f3873ea73b3bafde299db20de58374aa373474d142368c918d29b2"
+}

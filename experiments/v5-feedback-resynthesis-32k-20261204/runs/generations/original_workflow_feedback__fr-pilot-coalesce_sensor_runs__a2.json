@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-coalesce_sensor_runs",
+  "arm": "original_workflow_feedback",
+  "attempt": 2,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nGiven sorted unique integer timestamps and nonnegative integer gap, group consecutive timestamps whose difference is <= gap. Return inclusive (first,last) tuples in chronological order; empty input returns [].\n\nRequired interface:\ndef coalesce_sensor_runs(values, gap)\n\nPublic input -> expected output (exact types):\n1. coalesce_sensor_runs(*([], 2)) -> []\n2. coalesce_sensor_runs(*([1, 3, 5, 10], 2)) -> [(1, 5), (10, 10)]\n3. coalesce_sensor_runs(*([0, 1, 2], 0)) -> [(0, 0), (1, 1), (2, 2)]\n\nActual public execution feedback for the previous candidate:\nCheck 2 failed: input ([1, 3, 5, 10], 2); expected [(1, 5), (10, 10)]. Observed typed value [\"list\",2,[[\"tuple\",2,[[\"int\",\"5\"],[\"int\",\"5\"]]],[\"tuple\",2,[[\"int\",\"10\"],[\"int\",\"10\"]]]]].\nCheck 3 failed: input ([0, 1, 2], 0); expected [(0, 0), (1, 1), (2, 2)]. Observed typed value [\"list\",2,[[\"tuple\",2,[[\"int\",\"1\"],[\"int\",\"1\"]]],[\"tuple\",2,[[\"int\",\"2\"],[\"int\",\"2\"]]]]].\nPassed checks: 1",
+  "seed": 1853089727,
+  "raw": "def coalesce_sensor_runs(values, gap):\n    \"\"\"\n    Given sorted unique integer timestamps and nonnegative integer gap,\n    group consecutive timestamps whose difference is <= gap.\n    Return inclusive (first,last) tuples in chronological order.\n    \n    Input:\n    - values: list of integers (sorted unique, non-negative)\n    - gap: nonnegative integer\n    \n    Output:\n    - List of tuples (first, last) where first <= last\n    - Empty list if input is empty\n    \n    Example:\n    coalesce_sensor_runs(*([1, 3, 5, 10], 2)) -> [(1, 5), (10, 10)]\n    coalesce_sensor_runs(*([0, 1, 2], 0)) -> [(0, 0), (1, 1), (2, 2)]\n    \"\"\"\n    if not values:\n        return []\n    \n    # Sort the values to ensure chronological order\n    sorted_values = sorted(values)\n    \n    # Check if the list is empty\n    if not sorted_values:\n        return []\n    \n    result = []\n    current_start = sorted_values[0]\n    current_end = sorted_values[0]\n    \n    for i in range(1, len(sorted_values)):\n        current_end = sorted_values[i]\n        if current_end - current_start > gap:\n            # End of current run\n            result.append((current_start, current_end))\n            # Start a new run\n            current_start = current_end\n            current_end = sorted_values[i]\n        else:\n            # Continue the current run\n            current_end = current_end\n            current_start = current_start\n    \n    # Don't forget the last run\n    result.append((current_start, current_end))\n    \n    return result",
+  "raw_sha256": "332e56efa8cb0233615caa50b5eb01d7f0107f506514d136151968b2cfadec5c",
+  "input_tokens": 395,
+  "output_tokens": 392,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.622300648014061,
+  "generation_batch_size": 1,
+  "allocated_generation_seconds": 5.622300648014061,
+  "sampled": true,
+  "prompt_sha256": "0cfc7ffb7f9784c5d3051f13d24a8e7a6a2d5e0a16abb48084da962e8bdba9c6"
+}

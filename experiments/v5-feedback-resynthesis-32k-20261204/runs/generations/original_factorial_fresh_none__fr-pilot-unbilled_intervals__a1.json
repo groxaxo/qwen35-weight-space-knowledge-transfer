@@ -1,0 +1,17 @@
+{
+  "id": "fr-pilot-unbilled_intervals",
+  "arm": "original_factorial_fresh_none",
+  "attempt": 1,
+  "prompt": "Write a fresh complete Python implementation using the specification and public examples.\nReturn only one complete Python code block. Preserve the required interface. Use only ordinary pure Python and permitted standard-library modules; no files, network, subprocesses, printing, test code, or explanations.\n\nSpecification:\nReturn the total length of the union of a list of integer half-open intervals [start,end). Input may be unsorted or contain overlapping, adjacent, empty or nested intervals, with start<=end. Return an integer.\n\nRequired interface:\ndef unbilled_intervals(intervals)\n\nPublic input -> expected output (exact types):\n1. unbilled_intervals(*([(1, 5), (3, 8)],)) -> 7\n2. unbilled_intervals(*([],)) -> 0\n3. unbilled_intervals(*([(5, 5), (1, 3), (3, 4)],)) -> 3",
+  "seed": null,
+  "raw": "```python\ndef unbilled_intervals(intervals):\n    \"\"\"\n    Calculate the total length of the union of a list of integer half-open intervals [start, end).\n    \n    Parameters:\n    intervals (list of tuples): List of half-open intervals [start, end)\n    \n    Returns:\n    int: Total length of the union\n    \"\"\"\n    if not intervals:\n        return 0\n    \n    # Sort intervals by start time\n    intervals.sort(key=lambda x: x[0])\n    \n    total_length = 0\n    current_start = intervals[0][0]\n    current_end = intervals[0][1]\n    \n    for start, end in intervals:\n        # If the current interval is completely inside the previous one, skip\n        if start <= current_end:\n            continue\n        \n        # If the current interval starts after the previous one ended,\n        # it's a new interval that needs to be added to the total\n        if start > current_end:\n            total_length += end - current_start\n            current_start = start\n            current_end = end\n    \n    return total_length\n```",
+  "raw_sha256": "5f5244de1e6beac7ba56b0f25901bd5b0323e6717b7c6df1f0ec2072c2a56138",
+  "input_tokens": 200,
+  "output_tokens": 241,
+  "stop_reason": "eos",
+  "generation_batch_seconds": 5.088466304994654,
+  "generation_batch_size": 4,
+  "allocated_generation_seconds": 1.2721165762486635,
+  "sampled": false,
+  "prompt_sha256": "5b4cd016644f8f9be733b6175f69df313dd368896743467a4a24ca68c16208dd"
+}
