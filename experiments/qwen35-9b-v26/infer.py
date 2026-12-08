@@ -1,4 +1,4 @@
-"""Run the promoted V21 exact-calculator route for a single problem."""
+"""Run the V21 exact-calculator candidate route for a single problem."""
 import argparse
 import json
 

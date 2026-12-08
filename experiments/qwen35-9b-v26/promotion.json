@@ -1,22 +1,25 @@
 {
   "version": "v26",
-  "status": "promoted_experimental",
-  "decision": "manual_release_approval",
-  "promoted_configuration": "v21_exact",
+  "status": "candidate_pending_independent_test",
+  "decision": "hold_promotion_for_independent_validation",
   "comparison_baseline": "frozen_direct",
   "evaluation_scope": "200 synthetic hard pilot problems in four generated task families",
   "max_generated_tokens_per_problem": 2048,
-  "promoted_correct": 80,
   "baseline_correct": 72,
   "paired_against_frozen_direct": {
     "wins": 41,
     "losses": 33,
     "difference_pp": 4.0,
-    "ci95_pp": [-4.0, 12.0]
+    "ci95_pp": [
+      -4.0,
+      12.0
+    ]
   },
   "minimum_gain_pp": 5.0,
   "require_positive_paired_lower_bound": true,
   "automatic_gate_passed": false,
   "sealed_validation_completed": false,
-  "new_weights_trained": false
+  "new_weights_trained": false,
+  "candidate_configuration": "v21_exact",
+  "candidate_correct": 80
 }
