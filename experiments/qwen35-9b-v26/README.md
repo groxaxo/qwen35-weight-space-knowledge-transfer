@@ -1,6 +1,6 @@
 # Qwen3.5-9B V26 calculator-assisted reasoning
 
-V26 evaluates the pinned **V21 adapter with an exact calculator** as a public experimental candidate. It scored **80/200** on the hard pilot, compared with **60/200** for direct V21 and **72/200** for direct frozen Qwen3.5-9B. The difference against frozen 9B was **+4.0 percentage points**, with a paired 95% interval of **−4.0 to +12.0**. Promotion is pending an independent comparison. The automatic gate requires a five-point gain and a positive paired lower bound. [Detailed results](RESULTS.md) · [Promotion record](promotion.json)
+V26 evaluates the pinned **V21 adapter with an exact calculator** as a public experimental candidate. It scored **80/200** on the hard pilot, compared with **60/200** for direct V21 and **72/200** for direct frozen Qwen3.5-9B. The difference against frozen 9B was **+4.0 percentage points**, with a paired 95% interval of **−4.0 to +12.0**. The independent promotion check scored 74/200 for the candidate and 73/200 for frozen 9B with the certificate prompt. The +0.5-point difference missed the five-point gate and its paired interval crossed zero. V26 remains an experimental candidate. [Independent test](CONFIRMATION.md) [Detailed results](RESULTS.md) · [Promotion record](promotion.json)
 
 | Model | Direct | Calculator available | Calculator result withheld |
 | --- | ---: | ---: | ---: |

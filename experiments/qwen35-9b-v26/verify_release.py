@@ -3,6 +3,7 @@ from pathlib import Path
 
 from audit import audit_model
 from common import read, sha
+from confirm import NEW_SEED, summarize
 from exact_tools import execute
 from pilot import BUDGET, MODELS, build_cases, grade, report
 from runtime import paired
@@ -41,7 +42,19 @@ def main():
         raise ValueError('The recorded promotion comparison differs')
     if (comparison['difference_pp'] >= decision['minimum_gain_pp'] and comparison['ci95_pp'][0] > 0) != decision['automatic_gate_passed']:
         raise ValueError('The recorded gate outcome differs')
-    print(f'Verified {sum(map(len, outcomes.values()))} grades on {len(cases)} tasks, each within {BUDGET:,} generated tokens.')
+    count = sum(map(len, outcomes.values()))
+    task_count = len(cases)
+    confirmation = EVIDENCE/'confirmation'
+    if confirmation.is_dir():
+        fresh = read(confirmation/'cases.json')
+        if fresh != build_cases(NEW_SEED) or {r['id'] for r in cases} & {r['id'] for r in fresh}:
+            raise ValueError('Confirmation case seed or independence differs')
+        verdict = summarize(confirmation)
+        if verdict != read(confirmation/'summary.json') or verdict != decision['independent_confirmation']:
+            raise ValueError('The recorded confirmation or promotion outcome differs')
+        count += sum(arm['n'] for arm in verdict['scores'].values())
+        task_count += len(fresh)
+    print(f'Verified {count} grades on {task_count} tasks, each within {BUDGET:,} generated tokens.')
 
 
 if __name__ == '__main__':

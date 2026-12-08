@@ -1,6 +1,6 @@
 # V26 results at 2,048 generated tokens
 
-V21 with the exact calculator is a public experimental candidate. Its pilot score was 80/200 compared with 72/200 for the strongest tested direct baseline. Promotion is pending an independent comparison after the pilot missed the automatic gate. [Release decision](promotion.json)
+V21 with the exact calculator is a public experimental candidate. Its pilot score was 80/200 compared with 72/200 for the strongest tested direct baseline. The independent comparison also missed the promotion gate, at 74/200 versus 73/200 for frozen 9B with the certificate prompt. [Independent test](CONFIRMATION.md) [Release decision](promotion.json)
 
 Both models completed all three conditions on one RTX 3090, with 200 identical hard problems per condition. Each attempt could generate 2,048 tokens total. Calculator follow-ups used the balance remaining after the initial answer or request. The independent audit checked all 1,200 outcome records against the frozen task list and scored answers by exact numeric equivalence. [Raw scorecard](evidence/summary.json) · [Token and calculator audit](evidence/audit.json) · [Reproduction](README.md)
 

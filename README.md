@@ -2,7 +2,7 @@
 
 ## Qwen3.5-9B V26 calculator-assisted reasoning
 
-The V21 calculator candidate solved **80/200** hard pilot problems at **2,048 generated tokens** per problem. Direct frozen 9B solved **72/200** and direct V21 solved **60/200**. The +4.0-point result against frozen 9B had a paired 95% interval of −4.0 to +12.0 and missed the automatic gate. [Report, runnable route, and verification](experiments/qwen35-9b-v26/README.md)
+The V21 calculator candidate solved **80/200** hard pilot problems at **2,048 generated tokens** per problem. Direct frozen 9B solved **72/200** and direct V21 solved **60/200**. In the independent check it scored **74/200** versus **73/200** for frozen 9B with the certificate prompt. The +0.5-point difference missed the promotion gate. [Independent test](experiments/qwen35-9b-v26/CONFIRMATION.md) [Report, runnable route, and verification](experiments/qwen35-9b-v26/README.md)
 
 ## Qwen3.5-9B V20 reasoning adapter
 

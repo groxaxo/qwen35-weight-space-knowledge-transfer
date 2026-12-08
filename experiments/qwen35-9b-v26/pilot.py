@@ -26,8 +26,8 @@ MODELS = ("frozen", "v21")
 CONDITIONS = ("direct", "exact", "withheld")
 
 
-def build_cases():
-    rng = random.Random(SEED)
+def build_cases(seed=SEED):
+    rng = random.Random(seed)
     rows = []
     for family in FAMILIES:
         create = getattr(generators, family)

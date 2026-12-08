@@ -1,7 +1,7 @@
 {
   "version": "v26",
-  "status": "candidate_pending_independent_test",
-  "decision": "hold_promotion_for_independent_validation",
+  "status": "candidate_gate_failed",
+  "decision": "hold_after_independent_confirmation",
   "comparison_baseline": "frozen_direct",
   "evaluation_scope": "200 synthetic hard pilot problems in four generated task families",
   "max_generated_tokens_per_problem": 2048,
@@ -21,5 +21,51 @@
   "sealed_validation_completed": false,
   "new_weights_trained": false,
   "candidate_configuration": "v21_exact",
-  "candidate_correct": 80
+  "candidate_correct": 80,
+  "independent_confirmation": {
+    "scores": {
+      "frozen_certificate": {
+        "correct": 73,
+        "n": 200,
+        "generated_tokens": 334509,
+        "caps": 86,
+        "max_actual_tokens": 2048,
+        "correct_by_family": {
+          "scheduling": 27,
+          "transfers": 21,
+          "fractions": 24,
+          "linear_system": 1
+        }
+      },
+      "v21_exact": {
+        "correct": 74,
+        "n": 200,
+        "generated_tokens": 354000,
+        "caps": 108,
+        "max_actual_tokens": 2048,
+        "correct_by_family": {
+          "scheduling": 19,
+          "transfers": 37,
+          "fractions": 3,
+          "linear_system": 15
+        },
+        "calculator_calls": {
+          "direct": 166,
+          "executed": 20,
+          "invalid": 14
+        },
+        "calculator_results_delivered": 16
+      }
+    },
+    "candidate_minus_baseline": {
+      "wins": 40,
+      "losses": 39,
+      "difference_pp": 0.5,
+      "ci95_pp": [
+        -7.0,
+        8.5
+      ]
+    },
+    "gate_passed": false
+  }
 }

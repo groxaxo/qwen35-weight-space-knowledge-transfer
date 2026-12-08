@@ -1,0 +1,16 @@
+{
+  "seed": 26092026,
+  "n": 200,
+  "cases_sha256": "b159c665e2f239f1659f65a60f12256be15420a8150876ffb3fb88416a50ca37",
+  "arms": [
+    "frozen_certificate",
+    "v21_exact"
+  ],
+  "max_generated_tokens_per_problem": 2048,
+  "primary_baseline": "frozen_certificate",
+  "baseline_reason": "Frozen 9B with the certificate prompt led the hard V25 pilot at 94/200.",
+  "primary_candidate": "v21_exact",
+  "minimum_gain_pp": 5.0,
+  "require_positive_paired_lower_bound": true,
+  "decoding": "greedy BF16"
+}
