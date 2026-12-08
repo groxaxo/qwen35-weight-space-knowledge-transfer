@@ -1,5 +1,9 @@
 # Qwen3.5 Weight-Space Factual Editing
 
+## Qwen3.5-9B V26 calculator-assisted reasoning
+
+The promoted experimental V21 calculator route solved **80/200** hard pilot problems at **2,048 generated tokens** per problem. Direct frozen 9B solved **72/200** and direct V21 solved **60/200**. The +4.0-point result against frozen 9B had a paired 95% interval of −4.0 to +12.0 and missed the automatic gate. [Report, runnable route, and verification](experiments/qwen35-9b-v26/README.md)
+
 ## Qwen3.5-9B V20 reasoning adapter
 
 V20 solved 224/384 held-out problems with verified-step supervision, compared with 89/384 for the matched answer-only control. On the harder reasoning subset V20 solved 6/96 versus 8/96 for frozen 9B. [Full report, code and raw verdicts](experiments/qwen35-9b-v20/README.md) · [Trained weights](https://huggingface.co/groxaxo/Qwen3.5-9B-V20-Reasoning-Adapter)

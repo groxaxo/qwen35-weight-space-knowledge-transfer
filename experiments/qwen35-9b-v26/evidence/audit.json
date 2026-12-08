@@ -1,0 +1,86 @@
+{
+  "cases_sha256": "9bbf6c9055dd2db62821b15bd7a942d6293ca565e66df1a3e2db1e024aefd242",
+  "max_generated_tokens": 2048,
+  "models": {
+    "frozen": {
+      "generated_tokens": {
+        "direct": {
+          "median_generated_tokens": 1654.5,
+          "max_actual_generated_tokens": 2048
+        },
+        "exact": {
+          "median_generated_tokens": 2048.0,
+          "max_actual_generated_tokens": 2048
+        },
+        "withheld": {
+          "median_generated_tokens": 2048.0,
+          "max_actual_generated_tokens": 2048
+        }
+      },
+      "tool_result_delivered": 14,
+      "tool_result_correct": 14,
+      "model_final_correct_with_tool": 13,
+      "model_final_correct_with_result_withheld": 1,
+      "valid_calls_with_correct_setup": 19,
+      "exact_minus_withheld_on_delivered_calls": {
+        "wins": 12,
+        "losses": 0,
+        "difference_pp": 85.71428571428571,
+        "ci95_pp": [
+          64.28571428571429,
+          100.0
+        ]
+      },
+      "exact_minus_withheld_all_neutralized": {
+        "wins": 12,
+        "losses": 0,
+        "difference_pp": 6.0,
+        "ci95_pp": [
+          3.0,
+          9.5
+        ]
+      },
+      "no_result_raw_disagreements": 0
+    },
+    "v21": {
+      "generated_tokens": {
+        "direct": {
+          "median_generated_tokens": 1402.5,
+          "max_actual_generated_tokens": 2048
+        },
+        "exact": {
+          "median_generated_tokens": 2048.0,
+          "max_actual_generated_tokens": 2048
+        },
+        "withheld": {
+          "median_generated_tokens": 2048.0,
+          "max_actual_generated_tokens": 2048
+        }
+      },
+      "tool_result_delivered": 27,
+      "tool_result_correct": 25,
+      "model_final_correct_with_tool": 23,
+      "model_final_correct_with_result_withheld": 1,
+      "valid_calls_with_correct_setup": 28,
+      "exact_minus_withheld_on_delivered_calls": {
+        "wins": 22,
+        "losses": 0,
+        "difference_pp": 81.48148148148148,
+        "ci95_pp": [
+          66.66666666666667,
+          96.29629629629629
+        ]
+      },
+      "exact_minus_withheld_all_neutralized": {
+        "wins": 22,
+        "losses": 0,
+        "difference_pp": 11.0,
+        "ci95_pp": [
+          7.5,
+          15.0
+        ]
+      },
+      "no_result_raw_disagreements": 0
+    }
+  }
+}

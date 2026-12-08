@@ -1,0 +1,183 @@
+{
+  "complete": true,
+  "max_generated_tokens_per_problem": 2048,
+  "scores": {
+    "frozen_direct": {
+      "n": 200,
+      "correct": 72,
+      "tokens": 314778,
+      "hit_cap": 73,
+      "parsed": 127,
+      "by_family": {
+        "scheduling": 33,
+        "transfers": 25,
+        "fractions": 6,
+        "linear_system": 8
+      }
+    },
+    "frozen_exact": {
+      "n": 200,
+      "correct": 67,
+      "tokens": 377966,
+      "hit_cap": 127,
+      "parsed": 81,
+      "by_family": {
+        "scheduling": 18,
+        "transfers": 37,
+        "fractions": 3,
+        "linear_system": 9
+      },
+      "actions": {
+        "direct": 157,
+        "executed": 20,
+        "invalid": 23
+      },
+      "correct_setups": 19,
+      "correct_executed_answers": 20,
+      "correctly_executed_but_final_wrong": 7
+    },
+    "frozen_withheld": {
+      "n": 200,
+      "correct": 55,
+      "tokens": 389529,
+      "hit_cap": 139,
+      "parsed": 69,
+      "by_family": {
+        "scheduling": 16,
+        "transfers": 37,
+        "fractions": 0,
+        "linear_system": 2
+      }
+    },
+    "v21_direct": {
+      "n": 200,
+      "correct": 60,
+      "tokens": 263431,
+      "hit_cap": 72,
+      "parsed": 128,
+      "by_family": {
+        "scheduling": 29,
+        "transfers": 29,
+        "fractions": 1,
+        "linear_system": 1
+      }
+    },
+    "v21_exact": {
+      "n": 200,
+      "correct": 80,
+      "tokens": 350980,
+      "hit_cap": 107,
+      "parsed": 95,
+      "by_family": {
+        "scheduling": 18,
+        "transfers": 37,
+        "fractions": 3,
+        "linear_system": 22
+      },
+      "actions": {
+        "executed": 30,
+        "direct": 154,
+        "invalid": 16
+      },
+      "correct_setups": 28,
+      "correct_executed_answers": 28,
+      "correctly_executed_but_final_wrong": 5
+    },
+    "v21_withheld": {
+      "n": 200,
+      "correct": 58,
+      "tokens": 375543,
+      "hit_cap": 131,
+      "parsed": 71,
+      "by_family": {
+        "scheduling": 18,
+        "transfers": 37,
+        "fractions": 0,
+        "linear_system": 3
+      }
+    }
+  },
+  "paired": {
+    "frozen_exact_minus_frozen_withheld": {
+      "wins": 12,
+      "losses": 0,
+      "difference_pp": 6.0,
+      "ci95_pp": [
+        3.0,
+        9.5
+      ]
+    },
+    "frozen_exact_minus_frozen_direct": {
+      "wins": 35,
+      "losses": 40,
+      "difference_pp": -2.5,
+      "ci95_pp": [
+        -10.5,
+        5.5
+      ]
+    },
+    "frozen_withheld_minus_frozen_direct": {
+      "wins": 25,
+      "losses": 42,
+      "difference_pp": -8.5,
+      "ci95_pp": [
+        -16.0,
+        -1.0
+      ]
+    },
+    "v21_exact_minus_v21_withheld": {
+      "wins": 22,
+      "losses": 0,
+      "difference_pp": 11.0,
+      "ci95_pp": [
+        7.5,
+        15.0
+      ]
+    },
+    "v21_exact_minus_v21_direct": {
+      "wins": 46,
+      "losses": 26,
+      "difference_pp": 10.0,
+      "ci95_pp": [
+        2.5,
+        17.5
+      ]
+    },
+    "v21_withheld_minus_v21_direct": {
+      "wins": 25,
+      "losses": 27,
+      "difference_pp": -1.0,
+      "ci95_pp": [
+        -8.0,
+        6.0
+      ]
+    },
+    "frozen_direct_minus_v21_direct": {
+      "wins": 28,
+      "losses": 16,
+      "difference_pp": 6.0,
+      "ci95_pp": [
+        -0.5,
+        12.5
+      ]
+    },
+    "frozen_exact_minus_v21_exact": {
+      "wins": 17,
+      "losses": 30,
+      "difference_pp": -6.5,
+      "ci95_pp": [
+        -13.0,
+        0.0
+      ]
+    },
+    "frozen_withheld_minus_v21_withheld": {
+      "wins": 12,
+      "losses": 15,
+      "difference_pp": -1.5,
+      "ci95_pp": [
+        -6.5,
+        3.5
+      ]
+    }
+  }
+}
