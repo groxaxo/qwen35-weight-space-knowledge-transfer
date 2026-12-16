@@ -1,0 +1,17 @@
+{
+  "protocol": "062545352b3ce99c61876d258609b7f08c0997fc8c2a140c619ea784f161137b",
+  "completed": "2026-12-16T08:18:28.099741+00:00",
+  "arm_order": [
+    "standard0",
+    "structured0",
+    "parent",
+    "aligned",
+    "traces",
+    "shuffled",
+    "standard1",
+    "structured1",
+    "standard2",
+    "structured2"
+  ],
+  "shard": 0
+}

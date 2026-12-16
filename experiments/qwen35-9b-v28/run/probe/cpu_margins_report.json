@@ -1,0 +1,109 @@
+{
+  "device": "CPU, BF16 with FP32 linear accumulation",
+  "worker_seconds": 1016.1253928799997,
+  "raw_sha256": "66c7276006652b67cbf06dee92b78e45b8b39c5dd1f2e1f380d10dbd3f15f561",
+  "reference_sha256": "7e33230e74aaed14bad01919cd8c0aee7f0f1c9472831392041e9f258f097f11",
+  "parent_replay": {
+    "correlation": 0.9993333150822902,
+    "exact": 37,
+    "n": 128,
+    "mean_absolute_difference": 0.095703125,
+    "max_absolute_difference": 0.875,
+    "preference_changes": 4
+  },
+  "summary": {
+    "parent": {
+      "mean_signed_margin": 2.51025390625,
+      "positive": 103,
+      "both": 40,
+      "ties": 1
+    },
+    "aligned": {
+      "mean_signed_margin": 2.5087890625,
+      "positive": 103,
+      "both": 40,
+      "ties": 2,
+      "cosine": -0.01766837879880443,
+      "layer_cosine": {
+        "25": -0.0077342781173994225,
+        "31": -0.027602479480209437
+      }
+    },
+    "traces": {
+      "mean_signed_margin": 2.49267578125,
+      "positive": 102,
+      "both": 39,
+      "ties": 2,
+      "cosine": -0.0030692305153172178,
+      "layer_cosine": {
+        "25": 0.0051660432735252835,
+        "31": -0.011304504304159716
+      }
+    },
+    "shuffled": {
+      "mean_signed_margin": 2.509765625,
+      "positive": 103,
+      "both": 40,
+      "ties": 1,
+      "cosine": -0.001189804321604759,
+      "layer_cosine": {
+        "25": -0.022493230991175915,
+        "31": 0.02011362234796638
+      }
+    }
+  },
+  "contrasts": {
+    "cosine_vs_traces": {
+      "mean": -0.014599148283487212,
+      "ci95": [
+        -0.061603208630802236,
+        0.03304048604558066
+      ],
+      "lower_adjusted": -0.06865616867717281,
+      "wins": 30,
+      "losses": 34
+    },
+    "margin_vs_traces": {
+      "mean": 0.01611328125,
+      "ci95": [
+        0.00341796875,
+        0.02880859375
+      ],
+      "lower_adjusted": 0.001953125,
+      "wins": 32,
+      "losses": 15
+    },
+    "cosine_vs_shuffled": {
+      "mean": -0.016478574477199668,
+      "ci95": [
+        -0.0716311132443987,
+        0.03888120330579056
+      ],
+      "lower_adjusted": -0.07973304472153214,
+      "wins": 29,
+      "losses": 35
+    },
+    "margin_vs_shuffled": {
+      "mean": -0.0009765625,
+      "ci95": [
+        -0.0107421875,
+        0.00927734375
+      ],
+      "lower_adjusted": -0.01220703125,
+      "wins": 16,
+      "losses": 17
+    }
+  },
+  "parent_check": true,
+  "aligned_vs_parent_margin": {
+    "mean": -0.00146484375,
+    "ci95": [
+      -0.01123046875,
+      0.00830078125
+    ],
+    "lower_adjusted": -0.0126953125,
+    "wins": 20,
+    "losses": 19
+  },
+  "diagnostic_support": false
+}

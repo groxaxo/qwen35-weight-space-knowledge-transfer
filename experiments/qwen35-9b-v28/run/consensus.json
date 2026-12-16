@@ -1,0 +1,58 @@
+{
+  "fresh_standard": {
+    "n": 240,
+    "greedy": 126,
+    "first_parseable": 143,
+    "vote": 151,
+    "new_answers_correct": 17,
+    "vote_wins_vs_first": 10,
+    "vote_losses_vs_first": 2,
+    "first_tokens": 519417,
+    "full_tokens": 1010187,
+    "early_tokens": 825529,
+    "third_calls_omitted": 145,
+    "saved_pct": 18.279585858855835
+  },
+  "fresh_structured": {
+    "n": 240,
+    "greedy": 141,
+    "first_parseable": 158,
+    "vote": 166,
+    "new_answers_correct": 17,
+    "vote_wins_vs_first": 10,
+    "vote_losses_vs_first": 2,
+    "first_tokens": 504655,
+    "full_tokens": 1027624,
+    "early_tokens": 824352,
+    "third_calls_omitted": 147,
+    "saved_pct": 19.780775847975523
+  },
+  "bbh_standard": {
+    "n": 200,
+    "greedy": 172,
+    "first_parseable": 174,
+    "vote": 175,
+    "new_answers_correct": 2,
+    "vote_wins_vs_first": 3,
+    "vote_losses_vs_first": 2,
+    "first_tokens": 113927,
+    "full_tokens": 222220,
+    "early_tokens": 174364,
+    "third_calls_omitted": 178,
+    "saved_pct": 21.535415354153542
+  },
+  "bbh_structured": {
+    "n": 200,
+    "greedy": 173,
+    "first_parseable": 173,
+    "vote": 175,
+    "new_answers_correct": 0,
+    "vote_wins_vs_first": 4,
+    "vote_losses_vs_first": 2,
+    "first_tokens": 149027,
+    "full_tokens": 350338,
+    "early_tokens": 255867,
+    "third_calls_omitted": 183,
+    "saved_pct": 26.965673149929497
+  }
+}

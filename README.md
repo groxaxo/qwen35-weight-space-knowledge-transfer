@@ -1,5 +1,9 @@
 # Qwen3.5 Weight-Space Factual Editing
 
+## Qwen3.5-9B V28 reasoning and activation transfer
+
+On 240 freshly generated reasoning problems, three-attempt voting raised frozen 9B from **141/240 to 166/240** with the structured prompt. The **+10.4 percentage point** gain had a paired 95% interval of **+6.7 to +14.6** points. The same vote added two correct answers on 200 BIG-Bench Hard questions and missed the replication rule. Aligned V23 scored below frozen 9B under the same prompt on both panels and missed the neuronal-transfer criteria. The release includes all 4,400 raw generations, the four evaluated adapter files, and a CPU verifier. [Study and reproduction](experiments/qwen35-9b-v28/README.md) · [Full results](experiments/qwen35-9b-v28/RESULTS.md)
+
 ## Qwen3.5-9B V26 calculator-assisted reasoning
 
 The V21 calculator candidate solved **80/200** hard pilot problems at **2,048 generated tokens** per problem. Direct frozen 9B solved **72/200** and direct V21 solved **60/200**. In the independent check it scored **74/200** versus **73/200** for frozen 9B with the certificate prompt. The +0.5-point difference missed the promotion gate. [Independent test](experiments/qwen35-9b-v26/CONFIRMATION.md) [Report, runnable route, and verification](experiments/qwen35-9b-v26/README.md)
