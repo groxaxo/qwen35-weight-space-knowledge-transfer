@@ -1,13 +1,15 @@
 test_all_policies_no_future_access (test_adaptive.TestAdaptive.test_all_policies_no_future_access) ... ok
 test_calibration_replay (test_adaptive.TestAdaptive.test_calibration_replay) ... ok
 test_disagreement_and_invalid (test_adaptive.TestAdaptive.test_disagreement_and_invalid) ... ok
+test_extra_draw_rejected (test_adaptive.TestAdaptive.test_extra_draw_rejected) ... ok
 test_fresh_disjoint (test_adaptive.TestAdaptive.test_fresh_disjoint) ... ok
 test_full_and_conditional_exhaustive (test_adaptive.TestAdaptive.test_full_and_conditional_exhaustive) ... ok
 test_gate_requires_strict_short_completed (test_adaptive.TestAdaptive.test_gate_requires_strict_short_completed) ... ok
+test_live_batch_filters_real_calls (test_adaptive.TestAdaptive.test_live_batch_filters_real_calls) ... ok
 test_original (test_adaptive.TestAdaptive.test_original) ... ok
 test_skip_second (test_adaptive.TestAdaptive.test_skip_second) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.092s
+Ran 10 tests in 0.097s
 
 OK
