@@ -1,6 +1,6 @@
 import itertools, unittest, tempfile
 from pathlib import Path
-from adaptive import check_policy, execute, record, route, gate, vote, POLICIES
+from adaptive import check_policy, execute, decision, record, route, gate, vote, POLICIES
 from study import calibrate, metrics, summary, prepare, archive, SEED, STYLES
 from tasks import fresh, FRESH_SEED
 
@@ -41,6 +41,30 @@ class TestAdaptive(unittest.TestCase):
                             ([r(None),r(None),r("C")],"C",3)]:
             a,rs=execute("adaptive",draws.__getitem__,128)
             self.assertEqual((a,len(rs)),(ans,n))
+    def test_extra_draw_rejected(self):
+        with self.assertRaises(ValueError):
+            decision("adaptive",[r("A"),r("A")],128)
+    def test_live_batch_filters_real_calls(self):
+        from benchmark import run_batch
+        from types import SimpleNamespace
+        class Engine:
+            def __init__(self): self.calls=[]
+            def generate(self,inputs,settings,use_tqdm):
+                self.calls.append([x["prompt_token_ids"][0] for x in inputs])
+                out=[]
+                for x in inputs:
+                    ids=x["prompt_token_ids"]
+                    # First question short and valid; second incomplete then valid.
+                    complete=ids[0]==1 or len(self.calls)>1
+                    o=SimpleNamespace(text="Final answer: 2",finish_reason="stop" if complete else "length",
+                                      token_ids=[0]*(5 if complete else 2048))
+                    out.append(SimpleNamespace(prompt_token_ids=ids,outputs=[o]))
+                return out
+        e=Engine()
+        s=run_batch(e,lambda **k:k,[dict(id="a",form="int"),dict(id="b",form="int")],
+                    {"a":[1],"b":[2]},"structured","adaptive",128)
+        self.assertEqual(e.calls,[[1,2],[2]])
+        self.assertEqual([len(x["attempts"]) for x in s["rows"]],[1,2])
     def test_fresh_disjoint(self):
         new=fresh(SEED); old=fresh(FRESH_SEED)
         self.assertEqual(len(new),240)
