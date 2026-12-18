@@ -1,0 +1,790 @@
+{
+  "fresh_standard": {
+    "single": {
+      "n": 240,
+      "correct": 126,
+      "accuracy_pct": 52.5,
+      "tokens": 333636,
+      "input_tokens": 38605,
+      "attempts": 240,
+      "second_skipped": 240,
+      "third_skipped": 240,
+      "by_family": {
+        "deduction": 30,
+        "paths": 8,
+        "rules": 25,
+        "sequence": 21,
+        "spatial": 40,
+        "trace": 2
+      },
+      "wins": 2,
+      "losses": 27,
+      "answer_changes": 36,
+      "net_pp": -10.416666666666666,
+      "ci95_pp": [
+        -14.583333333333334,
+        -6.666666666666667
+      ],
+      "output_saving_pct": 66.97284760148369,
+      "family_net": {
+        "deduction": -6,
+        "paths": -4,
+        "rules": -2,
+        "sequence": -6,
+        "spatial": 0,
+        "trace": -7
+      }
+    },
+    "fixed3": {
+      "n": 240,
+      "correct": 151,
+      "accuracy_pct": 62.916666666666664,
+      "tokens": 1010187,
+      "input_tokens": 115815,
+      "attempts": 720,
+      "second_skipped": 0,
+      "third_skipped": 0,
+      "by_family": {
+        "deduction": 36,
+        "paths": 12,
+        "rules": 27,
+        "sequence": 27,
+        "spatial": 40,
+        "trace": 9
+      },
+      "wins": 0,
+      "losses": 0,
+      "answer_changes": 0,
+      "net_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "output_saving_pct": 0.0,
+      "family_net": {
+        "deduction": 0,
+        "paths": 0,
+        "rules": 0,
+        "sequence": 0,
+        "spatial": 0,
+        "trace": 0
+      }
+    },
+    "conditional3": {
+      "n": 240,
+      "correct": 151,
+      "accuracy_pct": 62.916666666666664,
+      "tokens": 825529,
+      "input_tokens": 92271,
+      "attempts": 575,
+      "second_skipped": 0,
+      "third_skipped": 145,
+      "by_family": {
+        "deduction": 36,
+        "paths": 12,
+        "rules": 27,
+        "sequence": 27,
+        "spatial": 40,
+        "trace": 9
+      },
+      "wins": 0,
+      "losses": 0,
+      "answer_changes": 0,
+      "net_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "output_saving_pct": 18.27958585885584,
+      "family_net": {
+        "deduction": 0,
+        "paths": 0,
+        "rules": 0,
+        "sequence": 0,
+        "spatial": 0,
+        "trace": 0
+      }
+    },
+    "retry_parseable": {
+      "n": 240,
+      "correct": 143,
+      "accuracy_pct": 59.583333333333336,
+      "tokens": 519417,
+      "input_tokens": 52085,
+      "attempts": 337,
+      "second_skipped": 183,
+      "third_skipped": 200,
+      "by_family": {
+        "deduction": 36,
+        "paths": 12,
+        "rules": 27,
+        "sequence": 24,
+        "spatial": 40,
+        "trace": 4
+      },
+      "wins": 2,
+      "losses": 10,
+      "answer_changes": 12,
+      "net_pp": -3.3333333333333335,
+      "ci95_pp": [
+        -6.25,
+        -0.8333333333333334
+      ],
+      "output_saving_pct": 48.582094206320214,
+      "family_net": {
+        "deduction": 0,
+        "paths": 0,
+        "rules": 0,
+        "sequence": -3,
+        "spatial": 0,
+        "trace": -5
+      }
+    },
+    "adaptive": {
+      "n": 240,
+      "correct": 150,
+      "accuracy_pct": 62.5,
+      "tokens": 821725,
+      "input_tokens": 91516,
+      "attempts": 570,
+      "second_skipped": 3,
+      "third_skipped": 147,
+      "by_family": {
+        "deduction": 36,
+        "paths": 12,
+        "rules": 27,
+        "sequence": 26,
+        "spatial": 40,
+        "trace": 9
+      },
+      "wins": 0,
+      "losses": 1,
+      "answer_changes": 1,
+      "net_pp": -0.4166666666666667,
+      "ci95_pp": [
+        -1.25,
+        0.0
+      ],
+      "output_saving_pct": 18.65614980196736,
+      "family_net": {
+        "deduction": 0,
+        "paths": 0,
+        "rules": 0,
+        "sequence": -1,
+        "spatial": 0,
+        "trace": 0
+      }
+    }
+  },
+  "fresh_structured": {
+    "single": {
+      "n": 240,
+      "correct": 141,
+      "accuracy_pct": 58.75,
+      "tokens": 327321,
+      "input_tokens": 54925,
+      "attempts": 240,
+      "second_skipped": 240,
+      "third_skipped": 240,
+      "by_family": {
+        "deduction": 32,
+        "paths": 3,
+        "rules": 22,
+        "sequence": 25,
+        "spatial": 30,
+        "trace": 29
+      },
+      "wins": 2,
+      "losses": 27,
+      "answer_changes": 34,
+      "net_pp": -10.416666666666666,
+      "ci95_pp": [
+        -14.583333333333334,
+        -6.666666666666667
+      ],
+      "output_saving_pct": 68.1477855713763,
+      "family_net": {
+        "deduction": -5,
+        "paths": -6,
+        "rules": -3,
+        "sequence": -6,
+        "spatial": -5,
+        "trace": 0
+      }
+    },
+    "fixed3": {
+      "n": 240,
+      "correct": 166,
+      "accuracy_pct": 69.16666666666667,
+      "tokens": 1027624,
+      "input_tokens": 164775,
+      "attempts": 720,
+      "second_skipped": 0,
+      "third_skipped": 0,
+      "by_family": {
+        "deduction": 37,
+        "paths": 9,
+        "rules": 25,
+        "sequence": 31,
+        "spatial": 35,
+        "trace": 29
+      },
+      "wins": 0,
+      "losses": 0,
+      "answer_changes": 0,
+      "net_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "output_saving_pct": 0.0,
+      "family_net": {
+        "deduction": 0,
+        "paths": 0,
+        "rules": 0,
+        "sequence": 0,
+        "spatial": 0,
+        "trace": 0
+      }
+    },
+    "conditional3": {
+      "n": 240,
+      "correct": 166,
+      "accuracy_pct": 69.16666666666667,
+      "tokens": 824352,
+      "input_tokens": 130635,
+      "attempts": 573,
+      "second_skipped": 0,
+      "third_skipped": 147,
+      "by_family": {
+        "deduction": 37,
+        "paths": 9,
+        "rules": 25,
+        "sequence": 31,
+        "spatial": 35,
+        "trace": 29
+      },
+      "wins": 0,
+      "losses": 0,
+      "answer_changes": 0,
+      "net_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "output_saving_pct": 19.78077584797553,
+      "family_net": {
+        "deduction": 0,
+        "paths": 0,
+        "rules": 0,
+        "sequence": 0,
+        "spatial": 0,
+        "trace": 0
+      }
+    },
+    "retry_parseable": {
+      "n": 240,
+      "correct": 158,
+      "accuracy_pct": 65.83333333333333,
+      "tokens": 504655,
+      "input_tokens": 73701,
+      "attempts": 333,
+      "second_skipped": 185,
+      "third_skipped": 202,
+      "by_family": {
+        "deduction": 37,
+        "paths": 9,
+        "rules": 23,
+        "sequence": 29,
+        "spatial": 31,
+        "trace": 29
+      },
+      "wins": 2,
+      "losses": 10,
+      "answer_changes": 12,
+      "net_pp": -3.3333333333333335,
+      "ci95_pp": [
+        -6.25,
+        -0.8333333333333334
+      ],
+      "output_saving_pct": 50.89108467688571,
+      "family_net": {
+        "deduction": 0,
+        "paths": 0,
+        "rules": -2,
+        "sequence": -2,
+        "spatial": -4,
+        "trace": 0
+      }
+    },
+    "adaptive": {
+      "n": 240,
+      "correct": 162,
+      "accuracy_pct": 67.5,
+      "tokens": 778389,
+      "input_tokens": 120988,
+      "attempts": 531,
+      "second_skipped": 31,
+      "third_skipped": 158,
+      "by_family": {
+        "deduction": 37,
+        "paths": 9,
+        "rules": 24,
+        "sequence": 30,
+        "spatial": 33,
+        "trace": 29
+      },
+      "wins": 0,
+      "losses": 4,
+      "answer_changes": 4,
+      "net_pp": -1.6666666666666667,
+      "ci95_pp": [
+        -3.3333333333333335,
+        -0.4166666666666667
+      ],
+      "output_saving_pct": 24.253520742995494,
+      "family_net": {
+        "deduction": 0,
+        "paths": 0,
+        "rules": -1,
+        "sequence": -1,
+        "spatial": -2,
+        "trace": 0
+      }
+    }
+  },
+  "bbh_standard": {
+    "single": {
+      "n": 200,
+      "correct": 172,
+      "accuracy_pct": 86.0,
+      "tokens": 74256,
+      "input_tokens": 22469,
+      "attempts": 200,
+      "second_skipped": 200,
+      "third_skipped": 200,
+      "by_family": {
+        "boolean_expressions": 20,
+        "causal_judgement": 12,
+        "dyck_languages": 9,
+        "formal_fallacies": 19,
+        "multistep_arithmetic_two": 20,
+        "navigate": 20,
+        "object_counting": 20,
+        "sports_understanding": 15,
+        "web_of_lies": 20,
+        "word_sorting": 17
+      },
+      "wins": 2,
+      "losses": 5,
+      "answer_changes": 8,
+      "net_pp": -1.5,
+      "ci95_pp": [
+        -4.0,
+        1.0
+      ],
+      "output_saving_pct": 66.58446584465845,
+      "family_net": {
+        "boolean_expressions": 0,
+        "causal_judgement": -1,
+        "dyck_languages": -1,
+        "formal_fallacies": 0,
+        "multistep_arithmetic_two": 0,
+        "navigate": 0,
+        "object_counting": 0,
+        "sports_understanding": 0,
+        "web_of_lies": 0,
+        "word_sorting": -1
+      }
+    },
+    "fixed3": {
+      "n": 200,
+      "correct": 175,
+      "accuracy_pct": 87.5,
+      "tokens": 222220,
+      "input_tokens": 67407,
+      "attempts": 600,
+      "second_skipped": 0,
+      "third_skipped": 0,
+      "by_family": {
+        "boolean_expressions": 20,
+        "causal_judgement": 13,
+        "dyck_languages": 10,
+        "formal_fallacies": 19,
+        "multistep_arithmetic_two": 20,
+        "navigate": 20,
+        "object_counting": 20,
+        "sports_understanding": 15,
+        "web_of_lies": 20,
+        "word_sorting": 18
+      },
+      "wins": 0,
+      "losses": 0,
+      "answer_changes": 0,
+      "net_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "output_saving_pct": 0.0,
+      "family_net": {
+        "boolean_expressions": 0,
+        "causal_judgement": 0,
+        "dyck_languages": 0,
+        "formal_fallacies": 0,
+        "multistep_arithmetic_two": 0,
+        "navigate": 0,
+        "object_counting": 0,
+        "sports_understanding": 0,
+        "web_of_lies": 0,
+        "word_sorting": 0
+      }
+    },
+    "conditional3": {
+      "n": 200,
+      "correct": 175,
+      "accuracy_pct": 87.5,
+      "tokens": 174364,
+      "input_tokens": 47989,
+      "attempts": 422,
+      "second_skipped": 0,
+      "third_skipped": 178,
+      "by_family": {
+        "boolean_expressions": 20,
+        "causal_judgement": 13,
+        "dyck_languages": 10,
+        "formal_fallacies": 19,
+        "multistep_arithmetic_two": 20,
+        "navigate": 20,
+        "object_counting": 20,
+        "sports_understanding": 15,
+        "web_of_lies": 20,
+        "word_sorting": 18
+      },
+      "wins": 0,
+      "losses": 0,
+      "answer_changes": 0,
+      "net_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "output_saving_pct": 21.535415354153542,
+      "family_net": {
+        "boolean_expressions": 0,
+        "causal_judgement": 0,
+        "dyck_languages": 0,
+        "formal_fallacies": 0,
+        "multistep_arithmetic_two": 0,
+        "navigate": 0,
+        "object_counting": 0,
+        "sports_understanding": 0,
+        "web_of_lies": 0,
+        "word_sorting": 0
+      }
+    },
+    "retry_parseable": {
+      "n": 200,
+      "correct": 174,
+      "accuracy_pct": 87.0,
+      "tokens": 113927,
+      "input_tokens": 25739,
+      "attempts": 221,
+      "second_skipped": 188,
+      "third_skipped": 191,
+      "by_family": {
+        "boolean_expressions": 20,
+        "causal_judgement": 13,
+        "dyck_languages": 9,
+        "formal_fallacies": 19,
+        "multistep_arithmetic_two": 20,
+        "navigate": 20,
+        "object_counting": 20,
+        "sports_understanding": 15,
+        "web_of_lies": 20,
+        "word_sorting": 18
+      },
+      "wins": 2,
+      "losses": 3,
+      "answer_changes": 5,
+      "net_pp": -0.5,
+      "ci95_pp": [
+        -2.5,
+        1.5
+      ],
+      "output_saving_pct": 48.73233732337323,
+      "family_net": {
+        "boolean_expressions": 0,
+        "causal_judgement": 0,
+        "dyck_languages": -1,
+        "formal_fallacies": 0,
+        "multistep_arithmetic_two": 0,
+        "navigate": 0,
+        "object_counting": 0,
+        "sports_understanding": 0,
+        "web_of_lies": 0,
+        "word_sorting": 0
+      }
+    },
+    "adaptive": {
+      "n": 200,
+      "correct": 175,
+      "accuracy_pct": 87.5,
+      "tokens": 131376,
+      "input_tokens": 29036,
+      "attempts": 243,
+      "second_skipped": 167,
+      "third_skipped": 190,
+      "by_family": {
+        "boolean_expressions": 20,
+        "causal_judgement": 13,
+        "dyck_languages": 10,
+        "formal_fallacies": 19,
+        "multistep_arithmetic_two": 20,
+        "navigate": 20,
+        "object_counting": 20,
+        "sports_understanding": 15,
+        "web_of_lies": 20,
+        "word_sorting": 18
+      },
+      "wins": 2,
+      "losses": 2,
+      "answer_changes": 4,
+      "net_pp": 0.0,
+      "ci95_pp": [
+        -2.0,
+        2.0
+      ],
+      "output_saving_pct": 40.88020880208803,
+      "family_net": {
+        "boolean_expressions": 0,
+        "causal_judgement": 0,
+        "dyck_languages": 0,
+        "formal_fallacies": 0,
+        "multistep_arithmetic_two": 0,
+        "navigate": 0,
+        "object_counting": 0,
+        "sports_understanding": 0,
+        "web_of_lies": 0,
+        "word_sorting": 0
+      }
+    }
+  },
+  "bbh_structured": {
+    "single": {
+      "n": 200,
+      "correct": 173,
+      "accuracy_pct": 86.5,
+      "tokens": 116259,
+      "input_tokens": 36069,
+      "attempts": 200,
+      "second_skipped": 200,
+      "third_skipped": 200,
+      "by_family": {
+        "boolean_expressions": 20,
+        "causal_judgement": 12,
+        "dyck_languages": 9,
+        "formal_fallacies": 20,
+        "multistep_arithmetic_two": 20,
+        "navigate": 19,
+        "object_counting": 20,
+        "sports_understanding": 15,
+        "web_of_lies": 20,
+        "word_sorting": 18
+      },
+      "wins": 2,
+      "losses": 4,
+      "answer_changes": 6,
+      "net_pp": -1.0,
+      "ci95_pp": [
+        -3.5,
+        1.0
+      ],
+      "output_saving_pct": 66.8151899023229,
+      "family_net": {
+        "boolean_expressions": 1,
+        "causal_judgement": -2,
+        "dyck_languages": -1,
+        "formal_fallacies": 0,
+        "multistep_arithmetic_two": 0,
+        "navigate": -1,
+        "object_counting": 0,
+        "sports_understanding": 1,
+        "web_of_lies": 0,
+        "word_sorting": 0
+      }
+    },
+    "fixed3": {
+      "n": 200,
+      "correct": 175,
+      "accuracy_pct": 87.5,
+      "tokens": 350338,
+      "input_tokens": 108207,
+      "attempts": 600,
+      "second_skipped": 0,
+      "third_skipped": 0,
+      "by_family": {
+        "boolean_expressions": 19,
+        "causal_judgement": 14,
+        "dyck_languages": 10,
+        "formal_fallacies": 20,
+        "multistep_arithmetic_two": 20,
+        "navigate": 20,
+        "object_counting": 20,
+        "sports_understanding": 14,
+        "web_of_lies": 20,
+        "word_sorting": 18
+      },
+      "wins": 0,
+      "losses": 0,
+      "answer_changes": 0,
+      "net_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "output_saving_pct": 0.0,
+      "family_net": {
+        "boolean_expressions": 0,
+        "causal_judgement": 0,
+        "dyck_languages": 0,
+        "formal_fallacies": 0,
+        "multistep_arithmetic_two": 0,
+        "navigate": 0,
+        "object_counting": 0,
+        "sports_understanding": 0,
+        "web_of_lies": 0,
+        "word_sorting": 0
+      }
+    },
+    "conditional3": {
+      "n": 200,
+      "correct": 175,
+      "accuracy_pct": 87.5,
+      "tokens": 255867,
+      "input_tokens": 75627,
+      "attempts": 417,
+      "second_skipped": 0,
+      "third_skipped": 183,
+      "by_family": {
+        "boolean_expressions": 19,
+        "causal_judgement": 14,
+        "dyck_languages": 10,
+        "formal_fallacies": 20,
+        "multistep_arithmetic_two": 20,
+        "navigate": 20,
+        "object_counting": 20,
+        "sports_understanding": 14,
+        "web_of_lies": 20,
+        "word_sorting": 18
+      },
+      "wins": 0,
+      "losses": 0,
+      "answer_changes": 0,
+      "net_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "output_saving_pct": 26.965673149929493,
+      "family_net": {
+        "boolean_expressions": 0,
+        "causal_judgement": 0,
+        "dyck_languages": 0,
+        "formal_fallacies": 0,
+        "multistep_arithmetic_two": 0,
+        "navigate": 0,
+        "object_counting": 0,
+        "sports_understanding": 0,
+        "web_of_lies": 0,
+        "word_sorting": 0
+      }
+    },
+    "retry_parseable": {
+      "n": 200,
+      "correct": 173,
+      "accuracy_pct": 86.5,
+      "tokens": 149027,
+      "input_tokens": 39377,
+      "attempts": 216,
+      "second_skipped": 192,
+      "third_skipped": 192,
+      "by_family": {
+        "boolean_expressions": 20,
+        "causal_judgement": 12,
+        "dyck_languages": 9,
+        "formal_fallacies": 20,
+        "multistep_arithmetic_two": 20,
+        "navigate": 19,
+        "object_counting": 20,
+        "sports_understanding": 15,
+        "web_of_lies": 20,
+        "word_sorting": 18
+      },
+      "wins": 2,
+      "losses": 4,
+      "answer_changes": 6,
+      "net_pp": -1.0,
+      "ci95_pp": [
+        -3.5,
+        1.0
+      ],
+      "output_saving_pct": 57.46193675821636,
+      "family_net": {
+        "boolean_expressions": 1,
+        "causal_judgement": -2,
+        "dyck_languages": -1,
+        "formal_fallacies": 0,
+        "multistep_arithmetic_two": 0,
+        "navigate": -1,
+        "object_counting": 0,
+        "sports_understanding": 1,
+        "web_of_lies": 0,
+        "word_sorting": 0
+      }
+    },
+    "adaptive": {
+      "n": 200,
+      "correct": 174,
+      "accuracy_pct": 87.0,
+      "tokens": 174204,
+      "input_tokens": 45365,
+      "attempts": 242,
+      "second_skipped": 168,
+      "third_skipped": 190,
+      "by_family": {
+        "boolean_expressions": 20,
+        "causal_judgement": 13,
+        "dyck_languages": 9,
+        "formal_fallacies": 20,
+        "multistep_arithmetic_two": 20,
+        "navigate": 19,
+        "object_counting": 20,
+        "sports_understanding": 15,
+        "web_of_lies": 20,
+        "word_sorting": 18
+      },
+      "wins": 2,
+      "losses": 3,
+      "answer_changes": 5,
+      "net_pp": -0.5,
+      "ci95_pp": [
+        -2.5,
+        1.5
+      ],
+      "output_saving_pct": 50.27544828137398,
+      "family_net": {
+        "boolean_expressions": 1,
+        "causal_judgement": -1,
+        "dyck_languages": -1,
+        "formal_fallacies": 0,
+        "multistep_arithmetic_two": 0,
+        "navigate": -1,
+        "object_counting": 0,
+        "sports_understanding": 1,
+        "web_of_lies": 0,
+        "word_sorting": 0
+      }
+    }
+  }
+}
