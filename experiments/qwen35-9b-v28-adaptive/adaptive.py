@@ -35,6 +35,8 @@ def route(policy, records, threshold):
     return None if resolved(a, records[1]["answer"]) is not None else 2
 
 def decision(policy, records, threshold):
+    if any(route(policy, records[:i], threshold) != i for i in range(len(records))):
+        raise ValueError("trace contains an unnecessary or out-of-order draw")
     if not records or route(policy, records, threshold) is not None:
         raise ValueError("incomplete policy trace")
     answers = [r["answer"] for r in records]
