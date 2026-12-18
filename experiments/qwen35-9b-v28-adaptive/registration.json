@@ -1,0 +1,271 @@
+{
+  "seed": 28121801,
+  "per_family": 40,
+  "n": 240,
+  "original_commit": "0283737917ec43dfd3d21079dfe4af0bdb2cf498",
+  "archive_sha256": "97c9911b41e6c92bc8c63b7f8629d74c66a951949232ee9e33325af662b20061",
+  "calibration": {
+    "standard": {
+      "threshold": 512,
+      "grid": [
+        {
+          "threshold": 0,
+          "eligible": true,
+          "net": 0,
+          "savings_pct": 18.27958585885584,
+          "second_skipped": 0,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": 0,
+            "spatial": 0,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 128,
+          "eligible": true,
+          "net": 0,
+          "savings_pct": 18.27958585885584,
+          "second_skipped": 0,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": 0,
+            "spatial": 0,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 256,
+          "eligible": true,
+          "net": 0,
+          "savings_pct": 18.27958585885584,
+          "second_skipped": 0,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": 0,
+            "spatial": 0,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 512,
+          "eligible": true,
+          "net": -1,
+          "savings_pct": 18.65614980196736,
+          "second_skipped": 3,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": -1,
+            "spatial": 0,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 768,
+          "eligible": false,
+          "net": -3,
+          "savings_pct": 21.587884223416065,
+          "second_skipped": 31,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": -3,
+            "spatial": 0,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 1024,
+          "eligible": false,
+          "net": -5,
+          "savings_pct": 27.419081813565217,
+          "second_skipped": 76,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": -2,
+            "sequence": -3,
+            "spatial": 0,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 1536,
+          "eligible": false,
+          "net": -4,
+          "savings_pct": 38.809844117970236,
+          "second_skipped": 141,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": -3,
+            "spatial": 0,
+            "trace": -1
+          }
+        },
+        {
+          "threshold": 2048,
+          "eligible": false,
+          "net": -8,
+          "savings_pct": 48.582094206320214,
+          "second_skipped": 183,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": -3,
+            "spatial": 0,
+            "trace": -5
+          }
+        }
+      ]
+    },
+    "structured": {
+      "threshold": 768,
+      "grid": [
+        {
+          "threshold": 0,
+          "eligible": true,
+          "net": 0,
+          "savings_pct": 19.78077584797553,
+          "second_skipped": 0,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": 0,
+            "spatial": 0,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 128,
+          "eligible": true,
+          "net": 0,
+          "savings_pct": 19.78077584797553,
+          "second_skipped": 0,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": 0,
+            "spatial": 0,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 256,
+          "eligible": true,
+          "net": 0,
+          "savings_pct": 19.78077584797553,
+          "second_skipped": 0,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": 0,
+            "spatial": 0,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 512,
+          "eligible": true,
+          "net": 0,
+          "savings_pct": 19.78077584797553,
+          "second_skipped": 0,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": 0,
+            "sequence": 0,
+            "spatial": 0,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 768,
+          "eligible": true,
+          "net": -4,
+          "savings_pct": 24.253520742995494,
+          "second_skipped": 31,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": -1,
+            "sequence": -1,
+            "spatial": -2,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 1024,
+          "eligible": false,
+          "net": -8,
+          "savings_pct": 31.13969700980125,
+          "second_skipped": 79,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": -2,
+            "sequence": -2,
+            "spatial": -4,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 1536,
+          "eligible": false,
+          "net": -8,
+          "savings_pct": 44.81113714743914,
+          "second_skipped": 153,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": -2,
+            "sequence": -2,
+            "spatial": -4,
+            "trace": 0
+          }
+        },
+        {
+          "threshold": 2048,
+          "eligible": false,
+          "net": -8,
+          "savings_pct": 50.89108467688571,
+          "second_skipped": 185,
+          "family_delta": {
+            "deduction": 0,
+            "paths": 0,
+            "rules": -2,
+            "sequence": -2,
+            "spatial": -4,
+            "trace": 0
+          }
+        }
+      ]
+    }
+  },
+  "old_exact_overlap": 0,
+  "policies": [
+    "single",
+    "fixed3",
+    "conditional3",
+    "retry_parseable",
+    "adaptive"
+  ],
+  "primary": "adaptive vs fixed3, structured prompt; pointwise paired stratified 95% CI",
+  "gate": "lower bound > -2 pp and >=10% output token savings; exploratory other arms",
+  "questions_sha256": "d76f5c8eeb786ed7e7ea793c0ea96bcb68f080b816302a2a56eb669801813522",
+  "key_sha256": "73a836146c8334390fcb0f9a2767d690be9a369880c6fc465cb611c9954c234c"
+}
