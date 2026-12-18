@@ -2,7 +2,7 @@
 import argparse, hashlib, json, random, statistics
 from collections import Counter, defaultdict
 from pathlib import Path
-from adaptive import BASE, POLICIES, GRID, execute, decision, route
+from adaptive import BASE, POLICIES, GRID, execute, decision, route, record
 from tasks import fresh, FRESH_SEED
 from grade import normalize, vote
 from design import save, read
@@ -130,6 +130,7 @@ def score(run, outputs, report):
     assert hashlib.sha256(kr.read_bytes()).hexdigest()==reg["key_sha256"]
     questions=read(qr); keys=read(kr)
     families={r["id"]:r["family"] for r in questions}
+    forms={r["id"]:r["form"] for r in questions}
     result={}
     for style in STYLES:
         traces={}
@@ -138,17 +139,24 @@ def score(run, outputs, report):
             if not f.exists():
                 continue
             receipt=read(f); records={}
+            assert receipt["registration_sha256"]==hashlib.sha256((run/"registration.json").read_bytes()).hexdigest()
+            assert receipt["style"]==style and receipt["policy"]==policy
             for batch in receipt["batches"]:
                 data=read(f.parent/batch)
                 for r in data["rows"]:
                     ident=r["id"]; draws=r["attempts"]
                     assert ident not in records and ident in keys
+                    for d in draws:
+                        assert d==record(d["text"],forms[ident],d["finish"],d["tokens"],d["prompts"])
+                        assert 0<d["tokens"]<=2048 and d["finish"] in ("stop","length")
                     a=decision(policy,draws,reg["calibration"][style]["threshold"])
                     assert a==r["answer"]
                     records[ident]=dict(family=families[ident],answer=a,correct=a==keys[ident],
                           attempts=len(draws),tokens=sum(x["tokens"] for x in draws),
                           input_tokens=sum(x["prompts"] for x in draws))
             assert records.keys()==keys.keys()
+            assert receipt["metrics"]["generated_tokens"]==sum(r["tokens"] for r in records.values())
+            assert receipt["metrics"]["input_tokens"]==sum(r["input_tokens"] for r in records.values())
             traces[policy]=records
             result[style+"/"+policy]={**summary(records),"live":receipt["metrics"]}
         if "fixed3" in traces:
